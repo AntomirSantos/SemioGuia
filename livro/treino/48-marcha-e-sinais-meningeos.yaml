@@ -1,0 +1,31 @@
+pose: apontando
+porque:
+  neu-mar-1:
+    B: "A rotação não é o movimento da meninge. Se ela também trava, pense na articulação do pescoço."
+    C: "Forçar é perigoso e não acrescenta nada. O sinal é a resistência que você sente logo no começo."
+    D: "Essa é uma prova de força do pescoço. Não puxa a medula nem as raízes."
+  neu-mar-2:
+    A: "Não é reflexo da medula. É uma defesa: o corpo procura a posição em que o nervo estica menos."
+    C: "Encolher as pernas não baixa a pressão no crânio. Baixa a tração nas raízes."
+    D: "Não é o músculo das costas que arrasta a bacia. Quem manda no gesto é a dor do nervo esticado."
+  neu-mar-3:
+    A: "Os dez passos na linha ajudam a separar o Parkinson das doenças que o imitam."
+    B: "É o contrário: a base estreita facilita andar na linha."
+    D: "Nada na prova aponta remédio como causa."
+  neu-mar-4:
+    A: "São compensações, feitas para vencer uma perna que não dobra. E a rigidez não dá fraqueza."
+    B: "A perna não encurtou. Ela ficou esticada, e por isso parece mais comprida."
+    C: "Na ataxia sensitiva, os pés se afastam e os calcanhares batem. Aqui, um lado só faz a curva."
+  neu-mar-5:
+    A: "No idoso o sinal é menos específico: a artrose do pescoço também o produz."
+    C: "A doença da articulação do pescoço é justamente a causa que mais confunde."
+    D: "A frequência na meningite é parecida, mas os falsos positivos são bem mais comuns no idoso."
+  neu-mar-6:
+    A: "O 4,9 é da fraqueza para levantar o pé. O Lasègue comum, positivo, tem RV de 1,5 e quase não muda a probabilidade."
+    B: "Sentado, o teste é menos sensível que deitado."
+    C: "O Kernig estica o mesmo nervo. As duas manobras são, na prática, a mesma."
+abertas:
+  - p: "Um homem tem vômitos e tontura. Deitado, o exame neurológico inteiro é normal. O que falta fazer antes da alta, e por quê?"
+    r: "Falta vê-lo andar. Na doença do cerebelo, a dificuldade de andar é o sinal mais comum e pode ser o único. Se ele não se sustenta em pé ou cai para um lado, não vai para casa, e a investigação de AVC começa."
+  - p: "Uma mulher tem, há duas horas, a pior dor de cabeça da vida, que começou de repente. A nuca está livre. Isso afasta a hemorragia?"
+    r: "Não. A rigidez pode levar até 24 horas para aparecer. Nessa situação, a nuca livre quase não muda a probabilidade (RV 0,7). O que manda é a história: dor súbita e máxima desde o início pede investigação agora."

@@ -1,0 +1,31 @@
+pose: lupa
+porque:
+  neu-sen-1:
+    A: "Na perda de propriocepção, ele estaria melhor de olhos abertos e cairia logo ao fechá-los. Aqui nada mudou."
+    B: "No labirinto, a queda aparece ao fechar os olhos, e sempre para o mesmo lado."
+    D: "Um pé à frente do outro derruba muita gente normal. Não esclarece nada aqui."
+  neu-sen-2:
+    B: "Ele produz som, sim. O problema para o ouvido é que o paciente também o sente vibrar."
+    C: "Os receptores não estão no osso. Sente-se a vibração até na parede do abdome."
+    D: "A pele é mais sensível entre 200 e 300 Hz. O motivo da escolha é outro: os valores normais foram medidos com o de 128 Hz."
+  neu-sen-3:
+    A: "No tálamo, rosto e corpo perdem do mesmo lado. Aqui estão em lados opostos."
+    C: "Meia medula também cruza as perdas, mas nunca chega ao rosto, e enfraquece a perna."
+    D: "No hemisfério, rosto e corpo perdem do mesmo lado, e do lado oposto à lesão."
+  neu-sen-4:
+    A: "Um erro isolado de direção cabe no normal. É preciso repetir e comparar os lados."
+    B: "Um ou dois graus já bastam para uma pessoa normal perceber."
+    C: "Movimento e direção chegam ao córtex juntos. Um erro só não aponta o lobo parietal."
+  neu-sen-5:
+    A: "O nistagmo localiza mal: só é de um lado em 65%, e nesses aponta certo em 70%."
+    B: "A fala arrastada é o menos comum dos quatro sinais e não tem lado."
+    D: "O reflexo pendular aparece em 37%. E a hipotonia fica do mesmo lado da lesão, e não do oposto."
+  neu-sen-6:
+    A: "Falta a linha no tronco. E a medula não começaria pela ponta dos dedos das mãos."
+    B: "Essa perda é de um lado só e inclui o rosto. Aqui são os dois lados, com o rosto poupado."
+    C: "Nada no caso mostra uma sensação perdida e outra preservada."
+abertas:
+  - p: "Na suspeita de uma única raiz comprimida, por que testar a dor, e não só o tato?"
+    r: "Porque as faixas de pele das raízes vizinhas se cobrem, e no tato elas se cobrem mais. Se uma raiz falha, as vizinhas disfarçam a perda do tato. Na dor, a sobreposição é menor, e a falha aparece."
+  - p: "Um paciente balança de olhos abertos e continua igual ao fechá-los. Outro está firme e cai assim que fecha. Onde está a lesão de cada um?"
+    r: "O primeiro tem doença do cerebelo: já estava instável, e a visão não o ajudava. A prova de Romberg é negativa. O segundo perdeu a propriocepção e usava os olhos no lugar dela. A prova é positiva, e procuro doença dos nervos ou dos cordões posteriores da medula."

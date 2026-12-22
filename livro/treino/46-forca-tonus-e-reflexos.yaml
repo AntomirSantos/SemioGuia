@@ -1,0 +1,31 @@
+pose: jaleco
+porque:
+  neu-mot-1:
+    B: "A espasticidade muda com a velocidade, vem com fraqueza e escolhe músculos. E o canivete é a resistência que cede, e não a que se mantém."
+    C: "Na paratonia, a força do paciente acompanha a sua. Aqui a resistência é sempre a mesma."
+    D: "A miotonia é a demora para relaxar depois de contrair. Você descobre pedindo que ele abra a mão."
+  neu-mot-2:
+    A: "Sem fraqueza, sem perda de sensibilidade e sem atrofia, falta tudo o que faz a polineuropatia."
+    C: "O reflexo pode faltar em quem não tem lesão nenhuma. Sozinho, não localiza."
+    D: "Não há urgência em um achado comum no idoso saudável."
+  neu-mot-3:
+    A: "Mais força da sua parte não resolve. O déficit leve aparece com o tempo, e não com o empurrão."
+    B: "Fraqueza leve de causa central não apaga o reflexo. Pode até aumentá-lo."
+    D: "A atrofia vem depois da fraqueza, e na lesão central pode nem vir."
+  neu-mot-4:
+    A: "O hemisfério não faz o músculo murchar nem fascicular. E daria sinais de um lado só."
+    B: "O nervo mediano não explica reflexos exaltados nas pernas nem Babinski dos dois lados."
+    C: "O plexo é periférico. Ele não solta os reflexos das pernas."
+  neu-mot-5:
+    B: "O leque é um fenômeno normal. Não faz parte do sinal."
+    C: "Dobrar o tornozelo é uma armadilha: o dedão parece subir sem contrair."
+    D: "A demora não separa a resposta normal da alterada."
+  neu-mot-6:
+    A: "Nos reflexos não há escala única, e o 4 da força cobre uma faixa enorme."
+    B: "O 4 nunca é força normal. O problema dele é ser largo demais. E os reflexos também têm problema."
+    D: "O 4 também comunica mal, porque quase toda a potência do músculo cabe nele."
+abertas:
+  - p: "Um homem teve um AVC há duas horas. A perna fraca está mole e sem reflexos. O interno conclui que a lesão é do nervo. O que você explica?"
+    r: "Nas primeiras horas, a lesão central também é mole e sem reflexos. A dureza e os reflexos vivos demoram dias ou semanas. O que aponta o cérebro é o desenho: metade do corpo, com rosto ou fala. Trato como AVC de agora."
+  - p: "Por que a ressonância da coluna lombar pode vir normal em quem tem as pernas fracas por doença da medula?"
+    r: "Porque a medula pode estar comprimida no pescoço ou no tórax, bem acima da lombar. As pernas só mostram a falta do comando. Procuro o andar com o reflexo apagado, o músculo murcho e a linha da dormência no tronco, e peço a imagem daquele nível."
