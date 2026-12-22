@@ -82,6 +82,12 @@ Olhe as duas primeiras linhas. É a mesma mão contando *histórias opostas*. #i
 
 === Como examinar qualquer junta
 
+A ordem é sempre a mesma: olhar, palpar, mover e medir. Muda só a junta.
+
+*O movimento é o sinal mais sensível de junta doente.* E a régua é o *outro lado*, porque as pessoas variam muito.
+
+Delicadeza aqui é técnica. Um puxão faz o músculo se defender, e a defesa *imita* a junta travada.
+
 #fazer("Examinar uma junta")[
 + *Comece na porta.* Como entra, senta, tira o casaco e dá a mão?
 + *Descubra os dois lados.* Junta nenhuma se examina sozinha.
@@ -94,10 +100,6 @@ Olhe as duas primeiras linhas. É a mesma mão contando *histórias opostas*. #i
 + *Meça em graus,* a partir da posição neutra. Sem como medir, escreva limitação *total* ou *parcial* (mínima, moderada, intensa).
 + *Complete* com força, sensibilidade e a região para onde a dor corre.
 ]
-
-*O movimento é o sinal mais sensível de junta doente.* E a régua é o *outro lado*, porque as pessoas variam muito.
-
-Delicadeza aqui é técnica. Um puxão faz o músculo se defender, e a defesa *imita* a junta travada.
 
 === O que a mão sente
 

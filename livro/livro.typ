@@ -87,6 +87,82 @@
   include "capitulos/27-abdome-agudo-e-sinais-peritoneais.typ"
 }
 
+#if 7 in alvo {
+  parte(7, "A perna é a janela mais barata das artérias.")[
+    Até aqui você procurou o coração e o pulmão. Agora siga o sangue até a ponta do pé. A artéria que falha dói ao andar. A veia que falha incha ao ficar em pé. E a artéria que fecha de repente *dá poucas horas* para você agir.
+
+    #objetivos([achar os quatro pulsos da perna, e anotar qual falta;], [separar a perna sem sangue da perna que não esvazia;], [estimar a chance de trombose antes de pedir exame;], [reconhecer a perna fria que não pode esperar.])
+  ]
+  include "capitulos/28-pulsos-arteriais-perifericos.typ"
+  include "capitulos/29-insuficiencia-arterial-cronica.typ"
+  include "capitulos/30-doenca-venosa-cronica-e-trombose.typ"
+  include "capitulos/31-isquemia-aguda-e-aneurismas.typ"
+}
+
+#if 8 in alvo {
+  parte(8, "Dói onde? Mas dói mexendo como?")[
+    Quase toda queixa de dor do consultório mora aqui. O segredo é um só: *quem move a articulação, você ou o paciente?* Com essa pergunta, você separa a junta do tendão e do nervo, antes de decorar qualquer manobra.
+
+    #objetivos([dizer se a dor vem da junta, do tendão ou de longe;], [reconhecer a dor nas costas que esconde coisa grave;], [examinar ombro, mão, quadril, joelho e pé com poucas manobras boas;], [saber quando a radiografia é necessária, e quando não é;], [nunca deixar para amanhã uma junta quente com febre.])
+  ]
+  include "capitulos/32-principios-do-exame-osteoarticular.typ"
+  include "capitulos/33-coluna-vertebral.typ"
+  include "capitulos/34-ombro-e-cotovelo.typ"
+  include "capitulos/35-punho-e-mao.typ"
+  include "capitulos/36-quadril-e-joelho.typ"
+  include "capitulos/37-tornozelo-pe-e-padroes-articulares.typ"
+}
+
+#if 9 in alvo {
+  parte(9, "O exame que quase ninguém quer fazer.")[
+    Mamas, genital e reto. São os exames mais adiados, e os que mais cobram o adiamento. Aqui a técnica começa *antes da luva*: explicar, pedir licença, cobrir, e ter mais alguém na sala.
+
+    #objetivos([conduzir um exame íntimo com respeito e sem pressa;], [examinar a mama inteira, e descrever um nódulo;], [achar a torção de testículo a tempo;], [saber quando o exame ginecológico muda a conduta;], [abrir a gaveta que ninguém abre: o toque retal.])
+  ]
+  include "capitulos/38-exame-das-mamas.typ"
+  include "capitulos/39-nodulo-mamario-e-descarga-papilar.typ"
+  include "capitulos/40-genitalia-masculina-e-hernias.typ"
+  include "capitulos/41-exame-ginecologico.typ"
+  include "capitulos/42-toque-retal.typ"
+}
+
+#if 10 in alvo {
+  parte(10, "Primeiro onde. Só depois, o quê.")[
+    O sistema nervoso assusta pelo tamanho. Mas ele obedece a um mapa, e cada sinal é um endereço. Nesta parte você aprende a perguntar *onde está a lesão*, e deixa o nome da doença para o fim.
+
+    #objetivos([medir a consciência e notar que ela está caindo;], [examinar os doze pares sem se perder;], [separar o cérebro do nervo pela força, pelo tônus e pelo reflexo;], [achar o nível da medula com um palito;], [suspeitar de meningite com o pescoço livre.])
+  ]
+  include "capitulos/43-consciencia-e-estado-mental.typ"
+  include "capitulos/44-pares-cranianos-i-a-vi.typ"
+  include "capitulos/45-pares-cranianos-vii-a-xii.typ"
+  include "capitulos/46-forca-tonus-e-reflexos.typ"
+  include "capitulos/47-sensibilidade-e-coordenacao.typ"
+  include "capitulos/48-marcha-e-sinais-meningeos.typ"
+}
+
+#if 11 in alvo {
+  parte(11, "Aqui, o instrumento é a conversa.")[
+    Não há martelo nem estetoscópio para a mente. Há a sua atenção, uma cadeira e um roteiro. Você aprende a *descrever antes de rotular*, a medir a memória em dez minutos e a não perder o corpo doente por trás do comportamento.
+
+    #objetivos([observar um paciente em ordem, sem pular para o diagnóstico;], [dar nome ao que você viu, com as palavras certas;], [aplicar as escalas curtas, e saber o que elas não dizem;], [separar delirium, demência e depressão;], [perguntar sobre suicídio, sem medo e sem rodeio.])
+  ]
+  include "capitulos/49-fundamentos-do-exame-psiquico.typ"
+  include "capitulos/50-funcoes-psiquicas-e-seus-disturbios.typ"
+  include "capitulos/51-escalas-cognitivas-a-beira-do-leito.typ"
+  include "capitulos/52-delirium-demencia-e-depressao.typ"
+}
+
+#if 12 in alvo {
+  parte(12, "Os mesmos instrumentos, com outra régua.")[
+    A criança não é um adulto pequeno, e este não é um curso de pediatria. É o que *muda no exame que você já sabe*: quem conta a história, em que ordem se examina e quais números são normais em cada idade.
+
+    #objetivos([ouvir a família sem engolir o diagnóstico dela;], [examinar uma criança antes e depois do choro;], [ler uma curva de crescimento pelo trajeto;], [saber o que olhar no primeiro dia de vida;], [reconhecer a puberdade que chegou fora da hora.])
+  ]
+  include "capitulos/53-abordagem-e-anamnese-da-crianca.typ"
+  include "capitulos/54-crescimento-sinais-vitais-e-hidratacao.typ"
+  include "capitulos/55-do-recem-nascido-ao-adolescente.typ"
+}
+
 // ------------------------------------------------------------ fim do livro
 #pagebreak(weak: true)
 #[#metadata("fim")<fim-capitulos>]

@@ -33,7 +33,7 @@
   "6": (titulo: "Abdome", cor: rgb("#A86A12")),
   "7": (titulo: "Sistema vascular periférico", cor: rgb("#4C7A2C")),
   "8": (titulo: "Sistema osteoarticular", cor: rgb("#A83399")),
-  "9": (titulo: "Mamas e geniturinário", cor: rgb("#1717E8")),
+  "9": (titulo: "Mamas e geniturinário", cor: rgb("#4A47B0")),
   "10": (titulo: "Sistema nervoso", cor: rgb("#3D69E1")),
   "11": (titulo: "Exame psíquico", cor: rgb("#77770A")),
   "12": (titulo: "Semiologia da criança", cor: rgb("#117E87")),
@@ -56,7 +56,7 @@
 #let ordem = json("gerado/ordem.json")
 #let ver(id) = context {
   let l = label("cap-" + id)
-  if query(l).len() > 0 { link(l)[capítulo #ordem.at(id)] } else [capítulo #ordem.at(id)]
+  if query(l).len() > 0 { link(l)[capítulo~#ordem.at(id)] } else [capítulo~#ordem.at(id)]
 }
 
 /// Trecho que ainda precisa de confirmação médica.
@@ -305,7 +305,7 @@
   [#metadata((n: n, titulo: dados.titulo))<parte>]
   page(margin: 0pt, header: none, footer: none, background: none, {
     block(width: 100%, height: 39%, fill: dados.cor, inset: (x: 1.9cm, bottom: 1.1cm), align(bottom, {
-      set text(font: "Nunito", fill: white)
+      set text(font: "Nunito", fill: white, hyphenate: false); set par(justify: false)
       let e = etapa-de(n)
       text(size: 9pt, weight: 700, tracking: .1em, fill: white.transparentize(18%), upper("Etapa " + str(e.at(0)) + " · " + e.at(1))); linebreak(); v(-2pt)
       text(size: 11pt, weight: 800, tracking: .12em)[PARTE #n]
@@ -338,15 +338,16 @@
 
 #let sumario() = context {
   set text(font: "Nunito", size: 10pt); set par(justify: false)
-  let linha-de(num, tit, loc, cor) = block(above: 5.4pt, below: 0pt, link(loc, grid(columns: (21pt, 1fr, auto), column-gutter: 3pt,
+  let itens = query(selector(<secao>).or(<parte>).or(<cap>))
+  let denso = itens.len() > 36 and itens.len() < 50 // volume que quase cabe em uma página
+  let linha-de(num, tit, loc, cor) = block(above: if denso { 3.6pt } else { 5.4pt }, below: 0pt, link(loc, grid(columns: (21pt, 1fr, auto), column-gutter: 3pt,
     text(weight: 900, fill: cor, num), { text(weight: 600, tit); h(5pt); box(width: 1fr, repeat(gap: 3pt, text(fill: linha)[.])) },
     h(5pt) + text(weight: 800, fill: petroleo, str(counter(page).at(loc).first())))))
-  let itens = query(selector(<secao>).or(<parte>).or(<cap>))
   let fins = query(<fim-capitulos>)
   for e in itens {
     let val = e.value
     if e.label == <parte> {
-      block(above: 13pt, below: 0pt, sticky: true, { box(fill: partes.at(str(val.n)).cor, radius: 3pt, inset: (x: 6pt, y: 3pt), text(fill: white, weight: 900, size: 8.4pt)[PARTE #val.n]); h(7pt); text(weight: 900, size: 11.2pt, fill: petroleo, val.titulo) })
+      block(above: if denso { 8pt } else { 13pt }, below: 0pt, sticky: true, { box(fill: partes.at(str(val.n)).cor, radius: 3pt, inset: (x: 6pt, y: 3pt), text(fill: white, weight: 900, size: 8.4pt)[PARTE #val.n]); h(7pt); text(weight: 900, size: 11.2pt, fill: petroleo, val.titulo) })
     } else if e.label == <cap> { linha-de(str(val.n), val.titulo, e.location(), partes.at(val.parte).cor) }
     else {
       if fins.len() > 0 and val.id == "gabarito" { v(9pt) }
@@ -369,7 +370,7 @@
     text(font: "Nunito", weight: 700, size: 17pt, fill: amarelo)[Da queixa ao diagnóstico.]
   }))
   if volume != none {
-    place(bottom + left, dx: 1.9cm, dy: -1.9cm, block(width: 8cm, {
+    place(bottom + left, dx: 1.9cm, dy: -1.9cm, block(width: 7cm, {
       set par(leading: .5em, justify: false); set text(font: "Nunito", fill: white, hyphenate: false)
       text(weight: 900, size: 15pt, volume); linebreak(); v(1pt); text(weight: 600, size: 11pt, fill: rgb("#CFE0E3"), capitulos)
     }))

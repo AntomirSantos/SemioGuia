@@ -89,13 +89,15 @@ Quem procura o coração do bebê no lugar do adulto *inventa coração grande*.
 
 === O testículo desce sozinho, até certa hora
 
-Um testículo fora da bolsa no bebê assusta. A grande maioria *desce sozinha nos dois primeiros anos*. Procure de novo em toda consulta, e anote. Passou dessa hora e continua fora? Encaminhe. A técnica, e como saber se ele só sobe e desce, estão no #ver("genitalia-masculina-e-hernias"). #idx("criptorquidia, calendário da")
+Um testículo fora da bolsa no bebê assusta. A grande maioria *desce sozinha nos dois primeiros anos*. Procure de novo em toda consulta, e anote. *Não desceu? Encaminhe.* #conferir[As diretrizes atuais de urologia não esperam os 2 anos: pedem a avaliação do cirurgião a partir dos 6 meses.]
+
+A técnica, e como saber se ele só sobe e desce, estão no #ver("genitalia-masculina-e-hernias"). #idx("criptorquidia, calendário da")
 
 === A puberdade tem hora, e tem ordem
 
 A puberdade é uma sequência. Leva de 2 a 5 anos, e *cada sinal espera o anterior*. As meninas saem de *1 a 2 anos* na frente. #idx("puberdade", "telarca", "menarca")
 
-#figura("do-recem-nascido-ao-adolescente-1")[A barra é a *janela* em que o primeiro sinal pode aparecer. Os pontos são médias, e não prazos.]
+#figura("do-recem-nascido-ao-adolescente-1", largura: 100%)[A barra verde é a *janela* em que o primeiro sinal pode aparecer. Fora dela, investigue. Os pontos amarelos são médias, e não prazos.]
 
 #tabela("A ordem de chegada", (1.15fr, 1.8fr, 1.8fr),
   [], [Menina], [Menino],
@@ -190,7 +192,7 @@ Pergunte pela família: mãe e pai que amadureceram tarde explicam muita coisa. 
   [É recém-nascido?], [Orifícios, palato, umbigo, costas, quadril.],
   [Os reflexos estão lá?], [Leia o conjunto, e não um só.],
   [Onde bate o coração?], [No lugar da idade.],
-  [O testículo está na bolsa?], [Até 2 anos, reavalie. Depois, encaminhe.],
+  [O testículo está na bolsa?], [Procure em toda consulta. Não desceu? Encaminhe.],
   [A puberdade começou?], [Broto ou testículo. Anote o estágio.],
   [Está na janela?], [8 a 13 na menina, 9 a 14 no menino.],
   [Quem está na sala?], [Porta fechada, e uma segunda pessoa.],
@@ -205,7 +207,7 @@ Pergunte pela família: mãe e pai que amadureceram tarde explicam muita coisa. 
 - *Ortolani e Barlow* em todo recém-nascido.
 - *Ânus, narinas, palato, costas:* no primeiro dia.
 - *Bebê bonzinho demais:* tireoide, em 30 dias.
-- *Testículo fora da bolsa:* espere até 2 anos, examinando.
+- *Testículo fora da bolsa:* procure em toda consulta. Não desceu, encaminhe.
 - *Primeiro sinal:* broto na menina, testículo no menino.
 - *Antes dos 8 ou dos 9:* cedo demais.
 - *Depois dos 13 ou dos 14:* tarde demais.

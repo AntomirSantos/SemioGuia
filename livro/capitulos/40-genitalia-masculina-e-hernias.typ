@@ -110,7 +110,7 @@ Trace uma linha da ponta do osso da bacia até o púbis. É o *ligamento inguina
   [*Risco de prender*], [Existe], [*O maior de todos*],
 )
 
-#figura("genitalia-masculina-e-hernias-1")[A linha grossa é o ligamento. Acima dela, a seta longa percorre o canal: hérnia *indireta*. A curta empurra a parede: *direta*. O dedo não separa bem as duas. O círculo de baixo é a femoral.]
+#figura("genitalia-masculina-e-hernias-1", largura: 100%)[Região inguinal direita, vista de frente. A seta escura percorre o canal: hérnia *indireta*. A verde empurra a parede: *direta*. O dedo não separa bem as duas. O círculo amarelo, embaixo do ligamento, é a *femoral*.]
 
 *Hérnia ou gânglio?* A hérnia cresce com a tosse e diminui ao deitar. O gânglio não muda (#ver("linfonodos")).
 

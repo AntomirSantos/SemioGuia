@@ -34,7 +34,7 @@ O medo cede com a palavra. Diga por que o exame importa. Conte cada gesto antes 
 
 A posição é a que *o paciente* consegue. De lado é a mais cômoda, e às vezes a única possível no idoso e no cardíaco. De joelhos, com o peito na maca, o exame rende mais, mas constrange. #idx("posição de Sims", "posição genupeitoral")
 
-#figura("toque-retal-1")[Duas posições e o caminho do dedo: *para cima e para a frente*. A próstata fica a 3 ou 4 cm da entrada. O dedo alcança uns 10 cm.]
+#figura("toque-retal-1", largura: 100%)[Duas posições e o caminho do dedo: *para cima e para a frente*. A próstata fica a 3 ou 4 cm da entrada. O dedo alcança uns 10 cm.]
 
 === Olhe antes de tocar
 

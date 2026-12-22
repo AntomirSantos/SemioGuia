@@ -13,7 +13,7 @@ Com os nervos da cabeça é igual. O defeito pode estar no *nervo*, no caminho a
 
 Um detalhe vai salvar você várias vezes: *algumas torneiras recebem água das duas ruas*. A força da mastigação e a do céu da boca são assim. Um hemisfério doente não basta para derrubá-las. Precisam falhar os dois.
 
-#tabela("Os doze, em uma página", (.85fr, 1.55fr, 1.75fr),
+#tabela("Os doze pares, lado a lado", (.85fr, 1.55fr, 1.75fr),
   [Par], [Cuida de], [Você testa com],
   [*I* olfatório], [Cheiro], [Café, uma narina de cada vez],
   [*II* óptico], [Visão], [Leitura, campo visual, fundo de olho],

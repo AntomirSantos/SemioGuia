@@ -9,7 +9,7 @@ Uso:
 Requer: pip install typst pyyaml segno. As fontes (Nunito, Source Serif 4), os
 ícones e as poses oficiais do Dino ficam fora do Git; ver livro/LEIAME.md.
 """
-import glob, json, os, re, sys
+import glob, json, os, re, shutil, sys
 
 import segno
 import typst
@@ -73,7 +73,7 @@ def colorir(nome: str, v: str) -> str:
 def exportar_figuras():
     """Figura k do tópico vira gerado/fig/<slug-do-topico>-<k>.svg."""
     os.makedirs(os.path.join(GER, 'fig'), exist_ok=True)
-    n = 0
+    nomes = set()
     for _, _, t in topicos():
         slug, k = t['id'].split('/')[-1], 0
         for b in t['blocos']:
@@ -82,12 +82,11 @@ def exportar_figuras():
             k += 1
             nome = f'{slug}-{k}'
             open(os.path.join(GER, 'fig', nome + '.svg'), 'w', encoding='utf-8').write(colorir(nome, b['svg']))
-            n += 1
-    for f in glob.glob(os.path.join(AQUI, 'figuras/*.svg')):  # figuras novas, só do livro
-        nome = os.path.basename(f)[:-4]
-        open(os.path.join(GER, 'fig', nome + '.svg'), 'w', encoding='utf-8').write(colorir(nome, open(f, encoding='utf-8').read()))
-        n += 1
-    return n
+            nomes.add(nome)
+    for f in glob.glob(os.path.join(AQUI, 'figuras/*.svg')):  # as do livro, já coloridas, tomam o lugar das do app
+        shutil.copyfile(f, os.path.join(GER, 'fig', os.path.basename(f)))
+        nomes.add(os.path.basename(f)[:-4])
+    return len(nomes)
 
 
 # ---------------------------------------------------------- hora do treino
