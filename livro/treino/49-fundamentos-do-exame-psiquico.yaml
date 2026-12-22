@@ -1,0 +1,31 @@
+pose: lupa
+porque:
+  psi-fund-1:
+    B: "Não são sinônimos. O miniexame olha orientação, memória e linguagem. Humor e pensamento ficam de fora."
+    C: "Uma escala resume uma parte. Não substitui a conversa."
+    D: "O exame psíquico é de todo médico. Do psiquiatra é o estudo detalhado dos transtornos."
+  psi-fund-2:
+    A: "Não existe um encontro separado. Quem espera o retorno perde o que já viu."
+    C: "No fim do exame físico, o paciente percebe que o tempo acabou e nega o que sente."
+    D: "Muita gente não faz queixa emocional. Traz dor. O exame serve justamente para isso."
+  psi-fund-3:
+    A: "A pergunta direta constrange, e o erro de data pode ser só distração."
+    B: "Subtrair 7 mede atenção e cálculo. Não mede orientação."
+    D: "Os meses ao contrário também medem atenção."
+  psi-fund-4:
+    A: "Não há nada raro aqui. Esconder sintomas é muito frequente."
+    B: "A família pode distorcer, mas isso não apaga o que ela viu. Ouça os dois."
+    C: "Negar sintomas não impede o exame. Ele continua, com calma e confiança."
+  psi-fund-5:
+    A: "Férias, internação e desinteresse fazem qualquer um errar o dia."
+    C: "O tempo é o primeiro a se perder, e não o último."
+    D: "Internada, a avaliação continua possível. Só exige cautela na leitura."
+  psi-fund-6:
+    A: "A atenção dirigida está arruinada. O que sobe é a que o ambiente rouba."
+    B: "Na mania, os estímulos de fora chamam atenção demais, e não de menos."
+    D: "É o contrário. Quem está em mania não consegue ficar em um tema."
+abertas:
+  - p: "Por que a luz, o holofote e o cenário vêm antes dos atores?"
+    r: "Porque consciência, atenção e orientação sustentam todas as outras funções. Se a pessoa está sonolenta ou desatenta, ela vai errar memória, cálculo e raciocínio sem ter doença em nenhum deles. Além disso, falhas nessas três apontam para doença do corpo."
+  - p: "Você percebe que está irritado com um paciente que ainda nem falou. O que faz com isso?"
+    r: "Noto a irritação e a trato como dado do encontro. Pergunto o que, nele ou na situação, provoca isso, e o que ele não está conseguindo dizer. Não ajo por ela: mantenho o tempo, o tom e o exame iguais aos de qualquer outro."
