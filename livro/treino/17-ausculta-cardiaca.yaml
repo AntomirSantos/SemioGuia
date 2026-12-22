@@ -1,0 +1,32 @@
+topico: ausculta-cardiaca
+pose: pensando
+porque:
+  ausculta-1:
+    A: "Na base, quem costuma ser mais forte é B2. A intensidade muda com o foco, com o tórax e com a doença, então não serve de âncora."
+    C: "Boa pista com o coração calmo. Acima de 120 bpm os dois silêncios se igualam, e ela deixa de funcionar justamente quando você mais precisa."
+    D: "O diafragma capta bem as duas bulhas. A campânula serve para os graves, como B3 e B4, e não separa B1 de B2."
+  ausculta-2:
+    A: "No foco aórtico só chega o componente aórtico. Ali B2 é sempre um som único."
+    B: "Na ponta também só chega o componente aórtico. Procurar desdobramento ali é a pegadinha deste capítulo."
+    D: "A inspiração atrasa mesmo a valva pulmonar, mas é no foco pulmonar que os dois componentes são audíveis."
+  ausculta-3:
+    A: "No fixo, a distância entre os sons não muda com a respiração. Aqui ela muda."
+    B: "É o contrário deste caso: o fisiológico aparece na inspiração e some na expiração."
+    C: "Nesse tipo, o desdobramento está presente nos dois tempos e aumenta na inspiração. Ele não some quando o paciente inspira."
+  ausculta-4:
+    A: "O estalido é agudo e seco. A pressão na campânula apaga os graves, não os agudos."
+    C: "O desdobramento de B2 se ouve no foco pulmonar, não na ponta, e seus componentes são agudos."
+    D: "O clique cai no meio da sístole e é agudo. O som do caso é grave e vem na diástole."
+  ausculta-5:
+    A: "Irradiar para a axila e soar igual por dias são traços de sopro. O atrito quase não se irradia e muda em horas."
+    B: "O melhor lugar é a faixa entre a ponta e a borda esternal esquerda, e ele não tem hora fixa no ciclo."
+    C: "O atrito ocupa sístole e diástole, com timbre áspero. Um som grave só na diástole lembra ruflar ou B3."
+  ausculta-6:
+    B: "B3 e B4 nascem do enchimento do ventrículo, não de uma valva doente."
+    C: "Adulto tem B3, e ela é justamente a que preocupa. A idade não define a bulha: quem define é o ventrículo, dilatado ou rígido."
+    D: "As duas podem vir dos dois lados. Quem revela o lado é a inspiração: o galope direito aumenta e o esquerdo diminui."
+abertas:
+  - p: "Explique para um colega por que o desdobramento fisiológico de B2 aparece quando o paciente inspira."
+    r: "A inspiração traz mais sangue para o lado direito do coração. O ventrículo direito demora mais para esvaziar, e a valva pulmonar fecha depois da aórtica. Na expiração o retorno diminui e os dois sons voltam a se juntar."
+  - p: "Uma B3 aos 20 anos e uma B3 aos 68 querem dizer a mesma coisa? O que você procura para decidir?"
+    r: "O som é idêntico. Quem separa é o resto do exame. No jovem sem cardiopatia, B3 pode ser fisiológica. Depois dos 40 anos ela deixa de ser esperada: procure dispneia, turgência jugular, edema, ictus desviado e estertores, que apontam disfunção do ventrículo."

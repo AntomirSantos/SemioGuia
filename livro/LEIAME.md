@@ -1,0 +1,48 @@
+# O livro: Guia de Semiologia
+
+Livro didático em PDF escrito a partir do conteúdo revisado do SemioGuia, no
+jeito de escrever do Mini Guia de ECG da Diagno. Não é impressão do app: cada
+capítulo é reescrito. O conteúdo de `content/` é a única fonte de fatos.
+
+## Como gerar
+
+```bash
+npm run build:content
+pip install typst pyyaml segno
+python3 livro/montar.py              # SemioGuia-livro.pdf na raiz
+python3 livro/montar.py --so 17 18   # rascunho de alguns capítulos
+python3 livro/conferir.py            # sinais, números, blocos, travessão, RV
+```
+
+Ficam fora do Git, porque não são do repositório público:
+
+- `livro/fontes/`: Nunito e Source Serif 4 (pacotes `@expo-google-fonts/nunito`
+  e `@expo-google-fonts/source-serif-4`, licença OFL), arquivos `.ttf`.
+- `livro/dino/`: poses oficiais do Dino (`dino-apontando.png`, `dino-lupa.png`,
+  `dino-jaleco.png`, `dino-pensando.png`), recortadas dos stories da Diagno.
+- `livro/gerado/` e `SemioGuia-livro.pdf`: saídas.
+
+Os ícones de `livro/icones/` são do Lucide (licença ISC).
+
+## Ordem
+
+Quatro etapas: Compreender (partes 1 e 2), Interpretar (3 a 6), Reconhecer
+alterações (7 a 12) e Aplicar clinicamente (13). Os 55 capítulos seguem a ordem
+dos tópicos no app; `capitulos/NN-slug.typ` e `treino/NN-slug.yaml` usam o mesmo
+número e o mesmo slug.
+
+## Receita do capítulo
+
+1. `#capitulo(título, id, pergunta)`: a pergunta prática em uma linha.
+2. `#dino(pose, título, corpo)`: título de 2 a 4 palavras, 1 ou 2 frases. Tema
+   grave usa a pose `pensando` e fala séria.
+3. Mecanismo antes do critério, com uma analogia concreta que volta no texto.
+4. `#figura`, `#procurar`, `#tabela`, `#fazer`, `#sinal`, `#pegadinha`, `#alem`.
+5. `#passos`, `#dica`, `#must`, `#gravar(frase, limite)`, `#caso`, `#treino`.
+
+Regras: você, voz ativa, frases com menos de 20 palavras, parágrafos de até 3 ou
+4 frases, sigla explicada na primeira vez, número com unidade, sem travessão,
+sem obra citada no corpo, segurança no texto principal (`#alarme`), avançado em
+`#alem`. Todo sinal do app vira um `#sinal` com o nome idêntico. Número ou
+critério que não esteja no app entra em `#conferir[...]` e sai na lista final.
+No treino, cada alternativa errada ganha o motivo do erro.

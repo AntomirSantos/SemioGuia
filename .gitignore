@@ -52,3 +52,9 @@ SemioGuia-*.pdf
 # Baralho do Anki gerado por scripts/gerar-anki.py: o conteúdo é a fonte,
 # o baralho é uma saída e se regenera com `npm run anki`.
 SemioGuia*.apkg
+
+# Livro (livro/): fontes tipográficas, poses do Dino (marca Diagno) e saídas
+# ficam fora do repositório; livro/LEIAME.md diz de onde vêm.
+livro/fontes/
+livro/dino/
+livro/gerado/

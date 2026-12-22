@@ -1,0 +1,174 @@
+"""Monta o livro (PDF) a partir dos capítulos e do conteúdo compilado do app.
+
+Uso:
+  python3 livro/montar.py                 gera tudo e compila o livro inteiro
+  python3 livro/montar.py --so 17 18      compila só esses capítulos (rascunho)
+  python3 livro/montar.py --png ...       além do PDF, exporta as páginas em PNG
+
+Requer: pip install typst pyyaml segno. As fontes (Nunito, Source Serif 4), os
+ícones e as poses oficiais do Dino ficam fora do Git; ver livro/LEIAME.md.
+"""
+import glob, json, os, re, sys
+
+import segno
+import typst
+import yaml
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+RAIZ = os.path.dirname(AQUI)
+GER = os.path.join(AQUI, 'gerado')
+C = json.load(open(os.path.join(RAIZ, 'assets/generated/content.json'), encoding='utf-8'))
+
+
+def topicos():
+    for s in C['sistemas']:
+        for cap in s['capitulos']:
+            for t in cap['topicos']:
+                yield s, cap, t
+
+
+# ------------------------------------------------------------ texto do app
+def mk(s: str) -> str:
+    """Markdown do conteúdo (negrito, itálico, listas) em marcação do Typst."""
+    s = re.sub(r'\s+\n', '\n', s.strip())
+    s = s.replace('\\', '\\\\')
+    s = re.sub(r'([#$@`~<\[\]_])', r'\\\1', s)
+    s = re.sub(r'\*\*(.+?)\*\*', '\x01\\1\x02', s, flags=re.S)
+    s = re.sub(r'(?<!\w)\*(?!\s)(.+?)(?<!\s)\*(?!\w)', '\x03\\1\x04', s, flags=re.S)
+    s = s.replace('*', '\\*').replace('//', '\\/\\/')
+    s = s.replace('\x01', '#strong[').replace('\x02', ']').replace('\x03', '#emph[').replace('\x04', ']')
+    s = re.sub(r'(?m)^(\s*)([=+/])', r'\1\\\2', s)
+    s = re.sub(r'(?m)^(\d+)\. ', r'\1\\. ', s)
+    return s
+
+
+# ----------------------------------------------------------------- figuras
+CORES = {}  # preenchido por livro/cores-das-figuras.yaml
+arq_cores = os.path.join(AQUI, 'cores-das-figuras.yaml')
+if os.path.exists(arq_cores):
+    CORES = yaml.safe_load(open(arq_cores, encoding='utf-8')) or {}
+PETROLEO, CORAL = '#0F4C5C', '#E4553F'
+
+
+def colorir(nome: str, v: str) -> str:
+    v = v.replace('currentColor', PETROLEO)
+    v = re.sub(r'font-family="[^"]*"', 'font-family="Nunito" font-weight="600"', v)
+    regras = CORES.get(nome) or {}
+    for trecho in regras.get('destaque', []):
+        # o elemento (ou grupo) logo depois do comentário vira coral
+        def troca(m):
+            alvo = m.group(3)
+            alvo = re.sub(r'stroke="(?!none)[^"]*"', f'stroke="{CORAL}"', alvo)
+            alvo = re.sub(r'fill="(?!none)[^"]*"', f'fill="{CORAL}"', alvo)
+            if 'stroke=' not in alvo:
+                alvo = re.sub(r'^<(\w+)', rf'<\1 stroke="{CORAL}"', alvo)
+            return m.group(1) + m.group(2) + alvo
+        v = re.sub(r'(<!--[^>]*' + re.escape(trecho) + r'[^>]*-->)(\s*)(<(\w+)[^>]*>)', troca, v, count=1)
+    for de, para in (regras.get('troca') or {}).items():
+        v = v.replace(de, para)
+    return v
+
+
+def exportar_figuras():
+    """Figura k do tópico vira gerado/fig/<slug-do-topico>-<k>.svg."""
+    os.makedirs(os.path.join(GER, 'fig'), exist_ok=True)
+    n = 0
+    for _, _, t in topicos():
+        slug, k = t['id'].split('/')[-1], 0
+        for b in t['blocos']:
+            if b['tipo'] != 'ilustracao':
+                continue
+            k += 1
+            nome = f'{slug}-{k}'
+            open(os.path.join(GER, 'fig', nome + '.svg'), 'w', encoding='utf-8').write(colorir(nome, b['svg']))
+            n += 1
+    for f in glob.glob(os.path.join(AQUI, 'figuras/*.svg')):  # figuras novas, só do livro
+        nome = os.path.basename(f)[:-4]
+        open(os.path.join(GER, 'fig', nome + '.svg'), 'w', encoding='utf-8').write(colorir(nome, open(f, encoding='utf-8').read()))
+        n += 1
+    return n
+
+
+# ---------------------------------------------------------- hora do treino
+def exportar_treino():
+    por_id = {t['id'].split('/')[-1]: t for _, _, t in topicos()}
+    saida, faltas = {}, []
+    for id_, t in por_id.items():
+        arqs = glob.glob(os.path.join(AQUI, 'treino', f'*-{id_}.yaml'))
+        y = yaml.safe_load(open(arqs[0], encoding='utf-8')) if arqs else {}
+        porque = y.get('porque') or {}
+        questoes = []
+        for b in t['blocos']:
+            if b['tipo'] != 'quiz':
+                continue
+            for q in b['perguntas']:
+                com = porque.get(q['id']) or {}
+                alts = []
+                for k, a in enumerate(q['alternativas']):
+                    letra = 'ABCDE'[k]
+                    pq = str(com.get(letra) or '')
+                    if arqs and k != q['corretaIndex'] and not pq:
+                        faltas.append(f"{q['id']} {letra}")
+                    alts.append({'texto': mk(a), 'porque': mk(pq) if pq else ''})
+                questoes.append({'id': q['id'], 'enunciado': mk(q['enunciado']), 'alternativas': alts,
+                                 'correta': q['corretaIndex'], 'explicacao': mk(str(com.get('ok') or q['explicacao']))})
+        abertas = [{'pergunta': mk(b['pergunta']), 'resposta': mk(b['resposta'])} for b in t['blocos'] if b['tipo'] == 'pense']
+        abertas += [{'pergunta': mk(a['p']), 'resposta': mk(a['r'])} for a in (y.get('abertas') or [])]
+        saida[id_] = {'pose': y.get('pose', 'pensando'), 'questoes': questoes, 'abertas': abertas}
+    json.dump(saida, open(os.path.join(GER, 'treino.json'), 'w', encoding='utf-8'), ensure_ascii=False)
+    return sum(len(v['questoes']) for v in saida.values()), faltas
+
+
+def exportar_qr():
+    os.makedirs(os.path.join(GER, 'qr'), exist_ok=True)
+    for _, _, t in topicos():
+        if any(b['tipo'] == 'som' for b in t['blocos']):
+            url = 'https://antomirsantos.github.io/SemioGuia/topico/' + t['id']
+            segno.make(url, error='l').save(os.path.join(GER, 'qr', t['id'].replace('/', '_') + '.svg'), border=0, dark='#0F4C5C', scale=4)
+
+
+def compilar(entrada, saida, png=False):
+    fontes = [os.path.join(AQUI, 'fontes')]
+    typst.compile(entrada, output=saida, root=AQUI, font_paths=fontes, ignore_system_fonts=True)
+    if png:
+        pasta = saida[:-4] + '-png'
+        os.makedirs(pasta, exist_ok=True)
+        for f in glob.glob(pasta + '/*.png'):
+            os.remove(f)
+        typst.compile(entrada, output=pasta + '/p{0p}.png', root=AQUI, font_paths=fontes, ignore_system_fonts=True, format='png', ppi=float(os.environ.get('PPI', 80)))
+
+
+if __name__ == '__main__':
+    os.makedirs(GER, exist_ok=True)
+    nf = exportar_figuras()
+    nq, faltas = exportar_treino()
+    exportar_qr()
+    try:
+        from casos import exportar_casos
+        nc = exportar_casos(mk)
+    except ImportError:
+        nc = 0
+    print(f'figuras {nf} | questões {nq} | alternativas sem comentário {len(faltas)} | casos {nc}')
+    if faltas:
+        print('  ', ', '.join(faltas[:12]))
+    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    png = '--png' in sys.argv
+    if '--so' in sys.argv:
+        partes_de = {}
+        i = 0
+        for s, _, t in topicos():
+            i += 1
+            partes_de[i] = s['ordem']
+        corpo = '#import "../modelo.typ": *\n#show: livro\n'
+        for a in args:
+            f = sorted(glob.glob(os.path.join(AQUI, 'capitulos', f'{int(a):02d}-*.typ')))[0]
+            corpo += f'#cap-n.update({int(a) - 1})\n#parte-st.update("{partes_de.get(int(a), 13)}")\n#[#metadata((n: {partes_de.get(int(a), 13)}, titulo: ""))<parte>]\n#include "../capitulos/{os.path.basename(f)}"\n'
+        corpo += '#pagebreak()\n= Gabarito\n#gabarito()\n'
+        tmp = os.path.join(GER, '_rascunho.typ')
+        open(tmp, 'w', encoding='utf-8').write(corpo)
+        compilar(tmp, os.path.join(GER, 'rascunho.pdf'), png)
+        print('gerado', os.path.join(GER, 'rascunho.pdf'))
+    else:
+        out = os.path.join(RAIZ, 'SemioGuia-livro.pdf')
+        compilar(os.path.join(AQUI, 'livro.typ'), out, png)
+        print('gerado', out)
