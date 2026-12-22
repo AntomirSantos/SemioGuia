@@ -1,0 +1,31 @@
+pose: apontando
+porque:
+  neu-con-1:
+    A: "O total não diz que os dois são iguais. Um obedece a ordens, e o outro responde com flexão anormal."
+    B: "Nenhum componente pesa mais que os outros na soma. E esse paciente é o que obedece."
+    D: "A flexão anormal sugere sofrimento grave, mas não prova lesão do tronco. E a conclusão não sai do total."
+  neu-con-2:
+    A: "Ela acorda ao chamado e erra a atenção. O problema maior está no conteúdo, e há uma pneumonia para explicar."
+    C: "Demência não começa em um dia."
+    D: "Na afasia de compreensão, a atenção está preservada. Aqui é justamente ela que falha."
+  neu-con-3:
+    A: "Não se faz média. O 6 de um lado não vira 3 por causa do outro."
+    C: "É o contrário. A escala registra sempre a melhor resposta."
+    D: "O lado paralisado conta uma fraqueza, e não uma queda da consciência. Anote-o à parte."
+  neu-con-4:
+    A: "O estímulo preferido é a compressão do leito da unha."
+    B: "O tubo impede a fala, e não muda o lugar do estímulo."
+    D: "O problema não é o excesso de dor. É o reflexo de fechar os olhos."
+  neu-con-5:
+    B: "Piora por herniação não vai e volta com a respiração. Observe um ciclo inteiro antes de concluir."
+    C: "A combinação é possível e esperada na fase em que a respiração cresce."
+    D: "Remédio pode mudar a pupila, mas o próprio ciclo já explica os dois exames."
+  neu-con-6:
+    A: "Está invertido. O sistema reticular cuida do nível, e o córtex cuida do conteúdo."
+    B: "O conteúdo depende do córtex, e não de estruturas profundas."
+    C: "As duas trabalham juntas. Uma lesão muito extensa do córtex altera nível e conteúdo."
+abertas:
+  - p: "A passagem de plantão diz “Glasgow 11”. O que você pergunta ao colega?"
+    r: "Pergunto os três números: olhos, fala e movimento. Pergunto o estímulo usado e se havia um lado diferente do outro. E pergunto quanto era antes, porque o total serve para comparar o paciente com ele mesmo."
+  - p: "Uma senhora acordada responde coisas sem relação com a pergunta. Como você separa delirium de afasia de compreensão?"
+    r: "Testo a atenção e uso tarefas sem palavras, como imitar um gesto. No delirium, a atenção oscila e ela se perde. Na afasia de compreensão, ela está acordada, atenta e imita o gesto, mas não entende a frase. Confiro também se ela me ouve."

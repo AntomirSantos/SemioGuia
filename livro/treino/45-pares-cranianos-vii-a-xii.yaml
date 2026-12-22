@@ -1,0 +1,31 @@
+pose: apontando
+porque:
+  neu-pc2-1:
+    B: "O córtex direito escuta os dois ouvidos. Uma lesão nele não apaga só o esquerdo."
+    C: "Parte das fibras cruza, e parte não. Por isso cada lado do cérebro recebe os dois ouvidos."
+    D: "O lado diz muito: surdez de um lado só aponta a orelha ou o nervo."
+  neu-pc2-2:
+    A: "Na lesão do nervo, mesmo parcial, o riso também falha. Aqui ele move o canto da boca com vivacidade."
+    B: "A emoção e a vontade chegam ao rosto por caminhos diferentes. É isso que localiza."
+    C: "A sincinesia é um movimento a mais, que não foi pedido. Aqui falta um movimento."
+  neu-pc2-3:
+    A: "Esse músculo vira o rosto para o lado contrário, e não para o próprio lado."
+    B: "A extensão do pescoço não isola o esternocleidomastóideo."
+    D: "Sem resistência, a fraqueza leve passa. E o lado importa."
+  neu-pc2-4:
+    A: "Lesão do nervo daria língua murcha e com fasciculações, e não explicaria o braço fraco."
+    B: "No bulbo, a língua e o corpo fraco ficam em lados opostos. Aqui estão do mesmo lado."
+    D: "Distingue, sim. Basta comparar a língua com o braço e procurar atrofia."
+  neu-pc2-5:
+    A: "O céu da boca recebe comando dos dois hemisférios. Um só não o derruba."
+    C: "O normal é subir por igual, com a úvula no meio."
+    D: "O acessório move ombro e pescoço. Não levanta o céu da boca."
+  neu-pc2-6:
+    A: "Contratura é tônus aumentado, sem cicatriz. Não faz a boca mexer quando o olho fecha."
+    B: "As lágrimas de crocodilo aparecem ao comer. Aqui o que há é movimento."
+    C: "Não há perda de força nova. O nervo voltou, com ligações trocadas."
+abertas:
+  - p: "No teste do impulso da cabeça, por que o resultado normal preocupa em quem está com vertigem contínua?"
+    r: "Porque o teste mede o labirinto e o seu nervo. Se eles estivessem doentes, o olho escaparia com a cabeça e voltaria em um salto. Se o olho fica no alvo, o labirinto está bom, e a vertigem vem de mais acima, do cerebelo ou do tronco."
+  - p: "Um paciente no terceiro dia de um AVC está acordado e tem reflexo do vômito. A família quer dar sopa. O que você testa antes de liberar?"
+    r: "Testo a sensibilidade da garganta com o cotonete, dos dois lados. Depois dou goles de 5 a 10 mL de água, com ele sentado, e observo tosse, engasgo, mudança da voz e queda da saturação. O reflexo do vômito não responde a essa pergunta."

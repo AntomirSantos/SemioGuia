@@ -1,0 +1,31 @@
+pose: lupa
+porque:
+  neu-pc1-1:
+    A: "Na anisocoria simples as pupilas são diferentes e reagem bem. Aqui são iguais, e uma delas abre com a luz."
+    B: "Nessa dissociação, a pupila não reage à luz e fecha para perto. Ninguém testou a visão de perto aqui."
+    C: "O tremor normal da pupila aparece nos dois olhos e não muda quando a luz troca de lado."
+  neu-pc1-2:
+    B: "Paralisia de nervo desalinha os olhos. Tapando um deles, a segunda imagem some."
+    C: "Essa também é uma visão dupla de dois olhos. Com um olho tapado, ela acaba."
+    D: "Na miastenia o músculo cansa e o olho desvia. Com um olho só, não há o que desalinhar."
+  neu-pc1-3:
+    A: "Lesão na frente dá defeito em um olho, com visão ruim, e a falha cruza a linha do meio."
+    B: "No quiasma, somem as metades de fora: a direita em um olho e a esquerda no outro. Aqui falta a mesma metade nos dois."
+    D: "Defeito da frente não respeita a linha do meio, e derruba a leitura."
+  neu-pc1-4:
+    A: "No terceiro par a pupila é grande ou normal, a pálpebra cai muito e o olho não se move bem."
+    C: "Pupila pequena com pálpebra caída não é variação do normal. Ela pede busca."
+    D: "Dissociação entre luz e perto é de outra pupila, a de Argyll-Robertson."
+  neu-pc1-5:
+    A: "A regra nunca foi segura em qualquer idade, e hoje não dispensa a imagem."
+    B: "O terceiro pode, sim, poupar a pupila. É o que acontece em 73% das paralisias por isquemia."
+    C: "A cautela é justamente entre 20 e 50 anos. A regra não foi feita para menores de 20."
+  neu-pc1-6:
+    B: "Está invertido. O trigêmeo sente, e o facial pisca."
+    C: "O arco passa pelo tronco do cérebro. Por isso, o padrão ajuda a localizar."
+    D: "O reflexo ausente acha só 33% desses tumores. Ele não confirma nem dispensa a imagem."
+abertas:
+  - p: "Um paciente vê dobrado, e piora quando ele olha para a esquerda. Quais são os dois músculos suspeitos, e de que nervos eles são?"
+    r: "O reto lateral do olho esquerdo, que é do sexto par, e o reto medial do olho direito, que é do terceiro. Observo qual dos dois olhos não chega ao canto. Antes disso, confirmo que a imagem dupla some ao tapar um olho e faço as cinco perguntas."
+  - p: "Por que uma pupila pequena com a pálpebra um pouco caída obriga você a examinar o tórax?"
+    r: "Porque o fio do simpático que cuida do olho passa por cima do ápice do pulmão antes de subir pelo pescoço. Um tumor ali quebra o fio e aparece primeiro no olho. Examino também a região acima da clavícula e a força e a sensibilidade da mão."
