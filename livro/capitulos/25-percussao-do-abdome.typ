@@ -97,7 +97,7 @@ Todo baço grande muda a percussão, mas nem todo baço grande se deixa palpar.
   [Há *muito* líquido, em geral a partir de 3 litros. Entre as manobras de percussão, é a que melhor confirma. Sem a mão no meio, a onda viaja pela gordura e engana.],
   [ascite volumosa e livre.])
 
-#pegadinha[Percutir assim que o paciente vira. O líquido ainda está descendo, o flanco de cima continua surdo, e você escreve “macicez não móvel”. Conte até dez antes de bater.]
+#pegadinha[Percutir assim que o paciente vira. O líquido ainda está descendo, o flanco de cima continua surdo, e você escreve “macicez não móvel”. Espere alguns segundos antes de bater.]
 
 Três coisas imitam a ascite: *bexiga cheia*, *alças cheias de líquido* e *cisto de ovário*. A primeira some quando o paciente urina. O cisto não muda com a posição.
 

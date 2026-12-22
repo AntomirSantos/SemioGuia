@@ -1,0 +1,31 @@
+pose: jaleco
+porque:
+  vasc-dvc-1:
+    A: "A ausência não reduz nada. Nenhum achado isolado afasta trombose."
+    B: "Somar ausências fracas não dispensa o ultrassom numa perna que inchou há dois dias."
+    C: "O cisto de Baker é o principal imitador, mas não se reconhece por esse teste."
+  vasc-dvc-2:
+    B: "O empastamento é achado da própria trombose."
+    C: "A diferença de medida fala a favor de trombose, e não contra."
+    D: "Com a veia funda fechada, o sangue desvia para a pele. É achado de trombose."
+  vasc-dvc-3:
+    A: "Atrofia branca é mancha branca de borda escura, e é tardia."
+    B: "A coroa é feita de vasinhos, e não de manchas."
+    C: "Nela, a perna afina e endurece. Não engrossa, e o achado é a textura, e não a cor."
+  vasc-dvc-4:
+    A: "O cordão é da veia da pele. Trombose profunda não se palpa, e se confirma com imagem."
+    C: "A linfangite também faz linha vermelha, mas aqui houve um acesso, e a veia está dura."
+    D: "A erisipela é uma placa vermelha na pele, e não um cordão que segue a veia."
+  vasc-dvc-5:
+    B: "Perna fria pode ser trombose recente. Mesmo assim, palpe os pulsos: a artéria fechada também esfria."
+    C: "O valor de 1,4 é da perna mais quente. A mais fria não teve peso."
+    D: "A alba é branca e quente. A fria é a cerulea, que é azul."
+  vasc-dvc-6:
+    A: "O edema do coração costuma ser dos dois lados."
+    B: "O linfedema é firme e muda pouco ao longo do dia."
+    D: "Lado e horário ajudam muito. Aqui, os dois apontam para a veia."
+abertas:
+  - p: "Por que a dor da veia melhora quando a pessoa anda, e a dor da artéria aparece quando ela anda?"
+    r: "Na veia, o problema é a saída do sangue. Andar liga a bomba da panturrilha, o sangue sobe e a pressão cai. Na artéria, o problema é a chegada. Andar faz o músculo pedir mais sangue do que a artéria estreita consegue entregar, e ele dói."
+  - p: "Chegam dois pacientes com pernas inchadas. No primeiro, as duas incharam por igual. No segundo, só a esquerda, há dois dias. Qual é o seu próximo passo em cada um?"
+    r: "No primeiro, olho o pescoço. Jugular alta aponta coração ou pulmão; jugular normal me faz pensar em fígado, rim, remédio ou veia. No segundo, meço as panturrilhas, pergunto por falta de ar e dor no peito e peço ultrassom das veias hoje, porque a suspeita é trombose."

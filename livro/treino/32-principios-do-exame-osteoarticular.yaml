@@ -1,0 +1,31 @@
+pose: apontando
+porque:
+  osteo-principios-1:
+    A: "A doença da junta trava os dois movimentos. Aqui, o passivo está quase livre."
+    B: "É a comparação mais útil do exame, e não precisa de aparelho."
+    C: "Líquido dentro da junta estica a cápsula e prende também o passivo."
+  osteo-principios-2:
+    B: "No desgaste, o uso piora a dor, e a rigidez dura minutos. Aqui, durou a manhã."
+    C: "A duração é justamente o que separa as duas doenças."
+    D: "Travar não é perder força. Ela não se queixou de fraqueza."
+  osteo-principios-3:
+    A: "Osso que crepita sugere fratura, e a história seria outra. Aqui vibra a cartilagem."
+    B: "O estalo do tendão é um ressalto sobre o osso, e não uma vibração."
+    D: "Pode ser normal, sim, mas num joelho que dói ela passa a contar."
+  osteo-principios-4:
+    A: "É o desenho da artrite reumatoide, o inverso exato."
+    C: "É a gota, que vem em crises e some entre elas."
+    D: "É a febre reumática, que pula de junta em junta."
+  osteo-principios-5:
+    B: "Calor, volume e postura não pedem colaboração. Adiar pode esconder uma infecção."
+    C: "A punção é para a junta suspeita, e não para todas."
+    D: "“Exame prejudicado” não ajuda ninguém. Descreva o que dá para ver e sentir."
+  osteo-principios-6:
+    A: "Nada foi escondido. Onde há número, ele aparece, bom ou ruim."
+    B: "É o contrário: nesta área, história e exame valem mais que a imagem."
+    C: "O motivo é mais simples: parte das fontes não mediu, e em muitas doenças o achado já é o diagnóstico."
+abertas:
+  - p: "“Tenho artrite nas mãos”, diz a paciente. Que perguntas você faz antes de aceitar a palavra?"
+    r: "Incha e esquenta, ou só dói? Quantas juntas, e dos dois lados? Quantos minutos até a mão soltar de manhã? Piora com o uso ou com o repouso? Com isso, separo dor de inflamação e inflamação de desgaste. Só depois penso em nomes."
+  - p: "Um homem não consegue levantar o braço. Você levanta por ele, quase sem dor. Onde está o defeito? E se você também não conseguisse?"
+    r: "No primeiro caso, o trilho está livre e o motor falhou. O defeito está fora da junta, em geral num tendão. No segundo, os dois movimentos travam, e o problema está dentro da junta."

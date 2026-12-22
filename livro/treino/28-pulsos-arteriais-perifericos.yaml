@@ -1,0 +1,31 @@
+pose: lupa
+porque:
+  vasc-pul-1:
+    B: "Vale para um pulso ausente. Aqui faltam os dois, e isso quase não acontece por acaso."
+    C: "O que não se reproduz é dizer “diminuído”. Presente ou ausente tem boa concordância."
+    D: "O sopro ajuda, mas não é necessário. A falta dos dois pulsos já pesa sozinha."
+  vasc-pul-2:
+    A: "A escala continua em uso. O índice do tornozelo completa a palpação, não a substitui."
+    C: "Pode ser graduado, desde que você diga qual escala usou."
+    D: "Ritmo e frequência se leem no pulso radial, e não no pé."
+  vasc-pul-3:
+    A: "Estreitamento dá sopro só na sístole. O contínuo pede uma ligação com a veia."
+    B: "Sangue rápido também dá sopro só na sístole, e em vários lugares, não num ponto só."
+    D: "O hematoma aperta de fora, e não cria fluxo contínuo. A punção recente explica a fístula."
+  vasc-pul-4:
+    A: "Em gente saudável, os dois chegam juntos aos dedos. Sentir atraso é anormal."
+    B: "Não precisa de cronômetro. Basta perceber que um chega depois do outro."
+    C: "Na doença da aorta e das ilíacas, o femoral fica fraco ou some. O atraso não é a marca dela."
+  vasc-pul-5:
+    B: "Placa que regride é o que todos querem, mas a artéria fechada também cala o sopro. Falta palpar."
+    C: "O sopro tem relação com o calibre, e por isso o sumiço dele é informação."
+    D: "Apertar o receptor cria sopro. Não explica um sopro que desapareceu."
+  vasc-pul-6:
+    A: "O polegar tem pulso próprio. É o dedo que mais engana."
+    B: "É o contrário: os pulsos somem abaixo da obstrução."
+    D: "Levantar a perna sem sangue a deixa mais pálida, e não com mais pulso."
+abertas:
+  - p: "Um homem tem o pulso femoral direito cheio, o poplíteo ausente e nenhum pulso no pé direito. À esquerda, tudo normal. Onde está a obstrução, e como você chegou a isso?"
+    r: "Entre a virilha e o joelho direitos. O último pulso bom é o femoral, e o primeiro ruim é o poplíteo. A artéria fechou no caminho entre os dois. O lado esquerdo normal mostra que não é um problema da minha técnica."
+  - p: "Uma mulher sente dor na panturrilha ao andar três quadras. Deitada, tem todos os pulsos. O que você faz antes de dizer que a circulação é boa?"
+    r: "Peço que ande, ou que suba e desça na ponta dos pés, até a dor começar. Palpo de novo na hora. Até um em cada três pacientes com artéria doente tem pulso no pé em repouso, e ele some com o esforço. Se sumir, a queixa dela está explicada."

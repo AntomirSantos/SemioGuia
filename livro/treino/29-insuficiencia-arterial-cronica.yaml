@@ -1,0 +1,31 @@
+pose: apontando
+porque:
+  vasc-iac-1:
+    A: "A dor da artéria pode ser aperto, cãibra ou queimação. O tipo da dor não separa."
+    C: "Dor que acorda e piora deitado é a dor de repouso, que vem da artéria."
+    D: "Na arterial, a distância costuma ser parecida, mas variar um pouco não a exclui."
+  vasc-iac-2:
+    A: "Pele grossa, escura e inchada é da veia, e não da artéria."
+    B: "Varizes e mancha ocre também são da veia."
+    D: "Cianose que não some, com pele de mármore, é da oclusão aguda, na perna que já se perdeu."
+  vasc-iac-3:
+    B: "No normal, a planta muda pouco, e a cor volta em 5 a 12 segundos."
+    C: "Ter pulso não invalida a manobra. Até um em cada três doentes tem pulso no pé."
+    D: "Na doença venosa, erguer a perna alivia. Não deixa a planta branca."
+  vasc-iac-4:
+    A: "Na acrocianose, o azul é constante. Não há crise nem troca de cores."
+    B: "O livedo é uma rede na pele, e não uma sequência nos dedos."
+    C: "A eritromelalgia é o avesso: vem com o calor e melhora com água fria."
+  vasc-iac-5:
+    A: "Se fosse na aorta ou nas ilíacas, faltaria também o pulso da virilha."
+    B: "Abaixo do joelho, o poplíteo estaria presente, e em geral não haveria claudicação."
+    D: "O pulso da virilha está presente, e a dor é só na panturrilha. Um trecho explica tudo."
+  vasc-iac-6:
+    A: "O normal termina perto de 1,3. Acima disso, o número perde o sentido."
+    C: "O índice pode passar de 1,0. No normal, a pressão do tornozelo costuma ser um pouco maior que a do braço."
+    D: "Perna ameaçada tem índice baixo, abaixo de 0,5, e não alto."
+abertas:
+  - p: "Dois homens param de andar por dor na panturrilha. Um melhora parado, de pé, olhando a vitrine. O outro só melhora quando senta. Explique as duas histórias."
+    r: "No primeiro, falta sangue para o músculo. Ao parar, a demanda cai e a dor passa. É claudicação arterial. No segundo, o canal da coluna é estreito e aperta os nervos quando ele fica de pé. Sentar dobra a coluna e abre o canal. É claudicação da coluna, e os pulsos do pé devem estar normais."
+  - p: "Um colega escreveu: “extremidades frias, pele fina, sem pelos: insuficiência arterial”. Que crítica você faz, e o que escreveria no lugar?"
+    r: "Nenhum desses achados decide sozinho. Pele fina e sem pelos quase não mudam a probabilidade, e pé mais frio que a panturrilha é o normal. Eu compararia os lados e escreveria, por exemplo: “pé direito mais frio que o esquerdo, pediosos e tibiais posteriores ausentes à direita e presentes à esquerda”."

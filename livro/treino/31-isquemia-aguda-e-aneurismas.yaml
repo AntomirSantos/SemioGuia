@@ -1,0 +1,31 @@
+pose: pensando
+porque:
+  vasc-isq-1:
+    A: "Nem sempre. Quem já tinha circulação colateral pode sentir pouco, mesmo com a perna em risco."
+    B: "A sensibilidade gradua o risco, mas não acompanha a intensidade da dor."
+    C: "A razão não é a idade. É a rede de vasos que a doença antiga criou."
+  vasc-isq-2:
+    A: "Bolhas falam de gravidade, mas aparecem depois da perda de sensibilidade, e não a marcam."
+    C: "Falta de pulso existe até na perna viável. Ela dá o diagnóstico, e não o prazo."
+    D: "Isso é a perna em alerta, bem antes da ameaça imediata."
+  vasc-isq-3:
+    B: "A sensibilidade diz em que fase a perna está. Não dá para calcular a hora exata com ela."
+    C: "O pulso some na hora em que a artéria fecha. A sensibilidade vem depois."
+    D: "O músculo aguenta pouco: de 4 a 6 horas na isquemia grave."
+  vasc-isq-4:
+    A: "O idioma não é o motivo. O motivo é a falta de fonte."
+    B: "Os achados se repetem bem. Varia o número de P, conforme quem ensina."
+    D: "O que decide continua sendo clínico: sentir e mexer."
+  vasc-isq-5:
+    A: "Pulso no pé não afasta a fonte. O coágulo entupiu só o ramo de um dedo."
+    B: "Vasculite é possível, mas a embolia é a causa que pode levar a perna inteira amanhã."
+    C: "Baixo débito esfria e azula os dois pés, e não um dedo só."
+  vasc-isq-6:
+    A: "Aneurisma se define pela medida, e não por ser palpável."
+    C: "As três camadas separam o verdadeiro do falso, e não aneurisma de ectasia."
+    D: "Três centímetros é a regra da aorta da barriga. Atrás do joelho, dois já bastam."
+abertas:
+  - p: "Você vai ligar para o cirurgião vascular. Monte a frase de uma perna direita sob ameaça imediata, com tudo o que ele precisa saber."
+    r: "“Paciente com perna direita isquêmica desde as 9h da manhã, há quatro horas. Femoral presente, sem pulso do joelho para baixo. Fria a partir do meio da perna. Sem sensibilidade até o meio do pé, não mexe os dedos e ainda mexe o tornozelo.” Hora, nível, sensibilidade e movimento: é o que muda a conduta dele."
+  - p: "Um homem que claudica há anos diz que hoje a perna “piorou um pouco”. Por que isso não tranquiliza, e o que você examina?"
+    r: "Porque a circulação colateral dele esconde a dor. A artéria pode ter fechado de vez com pouca queixa. Comparo a cor e a temperatura das duas pernas, palpo os pulsos da virilha ao pé e testo a sensibilidade e o movimento dos dedos. Nele, o exame vale mais que a intensidade da dor."
