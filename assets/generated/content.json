@@ -19470,15 +19470,15 @@
         },
         {
          "tipo": "relampago",
-         "caso": "Meia-noite, telefone com a neurocirurgia: \"qual é o Glasgow?\". Você avaliou há pouco: abre os olhos ao chamado, palavras desconexas, localiza a dor com o braço esquerdo. A soma dá 12, e a resposta \"Glasgow 12\" já está na ponta da língua.\n",
+         "caso": "Meia-noite, telefone com a neurocirurgia: \"qual é o Glasgow?\". Você avaliou há pouco: abre os olhos ao chamado, palavras desconexas, localiza a dor com o braço esquerdo. A soma dá 11, e a resposta \"Glasgow 11\" já está na ponta da língua.\n",
          "pergunta": "O que dizer ao colega do outro lado?\n",
          "opcoes": [
-          "O total basta: 12 pontos são 12 pontos, em qualquer combinação de componentes",
+          "O total basta: 11 pontos são 11 pontos, em qualquer combinação de componentes",
           "O total e a hora da avaliação",
           "Os três componentes com o total (O3, V3, M5) e o estímulo usado"
          ],
          "corretaIndex": 2,
-         "desfecho": "Somas iguais escondem doentes diferentes: é a insistência central deste tópico. O total serve para comparar o mesmo paciente ao longo do tempo; para tudo o mais, o que informa são os três números separados e o que se fez para obtê-los. \"O3, V3, M5 ao chamado\" transporta o exame inteiro pelo telefone; \"Glasgow 12\" transporta só uma soma.\n"
+         "desfecho": "Somas iguais escondem doentes diferentes: é a insistência central deste tópico. O total serve para comparar o mesmo paciente ao longo do tempo; para tudo o mais, o que informa são os três números separados e o que se fez para obtê-los. \"O3, V3, M5 ao chamado\" transporta o exame inteiro pelo telefone; \"Glasgow 11\" transporta só uma soma.\n"
         },
         {
          "tipo": "resumo",
@@ -22550,7 +22550,7 @@
             "A prova cruzada, com razão de verossimilhança 3,4, porque é pouco sensível e muito específica: enquanto a prova convencional rende sobretudo quando negativa, com 0,4"
            ],
            "corretaIndex": 3,
-           "explicacao": "Em pacientes com dor ciática, a elevação da perna estendida convencional tem sensibilidade de 53% a 98% e especificidade de 11% a 89%, o que resulta em razão de verossimilhança positiva de apenas 1,5 e negativa de 0,4, ou seja, ela rende sobretudo quando é negativa. A prova cruzada, em que se eleva o membro sadio e se observa dor no membro afetado, tem o perfil inverso: sensibilidade de 22% a 43% e especificidade de 88% a 98%, com razão de verossimilhança positiva de 3,4. A versão sentada demonstrou sensibilidade menor que a tradicional em dois estudos. E O sinal de Kernig não difere da prova de elevação da perna estendida: os dois estiram as mesmas estruturas. O valor 4,9 pertence à fraqueza da dorsiflexão do tornozelo."
+           "explicacao": "Em pacientes com dor ciática, a elevação da perna estendida convencional tem sensibilidade de 53% a 98% e especificidade de 11% a 89%, o que resulta em razão de verossimilhança positiva de apenas 1,5 e negativa de 0,4, ou seja, ela rende sobretudo quando é negativa. A prova cruzada, em que se eleva o membro sadio e se observa dor no membro afetado, tem o perfil inverso: sensibilidade de 22% a 43% e especificidade de 88% a 98%, com razão de verossimilhança positiva de 3,4. A versão sentada demonstrou sensibilidade menor que a tradicional em dois estudos. E o sinal de Kernig não difere da prova de elevação da perna estendida: os dois estiram as mesmas estruturas. O valor 4,9 pertence à fraqueza da dorsiflexão do tornozelo."
           }
          ]
         }
