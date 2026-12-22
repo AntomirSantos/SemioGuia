@@ -1,0 +1,31 @@
+pose: pensando
+porque:
+  mamas-exame-1:
+    B: "A palpação vem depois. E a inspeção tem, sim, manobras com movimento."
+    C: "A pressão no mamilo é suave e procura secreção. Ela não mostra repuxo da pele."
+    D: "A mama não se examina por percussão."
+  mamas-exame-2:
+    A: "Deitar não é só conforto. É o que espalha a mama e mostra o nódulo fundo."
+    B: "Cada posição mostra uma coisa. Quem escolhe uma perde a outra."
+    D: "As duas posições valem para qualquer mama, grande ou pequena."
+  mamas-exame-3:
+    A: "Obesidade aumenta a gordura. Sem botão firme atrás da aréola, não é glândula."
+    C: "O câncer no homem faz um nódulo duro, de um lado. Aqui, o aumento é mole e dos dois."
+    D: "Telarca é o broto da mama na puberdade da menina. Não se aplica a ele."
+  mamas-exame-4:
+    A: "A mão não alcança tudo. De 18% a 33% das axilas normais têm metástase na cirurgia."
+    B: "Errar pouco quando acha não é achar sempre. A mão deixa passar muitos casos."
+    C: "Axila normal não diz o estágio. Ela pode esconder metástase."
+  mamas-exame-5:
+    A: "Nenhuma técnica de autoexame é ensinada nessas fontes."
+    C: "Essa recomendação não está nelas."
+    D: "Também não há desempenho medido."
+  mamas-exame-6:
+    A: "Uma pinta não imita uma aréola em miniatura, bem na linha do leite."
+    B: "Paget é uma ferida no mamilo, e não uma marca de nascença fora dele."
+    D: "O gânglio fica embaixo da pele. Não tem cor nem forma de aréola."
+abertas:
+  - p: "Por que a covinha na pele pode aparecer só com os braços erguidos?"
+    r: "Fios de tecido prendem a mama à pele. Um tumor pode agarrar e encurtar um deles. Com o braço solto, o fio fica frouxo, e a pele parece lisa. Ao erguer os braços, o fio estica e puxa a pele para dentro."
+  - p: "Uma paciente com câncer de mama confirmado tem a axila normal à palpação. O que você diz a ela sobre os gânglios?"
+    r: "Que a minha mão não basta para afastar. A axila normal quase não muda a probabilidade, e de 18% a 33% dessas pacientes têm metástase na cirurgia. Explico que a axila ainda precisa ser investigada."

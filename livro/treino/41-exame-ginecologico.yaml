@@ -1,0 +1,31 @@
+pose: jaleco
+porque:
+  gu-ginecologico-1:
+    A: "Jejum e raspagem não fazem parte. E a ducha apaga a secreção que você quer ver."
+    C: "A sedação é exceção. A tensão se resolve com explicação e paciência."
+    D: "O ultrassom não vem antes e não dispensa etapas do exame."
+  gu-ginecologico-2:
+    A: "Na frente está a uretra. Dói e dá vontade de urinar."
+    B: "As lâminas entram fechadas. Abertas, machucam desde a entrada."
+    C: "Pressa contrai. A introdução é lenta e apontada para trás."
+  gu-ginecologico-3:
+    B: "O útero retrovertido enche o fundo de trás, mas não dá febre nem dor ao mover o colo."
+    C: "Mover o colo não costuma doer. Se dói, é achado."
+    D: "Cistocele é a bexiga que desce. Não dá febre."
+  gu-ginecologico-4:
+    A: "A estrutura firme no fundo de trás é o próprio útero. Ele não falta."
+    B: "Mioma pode ocupar esse lugar. Mas ele não explica a mão de cima vazia."
+    D: "Antes de pensar em tumor, procure o útero. Ele está atrás."
+  gu-ginecologico-5:
+    A: "A vagina seca é diagnóstico do fim, depois de investigar o útero."
+    B: "Doze anos depois da menopausa, já não há climatério para explicar o sangue."
+    C: "Sangrar nessa fase nunca é esperado. Reavaliar em um ano atrasa o diagnóstico."
+  gu-ginecologico-6:
+    B: "Abrir as lâminas lá dentro machuca o hímen, mesmo no modelo menor."
+    C: "O exame não é igual ao da adulta. E quem consente, antes de tudo, é ela."
+    D: "O ultrassom ajuda, mas não substitui todo o exame."
+abertas:
+  - p: "No toque, a sua mão de cima não encontra o útero. O que você pensa, antes de falar em tumor?"
+    r: "Que o útero pode estar retrovertido, deitado para trás. Procuro o corpo dele no fundo de trás, com os dedos de dentro. Se ele está ali, liso e móvel, é só uma variação de posição."
+  - p: "Uma mulher de 34 anos perde urina quando tosse. Deitada, o exame é normal. O que falta?"
+    r: "Repetir com esforço e de pé. A maca tira o peso das vísceras e esconde o que desce. De pé, peço que tussa. Observo se escapa urina e se a parede da vagina desce. Depois, meço a força do assoalho, pedindo que ela aperte os meus dedos."

@@ -1,0 +1,31 @@
+pose: apontando
+porque:
+  gu-genitalia-1:
+    A: "A espermatocele é uma bolinha mole acima do testículo, e acende. Esta é dura e não acende."
+    B: "A hidrocele é líquido em volta do testículo. Não começa como uma área dura dentro dele."
+    D: "O epidídimo fica atrás e acima. Esta área está dentro do testículo, e a falta de dor não acalma."
+  gu-genitalia-2:
+    B: "Tensa, acende e esconde o testículo: é a hidrocele."
+    C: "O saco de minhocas que enche com a força é a varicocele."
+    D: "Bolinha móvel, logo acima do testículo: é a espermatocele."
+  gu-genitalia-3:
+    A: "O alívio ao levantar é da infecção, e não da torção. E nenhum dos dois quadros vai para o ambulatório."
+    B: "Em 24 horas, o testículo pode estar perdido."
+    C: "O exame de urina não mostra se chega sangue. Só gasta tempo."
+  gu-genitalia-4:
+    A: "Nova, depois dos 40 e do lado direito: são três alertas, e não um achado de puberdade."
+    C: "A infertilidade é uma consequência. Aqui, a pergunta urgente é a causa."
+    D: "Deitar não gradua a varicocele. E medir não substitui a investigação."
+  gu-genitalia-5:
+    B: "O testículo que não desceu não pode ser trazido até a bolsa. Este veio."
+    C: "Na ectopia, ele está fora do caminho. Aqui, sobe e desce pelo caminho certo."
+    D: "Se ele foi palpado e trazido até a bolsa, ele existe."
+  gu-genitalia-6:
+    A: "Um gânglio não explica cólica, náusea e uma hérnia que parou de voltar."
+    B: "Hérnia presa e dolorida não se resolve em casa, nem com cinta."
+    D: "A luz pode enganar nesse lugar. Na dúvida, trate como intestino preso."
+abertas:
+  - p: "Um homem de 35 anos tem a bolsa direita grande há um ano, sem dor. A lanterna acende tudo, e você não consegue palpar o testículo. O que isso sugere, e o que ainda falta?"
+    r: "Sugere hidrocele: líquido claro em volta do testículo, que acende e o esconde da mão. Falta ver o que há atrás da água, porque ela pode encobrir um tumor. O ultrassom mostra isso."
+  - p: "Como você separa, com a mão, uma hérnia que desceu até a bolsa de uma hidrocele?"
+    r: "Primeiro, tento pinçar a pele acima do caroço. Na hidrocele, os dedos se encontram. Na hérnia, não, porque ela vem da virilha. Depois, a luz: a hidrocele acende, a hérnia não. Por fim, deito o paciente: a hérnia diminui e pode voltar, a hidrocele fica igual."

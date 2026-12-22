@@ -1,0 +1,31 @@
+pose: pensando
+porque:
+  gu-toque-1:
+    A: "O toque não foi abandonado. Ele só responde pouco à pergunta da peritonite."
+    C: "Os números da dor abdominal estão no capítulo do abdome agudo."
+    D: "É o contrário: a dor retal não se mostrou útil para achar peritonite."
+  gu-toque-2:
+    B: "Vencer o espasmo machuca e não acrescenta nada. A dor já é o achado."
+    C: "Mudar de posição não relaxa um anel que está protegendo uma fissura."
+    D: "Dor súbita e espasmo aos 30 anos falam de fissura. O tumor não se conclui sem ver nem tocar."
+  gu-toque-3:
+    A: "O tamanho ao toque não mede o entupimento."
+    B: "O PSA responde a outra pergunta, a do câncer. Não mede obstrução."
+    D: "Nenhuma posição deixa o lobo do meio ao alcance do dedo."
+  gu-toque-4:
+    A: "A hiperplasia é redonda, lisa e elástica. Não faz nó duro."
+    B: "A falta de dor não separa. O que chama a atenção aqui é a dureza."
+    C: "Nódulo duro com sulco apagado é suspeita de câncer, e não de cálculo."
+  gu-toque-5:
+    A: "O diagnóstico é clínico. Não precisa de secreção."
+    C: "Apertar uma glândula infectada pode espalhar a infecção."
+    D: "A fosfatase sobe, mas não é esse o motivo da proibição."
+  gu-toque-6:
+    A: "A diarreia é justamente a pista do fecaloma. Ela não proíbe o exame."
+    B: "O anel importa, mas a pergunta aqui é o que há dentro do reto."
+    D: "Tumor entra na lista. Mas a massa que amassa responde na hora."
+abertas:
+  - p: "Por que pressionar a borda com a polpa do dedo funciona melhor do que empurrar com a ponta?"
+    r: "Porque o anel de músculo fecha por reflexo quando é empurrado. A pressão contínua o cansa, e ele cede. A entrada fica mais fácil e dói menos."
+  - p: "Seu colega examinou a próstata, achou normal e registrou “toque retal normal”. O que faltou?"
+    r: "Faltou olhar a borda e pedir força. Faltou o anel: tônus e dor. Faltaram as outras três paredes do reto, o fundo e a leitura da luva. Um tumor na parede de trás passaria despercebido."

@@ -1,0 +1,31 @@
+pose: lupa
+porque:
+  mamas-nodulo-1:
+    A: "Claro como água é justamente um dos dois aspectos de alarme."
+    B: "Galactorreia é leite, dos dois lados e por vários furos."
+    C: "Este sai sozinho e por um furo só. É o oposto do provocado."
+  mamas-nodulo-2:
+    B: "O cisto é mole, dói e surge de repente. E nenhum nódulo dispensa investigação."
+    C: "O retrato é de um nódulo benigno. O tamanho, sozinho, não muda isso."
+    D: "O filodes cresce depressa, e aparece entre os 30 e os 50 anos."
+  mamas-nodulo-3:
+    A: "Quatro meses, de um lado só, sem melhora. Esperar mais é perder tempo."
+    B: "Trocar cremes atrasa a biópsia. A ferida não precisa crescer para ser suspeita."
+    D: "O herpes faz bolhas agrupadas. Não deixa crosta por quatro meses."
+  mamas-nodulo-4:
+    A: "Repuxo sem secreção também pode ser câncer. Quem decide é o tempo."
+    C: "O câncer costuma não doer. A dor não separa os casos."
+    D: "Ter amamentado não explica um repuxo novo."
+  mamas-nodulo-5:
+    B: "O fibroadenoma é firme, não dói e cresce devagar."
+    C: "O câncer é duro, preso e não dói. Este é o contrário nos três."
+    D: "A esteatonecrose é dura e irregular. Este nódulo é mole e liso."
+  mamas-nodulo-6:
+    A: "O sistema continua em uso nos laudos."
+    B: "Ele vale para a mamografia e para a ultrassonografia."
+    C: "As fontes o citam. Ele fica de fora porque classifica imagem, e não toque."
+abertas:
+  - p: "“Nódulo na mama esquerda.” O que falta nesse registro? Por que faz falta?"
+    r: "Faltam o quadrante, o tamanho em centímetros, a consistência, a borda, se mexe, se dói e como está a pele. Sem isso, ninguém consegue comparar. Na próxima consulta, não dá para saber se cresceu."
+  - p: "Uma mulher de 38 anos aperta os mamilos toda noite “para conferir” e vê sair um líquido amarelo dos dois lados. O que você explica a ela?"
+    r: "Que esse líquido tem o perfil normal: sai dos dois lados, por vários furos e só quando ela aperta. É a própria mão que o produz, e a orientação é parar de apertar. Digo o que a faria voltar: líquido que sai sozinho, de um lado só, por um furo, com sangue ou claro como água."
