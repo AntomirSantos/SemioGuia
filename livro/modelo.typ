@@ -539,6 +539,8 @@
   set list(indent: 2pt, body-indent: 6pt, spacing: .72em, marker: (text(fill: coral, size: 1.1em)[•], text(fill: petroleo)[◦]))
   set enum(indent: 2pt, body-indent: 6pt, spacing: .72em, numbering: n => text(font: "Nunito", weight: 900, fill: petroleo, str(n) + "."))
   show strong: set text(fill: rgb("#0B3B48"))
+  // "RV 9,9" nunca se separa no fim da linha
+  show regex("RV [0-9]+(,[0-9]+)?"): it => box(it)
   show link: it => it
   corpo
 }

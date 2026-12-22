@@ -1,0 +1,31 @@
+pose: jaleco
+porque:
+  osteo-tornozelo-1:
+    B: "Outros músculos também empurram o pé para baixo. Força preservada não prova nada."
+    C: "É o erro clássico. Com o tendão roto, muita gente ainda empurra o pé."
+    D: "É o contrário: este é o paciente que mais precisa do teste."
+  osteo-tornozelo-2:
+    A: "Dor perto dos maléolos só abre a regra. Para pedir, falta dor no osso ou não dar os quatro passos."
+    B: "Não existe espera mínima. O limite é outro: a regra não vale depois de 10 dias."
+    C: "Esse é o valor da regra positiva. Negativa, ela diminui bastante a probabilidade."
+  osteo-tornozelo-3:
+    A: "Os passos ajudam no tornozelo. No meio do pé, não separam nada."
+    C: "O navicular dói em poucas fraturas. Não doer ali não sustenta a regra."
+    D: "A equimose não entra na regra."
+  osteo-tornozelo-4:
+    A: "A gota vem em crises. Ela não dói todo dia, só nos primeiros passos."
+    B: "O túnel do tarso faz a sola formigar, e piora ao forçar o pé para cima e para fora."
+    D: "Poucos minutos de rigidez, com um ponto na sola, não são doença de junta."
+  osteo-tornozelo-5:
+    B: "Ranger é de cartilagem gasta, e não de membrana inflamada."
+    C: "Dureza é de osso. A pergunta é sobre a membrana."
+    D: "Osteófito na ponta dos dedos é de osteoartrite."
+  osteo-tornozelo-6:
+    A: "Esses critérios foram feitos para pesquisa. O número não falta por causa deles."
+    B: "Esse mínimo de três achados não existe."
+    C: "Esta parte do livro também traz números de quadril, joelho, tornozelo e tendão."
+abertas:
+  - p: "Um colega escreveu “Ottawa negativo”. O que você escreveria no lugar? Por quê?"
+    r: "Escreveria os itens: sem dor na borda de trás e na ponta dos maléolos, andou quatro passos na queda e aqui. Assim, o próximo médico confere cada um. Os examinadores concordam bem sobre os pontos, e menos sobre a regra inteira."
+  - p: "Homem de 55 anos acorda de madrugada com o dedão vermelho e quente. É a primeira vez. Você trata como gota e libera?"
+    r: "Ainda não. O quadro lembra gota. Mas uma junta só, aguda e quente, também pode ser infecção, e o exame não separa as duas. Procuro febre, ferida e tofo, e indico a punção do líquido."

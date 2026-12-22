@@ -1,0 +1,31 @@
+pose: lupa
+porque:
+  osteo-quadril-1:
+    A: "A posição importa e deve ser escrita. Mas o achado tem peso medido, e é grande."
+    B: "Esse é o peso do corte de 25 graus. Ele tem 10, e o corte de 15 pesa muito mais."
+    D: "Dor no osso da lateral fala do tendão do glúteo ou da bursa, e não da junta."
+  osteo-quadril-2:
+    B: "É o erro clássico. A nádega que cai denuncia a perna do outro lado, a que pisa."
+    C: "Quem segura a bacia de lado são os músculos que abrem a perna, e não os que a esticam."
+    D: "Os adutores fecham a perna. Eles não sustentam a bacia numa perna só."
+  osteo-quadril-3:
+    A: "É o contrário: a 90 graus, o músculo de trás da coxa puxa contra você."
+    C: "Na fase aguda, dói demais para fazer. Ele quase só confirma."
+    D: "Ela testa o cruzado posterior, que se rompe na batida de frente. Aqui houve torção."
+  osteo-quadril-4:
+    A: "A idade não impede a regra. Ela é um dos cinco itens."
+    B: "A conclusão está certa, e o motivo não. Quem manda pedir é a idade."
+    C: "Negativa, a regra vale muito. Ela afasta a fratura com segurança."
+  osteo-quadril-5:
+    A: "O cruzado roto deixa o joelho frouxo. Ele falseia, mas não trava."
+    B: "O travamento em episódios aponta para um fragmento preso, e não para osso gasto."
+    D: "O teste procura o rasgo de trás do menisco. Ele não solta nada."
+  osteo-quadril-6:
+    A: "A tuberosidade isquiática fica embaixo da nádega. A dor dela é do lado."
+    C: "O teste de força contra a mão não ajudou. O sinal, com ela de pé, sim."
+    D: "Giro normal fala contra doença da junta, e a favor de causa fora dela."
+abertas:
+  - p: "Por que a gaveta anterior pode ser normal num joelho que acabou de romper o cruzado? O que você faz no lugar dela?"
+    r: "Porque o joelho cheio de sangue não dobra até 90 graus. O músculo de trás da coxa se contrai de dor e segura a perna. E a borda do menisco calça o osso. Faço o Lachman, a 20 graus, e marco um novo exame quando desinchar."
+  - p: "Um rapaz torceu o joelho no futebol. O que muda se o joelho inchou na hora ou só à noite?"
+    r: "Inchaço na hora é sangue, e penso no ligamento cruzado anterior. Inchaço que só aparece horas depois fala a favor do menisco, que tem pouco sangue. Nos dois, começo pelos cinco itens de Ottawa."
