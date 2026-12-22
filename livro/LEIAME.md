@@ -11,6 +11,7 @@ npm run build:content
 pip install typst pyyaml segno
 python3 livro/montar.py              # SemioGuia-livro.pdf na raiz
 python3 livro/montar.py --so 17 18   # rascunho de alguns capítulos
+python3 livro/montar.py --etapa 1    # um volume só com as partes daquela etapa
 python3 livro/conferir.py            # sinais, números, blocos, travessão, RV
 ```
 
@@ -45,6 +46,12 @@ Regras: você, voz ativa, frases com menos de 20 palavras, parágrafos de até 3
 sem obra citada no corpo, segurança no texto principal (`#alarme`), avançado em
 `#alem`. Todo sinal do app vira um `#sinal` com o nome idêntico. Número ou
 critério que não esteja no app entra em `#conferir[...]` e sai na lista final.
+O que foi escrito para o livro sem marca no texto vai em `a-conferir.yaml` e sai
+na mesma lista. `abertura.typ` tem o sumário e o "Antes de começar"; `livro.typ`
+junta tudo, com gabarito, índices, pendências e referências.
+
+A RV é lida sempre pela mesma escala: acima de 10 aumenta muito, 5 a 10 bastante,
+2 a 5 um pouco, 1 a 2 quase não muda (e o espelho abaixo de 1: 0,1, 0,2 e 0,5).
 No treino, cada alternativa errada ganha o motivo do erro.
 
 ## Imagens
@@ -55,6 +62,11 @@ do Mini Guia de ECG. O roteiro sai das fichas em `imagens/fichas/*.yaml`:
 ```bash
 python3 livro/imagens/roteiro.py     # SemioGuia-prompts-imagens.md e dados da página
 ```
+
+Saem também `SemioGuia-imagens-parte-1.md` e `-parte-2.md`, com 107 imagens cada:
+o estilo aparece uma vez, com as regras para o ChatGPT, e o arquivo inteiro cabe
+em uma conversa. O roteiro completo repete o estilo em cada prompt, para copiar
+um por um.
 
 Cada ficha tem número, título, lote (1 essencial, 2 reforço, 3 abertura),
 formato, cena e perguntas de conferência. O gerador junta o bloco de estilo, a

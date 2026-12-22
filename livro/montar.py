@@ -3,6 +3,7 @@
 Uso:
   python3 livro/montar.py                 gera tudo e compila o livro inteiro
   python3 livro/montar.py --so 17 18      compila só esses capítulos (rascunho)
+  python3 livro/montar.py --etapa 1       um volume com as partes daquela etapa
   python3 livro/montar.py --png ...       além do PDF, exporta as páginas em PNG
 
 Requer: pip install typst pyyaml segno. As fontes (Nunito, Source Serif 4), os
@@ -127,15 +128,24 @@ def exportar_qr():
             segno.make(url, error='l').save(os.path.join(GER, 'qr', t['id'].replace('/', '_') + '.svg'), border=0, dark='#0F4C5C', scale=4)
 
 
-def compilar(entrada, saida, png=False):
+def exportar_apoio():
+    """Número de cada capítulo, trechos a conferir e o QR do app."""
+    json.dump({t['id'].split('/')[-1]: i for i, (_, _, t) in enumerate(topicos(), 1)}, open(os.path.join(GER, 'ordem.json'), 'w', encoding='utf-8'))
+    arq = os.path.join(AQUI, 'a-conferir.yaml')
+    json.dump(yaml.safe_load(open(arq, encoding='utf-8')) or [], open(os.path.join(GER, 'a-conferir.json'), 'w', encoding='utf-8'), ensure_ascii=False)
+    segno.make('https://antomirsantos.github.io/SemioGuia/', error='l').save(os.path.join(GER, 'qr/app.svg'), border=0, dark='#0F4C5C', scale=4)
+
+
+def compilar(entrada, saida, png=False, partes=None):
     fontes = [os.path.join(AQUI, 'fontes')]
-    typst.compile(entrada, output=saida, root=AQUI, font_paths=fontes, ignore_system_fonts=True)
+    entradas = {'partes': partes} if partes else {}
+    typst.compile(entrada, output=saida, root=AQUI, font_paths=fontes, ignore_system_fonts=True, sys_inputs=entradas)
     if png:
-        pasta = saida[:-4] + '-png'
+        pasta = os.path.join(GER, os.path.basename(saida)[:-4] + '-png')
         os.makedirs(pasta, exist_ok=True)
         for f in glob.glob(pasta + '/*.png'):
             os.remove(f)
-        typst.compile(entrada, output=pasta + '/p{0p}.png', root=AQUI, font_paths=fontes, ignore_system_fonts=True, format='png', ppi=float(os.environ.get('PPI', 80)))
+        typst.compile(entrada, output=pasta + '/p{0p}.png', root=AQUI, font_paths=fontes, ignore_system_fonts=True, sys_inputs=entradas, format='png', ppi=float(os.environ.get('PPI', 80)))
 
 
 if __name__ == '__main__':
@@ -143,6 +153,7 @@ if __name__ == '__main__':
     nf = exportar_figuras()
     nq, faltas = exportar_treino()
     exportar_qr()
+    exportar_apoio()
     try:
         from casos import exportar_casos
         nc = exportar_casos(mk)
@@ -152,8 +163,15 @@ if __name__ == '__main__':
     if faltas:
         print('  ', ', '.join(faltas[:12]))
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    etapas = {'1': '1,2', '2': '3,4,5,6', '3': '7,8,9,10,11,12', '4': '13'}
     png = '--png' in sys.argv
-    if '--so' in sys.argv:
+    if '--etapa' in sys.argv:
+        # um volume por etapa, com a abertura, o gabarito e os índices dele
+        for a in args:
+            out = os.path.join(RAIZ, f'SemioGuia-livro-etapa-{a}.pdf')
+            compilar(os.path.join(AQUI, 'livro.typ'), out, png, etapas[a])
+            print('gerado', out)
+    elif '--so' in sys.argv:
         partes_de = {}
         i = 0
         for s, _, t in topicos():

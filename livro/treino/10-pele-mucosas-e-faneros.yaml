@@ -1,0 +1,31 @@
+pose: pensando
+porque:
+  pele-1:
+    B: "No eritema, o sangue ainda está dentro do vaso dilatado. Ao apertar, ele sai dali e a cor some."
+    C: "A telangiectasia também é vaso dilatado e some com a lâmina. A puntipressão central é para a aranha vascular."
+    D: "Mancha hipocrômica é clara, não vermelha. E a manobra não mede melanina."
+  pele-2:
+    A: "É o pior sítio da lista. Não mostrou valor, e dois examinadores raramente concordam."
+    B: "A face só foi avaliada em pessoas de pele clara, e mesmo nelas ajuda pouco."
+    D: "As cruzes descrevem intensidade, mas não alcançaram a maior razão de verossimilhança. Quem alcançou foi a rima."
+  pele-3:
+    A: "A icterícia leve começa no olho e na boca, não nas extremidades."
+    B: "Está invertido. Nenhuma icterícia chega às palmas antes de chegar à esclera."
+    C: "Cianose é azulada e não deixa amarelo ao melhorar."
+  pele-4:
+    A: "Não existe \"sempre visível\". Nesse limiar, 20% a 30% dos examinadores não percebem."
+    C: "A luz natural ajuda, mas não torna o exame perfeito. O exame negativo não exclui."
+    D: "O número 15 mg/dL é onde 96% percebem, não onde a icterícia começa."
+  pele-5:
+    B: "Foi o oposto. A correlação com o exame de sangue é fraca."
+    C: "A concordância entre examinadores também foi baixa. As duas metades falham."
+    D: "No recém-nascido, a progressão da cabeça aos pés, usada sozinha, também correlacionou mal."
+  pele-6:
+    A: "Não há erro. São medidas feitas em pontos diferentes do dedo."
+    B: "O normal da implantação é perto de 160°. Aproximar-se de 180° já é alteração, com ou sem cigarro."
+    D: "Um não substitui o outro. O hiponiquial é mais exato, só que precisa de instrumento."
+abertas:
+  - p: "Por que uma pessoa com anemia grave pode estar com muito pouco oxigênio no sangue e não ficar azulada?"
+    r: "Porque a cor azul depende da quantidade de hemoglobina sem oxigênio nos capilares, não da porcentagem. Com pouca hemoglobina, falta pigmento para escurecer. Ausência de cianose, nela, não tranquiliza."
+  - p: "Uma mão está azulada e fria, e a outra está normal. A língua está rósea. O que isso sugere, e o que você faz ali mesmo?"
+    r: "Cianose de um segmento só é periférica. A língua rósea confirma que o sangue sai bem do coração. Aqueça a mão: se a cor melhorar, reforça a ideia. Depois procure a causa local, veia obstruída, frio ou falta de chegada de sangue, comparando pulsos e temperatura dos dois lados."

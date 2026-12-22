@@ -139,7 +139,7 @@ O idoso bem hidratado já tem pele fina e frouxa, boca com menos saliva e olhos 
 O que decide, no idoso, é o extrato: o peso comparado com o da última consulta, o que entrou e o que saiu nos últimos dias, e quantas vezes ele urinou desde ontem.
 
 #alem("Quanto pesa cada sinal de falta de volume")[
-Os sinais que mais aumentam a probabilidade de hipovolemia, quando estão presentes, são olhos encovados, prega lenta abaixo da clavícula, boca e nariz secos e axila seca. As razões de verossimilhança positivas ficam entre 3,0 e 3,7: cada um, sozinho, aumenta a suspeita de forma moderada, sem fechar o diagnóstico.
+Os sinais que mais aumentam a probabilidade de hipovolemia, quando estão presentes, são olhos encovados, prega lenta abaixo da clavícula, boca e nariz secos e axila seca. As razões de verossimilhança positivas ficam entre 3,0 e 3,7: cada um, sozinho, aumenta um pouco a suspeita, sem fechar o diagnóstico.
 
 Dois achados ajudam mais *pela ausência*. Sem sulcos na língua e com a prega normal, a razão negativa é de 0,3, e a hipovolemia fica menos provável.
 

@@ -116,7 +116,7 @@ Na crise de asma, o pulso paradoxal também gradua a gravidade.
 #alem("Quanto vale o pulso paradoxal")[
 Em pessoas normais, a sistólica já cai em média 6 mmHg na inspiração, com variação de 3 para mais ou para menos. Por isso alguns autores preferem o corte de 12 mmHg.
 
-Em quem já tem derrame pericárdico, a queda maior que 12 mmHg separa bem quem está tamponando. A razão de verossimilhança positiva fica perto de 6: a probabilidade sobe muito. A negativa é 0,03: sem o achado, o tamponamento fica bem improvável.
+Em quem já tem derrame pericárdico, a queda maior que 12 mmHg separa bem quem está tamponando. A razão de verossimilhança positiva fica perto de 6: a probabilidade sobe bastante. A negativa é 0,03: sem o achado, o tamponamento fica bem improvável.
 
 Cuidado com as exceções. Ele pode faltar no tamponamento quando há insuficiência aórtica, comunicação interatrial, disfunção grave do ventrículo esquerdo, tamponamento localizado ou pressão muito baixa.
 ]
@@ -144,8 +144,6 @@ Desconfie do idoso com pressão sempre alta, muitos remédios e nenhuma lesão d
   [Os dois lados são iguais?], [Se não são, há obstrução ou doença da aorta no caminho até ser provado o contrário.],
 )
 
-#dica[Conte sempre no peito e no punho uma vez por paciente com ritmo irregular. São dois minutos, e é assim que a fibrilação atrial que ninguém viu aparece.]
-
 #must[
 - *Conte 60 segundos completos.*
 - *Normal:* 60 a 100 bpm. Atleta: pode ter 50 a 60.
@@ -154,6 +152,8 @@ Desconfie do idoso com pressão sempre alta, muitos remédios e nenhuma lesão d
 - *Paradoxal:* queda da sistólica maior que 10 mmHg na inspiração, medida com o manguito.
 - *Martelo d'água:* insuficiência aórtica. *Parvus:* estenose aórtica. *Filiforme:* colapso.
 ]
+
+#dica[Conte sempre no peito e no punho uma vez por paciente com ritmo irregular. São dois minutos, e é assim que a fibrilação atrial que ninguém viu aparece.]
 
 #gravar[Puxão fraco, onda que não chega.][explica o déficit de pulso, mas não diz a causa. O ritmo e o eletrocardiograma decidem entre fibrilação atrial e extrassístole.]
 

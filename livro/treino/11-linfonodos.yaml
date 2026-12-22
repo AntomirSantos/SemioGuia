@@ -1,0 +1,31 @@
+pose: pensando
+porque:
+  linfo-1:
+    A: "A ausência de dor não foi medida sozinha. É a presença de dor que diminui a probabilidade, e pouco."
+    C: "O linfonodo é supraclavicular, não cervical comum. E a localização aumenta menos que a fixação e o tamanho."
+    D: "A idade ajuda pouco (2,4). Sozinha, está longe de fechar diagnóstico."
+  linfo-2:
+    A: "É assim que se palpa músculo. Em pinça, o linfonodo pequeno escapa."
+    B: "Percussão procura ar e líquido. Não localiza linfonodo."
+    C: "Apneia e pele tensa atrapalham. O tecido precisa estar frouxo para deslizar."
+  linfo-3:
+    B: "São dois linfonodos pequenos e normais ao toque, em uma cadeia só. Mielograma aqui seria excesso."
+    C: "Linfonodo palpável é comum, e na infância é esperado."
+    D: "Metástase costuma ser dura como pedra. A consistência de borracha é a do normal."
+  linfo-4:
+    A: "Nem todos. Um quarto aparece à direita."
+    B: "A célula pode andar na contramão sem que o ducto esteja obstruído."
+    D: "Foi o contrário: de 54% a 87% das biópsias dessa cadeia mostraram câncer."
+  linfo-5:
+    A: "Não existe definição única, e esse número não é consenso."
+    C: "Dois lados da mesma cadeia ainda são um grupo só."
+    D: "O baço aumentado pode acompanhar, mas não faz parte da definição."
+  linfo-6:
+    A: "Coalescência é linfonodo grudado em linfonodo. O conjunto não volta para dentro quando você aperta."
+    B: "Pus flutua, mas não é redutível nem cresce com o esforço."
+    C: "O sinal de Stemmer se pesquisa no segundo dedo do pé, para linfedema."
+abertas:
+  - p: "Uma mulher tem um linfonodo axilar endurecido. Que estradas ele fiscaliza, e o que você examina antes de encerrar a consulta?"
+    r: "A axila drena o braço, a mama e a parede do tórax do mesmo lado. Examine a pele do braço e da mão, as duas mamas e a parede torácica. Depois palpe as fossas supraclaviculares e a outra axila, e anote tamanho, mobilidade e consistência."
+  - p: "Um colega escreveu \"gânglio cervical do tamanho de uma azeitona, sem outras alterações\". O que falta nesse registro?"
+    r: "Faltam as duas medidas em centímetros, a data, a cadeia exata, a consistência, a mobilidade, a dor, a coalescência e a pele. Falta também dizer quais outras cadeias foram palpadas e estavam livres. Sem isso, ninguém consegue comparar na próxima consulta."
