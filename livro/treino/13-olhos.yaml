@@ -1,0 +1,31 @@
+pose: lupa
+porque:
+  olh-1:
+    B: "O sensor doente nunca deixa a pupila maior. A igualdade não informa se a neurite melhorou."
+    C: "O outro olho não compensa pelo simpático. As duas pupilas são iguais porque recebem a mesma ordem."
+    D: "Não é erro de exame. A doença do nervo óptico não muda o tamanho de uma pupila em relação à outra."
+  olh-2:
+    A: "A ptose do terceiro par costuma ser de um lado, acentuada e fixa, com o olho desviado."
+    C: "O orbicular fecha o olho. Quem falha no Horner é o músculo de Müller, e a queda é discreta e não varia com a hora."
+    D: "A blefarite inflama a borda da pálpebra. Não enfraquece o músculo que a levanta."
+  olh-3:
+    A: "Tumor atrás do olho empurra um lado só."
+    B: "A trombose do seio cavernoso entra na lista do olho saltado de um lado, e o quadro é agudo e dolorido."
+    D: "Desidratação afunda o olho. Aqui ele está saltado."
+  olh-4:
+    A: "O inchaço do rim muda ao longo do dia, é pior ao acordar e cede à pressão."
+    B: "O mixedema incha a pele de forma difusa, com outros sinais de hipotireoidismo. Aqui há bolsas que não mudam há anos."
+    C: "O xantelasma é uma placa amarelada, e não um volume."
+  olh-5:
+    A: "Nunca se aperta o globo."
+    B: "Com o olhar para cima, a pálpebra não dobra. Ele precisa olhar para baixo."
+    C: "Isso mostra a conjuntiva de baixo. O corpo estranho que você procura está embaixo da pálpebra de cima."
+  olh-6:
+    B: "Na conjuntivite, o vermelho é mais forte na periferia."
+    C: "A hemorragia é uma mancha única, lisa, de borda nítida, e não dói."
+    D: "O pterígio é uma prega em triângulo, de um lado da córnea. Não faz uma coroa."
+abertas:
+  - p: "Na consulta de rotina, uma mulher de 30 anos tem a pupila direita um pouco maior. As duas reagem bem à luz, não há ptose e ela não sente nada. Um colega quer pedir uma tomografia. O que você faz?"
+    r: "Explico que até 38% das pessoas saudáveis têm alguma diferença, em geral de menos de 1 mm. Com reação normal, pálpebras no lugar e sem queixa, o provável é a anisocoria simples. Confiro se a diferença muda no claro e no escuro, peço uma foto antiga e anoto as medidas e a luz da sala. A tomografia não se justifica. O registro evita que a diferença seja lida como nova em uma emergência."
+  - p: "Um homem de 58 anos, fumante, tem a pálpebra esquerda um pouco caída e a pupila esquerda menor. A diferença cresce no escuro. Por que você examina o tórax dele?"
+    r: "A diferença que cresce no escuro diz que a pupila doente é a menor: ela não dilata. Com ptose discreta do mesmo lado, o conjunto é de síndrome de Horner, uma falha do simpático. Esse nervo passa sobre o ápice do pulmão antes de subir pelo pescoço. Em um fumante, um tumor ali precisa ser procurado. Examino as fossas supraclaviculares, o pescoço, o tórax e a mão, e peço a imagem."

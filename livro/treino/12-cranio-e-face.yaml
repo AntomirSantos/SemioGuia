@@ -1,0 +1,31 @@
+pose: apontando
+porque:
+  cf-1:
+    A: "O desvio da boca existe nos dois tipos. Na periférica, a testa estaria lisa e o olho não fecharia."
+    C: "Rosto normal pode ser um pouco desigual parado, mas aqui metade da face não se move. Isso é paralisia, não variação."
+    D: "Na articulação, quem desvia é o queixo, e só ao abrir a boca. Os lábios não perdem força."
+  cf-2:
+    B: "O conduto é só a janela por onde o dedo alcança a parte de trás da articulação. Dor ali não nasce, obrigatoriamente, no ouvido."
+    C: "Essas doem na palpação da frente, 1 cm antes do trago, que neste paciente foi indolor."
+    D: "O masseter se palpa com dois dedos, na bochecha e no ramo da mandíbula, e não pelo conduto."
+  cf-3:
+    A: "Só os maxilares e parte dos etmoidais nascem com a criança."
+    B: "Os maxilares e os etmoidais anteriores já existem. A sinusite é possível, só não no seio frontal."
+    D: "É o contrário: os frontais são os últimos, depois dos 6 anos."
+  cf-4:
+    A: "Tensa e funda são opostos. Uma fala de pressão no crânio, a outra de falta de água."
+    C: "Ela informa sobre as duas coisas: hidratação e pressão dentro do crânio."
+    D: "O fechamento precoce das suturas muda a forma da cabeça, não a tensão da moleira."
+  cf-5:
+    A: "A submandibular fica embaixo da mandíbula, e não na parte alta e lateral do rosto."
+    B: "O cisto tireoglosso fica na linha média do pescoço."
+    C: "O masseter pode crescer, mas não é a única causa. A palavra “única” derruba a alternativa."
+  cf-6:
+    A: "Sinusite não é diagnóstico de exclusão. Ela tem sintomas próprios, que precisam estar presentes."
+    B: "O seio que não acende pode nunca ter se desenvolvido. A manobra é pouco sensível e pouco específica."
+    D: "A dor não mede a quantidade de secreção."
+abertas:
+  - p: "Uma mulher acordou com a boca torta e o olho direito que não fecha. A testa está lisa à direita. Ela tem certeza de que é um AVC. O que você explica, e o que ainda precisa examinar?"
+    r: "A hemiface direita inteira parou: testa, olho e boca. É o fio da casa, uma paralisia periférica do lado direito, em geral benigna e ligada a infecção viral. Antes de tranquilizar, confirme que não há fraqueza em braço ou perna, fala alterada nem visão dupla. Depois palpe a parótida, olhe o ouvido e a pele em busca de vesículas, e pergunte por diabetes. Oriente a proteção do olho, porque a córnea está descoberta."
+  - p: "Um homem com dor na testa recebeu o diagnóstico de sinusite porque a compressão das sobrancelhas doeu. O que falta para sustentar esse diagnóstico?"
+    r: "Faltam os sintomas das vias aéreas: tosse, expectoração ou secreção escorrendo por trás do nariz, em geral depois de um resfriado ou com febre. Dor à compressão sozinha só levanta a suspeita. Vale olhar a parede de trás da garganta, à procura de secreção, e palpar a têmpora."
