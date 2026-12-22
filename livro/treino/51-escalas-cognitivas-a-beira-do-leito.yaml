@@ -1,0 +1,31 @@
+pose: pensando
+porque:
+  psi-esc-1:
+    A: "O corte de 23 não serve para quem nunca estudou. Fabrica doença onde falta escola."
+    B: "Pode ser aplicado, com o corte certo e com cautela."
+    D: "É o contrário. A escolaridade é o que mais mexe no miniexame."
+  psi-esc-2:
+    B: "Trocou os testes. O CAM procura delirium. O Mini-Cog rastreia demência."
+    C: "São três palavras mesmo, e a versão curta foi validada."
+    D: "Rastreio positivo levanta a suspeita. Nunca confirma."
+  psi-esc-3:
+    A: "Paciente desatento erra tudo. A nota não mede a memória dele."
+    B: "O relógio também depende da atenção. Trocar de teste não resolve."
+    C: "Nada em 15 pontos é limítrofe. O problema é medir na hora errada."
+  psi-esc-4:
+    A: "Neste método, os ponteiros não contam. No Mini-Cog, contam."
+    C: "Espaço mal dividido continua normal neste método."
+    D: "Não precisa de desempate. Números na ordem e na borda já bastam."
+  psi-esc-5:
+    B: "Não existe desconto por sedativo. A nota sairia inventada."
+    C: "A Glasgow nasceu no trauma. Não foi feita para medir sedação."
+    D: "Há escalas próprias para a sedação, e um CAM para quem está no ventilador."
+  psi-esc-6:
+    A: "Isso vale para o palmomentual e o glabelar. A preensão não aparece em gente saudável."
+    B: "Aparece em várias doenças do lobo frontal, e não só no parkinsonismo."
+    D: "Costuma vir dos dois lados, e mesmo assim pesa muito."
+abertas:
+  - p: "Por que o Mini-Cog coloca o relógio entre as palavras e a cobrança delas?"
+    r: "Porque o desenho ocupa a cabeça e impede a pessoa de ficar repetindo as palavras em silêncio. Se ela lembrar depois, é porque guardou. O miniexame faz o mesmo com o cálculo."
+  - p: "O miniexame de uma paciente foi de 24 para 22 em seis meses. Ela piorou?"
+    r: "Não dá para dizer pela nota. Só uma mudança de 4 pontos ou mais é confiável. Confiro se foi a mesma versão, repito mais adiante e pergunto à família o que mudou na vida dela."

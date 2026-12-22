@@ -1,0 +1,31 @@
+pose: jaleco
+porque:
+  psi-func-1:
+    A: "O antigo está bem guardado, e ela o encontra. O que não entra é o novo."
+    B: "Hipermnésia seria lembrar demais, e com menos precisão."
+    C: "Confabular é inventar para tapar o buraco. Aqui ela só repete, sem inventar."
+  psi-func-2:
+    B: "Quem estranha o que vê tem crítica. Na psicose, a vivência é real para a pessoa."
+    C: "Ilusão precisa de um objeto. Aqui não havia nada para deformar."
+    D: "As imagens da hora de dormir são normais, e só acontecem nessa passagem."
+  psi-func-3:
+    A: "O erro existe: cinco minutos de riso não desmentem semanas de tristeza."
+    C: "Incontinência é rir ou chorar sem conseguir parar. Não foi o que houve."
+    D: "Rir de um comentário engraçado combina com a situação. Incongruente seria rir da tragédia."
+  psi-func-4:
+    A: "O tema não basta. Há quem seja mesmo perseguido."
+    B: "Muita gente delira sem ouvir voz nenhuma."
+    D: "O delírio pode surgir aos poucos. O começo não entra na definição."
+  psi-func-5:
+    B: "A psicose não começa em minutos, sem nenhum aviso antes."
+    C: "Fechar em surto e parar de investigar é o erro que custa um AVC."
+    D: "Na mania, a pessoa compreende e nomeia. Aqui ela perdeu a linguagem."
+  psi-func-6:
+    A: "Ele não acredita na ideia. Sofre com ela, e sabe que é exagero."
+    B: "O tema pode ser o mesmo nos dois. O que muda é a crítica."
+    C: "Repetir muito não separa nada. Pergunte se ele acha aquilo razoável."
+abertas:
+  - p: "Uma senhora de 80 anos vê crianças na sala à noite, sabe que não existem e ri disso. Como você chama, e para onde vai o raciocínio?"
+    r: "Alucinose: não há objeto, e ela tem crítica. Isso aponta para causa no corpo. Procuro doença do cérebro, remédio novo, infecção e a visão dela, em vez de tratar como psicose."
+  - p: "Uma paciente diz que os espíritos falam com ela. Como você decide se é delírio?"
+    r: "Exploro sem confrontar. Pergunto quem mais do grupo dela vive isso, quanto isso atrapalha a vida, e o que a faria pensar diferente. Se a crença é partilhada pelo meio dela, não é delírio, por mais estranha que me pareça."

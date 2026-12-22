@@ -1,0 +1,31 @@
+pose: lupa
+porque:
+  psi-dda-1:
+    A: "Demência não aparece em uma semana. E visão estranha é muito comum no delirium."
+    C: "A depressão leva semanas, e não derruba a atenção desse jeito."
+    D: "A de Lewy também oscila e faz ver gente, mas ao longo de anos."
+  psi-dda-2:
+    A: "Bom ambiente e bom examinador não consertam um paciente desatento."
+    B: "O relógio também depende da atenção. São dois testes errados em vez de um."
+    C: "As duas andam juntas com frequência. Uma não exclui a outra."
+  psi-dda-3:
+    B: "Uma das fontes traz ressalva. Não há esse acordo."
+    C: "Uma delas usa o termo sem problema. Ninguém o proíbe."
+    D: "O termo aparece nas referências brasileiras. A dúvida é se ainda deve ser usado."
+  psi-dda-4:
+    A: "No Alzheimer, quem se queixa é a família. Aqui ela se queixa e acerta."
+    B: "Ela está lúcida e orientada, e nada oscila."
+    D: "O comprometimento leve exige falha comprovada no teste. Ela não falhou."
+  psi-dda-5:
+    A: "Mudou de repente. Isso não é a demência andando."
+    B: "A meningite é uma causa entre muitas, e não a mais provável aqui."
+    C: "Remédio, fezes paradas, dor e um quarto estranho acontecem dentro do hospital."
+  psi-dda-6:
+    A: "A vascular vem em episódios, com fraqueza ou fala alterada. Desmaio não a define."
+    C: "Delirium de dois anos não existe. O tempo separa."
+    D: "No Alzheimer, a memória cai primeiro, e as visões não abrem o quadro."
+abertas:
+  - p: "Explique para a família por que não se faz teste de demência com o paciente confuso."
+    r: "Porque a confusão derruba a atenção, e sem atenção ninguém acerta teste nenhum. A nota sairia baixa mesmo em quem tem memória boa. Primeiro tratamos a causa da confusão. Depois medimos a memória."
+  - p: "A enfermagem diz que o leito 12 é o mais tranquilo do corredor. O que você faz?"
+    r: "Vou até lá e testo a atenção. Paciente idoso, quieto e sonolento pode estar em delirium do tipo hipoativo, que é o mais perdido. Se estiver, faço glicemia, reviso os remédios e procuro a causa no corpo."
