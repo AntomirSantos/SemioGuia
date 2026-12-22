@@ -1,0 +1,29 @@
+pose: pensando
+porque:
+  entrevista-1:
+    B: "O confronto serve quando a fala diz uma coisa e o corpo diz outra. Termo vago não é contradição, é só falta de precisão."
+    C: "Repetir \"tontura\" mostra que você ouviu, mas não resolve o sentido da palavra. Você continua sem saber se é vertigem."
+    D: "O silêncio ajuda quem está organizando as ideias. Aqui o paciente já disse o que queria: falta a sua pergunta."
+  entrevista-2:
+    A: "O \"não é?\" no fim empurra o paciente para o sim."
+    B: "Muda o sinal, mas continua induzindo: agora empurra para o não."
+    C: "É a indução disfarçada. A frase dá como certo que a falta de ar existe."
+  entrevista-3:
+    A: "Silêncio e facilitação alimentam a digressão de quem já fala muito."
+    B: "Corta o vínculo junto com a fala. Dá para intervir sem hostilidade."
+    D: "Desistir da história é desistir da parte que mais rende diagnóstico."
+  entrevista-4:
+    A: "Idade não é incapacidade. O paciente é a primeira fonte, até prova em contrário."
+    C: "Tirar a filha durante toda a consulta joga fora uma boa informante. O momento a sós existe, mas é uma parte da consulta."
+    D: "Sem dizer de onde veio cada versão, quem lê não sabe em qual confiar."
+  entrevista-5:
+    A: "Traduzir palavra por palavra não resolve: \"pressão alta\" é um rótulo, e você ainda não sabe o que ele sente."
+    B: "As aspas guardam a palavra e deixam o sintoma escondido embaixo dela."
+    C: "O número é dado do exame físico. A queixa é o que levou a pessoa até você."
+  entrevista-6:
+    B: "Não há convergência em 90%. As cifras variam de 56% a 85%."
+    C: "Os 73% são a soma da história com o exame, não a parte do exame."
+    D: "Mesmo com imagem disponível, a história segue respondendo pela maior parte dos diagnósticos."
+abertas:
+  - p: "Transforme estas duas perguntas indutoras em perguntas neutras: \"a dor vai para o braço, não vai?\" e \"o senhor toma o remédio direitinho, né?\"."
+    r: "\"A dor fica parada ou vai para algum lugar?\" e \"Como o senhor tem tomado o remédio nesta última semana?\". A neutra deixa todas as respostas possíveis, inclusive a que você não esperava."

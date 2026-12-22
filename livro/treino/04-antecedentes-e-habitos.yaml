@@ -1,0 +1,29 @@
+pose: pensando
+porque:
+  antec-1:
+    A: "Faltou multiplicar pelos anos do jeito certo: 30 cigarros são 1,5 maço, e 1,5 × 20 dá 30."
+    B: "600 é cigarros por dia vezes anos. Esqueceu de dividir por 20, que é o número de cigarros do maço."
+    D: "O tempo sozinho não diz a dose. Um cigarro por dia e dois maços por dia, nos mesmos 20 anos, são riscos muito diferentes."
+  antec-2:
+    B: "Beber todo dia é outro padrão. Binge é muito em uma ocasião só. E a especificidade do CAGE, não a sensibilidade, é que foi de 95%."
+    C: "Beber cedo é a quarta pergunta do CAGE, não a definição de binge. E rastreio não fecha diagnóstico."
+    D: "As doses precisam ser na mesma ocasião. E o CAGE não substitui saber quanto a pessoa bebe."
+  antec-3:
+    A: "Este item é registro, não prescrição. A decisão de ajustar vem depois, com o raciocínio completo."
+    B: "O que mais escapa é justamente o que ninguém prescreveu: analgésico, chá, floral."
+    C: "A receita antiga mostra o que foi prescrito, e não o que ele está tomando."
+  antec-4:
+    A: "Doença por exposição lenta conta tanto quanto acidente, e aparece anos depois."
+    C: "A exposição do trabalho tem lugar próprio na história, e é ela que falta aqui."
+    D: "Várias doenças do interstício do pulmão nascem da poeira inalada no trabalho."
+  antec-5:
+    B: "De 6 meses a 1 ano a criança ganha o primeiro dente, engatinha e está perto de andar."
+    C: "Entre 1 e 2 anos a criança anda e começa a falar. O controle vem depois."
+    D: "Aos 4 anos o controle já costuma estar pronto. Sem ele, a aquisição está atrasada."
+  antec-6:
+    A: "O álcool é aceito socialmente, mas costuma ser diminuído ou omitido. A frase seca não encerra."
+    B: "Confronto imediato quebra a confiança de que você vai precisar para a resposta verdadeira."
+    D: "O registro da resposta é um dado. Exame de laboratório não substitui a história."
+abertas:
+  - p: "Calcule a carga tabágica de quem fumou 10 cigarros por dia dos 20 aos 50 anos e parou. Ela alcança o limiar de 20 anos-maço?"
+    r: "Meio maço × 30 anos = 15 anos-maço. Fica abaixo de 20, mas não é zero, e deve ser registrada. O fato de ter parado não apaga a exposição."

@@ -1,0 +1,29 @@
+pose: pensando
+porque:
+  isda-1:
+    A: "O que já foi descrito na HDA não precisa voltar. A ronda existe para o que ficou de fora."
+    B: "Paciente que não consegue contar precisa de outra fonte de informação, não de uma lista no lugar da história."
+    C: "Ele alonga a consulta, e vale o tempo."
+  isda-2:
+    A: "Traz a negativa pronta. Quase todo mundo responde \"é, nada\"."
+    C: "Sete sintomas de uma vez não são uma pergunta, são uma lista. Ele nega tudo em bloco."
+    D: "Induz para o sim. O defeito é o mesmo, com o sinal trocado."
+  isda-3:
+    B: "Presente e ausente não pesam igual. O valor da negativa é servir de comparação no futuro."
+    C: "Muita doença começa sem sintoma. A negativa não exclui nada sozinha."
+    D: "O motivo é clínico, não burocrático."
+  isda-4:
+    A: "Uma delas defende justamente o contrário: que ninguém mais recomenda a história completa."
+    B: "Nenhuma propõe abandonar a revisão. A discussão é sobre a extensão."
+    D: "A diferença é de fundo, não só de nome."
+  isda-5:
+    A: "A primeira hipótese vem nos primeiros segundos, não no final. E o acerto foi de 75%."
+    C: "Os tempos estão trocados."
+    D: "É o oposto: quanto mais experiente, mais cedo aparecem as hipóteses."
+  isda-6:
+    A: "Citação sem descrição é quase ruído. Quem ler não saberá o que ele sentiu."
+    B: "Traduzir sem perguntar é assumir um sentido que ele pode não ter dado."
+    C: "A queixa é inespecífica até você esclarecer. Esse é o seu trabalho."
+abertas:
+  - p: "Reescreva como pergunta de abertura: \"o senhor tem dor no peito, palpitação, falta de ar, inchaço e desmaio?\"."
+    r: "\"Como anda o seu coração? O senhor percebe alguma coisa diferente quando faz esforço?\". Uma pergunta por vez, aberta, e as específicas só se a resposta abrir a porta."

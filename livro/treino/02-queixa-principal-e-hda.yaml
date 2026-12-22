@@ -1,0 +1,31 @@
+pose: pensando
+porque:
+  hda-1:
+    A: "Enxaqueca é diagnóstico. Nessa hora você só tem o sintoma e a duração."
+    C: "\"Provável origem tensional\" é hipótese. Ela tem lugar na conclusão, não na queixa principal."
+    D: "Desde ontem não é crônico, e nada na frase fala de uma dor antiga."
+  hda-2:
+    A: "O mais antigo é um bom candidato, não uma obrigação."
+    B: "O mais destacado também é só candidato. O paciente pode realçar o que mais assusta, e não o que organiza a história."
+    D: "A mesma doença pode ser guiada por sintomas diferentes em pessoas diferentes."
+  hda-3:
+    B: "Somar mistura atributos de duas dores que podem não ter nada em comum."
+    C: "A menos intensa pode ser a chave. As duas pertencem à HDA."
+    D: "Doença reumática dói longe em mais de um lugar. A conclusão nunca vem antes da descrição."
+  hda-4:
+    A: "Essa é a escala de faces, usada em crianças, idosos e adultos com pouca escolaridade."
+    B: "Essa é a escala por palavras. Ela existe, mas é outro instrumento."
+    C: "A linha tem 10 cm, o resultado vai de 0 a 10 e ela serve também para dor aguda."
+  hda-5:
+    A: "Dor que muda de caráter não é a mesma dor. Aqui ela aponta úlcera perfurada."
+    B: "O lugar é o mesmo, mas o início súbito e o espalhamento mudam tudo."
+    D: "É o contrário: em doença antiga, a data da mudança é o dado mais importante."
+  hda-6:
+    B: "A regra está invertida. A angina, que piora com o esforço, segue a regra, e não a exceção."
+    C: "A relação existe e orienta as perguntas: articulação dói ao mexer, vesícula dói depois da gordura."
+    D: "Vale sobretudo para a dor de órgãos em geral. Não é própria da dor neuropática."
+abertas:
+  - p: "Escreva a queixa principal desta fala: \"minha pressão anda atacada, doutora, já faz uns três meses, e minha nuca vive doendo\"."
+    r: "\"Dor na nuca há cerca de 3 meses\". A pressão é o rótulo que ele trouxe. O sintoma, com a duração, é a dor."
+  - p: "Uma paciente tem falta de ar e inchaço nas pernas \"há uns dois meses\". Que pergunta ajuda mais, e por quê?"
+    r: "\"Qual dos dois apareceu primeiro?\". A ordem muda o raciocínio: inchaço antes da falta de ar e falta de ar antes do inchaço contam histórias diferentes."
