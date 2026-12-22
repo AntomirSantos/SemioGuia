@@ -1,0 +1,31 @@
+pose: jaleco
+porque:
+  osteo-ombro-1:
+    A: "É o contrário: elas valem mais quando não doem."
+    C: "Ombro congelado se vê no movimento passivo preso, e não na falta de dor nestas manobras."
+    D: "A injeção era uma ideia para confirmar o teste positivo. O negativo já ajuda sozinho."
+  osteo-ombro-2:
+    A: "Nelas, você move o braço livremente. O defeito é do tendão, e não da cápsula."
+    B: "Ela dói na ponta do ombro, e o movimento passivo é normal."
+    D: "A ruptura tira a força, e não o movimento passivo."
+  osteo-ombro-3:
+    B: "Esse gesto testa o infraespinal."
+    C: "A mão nas costas testa o subescapular."
+    D: "O supraespinal trabalha no começo do movimento, nos primeiros 30 graus."
+  osteo-ombro-4:
+    A: "Esse é o teste do golfista, e a dor aparece do lado de dentro."
+    B: "Cruzar o braço testa a ponta do ombro."
+    C: "Covinhas apagadas falam de líquido dentro da junta."
+  osteo-ombro-5:
+    A: "A escápula alada descola das costelas ao empurrar a parede. Aqui, o músculo afinou."
+    C: "Essa ruptura faz uma bola na frente do braço."
+    D: "A comparação entre os dois lados é justamente o que dá valor ao achado."
+  osteo-ombro-6:
+    A: "Sem dor nas manobras de impacto, a tendinite fica bem menos provável."
+    B: "O ombro congelado prende o movimento passivo. Este está livre."
+    D: "Instabilidade não explica a piora com a cólica da vesícula."
+abertas:
+  - p: "Por que Neer e Hawkins ajudam mais quando não doem?"
+    r: "Porque as duas manobras espremem tudo o que fica debaixo do acrômio. Quase todo ombro ruim reclama, seja qual for a causa, e a dor não escolhe um culpado. Mas, se nem espremendo dói, a tendinite fica bem pouco provável."
+  - p: "Dois homens têm a mesma dor ao subir o braço. Um tem 30 anos, o outro, 68. Por que você pensa em coisas diferentes?"
+    r: "A idade pesa tanto quanto o exame. Antes dos 40 anos, a ruptura do manguito é rara. Depois dos 60, fica mais provável. No jovem, penso primeiro em tendinite e confiro a força. No de 68, procuro fraqueza com mais cuidado, conto os três achados e peço imagem mais cedo."

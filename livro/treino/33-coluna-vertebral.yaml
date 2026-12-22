@@ -1,0 +1,31 @@
+pose: lupa
+porque:
+  osteo-coluna-1:
+    A: "Quem revela a rotação é a flexão, e não a extensão."
+    B: "A palpação acha o osso que dói. A rotação aparece com o tronco dobrado."
+    D: "Essa distância mede quanto a coluna dobra, e não se ela roda."
+  osteo-coluna-2:
+    A: "Na hérnia, inclinar piora. Neste homem, inclinar alivia."
+    B: "A espondilite melhora com o movimento. Ele precisa parar de andar."
+    C: "O par “andar dispara, curvar alivia” aponta para o canal, e não para o músculo."
+  osteo-coluna-3:
+    B: "Doer não basta. A dor precisa descer pela perna."
+    C: "Esse sinal é outro: apertar a lombar dispara a dor pela perna."
+    D: "S1 desce até o calcanhar. Esta dor parou na coxa."
+  osteo-coluna-4:
+    A: "A mecânica melhora com o repouso. Aqui, ficar parada piora."
+    C: "Dor que vem de um órgão não muda quando ela mexe a coluna. Esta muda."
+    D: "Esse relógio é o da inflamação, e não o do nervo."
+  osteo-coluna-5:
+    A: "O quadril dói na frente, do mesmo lado do joelho empurrado."
+    B: "O teste não separa esse músculo. Dor atrás, do lado oposto, é da sacroilíaca."
+    C: "É o contrário: o lugar da dor diz qual junta sofre."
+  osteo-coluna-6:
+    B: "Ele não foi medido e reprovado. Ele nem aparece nas fontes deste livro."
+    C: "Ele mede a coluna lombar, e não a torácica."
+    D: "Marcar a pele e medir é simples. O motivo é a falta de fonte."
+abertas:
+  - p: "Um homem de 28 anos tem dor lombar há um ano. “Quando descanso, piora.” O que você pergunta e o que examina?"
+    r: "Pergunto quantos minutos a coluna fica dura de manhã, se a dor acorda de madrugada e se o movimento alivia. Pergunto por olho vermelho, pele, intestino e casos na família. No exame, meço a distância dos dedos ao chão, palpo as sacroilíacas e faço o teste de Patrick. O padrão é de inflamação."
+  - p: "O pé direito não levanta, e os reflexos do joelho e do tornozelo estão normais. Que raiz é essa? Por que o reflexo não tranquiliza?"
+    r: "É L5. Ela levanta o pé e não muda nenhum dos dois reflexos. O do joelho fala de L4 e o do tornozelo fala de S1. Pé fraco com reflexo normal continua sendo raiz apertada."

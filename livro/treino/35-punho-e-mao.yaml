@@ -1,0 +1,31 @@
+pose: apontando
+porque:
+  osteo-punho-1:
+    A: "Reproduzir o sintoma não confirma. A manobra também acende em outras doenças dos nervos."
+    C: "O padrão de comparação é a eletroneuromiografia, e não a cirurgia."
+    D: "Ela também dá positivo na polineuropatia. Por isso não a afasta."
+  osteo-punho-2:
+    A: "É o contrário: a reumatoide ocupa os nós e poupa a ponta."
+    B: "A mutilante encurta e destrói os dedos. Aqui há caroços duros."
+    C: "Não há nenhum sinal de inflamação nos nós. Não invente o achado que falta."
+  osteo-punho-3:
+    B: "O motivo não é a qualidade dos examinadores."
+    C: "Achado tardio também pode ser medido. O que falta é um padrão independente."
+    D: "O fator reumatoide pode vir negativo numa doença evidente. Ele não substitui a mão."
+  osteo-punho-4:
+    A: "O caroço está no tendão. A junta se move bem quando ele passa."
+    B: "Dupuytren puxa o dedo e não solta. Não há estalo."
+    D: "A botoeira deforma a junta do meio. Não trava nem estala."
+  osteo-punho-5:
+    A: "Bater na prega do punho procura o mediano. A dor dela é do lado do polegar."
+    C: "Apertar os nós procura inflamação da fileira da base."
+    D: "É o Phalen, feito para o túnel do carpo."
+  osteo-punho-6:
+    A: "Repetir bem não é acertar. Sacudir a mão aparece igual em quem não tem a doença."
+    B: "É o contrário: concordância alta costuma vir de uma definição clara."
+    D: "A ordem de concordância não é a ordem de valor. São duas medidas diferentes."
+abertas:
+  - p: "Duas pacientes têm as juntas do meio dos dedos inchadas. Que fileiras você olha para separar as doenças? O que a sua mão sente em cada uma?"
+    r: "Olho a ponta e os nós. Ponta ocupada, com caroços duros que não doem, é osteoartrite. Nós ocupados, com inchaço macio como borracha, dos dois lados, é artrite reumatoide. A junta do meio adoece nas duas e não decide."
+  - p: "Por que o túnel do carpo não explica o formigamento só do dedo mínimo?"
+    r: "Porque o mínimo é do nervo ulnar, e o nervo que passa apertado nesse túnel é o mediano. O mediano cuida do polegar, do indicador, do médio e de metade do anular. Se só o mínimo formiga, procuro o ulnar no cotovelo e a raiz no pescoço."
