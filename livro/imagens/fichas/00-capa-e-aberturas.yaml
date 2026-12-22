@@ -14,6 +14,30 @@
     - O terço de cima está vazio?
     - A ponta do coração aponta para a direita da imagem?
     - O fígado está do lado esquerdo da imagem?
+- n: "0.1"
+  t: "Olhar, palpar, percutir e ouvir"
+  lote: 1
+  f: "1:1"
+  p: |
+    Quatro desenhos da mesma examinadora, de jaleco branco liso, com pacientes adultos, em grade de 2 por 2.
+    - Alto à esquerda, inspeção: ela está de pé, com as mãos paradas, e observa com atenção o tórax de um paciente sentado;
+    - Alto à direita, palpação: a palma da mão dela está apoiada no abdome de um paciente deitado;
+    - Baixo à esquerda, percussão: close de duas mãos nas costas de um paciente. Só o dedo médio de uma delas encosta na pele, e o dedo médio da outra, dobrado, bate nele;
+    - Baixo à direita, ausculta: a peça redonda do estetoscópio está apoiada direto na pele das costas de um paciente sentado.
+  v:
+    - Na inspeção ela só olha, sem tocar?
+    - Na percussão um só dedo encosta na pele?
+- n: "0.2"
+  t: O material do exame
+  lote: 2
+  f: "3:2"
+  p: |
+    Doze objetos do exame físico, soltos e bem separados, em três fileiras de quatro, vistos de cima, todos lisos, sem marca:
+    - primeira fileira: estetoscópio, aparelho de pressão com manguito e mostrador liso, termômetro digital apagado, lanterna de bolso;
+    - segunda fileira: abaixador de língua, fita métrica lisa, martelo de reflexos, diapasão;
+    - terceira fileira: otoscópio, oftalmoscópio, mecha de algodão, par de luvas.
+  v:
+    - São doze objetos, sem marca, número ou texto?
 - n: "Abertura 1"
   t: "Parte 1, Anamnese"
   lote: 3

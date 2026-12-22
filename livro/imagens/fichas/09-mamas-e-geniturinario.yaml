@@ -1,0 +1,123 @@
+- n: "38.1"
+  t: Por que a pele afunda sobre o tumor
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois cortes sagitais da glândula mamária como peça de anatomia, lado a lado, na mesma escala, sem o restante do corpo. Em cada corte aparecem a pele, a gordura em amarelo creme, os lóbulos e os ductos em rosado, o músculo peitoral, as costelas e os ligamentos suspensores, que são faixas finas e claras da pele até o músculo.
+    - Corte 1, normal: ligamentos finos e soltos, contorno da pele liso;
+    - Corte 2: um tumor pequeno, duro e de bordas irregulares, com prolongamentos finos, prendeu dois ligamentos. Eles estão curtos e esticados, e puxam a pele para dentro, formando uma covinha.
+  v:
+    - A covinha da pele está bem em cima dos ligamentos esticados?
+    - O corte 1 tem o contorno liso?
+- n: "38.2"
+  t: A pele em casca de laranja
+  lote: 2
+  f: "3:2"
+  p: |
+    Dois blocos de pele ampliados, em corte, lado a lado, com a superfície, os poros, a derme, a gordura e os vasos linfáticos, que são canais finos e claros.
+    - Bloco 1, normal: pele fina e lisa, vasos linfáticos abertos;
+    - Bloco 2: vasos linfáticos entupidos e dilatados, derme grossa e inchada. Os poros ficaram presos no fundo e formam pequenas covas na superfície, como a casca de uma laranja.
+  v:
+    - No bloco 2 a pele está mais grossa e com covinhas?
+- n: "39.1"
+  t: O nódulo que escorrega e o nódulo que prende
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois blocos de tecido mamário em corte, lado a lado, na mesma escala, com a pele em cima, a gordura e a glândula no meio e o músculo embaixo.
+    - Bloco 1, nódulo benigno: massa ovalada, lisa, de limites nítidos, com uma cápsula fina. Uma linha tracejada e fina ao lado mostra que ela muda de lugar dentro da gordura;
+    - Bloco 2, nódulo maligno: massa dura, esbranquiçada, de limites irregulares, com prolongamentos que entram no tecido em volta e a prendem à pele e ao músculo. A pele está repuxada em cima dela.
+  v:
+    - O nódulo 1 tem borda lisa, e o 2 tem prolongamentos?
+    - Só o nódulo 2 está preso à pele e ao músculo?
+- n: "39.2"
+  t: "Um ducto só, ou vários"
+  lote: 2
+  f: "3:2"
+  p: |
+    Dois cortes ampliados dos ductos da mama, logo abaixo da papila, lado a lado, como peça de anatomia.
+    - Corte 1: um único ducto tem uma pequena massa em forma de couve-flor presa à parede. Desse ducto sai uma gota avermelhada, e os outros estão vazios e normais;
+    - Corte 2: todos os ductos estão um pouco largos e cheios de líquido esverdeado, e saem gotas de vários deles.
+  v:
+    - No corte 1 a gota sai de um ducto só?
+- n: "40.1"
+  t: Por onde as hérnias passam
+  lote: 1
+  f: "3:2"
+  p: |
+    Dissecção anatômica da região inguinal DIREITA de um adulto, vista de frente, sem a pele e sem os órgãos genitais. Aparecem:
+    - a espinha ilíaca anterossuperior no alto, do lado ESQUERDO da imagem, e o púbis embaixo, do lado DIREITO da imagem;
+    - o ligamento inguinal, uma faixa clara e diagonal entre os dois;
+    - acima do ligamento, o canal inguinal com dois anéis: o profundo, no meio do caminho, e o superficial, perto do púbis;
+    - os vasos epigástricos inferiores, que sobem logo ao lado do anel profundo, entre ele e o púbis;
+    - a artéria femoral, em vermelho tijolo, e a veia femoral, em azul acinzentado, passando por baixo do ligamento. A veia fica do lado do púbis.
+    Três pequenos sacos rosados e translúcidos mostram as hérnias:
+    - indireta: entra pelo anel profundo e segue por dentro do canal;
+    - direta: empurra a parede entre os vasos epigástricos e o púbis;
+    - femoral: sai ABAIXO do ligamento, entre a veia femoral e o púbis.
+  v:
+    - Dois sacos estão acima do ligamento e um abaixo?
+    - Os vasos epigástricos passam entre o saco indireto e o direto?
+    - A espinha ilíaca está do lado esquerdo da imagem?
+- n: "40.2"
+  t: Cinco testículos em corte
+  lote: 1
+  f: "3:2"
+  p: |
+    Cinco peças anatômicas isoladas do testículo com o epidídimo e o cordão, em corte lateral, lado a lado, na mesma escala, sem a pele e sem o restante do corpo.
+    - Peça 1, normal: testículo ovoide e liso, com o epidídimo atrás e em cima;
+    - Peça 2, hidrocele: líquido claro e transparente em volta do testículo, dentro de um saco fino;
+    - Peça 3, varicocele: veias do cordão dilatadas e tortuosas, em azul acinzentado, acima do testículo;
+    - Peça 4, tumor: nódulo duro, irregular e esbranquiçado dentro do testículo;
+    - Peça 5, torção: cordão torcido sobre si mesmo, testículo deitado na horizontal, mais alto, inchado e arroxeado.
+  v:
+    - Na hidrocele o líquido fica em volta, e não dentro do testículo?
+    - Na torção o testículo está deitado e mais alto?
+- n: "41.1"
+  t: A pelve feminina em corte
+  lote: 1
+  f: "1:1"
+  p: |
+    Corte sagital mediano da pelve feminina, como prancha de atlas de anatomia, da 5ª vértebra lombar ao assoalho pélvico. A frente do corpo fica do lado ESQUERDO da imagem. Aparecem, da frente para trás:
+    - o púbis em corte e a bexiga atrás dele, com a uretra;
+    - o útero inclinado para a frente, deitado sobre a bexiga, com o colo voltado para o alto da vagina;
+    - o fundo de saco entre o útero e o reto, o ponto mais baixo da cavidade do abdome;
+    - o reto, o sacro e o cóccix.
+  v:
+    - A bexiga está na frente, o útero no meio e o reto atrás?
+    - O útero está inclinado sobre a bexiga?
+- n: "41.2"
+  t: Útero e anexos vistos de frente
+  lote: 2
+  f: "3:2"
+  p: |
+    Útero, colo, tubas uterinas e ovários isolados, como peça de anatomia, em vista frontal. A metade da frente do útero foi retirada para mostrar a cavidade em forma de triângulo, a parede muscular grossa e o canal do colo. As tubas saem dos dois lados do alto do útero e terminam em franjas perto dos ovários.
+  v:
+    - Há uma tuba e um ovário de cada lado?
+- n: "42.1"
+  t: O que o dedo alcança pela frente do reto
+  lote: 1
+  f: "1:1"
+  p: |
+    Corte sagital mediano da pelve masculina, como prancha de atlas de anatomia, da 5ª vértebra lombar ao assoalho pélvico, só com os órgãos internos. A frente do corpo fica do lado ESQUERDO da imagem. Aparecem, da frente para trás:
+    - o púbis em corte e a bexiga;
+    - a próstata logo abaixo da bexiga, com a uretra passando por dentro;
+    - as vesículas seminais, atrás da bexiga e acima da próstata;
+    - o reto, encostado na parede de trás da próstata, e o canal anal;
+    - o sacro e o cóccix.
+  v:
+    - A próstata está abaixo da bexiga e encosta no reto?
+    - Só aparecem os órgãos internos?
+- n: "42.2"
+  t: Quatro próstatas ao toque
+  lote: 1
+  f: "3:2"
+  p: |
+    Quatro próstatas isoladas, como peças de anatomia, em vista posterior, lado a lado, na mesma escala, com as vesículas seminais em cima.
+    - Próstata 1, normal: tamanho de uma castanha, triangular, lisa, com um sulco no meio;
+    - Próstata 2, prostatite aguda: aumentada, globosa, lisa, inchada e bem avermelhada;
+    - Próstata 3, hiperplasia benigna: aumentada, globosa, lisa, de cor normal, com o sulco do meio apagado;
+    - Próstata 4, tumor maligno: aumentada, disforme, com nódulos duros e irregulares e limites borrados.
+  v:
+    - Só a próstata 4 tem superfície irregular?
+    - A próstata 1 é a menor?

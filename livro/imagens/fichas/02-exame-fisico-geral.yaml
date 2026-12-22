@@ -77,7 +77,7 @@
     - O polegar do examinador está atrás do punho?
 - n: "6.2"
   t: Contar no peito e no punho ao mesmo tempo
-  lote: 1
+  lote: 2
   f: "3:2"
   p: |
     Homem deitado de costas, tórax descoberto, em vista de três quartos, da cabeça à cintura, com o braço direito estendido ao lado do corpo. O tórax é levemente transparente e mostra as costelas e o coração. A examinadora, de jaleco branco liso, está em pé do lado direito dele e faz duas coisas ao mesmo tempo:
@@ -113,7 +113,7 @@
     - Na boca, a ponta está embaixo da língua?
 - n: "7.2"
   t: Contar a respiração sem avisar
-  lote: 1
+  lote: 2
   f: "3:2"
   p: |
     Paciente adulta recostada no leito, distraída, com o tórax coberto por uma camisola lisa. A examinadora, de jaleco branco liso, mantém dois dedos no punho dela, como se ainda contasse o pulso. Mas os olhos da examinadora estão no tórax da paciente.
@@ -123,7 +123,7 @@
     - As duas linhas tracejadas mostram o tórax subindo?
 - n: "7.3"
   t: A pele quando a febre sobe e quando ela cede
-  lote: 1
+  lote: 2
   f: "3:2"
   p: |
     Dois blocos de pele em corte, lado a lado, ampliados e na mesma escala. Em cada um aparecem epiderme, derme, gordura, um pelo com seu pequeno músculo eretor, vasos sanguíneos na derme e uma glândula de suor com o ducto até a superfície.
@@ -201,7 +201,7 @@
     - A ponta aponta para a direita da imagem nos três?
 - n: "9.1"
   t: Onde encostar para medir a altura e onde passar a fita na cintura
-  lote: 1
+  lote: 2
   f: "3:2"
   p: |
     Dois desenhos lado a lado.

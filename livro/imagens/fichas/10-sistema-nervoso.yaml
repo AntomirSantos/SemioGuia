@@ -1,0 +1,308 @@
+- n: "43.1"
+  t: Duas posturas que nunca são só posição
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois adultos inconscientes, deitados de costas, vistos de cima, de corpo inteiro, um ao lado do outro, com roupa hospitalar lisa.
+    - Adulto 1, decorticação: cotovelos dobrados, antebraços e mãos fechadas sobre o tórax, punhos dobrados, pernas esticadas, pontas dos pés para baixo;
+    - Adulto 2, descerebração: braços esticados e rígidos ao longo do corpo, girados para dentro, com as palmas para fora, punhos dobrados, pernas esticadas, pontas dos pés para baixo.
+  v:
+    - Só o adulto 1 tem os cotovelos dobrados sobre o tórax?
+    - As pernas estão esticadas nos dois?
+- n: "43.2"
+  t: Acordar alguém por etapas
+  lote: 2
+  f: "1:1"
+  p: |
+    Quatro desenhos do mesmo paciente deitado, de olhos fechados, com a mesma examinadora de jaleco branco liso, em grade de 2 por 2.
+    - Alto à esquerda: ela observa de perto, sem tocar, e fala em tom normal;
+    - Alto à direita: ela chama em voz alta, mais perto do rosto, com a boca bem aberta;
+    - Baixo à esquerda: ela segura o ombro dele com firmeza suave, como quem acorda alguém;
+    - Baixo à direita: close da mão do paciente. Ela comprime o leito da unha com uma caneta lisa.
+  v:
+    - Nos dois primeiros ela não toca o paciente?
+    - No último a caneta aperta a unha?
+- n: "44.1"
+  t: O campo visual por confrontação
+  lote: 1
+  f: "3:2"
+  p: |
+    Paciente e examinadora sentados frente a frente, vistos de lado, da cintura para cima, com os olhos na mesma altura, a um braço de distância.
+    - os dois cobrem com a palma da mão o olho que está do lado de quem vê a imagem;
+    - com o olho descoberto, um olha para o olho do outro;
+    - a examinadora estica o outro braço para o lado e mexe os dedos, no meio do caminho entre os dois, na borda do campo de visão.
+  v:
+    - Os olhos cobertos são os que estão frente a frente?
+    - Os dedos estão no meio do caminho entre os dois?
+- n: "44.2"
+  t: O caminho da visão e a hipófise embaixo dele
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois desenhos lado a lado.
+    - Desenho 1: a via da visão isolada, vista de cima, com os dois olhos no alto da imagem, os nervos ópticos, o quiasma em forma de X, os tratos ópticos, os corpos geniculados, as radiações ópticas e o córtex occipital embaixo. As fibras da metade de FORA de cada retina seguem do mesmo lado, sem cruzar. As fibras da metade de DENTRO de cada retina cruzam no quiasma. Depois do quiasma, todas as fibras do lado esquerdo da imagem são vermelho tijolo claro, e todas as do lado direito são azul acinzentado;
+    - Desenho 2: corte sagital do centro da base do crânio, ampliado, com o quiasma óptico em corte e, logo ABAIXO dele, a hipófise dentro da sua cavidade óssea.
+  v:
+    - Só as fibras de dentro de cada olho cruzam?
+    - Depois do cruzamento cada lado tem uma cor só?
+    - A hipófise está abaixo do quiasma?
+- n: "44.3"
+  t: "A luz entra por um nervo, a ordem sai por outro"
+  lote: 2
+  f: "3:2"
+  p: |
+    Esquema anatômico isolado, visto de cima, com os dois olhos no alto da imagem e o mesencéfalo em corte embaixo.
+    - um feixe de luz suave entra só no olho do lado esquerdo da imagem;
+    - o nervo óptico desse olho, em azul acinzentado, leva a informação até o mesencéfalo;
+    - do mesencéfalo saem dois nervos oculomotores, em vermelho tijolo, um para cada olho;
+    - as duas pupilas estão pequenas, do mesmo tamanho.
+  v:
+    - A luz entra em um olho só, e as duas pupilas estão pequenas?
+    - Sai um nervo vermelho para cada olho?
+- n: "44.4"
+  t: Duas pálpebras caídas
+  lote: 1
+  f: "3:2"
+  p: |
+    Três closes da metade de cima do rosto de um adulto, vistos de frente, lado a lado. O olho doente é sempre o direito do paciente, que fica do lado ESQUERDO da imagem. O outro olho é normal nos três.
+    - Close 1, síndrome de Horner: pálpebra de cima só um pouco caída, pupila pequena, olho voltado para a frente;
+    - Close 2, paralisia do terceiro nervo: pálpebra de cima muito caída, cobrindo o olho quase todo;
+    - Close 3, o mesmo paciente do close 2, com a pálpebra erguida pelo polegar do examinador: o olho está desviado para FORA e um pouco para baixo, ou seja, para a esquerda da imagem, com a pupila grande.
+  v:
+    - No close 1 a pupila é pequena, e no 3 é grande?
+    - No close 3 o olho aponta para fora, longe do nariz?
+- n: "44.5"
+  t: Os seis músculos que movem o olho
+  lote: 2
+  f: "3:2"
+  p: |
+    Olho direito isolado, com os músculos presos a ele, em dois desenhos lado a lado, como peça de anatomia.
+    - Desenho 1, vista de fora, em perfil: reto superior em cima, reto inferior embaixo, reto lateral de frente para quem vê, oblíquo inferior por baixo do olho, e o músculo que ergue a pálpebra acima do reto superior;
+    - Desenho 2, vista de cima: reto medial do lado do nariz, reto lateral do lado de fora, reto superior no centro, e o oblíquo superior, cujo tendão passa por uma pequena polia do lado do nariz e volta para o alto do olho.
+  v:
+    - No desenho 2 o tendão do oblíquo superior passa por uma polia do lado do nariz?
+- n: "44.6"
+  t: Papila normal e papiledema
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois fundos de olho circulares, lado a lado, em aquarela alaranjada, com a papila, as artérias finas e as veias mais largas e escuras.
+    - Fundo 1, normal: papila redonda, rosada e clara, com borda nítida em toda a volta e uma pequena área mais clara no centro;
+    - Fundo 2, papiledema: papila inchada, maior, com a borda borrada em toda a volta, veias grossas e tortuosas, e pequenas manchas de sangue em forma de chama ao redor.
+  v:
+    - A borda da papila é nítida só no fundo 1?
+- n: "44.7"
+  t: Os três territórios do trigêmeo
+  lote: 1
+  f: "3:2"
+  p: |
+    Cabeça de um adulto em dois desenhos, de frente e de perfil, lado a lado, com expressão neutra. Três áreas da face estão pintadas com aquarela transparente:
+    - em azul acinzentado: fronte, pálpebra de cima e dorso do nariz até a ponta;
+    - em amarelo pálido: pálpebra de baixo, região malar, lado do nariz e lábio de cima;
+    - em vermelho tijolo claro: lábio de baixo, queixo, a frente da mandíbula e uma faixa que sobe à frente da orelha até a têmpora.
+    O ângulo da mandíbula, a maior parte da orelha e o pescoço ficam SEM pintura.
+  v:
+    - O ângulo da mandíbula está sem pintura?
+    - A ponta do nariz tem a mesma cor da fronte?
+- n: "45.1"
+  t: A testa que separa as duas paralisias
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois rostos adultos em vista frontal, lado a lado. Os dois tentam, ao mesmo tempo, erguer as sobrancelhas, fechar os olhos com força e mostrar os dentes. O lado fraco é sempre o direito do paciente, que fica do lado ESQUERDO da imagem.
+    - Rosto 1, paralisia periférica: na metade esquerda da imagem, testa lisa, sobrancelha caída, olho que não fecha e mostra o branco, bochecha sem o sulco ao lado do nariz e canto da boca caído. A outra metade é normal, com a testa enrugada, o olho fechado e a boca puxada para o lado dela;
+    - Rosto 2, paralisia central: a testa enruga dos DOIS lados, e os dois olhos fecham. Só o canto da boca da metade esquerda da imagem está caído.
+  v:
+    - No rosto 1 a testa é lisa de um lado só?
+    - No rosto 2 a testa enruga dos dois lados e os dois olhos fecham?
+- n: "45.2"
+  t: "A úvula foge do lado fraco, a língua aponta para ele"
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois closes da boca aberta de um adulto, em vista frontal, lado a lado. O lado fraco é sempre o direito do paciente, que fica do lado ESQUERDO da imagem.
+    - Close 1, palato: o paciente fala com a boca bem aberta. O lado direito da imagem do palato sobe, o lado esquerdo fica caído, e a úvula está puxada para a DIREITA da imagem;
+    - Close 2, língua: a língua está para fora, e a ponta desvia para a ESQUERDA da imagem. A metade esquerda dela é mais fina e enrugada.
+  v:
+    - A úvula vai para a direita da imagem?
+    - A língua vai para a esquerda da imagem, para o lado mais fino?
+- n: "45.3"
+  t: O nervo dos ombros e do pescoço
+  lote: 2
+  f: "3:2"
+  p: |
+    Dois desenhos de um paciente adulto sentado, em vista frontal, da cintura para cima, com as mãos de um examinador.
+    - Desenho 1: o paciente ergue os dois ombros, e as mãos do examinador empurram para baixo. Os músculos trapézios aparecem salientes;
+    - Desenho 2: o paciente gira a cabeça para a DIREITA da imagem contra a mão do examinador, apoiada no queixo. O músculo esternocleidomastóideo que fica saliente é o do lado ESQUERDO da imagem.
+  v:
+    - No desenho 2 o músculo saliente está do lado oposto ao da rotação?
+- n: "45.4"
+  t: O olho que perde o alvo
+  lote: 2
+  f: "3:2"
+  p: |
+    Três desenhos de um paciente adulto sentado, em vista frontal, do pescoço para cima. As mãos de um examinador seguram a cabeça dele pelos dois lados.
+    - Desenho 1, começo: a cabeça está de frente, e os olhos olham para quem vê a imagem;
+    - Desenho 2, resposta normal: a cabeça girou um pouco para um lado, e os olhos continuam olhando para quem vê a imagem;
+    - Desenho 3, resposta alterada: a cabeça girou do mesmo jeito, e os olhos foram junto com ela. O olhar já não aponta para quem vê a imagem.
+  v:
+    - No desenho 2 os olhos continuam no alvo, com a cabeça virada?
+    - No desenho 3 os olhos estão no meio das pálpebras, virados junto com a cabeça?
+- n: "46.1"
+  t: Uma volta completa pela medula
+  lote: 1
+  f: "3:2"
+  p: |
+    Perna de um adulto sentado, com o joelho dobrado e o pé solto, em vista lateral, com o músculo quadríceps, a patela e o tendão patelar em transparência. Um martelo de reflexos toca o tendão, logo abaixo da patela. Uma linha tracejada e fina mostra a perna chutando para a frente.
+    Ao lado, um corte transversal da medula, com a substância cinzenta em forma de borboleta e as duas raízes de um lado.
+    - um nervo em azul acinzentado sai do músculo quadríceps e entra pela parte de TRÁS da medula;
+    - um nervo em vermelho tijolo sai pela parte da FRENTE da medula e volta para o mesmo músculo.
+  v:
+    - O martelo bate abaixo da patela?
+    - Um nervo entra por trás e o outro sai pela frente da medula?
+- n: "46.2"
+  t: Cinco lugares para o martelo
+  lote: 1
+  f: "3:2"
+  p: |
+    Cinco closes, lado a lado, com um martelo de reflexos e as mãos de um examinador. Os tendões aparecem em transparência.
+    - Close 1, bicipital: cotovelo meio dobrado. O polegar do examinador está sobre o tendão do bíceps, na dobra do cotovelo, e o martelo bate no polegar;
+    - Close 2, tricipital: braço apoiado, cotovelo dobrado. O martelo bate no tendão do tríceps, logo acima da ponta do cotovelo;
+    - Close 3, estilorradial: antebraço meio dobrado, polegar do paciente para cima. O martelo bate no osso do punho, do lado do polegar;
+    - Close 4, patelar: perna pendente. O martelo bate no tendão, logo abaixo da patela;
+    - Close 5, aquileu: pé seguro em leve flexão para cima. O martelo bate no tendão do calcâneo, atrás do tornozelo.
+  v:
+    - No close 1 o martelo bate no polegar do examinador?
+    - No close 2 a batida é acima da ponta do cotovelo?
+- n: "46.3"
+  t: O dedo que sobe quando deveria descer
+  lote: 1
+  f: "3:2"
+  p: |
+    Três desenhos da planta do mesmo pé direito, lado a lado.
+    - Desenho 1: uma linha tracejada e fina marca o caminho do estímulo. Ela começa na borda de FORA do calcanhar, sobe pela borda de fora da planta e, perto dos dedos, faz uma curva em direção à base do hálux, como um taco de hóquei. O cabo liso de um martelo percorre essa linha;
+    - Desenho 2, resposta normal: todos os dedos dobram para baixo;
+    - Desenho 3, sinal de Babinski: o hálux sobe, e os outros dedos se abrem em leque.
+  v:
+    - A linha começa no calcanhar, pela borda de fora?
+    - Só no desenho 3 o hálux sobe?
+- n: "46.4"
+  t: "Sustentar no ar: o lado fraco cai primeiro"
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois desenhos lado a lado.
+    - Desenho 1: adulto em pé, visto de frente, com os olhos FECHADOS e os dois braços esticados para a frente, palmas para CIMA. Um dos braços está descendo e girando, com a palma virando para dentro. Uma linha tracejada e fina mostra onde ele estava;
+    - Desenho 2: adulto deitado de costas, visto de lado, com as duas coxas dobradas em ângulo reto sobre o corpo e as pernas na horizontal, paralelas à maca, sem apoio. Uma das pernas está caindo. Uma linha tracejada e fina mostra onde ela estava.
+  v:
+    - No desenho 1 os olhos estão fechados e as palmas começam para cima?
+    - No desenho 2 as pernas estão no ar, sem apoio?
+- n: "46.5"
+  t: O caminho da ordem de movimento
+  lote: 1
+  f: "2:3"
+  p: |
+    Corte frontal do encéfalo, com o tronco encefálico e a medula embaixo, como prancha de anatomia. Uma via só está destacada em vermelho tijolo:
+    - sai do córtex motor do lado ESQUERDO da imagem;
+    - desce pela cápsula interna e pela parte da frente do tronco encefálico;
+    - CRUZA para o outro lado na parte de baixo do bulbo;
+    - desce pelo lado DIREITO da imagem na medula;
+    - na medula, passa o sinal para um segundo neurônio, em amarelo pálido, que sai pela frente e vai até um músculo do braço.
+  v:
+    - A via cruza de lado na parte de baixo do bulbo, e não no cérebro?
+    - Há dois neurônios, um vermelho e um amarelo?
+- n: "47.1"
+  t: Quatro mapas da sensibilidade perdida
+  lote: 1
+  f: "3:2"
+  p: |
+    Quatro corpos adultos em vista frontal, em silhueta neutra, lado a lado, na mesma escala, da cabeça aos pés, sem detalhes da pele. A área sem sensibilidade está pintada em azul acinzentado transparente.
+    - Corpo 1: os dois pés e as pernas até perto dos joelhos, e as duas mãos até os punhos, como botas e luvas;
+    - Corpo 2: tudo abaixo de uma linha horizontal na altura do umbigo, dos dois lados;
+    - Corpo 3: uma metade inteira do corpo, com o rosto, o braço, o tronco e a perna do lado DIREITO da imagem;
+    - Corpo 4: metade do rosto do lado ESQUERDO da imagem, e o braço, o tronco e a perna do lado DIREITO da imagem.
+  v:
+    - No corpo 3 o rosto e o corpo são do mesmo lado?
+    - No corpo 4 o rosto e o corpo são de lados opostos?
+- n: "47.2"
+  t: A medula em corte e suas três estradas
+  lote: 1
+  f: "3:2"
+  p: |
+    Corte transversal da medula espinal, grande e isolado, com a parte de TRÁS para cima. A substância cinzenta tem forma de borboleta no centro, e as raízes dos nervos saem dos dois lados. Três áreas da substância branca estão pintadas, iguais dos dois lados:
+    - cordões posteriores, no meio da parte de trás, em azul acinzentado;
+    - trato corticoespinhal, na parte lateral, mais para trás, em vermelho tijolo claro;
+    - trato espinotalâmico, na parte lateral, mais para a frente, em amarelo pálido.
+  v:
+    - As três cores aparecem dos dois lados, em espelho?
+    - O azul está no meio da parte de trás?
+- n: "47.3"
+  t: O dedo que erra o nariz
+  lote: 2
+  f: "3:2"
+  p: |
+    Dois desenhos de um adulto em vista frontal, da cintura para cima, levando o dedo indicador ao nariz.
+    - Desenho 1, normal: o dedo toca a ponta do nariz, e uma linha tracejada e fina mostra o trajeto reto do braço esticado até o nariz;
+    - Desenho 2, dismetria: o dedo passou do alvo e bateu na bochecha, e a linha tracejada faz um zigue-zague cada vez maior perto do rosto.
+  v:
+    - No desenho 2 o dedo não acerta o nariz?
+- n: "47.4"
+  t: Prova de Romberg
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois desenhos de um adulto em pé, descalço, com os pés JUNTOS e os braços ao longo do corpo, em vista frontal, de corpo inteiro. A examinadora está ao lado, com os braços abertos e prontos para amparar, sem tocar nele.
+    - Desenho 1: olhos abertos, corpo firme e reto;
+    - Desenho 2: olhos FECHADOS, corpo inclinado para um lado. Duas linhas tracejadas e finas mostram a oscilação.
+  v:
+    - Os pés estão juntos nos dois?
+    - A examinadora está perto o bastante para amparar?
+- n: "47.5"
+  t: A vibração e a posição do hálux
+  lote: 2
+  f: "3:2"
+  p: |
+    Dois closes do pé de um adulto, lado a lado, com a mão de um examinador.
+    - Close 1: a base de um diapasão apoiada na saliência óssea da articulação do hálux, com ondas finas e suaves em volta das hastes;
+    - Close 2: o polegar e o indicador do examinador seguram o hálux pelas LATERAIS e o movem de leve para cima. Uma linha tracejada e fina mostra a posição para baixo.
+  v:
+    - No close 2 os dedos seguram pelos lados, e não por cima e por baixo?
+- n: "48.1"
+  t: Marchas que se reconhecem de longe
+  lote: 1
+  f: "3:2"
+  p: |
+    Quatro adultos caminhando, de corpo inteiro, lado a lado, na mesma escala, com roupa simples.
+    - Marcha 1, ceifante: um braço dobrado junto ao corpo, com a mão fechada. A perna do mesmo lado está rígida e esticada, e faz um arco para fora. Uma linha tracejada e fina no chão mostra esse arco;
+    - Marcha 2, parkinsoniana, vista de lado: tronco e cabeça inclinados para a frente, joelhos um pouco dobrados, braços parados junto ao corpo, passos muito curtos;
+    - Marcha 3, escarvante, vista de lado: joelho erguido bem alto, com a ponta do pé caída para baixo;
+    - Marcha 4, anserina, vista de costas: quadril caído do lado da perna que está no ar e tronco inclinado para o lado da perna apoiada, com base alargada.
+  v:
+    - Na ceifante, o braço dobrado e a perna rígida são do mesmo lado?
+    - Na escarvante, a ponta do pé cai?
+- n: "48.2"
+  t: Mais cinco marchas
+  lote: 1
+  f: "3:2"
+  p: |
+    Cinco adultos caminhando, de corpo inteiro, lado a lado, na mesma escala, com roupa simples.
+    - Marcha 1, cerebelar, vista de frente: pernas bem abertas, braços afastados para equilibrar, corpo cambaleando. Marcas de pés irregulares no chão;
+    - Marcha 2, talonante, vista de lado: olhar fixo no chão, base alargada, perna lançada para a frente, calcanhar prestes a bater com força;
+    - Marcha 3, em tesoura, vista de frente: pernas rígidas, joelhos encostados e pernas que se cruzam uma na frente da outra;
+    - Marcha 4, antálgica, vista de lado: mão no quadril que dói, passo curto da perna sadia, rosto de dor;
+    - Marcha 5, vestibular, vista de cima: olhos fechados. As marcas dos pés, indo e voltando várias vezes, desenham uma estrela no chão.
+  v:
+    - Na tesoura as pernas se cruzam?
+    - Na talonante a pessoa olha para o chão?
+- n: "48.3"
+  t: "Rigidez de nuca, Brudzinski e Kernig"
+  lote: 1
+  f: "3:2"
+  p: |
+    Três desenhos do mesmo adulto deitado de costas, visto de lado, com roupa leve e o rosto de dor. A medula e as raízes nervosas aparecem em transparência, em amarelo pálido, esticadas.
+    - Desenho 1, rigidez de nuca: a mão do examinador, atrás da cabeça, tenta levar o queixo ao tórax. O pescoço está duro, e a cabeça e os ombros sobem juntos;
+    - Desenho 2, Brudzinski: uma mão do examinador apoia o tórax, e a outra dobra o pescoço. Os quadris e os joelhos do paciente se dobram sozinhos;
+    - Desenho 3, Kernig: a coxa está dobrada em ângulo reto sobre o corpo. O examinador tenta esticar a perna, e o joelho trava no meio do caminho.
+  v:
+    - No Brudzinski os joelhos dobram quando o pescoço é dobrado?
+    - No Kernig a coxa está na vertical e a perna não estica toda?

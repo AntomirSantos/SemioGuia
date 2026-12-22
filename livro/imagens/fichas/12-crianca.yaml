@@ -1,0 +1,77 @@
+- n: "53.1"
+  t: Primeiro o que o choro estraga
+  lote: 1
+  f: "3:2"
+  p: |
+    Uma criança de cerca de 1 ano, calma, sentada no colo da pessoa que cuida dela, em vista de três quartos. Ela usa um macacão com os botões de cima abertos e segura um brinquedo liso. Uma médica de jaleco branco liso, sentada na mesma altura, encosta o estetoscópio no peito da criança e sorri para ela.
+  v:
+    - A criança está calma e no colo?
+    - A médica está na mesma altura dela?
+- n: "54.1"
+  t: Deitado para medir o comprimento
+  lote: 2
+  f: "3:2"
+  p: |
+    Dois desenhos lado a lado.
+    - Desenho 1: bebê de macacão leve deitado de costas em uma régua horizontal de madeira, lisa, sem números, visto de lado. O alto da cabeça encosta na base fixa, segura pelas mãos de um ajudante. O examinador mantém os joelhos do bebê esticados com uma mão e, com a outra, encosta a parte móvel nas plantas dos pés;
+    - Desenho 2: cabeça do mesmo bebê de perfil, com uma fita métrica lisa, sem números, que passa logo acima das sobrancelhas e pela parte mais saliente de trás da cabeça.
+  v:
+    - A cabeça toca a base fixa e os pés tocam a parte móvel?
+    - Os joelhos estão esticados?
+- n: "54.2"
+  t: Lactente hidratado e lactente desidratado
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois rostos de bebês de cerca de 6 meses, em vista de três quartos, com o alto da cabeça visível, lado a lado, na mesma escala.
+    - Bebê 1, hidratado: olhar vivo, olhos na posição normal, lábios úmidos, alto da cabeça com contorno liso;
+    - Bebê 2, desidratado: olhar cansado, olhos fundos com sombra em volta, lábios secos, e uma depressão suave no alto da cabeça, na fontanela.
+  v:
+    - Só o bebê 2 tem os olhos fundos?
+    - A fontanela do bebê 2 está afundada, e não saliente?
+- n: "54.3"
+  t: As fontanelas por cima e em corte
+  lote: 1
+  f: "3:2"
+  p: |
+    Quatro desenhos lado a lado.
+    - Desenho 1: crânio de recém-nascido visto de cima, com as suturas abertas, a fontanela anterior em forma de losango e a posterior, menor, em forma de triângulo;
+    - Desenhos 2, 3 e 4: o mesmo pequeno corte do alto da cabeça na fontanela anterior, com pele, osso, membrana e encéfalo. No desenho 2 a pele está plana. No desenho 3 está deprimida, afundada entre os ossos. No desenho 4 está abaulada, saliente entre os ossos.
+  v:
+    - A fontanela da frente é um losango maior, e a de trás, um triângulo menor?
+    - Os três cortes são plano, afundado e saliente?
+- n: "55.1"
+  t: Três reflexos do recém-nascido
+  lote: 1
+  f: "3:2"
+  p: |
+    Três desenhos do mesmo recém-nascido, de fralda e camiseta lisa, com as mãos de uma examinadora.
+    - Desenho 1, reflexo de Moro: deitado de costas, os braços e as mãos se abriram de repente para os lados, como num abraço, e as costas se arquearam;
+    - Desenho 2, preensão palmar: close da mão pequena, fechada com força em volta do dedo da examinadora;
+    - Desenho 3, passada: a examinadora segura o bebê em pé pelas axilas, com os pés tocando a mesa. Uma perna está dobrada e a outra esticada, como num passo.
+  v:
+    - No Moro os braços e as mãos estão abertos?
+    - No desenho 3 o bebê está seguro pelas axilas?
+- n: "55.2"
+  t: Os três vasos do cordão umbilical
+  lote: 2
+  f: "3:2"
+  p: |
+    Corte transversal do cordão umbilical, grande e isolado, com tecido gelatinoso claro em volta de três vasos:
+    - duas artérias pequenas, de parede grossa e abertura estreita;
+    - uma veia maior, de parede fina e abertura larga.
+  v:
+    - São exatamente três vasos, dois pequenos e um grande?
+- n: "55.3"
+  t: O ictus desce com a idade
+  lote: 2
+  f: "3:2"
+  p: |
+    Três caixas torácicas isoladas, só com ossos e coração, em vista frontal, lado a lado, com tamanhos crescentes. Uma linha vertical tracejada e fina desce do meio da clavícula esquerda em cada uma. Um disco pequeno e translúcido marca a ponta do coração.
+    - Tórax 1, recém-nascido: coração mais horizontal, ponta no 3º espaço intercostal, um pouco para FORA da linha;
+    - Tórax 2, lactente: ponta no 4º espaço intercostal, EM CIMA da linha;
+    - Tórax 3, criança em idade escolar: ponta no 5º espaço intercostal, um pouco para DENTRO da linha.
+    Atenção: o lado esquerdo do paciente fica à DIREITA da imagem.
+  v:
+    - O disco desce do 3º para o 5º espaço?
+    - Ele passa de fora para dentro da linha?

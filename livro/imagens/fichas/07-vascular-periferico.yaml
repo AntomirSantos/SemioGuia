@@ -45,8 +45,8 @@
   f: "3:2"
   p: |
     Dois desenhos da mesma pessoa, com short liso, lado a lado.
-    - Desenho 1: deitada de costas, com as duas pernas erguidas a 90 graus, apoiadas pelas mãos do examinador atrás das coxas. As plantas dos pés estão viradas para quem vê. A planta do pé direito está muito pálida, e a do pé esquerdo tem cor normal;
-    - Desenho 2: sentada na beira da maca, com as pernas pendentes. O pé direito está vermelho escuro, e o esquerdo tem cor normal.
+    - Desenho 1: deitada de costas, vista de lado e um pouco de cima, com as duas pernas erguidas a 90 graus, apoiadas pelas mãos do examinador. As plantas dos pés aparecem. A planta de um dos pés está muito pálida, e a do outro tem cor normal;
+    - Desenho 2: sentada na beira da maca, com as pernas pendentes. O mesmo pé que estava pálido agora está vermelho escuro, e o outro tem cor normal.
   v:
     - É sempre o mesmo pé que muda de cor?
     - Só um pé está pálido no desenho 1 e vermelho no desenho 2?
@@ -146,7 +146,7 @@
     - Só uma perna está inchada?
 - n: "30.4"
   t: O trombo na veia profunda
-  lote: 1
+  lote: 2
   f: "3:2"
   p: |
     Dois desenhos lado a lado.

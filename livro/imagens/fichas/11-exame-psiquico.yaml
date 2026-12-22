@@ -1,0 +1,44 @@
+- n: "49.1"
+  t: O que se vê antes da primeira palavra
+  lote: 1
+  f: "3:2"
+  p: |
+    Quatro adultos diferentes, sentados em cadeiras iguais, em vista frontal, de corpo inteiro, lado a lado. Retratos respeitosos, sem caricatura.
+    - Pessoa 1: postura relaxada, olhar de frente, mãos soltas no colo, roupa cuidada;
+    - Pessoa 2: corpo virado para o lado, braços cruzados, olhar de canto, expressão desconfiada;
+    - Pessoa 3: ombros caídos, cabeça baixa, olhar no chão, roupa e cabelo descuidados;
+    - Pessoa 4: sentada na ponta da cadeira, mãos no ar, fala animada, roupa colorida e muitos adornos.
+  v:
+    - As quatro posturas são bem diferentes?
+    - Os rostos parecem reais e respeitosos, sem exagero?
+- n: "50.1"
+  t: "Ilusão, alucinação e alucinose"
+  lote: 1
+  f: "3:2"
+  p: |
+    Três desenhos lado a lado.
+    - Desenho 1, ilusão: uma pessoa assustada olha para um tronco de árvore seco, cujos galhos lembram braços. O tronco é real;
+    - Desenho 2, alucinação: uma pessoa conversa, convicta e atenta, com uma cadeira VAZIA à sua frente;
+    - Desenho 3, alucinose: outra pessoa olha para a mesma cadeira VAZIA com estranheza, a mão no queixo e as sobrancelhas franzidas, como quem duvida do que vê.
+  v:
+    - As duas cadeiras estão vazias, sem nenhum vulto?
+    - A expressão muda da pessoa 2 para a pessoa 3?
+- n: "51.1"
+  t: O papel antes do relógio
+  lote: 1
+  f: "3:2"
+  p: |
+    Uma mulher idosa sentada à mesa, vista de três quartos, da cintura para cima, com um lápis na mão. À frente dela há uma folha com um único círculo grande, vazio. Ela hesita, com o lápis parado no ar. Do outro lado da mesa, uma examinadora espera, com calma, sem apontar para a folha.
+  v:
+    - O círculo está vazio, sem números nem ponteiros?
+    - A examinadora só espera, sem ajudar?
+- n: "52.1"
+  t: Duas caras do mesmo delirium
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois pacientes idosos em camas de hospital iguais, lado a lado, em vista de três quartos, com roupa hospitalar lisa.
+    - Paciente 1, hiperativo: sentado, agitado, puxando o lençol, olhos arregalados, tentando sair da cama;
+    - Paciente 2, hipoativo: deitado e recostado, sonolento, olhar perdido, mãos paradas, a bandeja de comida ao lado sem ser tocada.
+  v:
+    - O paciente 2 parece apático, e não só dormindo?

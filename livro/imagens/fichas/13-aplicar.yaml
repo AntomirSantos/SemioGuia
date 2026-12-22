@@ -1,0 +1,13 @@
+- n: "56.1"
+  t: O exame inteiro em quatro posições
+  lote: 1
+  f: "3:2"
+  p: |
+    Quatro desenhos do mesmo paciente adulto, com short e camiseta lisos, e da mesma examinadora de jaleco branco liso, lado a lado, na mesma escala, de corpo inteiro.
+    - Desenho 1, sentado na beira da maca: ela está atrás dele, com o estetoscópio nas costas;
+    - Desenho 2, deitado de costas, com a cabeceira um pouco elevada: ela está do lado DIREITO dele, com a mão no abdome;
+    - Desenho 3, deitado sobre o lado ESQUERDO do corpo: ela apoia o estetoscópio na ponta do coração;
+    - Desenho 4, em pé, descalço: ela observa a postura e a marcha.
+  v:
+    - No desenho 2 ela está do lado direito do paciente?
+    - No desenho 3 ele está deitado sobre o lado esquerdo?
