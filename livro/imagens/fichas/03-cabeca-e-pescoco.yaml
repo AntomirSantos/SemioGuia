@@ -1,0 +1,188 @@
+- n: "12.1"
+  t: Apertar os seios da face
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois desenhos do mesmo rosto adulto, de frente, com os olhos fechados. A pele é levemente transparente e mostra os ossos da face e as cavidades dos seios, em azul bem claro.
+    - Desenho 1, seios frontais: os dois polegares do examinador empurram para cima a parte óssea embaixo das sobrancelhas, perto do nariz;
+    - Desenho 2, seios maxilares: os dois polegares empurram para cima as maçãs do rosto, ao lado do nariz.
+  v:
+    - Os polegares não apertam o globo ocular?
+    - A cavidade destacada em cada desenho fica logo acima dos polegares?
+- n: "12.2"
+  t: "A articulação da mandíbula, com a boca fechada e aberta"
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois perfis do mesmo adulto, lado a lado. O indicador e o médio de um examinador tocam a pele cerca de 1 cm à frente da orelha. Nessa região, a pele é transparente e mostra o osso temporal, o disco e a cabeça da mandíbula.
+    - Perfil 1, boca fechada: a cabeça da mandíbula está encaixada na cavidade do osso temporal;
+    - Perfil 2, boca bem aberta: a cabeça da mandíbula rodou e deslizou para a frente e para baixo.
+  v:
+    - Os dedos estão à frente da orelha?
+    - A cabeça da mandíbula mudou de lugar no perfil 2?
+- n: "13.1"
+  t: Onde a pálpebra de cima deveria parar
+  lote: 1
+  f: "2:3"
+  p: |
+    Três pares de olhos da mesma pessoa, de frente, um embaixo do outro, no mesmo tamanho.
+    - Par de cima, normal: a pálpebra superior cobre uma faixa fina do alto da íris e não toca a pupila;
+    - Par do meio, retração da pálpebra: a pessoa olha para a frente, a pálpebra superior está alta demais, e aparece um arco branco entre ela e a íris;
+    - Par de baixo, atraso da pálpebra: a pessoa olha para baixo, mas a pálpebra superior ficou para trás, e aparece um arco branco acima da íris.
+  v:
+    - No par normal não há branco acima da íris?
+    - No par de baixo o olhar está dirigido para baixo?
+- n: "13.2"
+  t: Exoftalmia de frente e de perfil
+  lote: 1
+  f: "3:2"
+  p: |
+    A mesma mulher adulta em dois desenhos lado a lado, com os olhos salientes.
+    - Desenho 1, de frente: aparece o branco do olho acima e abaixo da íris, nos dois lados;
+    - Desenho 2, de perfil: o globo ocular se projeta para a frente. Ao lado, em transparência, a órbita em corte mostra a gordura e os músculos aumentados atrás do olho, empurrando o globo.
+  v:
+    - O branco aparece acima e abaixo da íris?
+    - De perfil, o olho está claramente saltado?
+- n: "13.3"
+  t: "Uma luz, duas pupilas"
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois desenhos do mesmo par de olhos, de frente, um embaixo do outro.
+    - Desenho de cima, sem luz: as duas pupilas estão grandes e iguais;
+    - Desenho de baixo: uma lanterna pequena, inclinada, ilumina só um dos olhos, vinda do lado de fora do rosto. As duas pupilas ficaram pequenas e do mesmo tamanho.
+    O foco da lanterna é um cone claro e discreto, sem brilho exagerado.
+  v:
+    - A luz atinge um olho só?
+    - As duas pupilas diminuíram por igual?
+- n: "13.4"
+  t: "Olho vermelho: na periferia ou em volta da íris"
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois olhos em close, de frente, lado a lado, no mesmo tamanho.
+    - Olho 1: a vermelhidão é mais forte na periferia, perto das pálpebras, e clareia perto da íris. A pupila é normal;
+    - Olho 2: a vermelhidão forma um anel em volta da íris e clareia na periferia. A pupila está pequena.
+  v:
+    - No olho 1 a região perto da íris é mais clara?
+    - No olho 2 o anel vermelho contorna a íris?
+- n: "13.5"
+  t: Sinal de Romaña
+  lote: 2
+  f: "1:1"
+  p: |
+    Rosto de um adulto em vista frontal, do pescoço para cima. As pálpebras de um olho só estão inchadas, avermelhadas e quase fechadas. O outro olho e o resto do rosto são normais.
+  v:
+    - O inchaço é de um lado só?
+- n: "13.6"
+  t: Virar a pálpebra de cima
+  lote: 2
+  f: "3:2"
+  p: |
+    Três closes do mesmo olho, lado a lado, com as mãos de um examinador com luvas. O paciente olha para baixo nos três.
+    - Close 1: dois dedos seguram os cílios de cima e puxam a pálpebra para fora e para baixo;
+    - Close 2: uma haste fina com ponta de algodão pressiona a pálpebra cerca de 1 cm acima da borda;
+    - Close 3: a pálpebra está virada, e a face interna rosada aparece, com um pequeno cisco preso.
+  v:
+    - A haste pressiona a pálpebra, e não o olho?
+    - A face interna aparece no close 3?
+- n: "14.1"
+  t: O ouvido em corte
+  lote: 1
+  f: "3:2"
+  p: |
+    Corte frontal do ouvido direito, da orelha até o ouvido interno. Aparecem, de fora para dentro: a orelha, o conduto auditivo externo, a membrana do tímpano, os três ossículos (martelo, bigorna e estribo), a cavidade do ouvido médio com a tuba auditiva, a cóclea, os canais semicirculares e o nervo vestibulococlear em amarelo pálido. O osso temporal em volta aparece em corte, em bege claro.
+  v:
+    - O tímpano separa o conduto do ouvido médio?
+    - Os três ossículos ligam o tímpano à cóclea?
+- n: "14.2"
+  t: "O diapasão no osso, no ar e na testa"
+  lote: 1
+  f: "3:2"
+  p: |
+    Três closes de um adulto, lado a lado, com a mão de um examinador que segura um diapasão de metal pelo cabo.
+    - Close 1, via óssea: orelha vista de lado, com a base do cabo encostada no osso atrás dela;
+    - Close 2, via aérea: a mesma orelha, com as duas hastes do diapasão perto da entrada do ouvido, sem encostar;
+    - Close 3: rosto de frente, com a base do cabo encostada no meio da testa.
+  v:
+    - Quem encosta no osso é o cabo, e não as hastes?
+    - No close 2 nada toca a orelha?
+- n: "14.3"
+  t: A garganta normal e a garganta inflamada
+  lote: 1
+  f: "3:2"
+  p: |
+    Duas bocas bem abertas, em vista frontal, lado a lado. Em cada uma, um abaixador de madeira pressiona só a parte da frente da língua. Aparecem os dentes, o palato mole, a úvula no centro, os pilares, as duas amígdalas e a parede de trás da faringe.
+    - Boca 1, normal: mucosa rosada, amígdalas pequenas e iguais, dentro dos pilares;
+    - Boca 2, inflamada: amígdalas grandes e bem vermelhas, que saem dos pilares, com placas esbranquiçadas na superfície.
+  v:
+    - A úvula está no centro nas duas?
+    - O abaixador não chega ao fundo da língua?
+- n: "14.4"
+  t: A borda da língua que ninguém olha
+  lote: 1
+  f: "3:2"
+  p: |
+    Close de uma boca aberta. A mão de um examinador, com luva, segura a ponta da língua com uma gaze e a puxa para o lado. Toda a borda lateral da língua fica à mostra, até o fundo da boca. No terço de trás dessa borda há uma úlcera pequena, de contorno irregular.
+  v:
+    - A língua está segura com gaze?
+    - A úlcera está na borda lateral, no fundo?
+- n: "14.5"
+  t: Três gestos antes do otoscópio
+  lote: 2
+  f: "3:2"
+  p: |
+    Três closes da mesma orelha adulta, vista de lado, com os dedos de um examinador.
+    - Close 1: indicador e polegar puxam a orelha para cima e para trás;
+    - Close 2: um dedo aperta o trago, a pequena saliência à frente da entrada do ouvido;
+    - Close 3: um dedo pressiona o osso mastoide, logo atrás da orelha.
+  v:
+    - O close 2 aperta a saliência da frente, e não o lóbulo?
+    - O close 3 aperta o osso atrás da orelha?
+- n: "15.1"
+  t: Os reparos do meio do pescoço
+  lote: 1
+  f: "1:1"
+  p: |
+    Pescoço de um adulto em vista frontal, do queixo ao alto do esterno, com o queixo um pouco erguido e a pele transparente. Na linha do meio aparecem, de cima para baixo:
+    - osso hioide;
+    - cartilagem tireoide, com o entalhe no topo;
+    - cartilagem cricoide, em anel;
+    - istmo da tireoide, logo abaixo da cricoide, com um lobo de cada lado abraçando a traqueia, em forma de borboleta;
+    - anéis da traqueia;
+    - entalhe do alto do esterno, entre as duas clavículas.
+    Dos lados, os músculos esternocleidomastóideos.
+  v:
+    - O istmo está abaixo da cricoide?
+    - A tireoide está na parte baixa do pescoço, e não em cima do pomo de Adão?
+- n: "15.2"
+  t: Palpar a tireoide por trás
+  lote: 1
+  f: "3:2"
+  p: |
+    Mulher adulta sentada, vista de frente em três quartos, dos ombros para cima. O examinador está em pé atrás dela. Os dedos das duas mãos passam pelos lados do pescoço, e as polpas se encontram na linha do meio, na parte baixa do pescoço, sobre a tireoide.
+    A pele do pescoço é transparente e mostra a cartilagem tireoide, a cricoide, a tireoide em forma de borboleta logo abaixo dela e a traqueia. O pescoço está um pouco dobrado para a frente, relaxado.
+  v:
+    - As polpas estão sobre a tireoide, abaixo da laringe?
+    - O pescoço está levemente fletido?
+- n: "15.3"
+  t: O bócio que só o perfil mostra
+  lote: 2
+  f: "3:2"
+  p: |
+    Dois perfis de pescoço adulto, no mesmo ângulo, do queixo ao esterno, com a tireoide em transparência.
+    - Perfil 1, normal: a linha da frente desce reta da cartilagem cricoide até o alto do esterno;
+    - Perfil 2, bócio: a tireoide está aumentada, e essa linha faz um arco para a frente na parte baixa do pescoço.
+  v:
+    - O volume está na parte baixa do pescoço?
+- n: "15.4"
+  t: Sinal de Pemberton
+  lote: 2
+  f: "3:2"
+  p: |
+    Dois desenhos do mesmo homem, de frente, da cintura para cima, com roupa leve e a tireoide muito aumentada.
+    - Desenho 1: braços soltos, rosto de cor normal;
+    - Desenho 2: braços erguidos e encostados nos lados da cabeça, rosto inchado e arroxeado, veias do pescoço dilatadas em azul acinzentado.
+  v:
+    - Os braços encostam na cabeça no desenho 2?
+    - As veias cheias aparecem só no desenho 2?

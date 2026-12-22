@@ -1,0 +1,128 @@
+# Fichas das ilustracoes do livro. O roteiro para o ChatGPT e gerado por ../roteiro.py.
+# n: numero da figura | t: titulo | lote: 1 essencial, 2 reforco, 3 abertura | f: formato
+# p: descricao, colada depois do bloco de estilo | v: o que conferir antes de aceitar
+- n: "Capa"
+  t: Capa do livro
+  lote: 1
+  f: "2:3"
+  p: |
+    Tronco de um adulto em vista frontal, do pescoço à cintura, sem cabeça e com os braços cortados na altura dos ombros. A pele é clara e levemente transparente, deixando ver as clavículas, as costelas, os dois pulmões, o coração e o fígado. Um estetoscópio desce pela imagem em curva suave, e a peça redonda encosta no tórax, sobre a ponta do coração.
+    Nos cantos de baixo, em tamanho pequeno e separados do tronco: uma lanterna de bolso, um martelo de reflexos, um diapasão e um termômetro digital apagado.
+    O terço de cima da imagem fica vazio, só com o fundo creme, para eu colocar o título.
+    Atenção: o lado esquerdo do paciente fica à DIREITA da imagem. A ponta do coração aponta para baixo e para a direita da imagem, e o fígado fica do lado esquerdo da imagem.
+  v:
+    - O terço de cima está vazio?
+    - A ponta do coração aponta para a direita da imagem?
+    - O fígado está do lado esquerdo da imagem?
+- n: "Abertura 1"
+  t: "Parte 1, Anamnese"
+  lote: 3
+  f: "1:1"
+  p: |
+    Prancha de objetos vistos de cima, bem separados entre si, como num atlas antigo: um caderno aberto com as duas páginas em branco, uma caneta, um par de óculos e um estetoscópio enrolado.
+  v:
+    - As páginas do caderno estão mesmo em branco?
+- n: "Abertura 2"
+  t: "Parte 2, Exame físico geral"
+  lote: 3
+  f: "1:1"
+  p: |
+    Prancha de instrumentos vistos de cima, bem separados entre si: um esfigmomanômetro com manguito, pera e manômetro redondo, um estetoscópio, um termômetro digital de haste, uma fita métrica enrolada e um relógio de pulso de ponteiros.
+    O mostrador do manômetro, a fita, o termômetro e o relógio são lisos, sem números e sem marcações escritas.
+  v:
+    - Não há nenhum número nos mostradores nem na fita?
+- n: "Abertura 3"
+  t: "Parte 3, Cabeça e pescoço"
+  lote: 3
+  f: "1:1"
+  p: |
+    Cabeça e pescoço de um adulto em vista de três quartos, até a altura das clavículas. Metade do rosto mostra a pele normal. A outra metade mostra, em camadas, os músculos da face, o crânio, o globo ocular na órbita, a parótida, o músculo esternocleidomastóideo, a artéria carótida, a veia jugular interna, a laringe e a tireoide logo abaixo da cartilagem cricoide.
+  v:
+    - A tireoide está na parte baixa do pescoço, abaixo da laringe?
+- n: "Abertura 4"
+  t: "Parte 4, Aparelho cardiovascular"
+  lote: 3
+  f: "1:1"
+  p: |
+    Coração humano isolado, em vista anterior, com os grandes vasos: aorta com o arco e seus três ramos, tronco da artéria pulmonar, veia cava superior e o começo das veias pulmonares. Na superfície, artérias coronárias, veias cardíacas e faixas de gordura nos sulcos.
+    O ventrículo direito ocupa a maior parte da face da frente. A ponta é formada pelo ventrículo esquerdo.
+    Atenção: a ponta do coração aponta para baixo e para a DIREITA da imagem.
+  v:
+    - A ponta aponta para a direita da imagem?
+    - O arco da aorta tem três ramos?
+- n: "Abertura 5"
+  t: "Parte 5, Aparelho respiratório"
+  lote: 3
+  f: "1:1"
+  p: |
+    Laringe, traqueia e os dois pulmões isolados, em vista anterior. Um pulmão mostra a superfície com as fissuras. O outro está em corte e mostra a árvore brônquica até os ramos finos.
+    - pulmão direito do paciente: fica do lado ESQUERDO da imagem, tem três lobos e aparece pela superfície;
+    - pulmão esquerdo do paciente: fica do lado DIREITO da imagem, tem dois lobos, a incisura do coração na borda da frente, e aparece em corte.
+  v:
+    - O pulmão com três lobos está do lado esquerdo da imagem?
+- n: "Abertura 6"
+  t: "Parte 6, Abdome"
+  lote: 3
+  f: "1:1"
+  p: |
+    Vísceras do abdome no lugar, em vista anterior, com a parede aberta como uma janela, do diafragma até a bacia. Aparecem o fígado com a vesícula biliar, o estômago, a ponta do baço, o cólon formando uma moldura e as alças do intestino delgado no centro.
+    Atenção: o fígado e a vesícula ficam do lado ESQUERDO da imagem. O estômago e o baço ficam do lado DIREITO da imagem.
+  v:
+    - O fígado está do lado esquerdo da imagem?
+- n: "Abertura 7"
+  t: "Parte 7, Sistema vascular periférico"
+  lote: 3
+  f: "1:1"
+  p: |
+    Membro inferior de um adulto, da metade da coxa até o pé, em vista medial. A pele é levemente transparente e deixa ver a artéria femoral, a artéria poplítea atrás do joelho e a artéria tibial posterior, que passa atrás do maléolo medial, em vermelho tijolo. A veia safena magna sobe pela face medial da perna e da coxa, em azul acinzentado, passando à frente do maléolo medial.
+  v:
+    - A artéria passa atrás do maléolo e a safena passa à frente dele?
+- n: "Abertura 8"
+  t: "Parte 8, Sistema osteoarticular"
+  lote: 3
+  f: "1:1"
+  p: |
+    Mão humana aberta em vista dorsal, com o punho. Metade da mão mostra a pele e as unhas. A outra metade mostra os ossos do carpo, os metacarpos, as falanges e os tendões extensores.
+  v:
+    - A mão tem cinco dedos, com três falanges em cada dedo longo e duas no polegar?
+- n: "Abertura 9"
+  t: "Parte 9, Mamas e geniturinário"
+  lote: 3
+  f: "1:1"
+  p: |
+    Rins, ureteres e bexiga isolados, em vista anterior, com a aorta e a veia cava inferior no centro. Um dos rins está em corte e mostra o córtex, as pirâmides e a pelve renal. As glândulas suprarrenais ficam sobre os rins.
+    Atenção: o rim direito do paciente fica do lado ESQUERDO da imagem e um pouco mais baixo que o outro. A veia cava inferior fica do lado ESQUERDO da imagem em relação à aorta.
+  v:
+    - O rim mais baixo é o do lado esquerdo da imagem?
+- n: "Abertura 10"
+  t: "Parte 10, Sistema nervoso"
+  lote: 3
+  f: "1:1"
+  p: |
+    Encéfalo isolado em vista lateral, com giros e sulcos bem desenhados, cerebelo, tronco encefálico e o começo da medula espinal com algumas raízes nervosas em amarelo pálido. O sulco lateral e o sulco central são fáceis de reconhecer.
+  v:
+    - O cerebelo está atrás e embaixo do cérebro?
+- n: "Abertura 11"
+  t: "Parte 11, Exame psíquico"
+  lote: 3
+  f: "1:1"
+  p: |
+    Perfil de um adulto, dos ombros para cima, com expressão serena e olhar para a frente. Dentro da cabeça, em transparência suave, aparece o encéfalo em corte sagital mediano, com o corpo caloso, o tronco encefálico e o cerebelo.
+  v:
+    - A expressão é tranquila, sem caricatura?
+- n: "Abertura 12"
+  t: "Parte 12, Semiologia da criança"
+  lote: 3
+  f: "1:1"
+  p: |
+    Close da mão de um recém-nascido que segura com firmeza o dedo indicador de um adulto. A mão do adulto entra por um dos lados da imagem. Só aparecem as duas mãos e parte dos antebraços.
+  v:
+    - A mão do bebê tem cinco dedos e envolve o dedo do adulto?
+- n: "Abertura 13"
+  t: "Parte 13, Aplicar clinicamente"
+  lote: 3
+  f: "1:1"
+  p: |
+    Close das mãos de uma médica que segura a mão de uma pessoa idosa. O indicador e o médio da médica repousam no pulso da pessoa, do lado do polegar. Só aparecem as mãos, os punhos e a manga branca e lisa do jaleco.
+  v:
+    - Os dois dedos estão do lado do polegar do paciente?

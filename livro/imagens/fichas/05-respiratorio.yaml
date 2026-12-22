@@ -1,0 +1,159 @@
+- n: "20.1"
+  t: As linhas verticais do tórax
+  lote: 1
+  f: "3:2"
+  p: |
+    Três troncos do mesmo adulto, lado a lado e na mesma escala, do pescoço à cintura, sem cabeça, em vista frontal, lateral e de costas. A pele é levemente transparente e mostra as clavículas, o esterno, as costelas, a coluna e as escápulas. Linhas verticais tracejadas e finas nestas posições exatas:
+    - vista frontal: uma no meio do esterno, e uma de cada lado descendo do meio da clavícula;
+    - vista lateral, com o braço erguido: uma na prega da frente da axila, uma no meio da axila e uma na prega de trás;
+    - vista de costas: uma sobre as pontas ósseas da coluna, e uma de cada lado passando pela ponta de baixo da escápula.
+  v:
+    - As linhas são só tracejados, sem letra nem número?
+    - Na vista lateral há três linhas na axila?
+- n: "20.2"
+  t: Cinco formas de tórax
+  lote: 1
+  f: "3:2"
+  p: |
+    Cinco troncos de homens adultos em vista de três quartos, lado a lado, no mesmo ângulo e na mesma escala, do pescoço à cintura, sem cabeça. A pele é levemente transparente e mostra as costelas e o esterno.
+    - Tronco 1, normal: mais largo do que fundo;
+    - Tronco 2, em tonel: quase tão fundo quanto largo, costelas quase na horizontal, dorso curvado;
+    - Tronco 3, escavado: a parte de baixo do esterno está afundada;
+    - Tronco 4, em quilha: o esterno se projeta para a frente, como o peito de uma ave;
+    - Tronco 5, cifoescoliótico: coluna curvada para trás e desviada para o lado, com as costelas assimétricas.
+  v:
+    - O tronco 3 afunda e o tronco 4 salta para a frente?
+    - O tronco 2 parece um barril?
+- n: "20.3"
+  t: O esforço para respirar
+  lote: 1
+  f: "1:1"
+  p: |
+    Homem idoso sentado, sem camisa, em vista de três quartos, da cabeça à cintura, com o tronco inclinado para a frente e as mãos apoiadas nos joelhos. Ele está inspirando com esforço.
+    - músculos do pescoço tensos e salientes, os escalenos e os esternocleidomastóideos;
+    - pele afundada acima das clavículas, no entalhe do alto do esterno, entre as costelas e logo abaixo do esterno;
+    - asas do nariz abertas.
+  v:
+    - A pele afunda acima das clavículas e entre as costelas?
+    - Os músculos do pescoço estão salientes?
+- n: "20.4"
+  t: Baqueteamento e a janela que some
+  lote: 1
+  f: "1:1"
+  p: |
+    Quatro desenhos em grade de 2 por 2.
+    - Alto à esquerda: ponta de um dedo normal em perfil, com um degrau visível entre a pele e a raiz da unha;
+    - Alto à direita: ponta de um dedo baqueteado em perfil, alargada e arredondada, sem o degrau, com a unha curva em continuação com a pele;
+    - Baixo à esquerda: dois dedos anulares normais, encostados pelo dorso, unha contra unha. Entre as raízes das unhas sobra uma pequena janela em forma de losango;
+    - Baixo à direita: dois dedos anulares baqueteados, encostados do mesmo jeito. As unhas se tocam por inteiro, e a janela não existe.
+  v:
+    - Os dedos se encostam pelo dorso, unha contra unha?
+    - A janela em losango aparece só nos dedos normais?
+- n: "20.5"
+  t: Sinal de Hoover
+  lote: 2
+  f: "3:2"
+  p: |
+    Dois troncos adultos em vista frontal, lado a lado, com as mãos de um examinador apoiadas nas bordas de baixo das costelas, os polegares apontando para o centro. Os dois pacientes estão inspirando. A pele é transparente e mostra as costelas, os pulmões e o diafragma.
+    - Tronco 1, normal: diafragma em cúpula, bordas das costelas abertas para os lados, polegares afastados;
+    - Tronco 2, tórax cheio de ar preso: diafragma baixo e plano, bordas das costelas puxadas para dentro, polegares próximos.
+  v:
+    - Os polegares estão mais juntos no tronco 2?
+    - O diafragma está plano só no tronco 2?
+- n: "20.6"
+  t: O abdome que afunda quando deveria subir
+  lote: 2
+  f: "3:2"
+  p: |
+    Dois adultos deitados de costas, vistos de lado, um embaixo do outro, no momento da inspiração. Em cada um, uma linha tracejada e fina mostra o contorno do corpo antes de inspirar.
+    - Desenho de cima, normal: o tórax e o abdome sobem juntos, acima da linha tracejada;
+    - Desenho de baixo, movimento paradoxal: o tórax sobe acima da linha, e o abdome afunda abaixo dela.
+  v:
+    - No desenho de baixo o abdome está abaixo da linha tracejada?
+- n: "21.1"
+  t: As mãos que se afastam na inspiração
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois desenhos das costas da mesma pessoa sentada, dos ombros à cintura, lado a lado. As mãos do examinador abraçam a parte baixa do tórax, com os polegares na altura da 9ª ou 10ª vértebra torácica, na linha da coluna.
+    - Desenho 1, ar solto: os polegares quase se tocam no meio;
+    - Desenho 2, inspiração profunda: os dois polegares se afastaram da coluna pela mesma distância.
+  v:
+    - As mãos estão na parte baixa do tórax?
+    - Os polegares se afastaram por igual dos dois lados?
+- n: "21.2"
+  t: Sentir a voz com a mão
+  lote: 1
+  f: "3:2"
+  p: |
+    Paciente adulto sentado, visto de costas em três quartos, da cabeça à cintura, falando em voz alta. A palma aberta de uma só mão do examinador está apoiada por inteiro abaixo da escápula. A pele é transparente e mostra a laringe, a traqueia, os brônquios e os pulmões. Ondas finas e suaves descem da laringe pelos brônquios e chegam à parede, embaixo da mão.
+  v:
+    - Só uma mão está apoiada nas costas?
+    - A palma inteira toca a pele?
+- n: "21.3"
+  t: "Pulmão normal, consolidação, derrame e pneumotórax"
+  lote: 1
+  f: "1:1"
+  p: |
+    Quatro cortes frontais do mesmo hemitórax, em grade de 2 por 2, na mesma escala, com a parede, as costelas, a pleura, o pulmão, a traqueia, um brônquio e o diafragma.
+    - Alto à esquerda, normal: pulmão rosado, cheio de ar, encostado na parede;
+    - Alto à direita, consolidação: a parte de baixo do pulmão está sólida e vermelho-acinzentada, com o brônquio aberto passando por dentro dela;
+    - Baixo à esquerda, derrame pleural: líquido amarelo-claro acumulado na base, entre o pulmão e a parede, com o pulmão empurrado para cima;
+    - Baixo à direita, pneumotórax: espaço vazio, só com ar, entre a parede e o pulmão, que está encolhido junto ao centro.
+  v:
+    - Na consolidação, o problema está dentro do pulmão?
+    - No derrame e no pneumotórax, o pulmão está afastado da parede?
+- n: "22.1"
+  t: O golpe da percussão
+  lote: 1
+  f: "3:2"
+  p: |
+    Close de duas mãos sobre as costas de um paciente.
+    - mão esquerda: só o dedo médio está apoiado, esticado e firme na pele. Os outros dedos e a palma ficam suspensos, sem encostar;
+    - mão direita: o dedo médio, dobrado como um martelo, bate com a ponta no dorso da segunda falange do dedo apoiado, em leve inclinação. O movimento vem só do punho.
+  v:
+    - Só um dedo da mão esquerda toca a pele?
+    - O dedo que bate está dobrado e acerta a falange do meio?
+- n: "22.2"
+  t: O que há embaixo de cada som
+  lote: 1
+  f: "1:1"
+  p: |
+    Tórax de um adulto em vista frontal, do pescoço até a altura do umbigo, sem cabeça e com os braços cortados na altura dos ombros. A pele é transparente e mostra as costelas e os órgãos: os dois pulmões, o coração, o fígado embaixo das costelas e a bolha de ar no alto do estômago, embaixo das costelas do outro lado.
+    Atenção: o lado esquerdo do paciente fica à DIREITA da imagem. O fígado fica do lado esquerdo da imagem. O coração e a bolha de ar do estômago ficam do lado direito da imagem.
+  v:
+    - O fígado está do lado esquerdo da imagem?
+    - A bolha de ar do estômago está do lado direito da imagem?
+- n: "23.1"
+  t: Ouvir até o fundo das bases
+  lote: 1
+  f: "3:2"
+  p: |
+    Paciente adulto sentado, visto de costas, da cabeça à cintura, com o tórax descoberto, respirando com a boca entreaberta. A pele é transparente e mostra as escápulas, as costelas, a coluna e os dois pulmões, que descem até a altura da 10ª vértebra torácica. A mão da examinadora apoia o estetoscópio direto na pele, bem abaixo da ponta de baixo da escápula.
+  v:
+    - O estetoscópio está abaixo da escápula?
+    - Os pulmões descem abaixo das escápulas?
+- n: "23.2"
+  t: De onde vem cada ruído
+  lote: 1
+  f: "1:1"
+  p: |
+    Quatro desenhos ampliados do interior do pulmão, em grade de 2 por 2.
+    - Alto à esquerda, estertor fino: cacho de alvéolos com um pouco de líquido. Alguns estão fechados e outros se abrem;
+    - Alto à direita, estertor grosso: brônquio maior em corte, com secreção espessa e bolhas de ar dentro;
+    - Baixo à esquerda, sibilo: brônquio em corte, com a parede inchada, o músculo contraído e a passagem de ar muito estreita;
+    - Baixo à direita, atrito: as duas folhas da pleura, ásperas e avermelhadas, encostadas uma na outra, entre o pulmão e a parede.
+  v:
+    - O primeiro mostra alvéolos e o segundo mostra um tubo?
+    - No sibilo a passagem de ar é estreita?
+- n: "23.3"
+  t: "Estridor ou sibilo: onde está o aperto"
+  lote: 2
+  f: "3:2"
+  p: |
+    Duas silhuetas neutras de cabeça, pescoço e tórax, em perfil, lado a lado, com as vias aéreas em transparência, do nariz aos brônquios.
+    - Silhueta 1, estridor: um estreitamento só, inchado e avermelhado, na laringe, no alto do pescoço;
+    - Silhueta 2, sibilo: muitos brônquios pequenos estreitados e avermelhados, dentro do tórax. A laringe é normal.
+  v:
+    - No primeiro o aperto está no pescoço?
+    - No segundo os apertos estão dentro do tórax?

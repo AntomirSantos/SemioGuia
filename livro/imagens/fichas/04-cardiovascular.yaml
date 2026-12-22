@@ -1,0 +1,173 @@
+- n: "16.1"
+  t: A ponta do coração sob os dedos
+  lote: 1
+  f: "3:2"
+  p: |
+    Homem adulto deitado de costas, tórax descoberto, visto de cima e um pouco de lado, do pescoço ao umbigo. A pele é levemente transparente e mostra as clavículas, o esterno, as costelas e o coração. A mão direita de um examinador, que está do lado direito do paciente, repousa sobre a ponta do coração.
+    - polpas do indicador e do médio no 5º espaço intercostal esquerdo, na linha que desce do meio da clavícula;
+    - uma linha vertical tracejada e fina marca essa linha hemiclavicular esquerda.
+    Atenção: o lado esquerdo do paciente é o lado para onde aponta o coração. A mão alcança o ponto cruzando o tórax dele.
+  v:
+    - Os dedos estão sobre a ponta do coração, no quinto espaço?
+    - A linha tracejada desce do meio da clavícula?
+- n: "16.2"
+  t: Ictus no lugar e ictus desviado
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois tórax masculinos em vista frontal, lado a lado e na mesma escala, do pescoço ao fim das costelas, sem cabeça e com os braços cortados na altura dos ombros. A pele é transparente e mostra as costelas e o coração. Uma linha vertical tracejada e fina desce do meio da clavícula esquerda em cada um.
+    - Tórax 1: coração de tamanho normal, com a ponta no 5º espaço intercostal, sobre a linha tracejada;
+    - Tórax 2: ventrículo esquerdo dilatado, com a ponta mais baixa, no 6º espaço, e para fora da linha tracejada, em direção à axila esquerda.
+    Atenção: o lado esquerdo do paciente fica à DIREITA da imagem. A ponta do coração fica do lado direito da imagem nos dois.
+  v:
+    - No tórax 2 a ponta desceu e foi para fora ao mesmo tempo?
+    - A ponta está do lado direito da imagem nos dois?
+- n: "16.3"
+  t: A mão que sobe com o ventrículo direito
+  lote: 2
+  f: "3:2"
+  p: |
+    Tórax de um adulto em vista frontal, do pescoço ao fim das costelas, com a pele transparente, mostrando o esterno, as costelas e o coração. A mão de um examinador apoia a borda da palma, do lado do dedo mínimo, na borda ESQUERDA do esterno, na parte baixa. Embaixo da mão está o ventrículo direito, aumentado, logo atrás do esterno.
+    Atenção: a borda esquerda do esterno é a do lado DIREITO da imagem.
+  v:
+    - A mão está junto ao esterno, e não na ponta do coração?
+- n: "17.1"
+  t: O tórax para marcar os focos de ausculta
+  lote: 1
+  f: "1:1"
+  p: |
+    Tórax de um homem adulto em vista frontal, do pescoço até a altura do umbigo, sem cabeça e com os braços cortados na altura dos ombros. A pele é clara e levemente transparente, deixando ver o esqueleto: as duas clavículas, o esterno completo (manúbrio, corpo e processo xifoide), as costelas de 1 a 7 com as cartilagens costais e os espaços intercostais bem visíveis entre elas.
+    Atrás do esterno, o coração em rosa suave, com a saída da aorta e do tronco da artéria pulmonar. A ponta fica no 5º espaço intercostal esquerdo, na linha hemiclavicular.
+    Cinco discos lisos e translúcidos, do mesmo tamanho, nestas posições exatas:
+    - 2º espaço intercostal, logo à direita do esterno;
+    - 2º espaço intercostal, logo à esquerda do esterno;
+    - 3º espaço intercostal, logo à esquerda do esterno;
+    - base do processo xifoide, na borda esquerda do esterno;
+    - 5º espaço intercostal esquerdo, na linha hemiclavicular, sobre a ponta do coração.
+    Atenção: o lado esquerdo do paciente fica à DIREITA da imagem. Só o primeiro disco fica do lado esquerdo da imagem.
+  v:
+    - Só um disco está do lado esquerdo da imagem?
+    - Dá para contar os espaços intercostais até o quinto?
+    - Os discos estão sem letra e sem número?
+- n: "17.2"
+  t: Três posições para ouvir o coração
+  lote: 1
+  f: "3:2"
+  p: |
+    Três desenhos do mesmo homem, com o tórax descoberto, lado a lado. Em cada um, a mão de um examinador apoia o estetoscópio.
+    - Desenho 1: paciente deitado de costas, estetoscópio na borda esquerda do esterno;
+    - Desenho 2: paciente virado sobre o lado ESQUERDO do corpo, com a mão esquerda na cabeça, estetoscópio na ponta do coração;
+    - Desenho 3: paciente sentado, tronco inclinado para a frente, estetoscópio na parte alta do tórax, junto ao esterno.
+  v:
+    - No desenho 2 ele está deitado sobre o lado esquerdo?
+    - No desenho 3 o tronco está inclinado para a frente?
+- n: "17.3"
+  t: As valvas que fazem a primeira e a segunda bulha
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois corações em corte frontal, lado a lado, na mesma escala, com os dois átrios, os dois ventrículos, a saída da aorta e a saída da artéria pulmonar. As quatro valvas são bem visíveis.
+    - Coração 1, começo da sístole: ventrículos contraídos, com a parede grossa. As valvas mitral e tricúspide estão FECHADAS. As valvas aórtica e pulmonar estão abertas;
+    - Coração 2, começo da diástole: ventrículos relaxados e se enchendo. As valvas aórtica e pulmonar estão FECHADAS. As valvas mitral e tricúspide estão abertas.
+    Atenção: o ventrículo esquerdo, de parede mais grossa, fica do lado DIREITO da imagem.
+  v:
+    - No coração 1 as valvas entre átrios e ventrículos estão fechadas?
+    - No coração 2 as valvas dos grandes vasos estão fechadas?
+    - A parede mais grossa está do lado direito da imagem?
+- n: "17.4"
+  t: "Diafragma firme, campânula leve"
+  lote: 2
+  f: "3:2"
+  p: |
+    Dois closes da peça de um estetoscópio apoiada na pele, em vista lateral, lado a lado.
+    - Close 1: o lado largo e plano, apertado com firmeza, afunda um pouco a pele;
+    - Close 2: o lado menor, em forma de sino, apenas apoiado, sem afundar a pele.
+  v:
+    - O sino é menor e mais fundo que o lado plano?
+    - Só o close 1 marca a pele?
+- n: "18.1"
+  t: Quatro valvas doentes e o caminho do sangue
+  lote: 1
+  f: "1:1"
+  p: |
+    Quatro corações em corte, em grade de 2 por 2, na mesma escala e no mesmo ângulo. Cada um mostra o átrio esquerdo, o ventrículo esquerdo, a valva mitral, a valva aórtica e a aorta. O jato de sangue anormal aparece em vermelho mais forte.
+    - Alto à esquerda, estenose aórtica: ventrículo contraído, valva aórtica grossa e quase fechada, jato fino que sobe do ventrículo para a aorta;
+    - Alto à direita, insuficiência mitral: ventrículo contraído, valva mitral que não fecha, jato que volta do ventrículo para o átrio esquerdo;
+    - Baixo à esquerda, insuficiência aórtica: ventrículo relaxado e dilatado, valva aórtica que não fecha, sangue que volta da aorta para o ventrículo;
+    - Baixo à direita, estenose mitral: ventrículo relaxado, valva mitral grossa e quase fechada, átrio esquerdo aumentado, jato fino que desce do átrio para o ventrículo.
+  v:
+    - Em cada coração o jato vai na direção descrita?
+    - O ventrículo está menor nos dois corações de cima?
+- n: "18.2"
+  t: Para onde o sopro caminha
+  lote: 1
+  f: "3:2"
+  p: |
+    Três troncos adultos em vista frontal, lado a lado, do queixo ao fim das costelas, com o pescoço e as axilas à mostra. A pele é transparente e mostra as costelas e o coração. Em cada um, uma mancha suave de aquarela, em vermelho tijolo, mostra onde o sopro é ouvido e para onde ele se espalha.
+    - Tronco 1, estenose aórtica: a mancha começa no 2º espaço intercostal, logo à direita do esterno, e sobe para os dois lados do pescoço;
+    - Tronco 2, insuficiência aórtica: a mancha começa no 3º espaço intercostal, logo à esquerda do esterno, e desce em direção à ponta do coração;
+    - Tronco 3, insuficiência mitral: a mancha começa na ponta do coração e vai para a axila esquerda.
+    Atenção: o lado esquerdo do paciente fica à DIREITA da imagem. No tronco 3, a mancha vai para a axila do lado direito da imagem.
+  v:
+    - No tronco 3 a mancha chega à axila do lado direito da imagem?
+    - No tronco 1 a mancha sobe para o pescoço?
+- n: "18.3"
+  t: Manobras que mudam o sopro
+  lote: 2
+  f: "3:2"
+  p: |
+    Três desenhos do mesmo homem adulto, lado a lado. Em cada um, um examinador apoia o estetoscópio no tórax dele.
+    - Desenho 1: agachado de cócoras;
+    - Desenho 2: em pé, logo depois de se levantar;
+    - Desenho 3: sentado, apertando com força uma bola de borracha em cada mão.
+  v:
+    - O estetoscópio está no tórax nos três desenhos?
+- n: "19.1"
+  t: Medir a altura da veia no pescoço
+  lote: 1
+  f: "3:2"
+  p: |
+    Paciente adulto recostado no leito, com o tronco a cerca de 45 graus, visto pelo lado DIREITO dele, da cabeça à cintura, com a cabeça um pouco virada para a esquerda dele. O lado direito do pescoço está à mostra, e a veia jugular aparece cheia até a metade do pescoço, em azul acinzentado.
+    - uma régua lisa, sem números, está em pé, na vertical, apoiada na saliência óssea do alto do esterno, onde o manúbrio encontra o corpo;
+    - uma haste fina na horizontal liga o ponto mais alto da veia cheia à régua.
+  v:
+    - A régua está na vertical de verdade, e não inclinada com o corpo?
+    - A haste está na horizontal, na altura do topo da veia?
+- n: "19.2"
+  t: Apertar o abdome e olhar o pescoço
+  lote: 1
+  f: "3:2"
+  p: |
+    Paciente adulto recostado no leito, respirando com calma, visto pelo lado direito dele. A examinadora comprime o abdome dele com a palma da mão aberta, com firmeza, na região do meio. Ela olha para o pescoço do paciente, onde a veia jugular está cheia até perto da mandíbula, em azul acinzentado.
+    A pele é levemente transparente e mostra o fígado, a veia cava inferior, o átrio direito e a veia jugular ligados em um caminho contínuo.
+  v:
+    - A examinadora olha para o pescoço?
+    - A mão inteira está apoiada no abdome?
+- n: "19.3"
+  t: O pescoço como manômetro
+  lote: 1
+  f: "1:1"
+  p: |
+    Pescoço e parte de cima do tórax de um adulto em vista frontal, com a pele transparente. Aparecem:
+    - o átrio direito e a veia cava superior;
+    - a veia jugular interna DIREITA, que sobe quase em linha reta a partir da veia cava, embaixo do músculo esternocleidomastóideo;
+    - a veia jugular externa direita, mais fina, que cruza por cima desse músculo;
+    - a artéria carótida direita, em vermelho tijolo, mais perto da linha do meio;
+    - as clavículas e o alto do esterno.
+    A coluna de sangue dentro da veia jugular interna para na metade do pescoço, com o limite bem visível.
+    Atenção: o lado direito do paciente fica à ESQUERDA da imagem.
+  v:
+    - A veia em destaque está do lado esquerdo da imagem?
+    - A jugular externa cruza por cima do músculo?
+    - A carótida está mais perto da linha do meio que a veia?
+- n: "19.4"
+  t: O cacifo
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois closes da mesma perna inchada, do joelho ao tornozelo, em vista de três quartos, lado a lado.
+    - Close 1: a polpa do polegar de um examinador comprime a pele com firmeza sobre o osso da canela;
+    - Close 2: o dedo saiu e ficou uma depressão redonda no mesmo lugar.
+  v:
+    - A depressão do close 2 está no lugar em que o dedo apertou?
+    - O dedo aperta sobre o osso, e não na panturrilha?

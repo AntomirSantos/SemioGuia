@@ -1,0 +1,74 @@
+- n: "1.1"
+  t: Frente a frente, na mesma altura
+  lote: 1
+  f: "3:2"
+  p: |
+    Vista lateral de duas pessoas sentadas frente a frente, de corpo inteiro, em cadeiras iguais e sem mesa entre elas. Do lado esquerdo da imagem, um homem de uns 60 anos fala e gesticula com uma das mãos. Do lado direito, uma médica de jaleco branco liso escuta, inclinada de leve para a frente.
+    - os olhos dos dois ficam na mesma altura;
+    - a médica olha para o rosto dele, e não para o papel;
+    - um bloco pequeno, sem nada escrito, descansa no colo dela.
+  v:
+    - As cadeiras têm a mesma altura?
+    - A médica olha para o paciente?
+    - Não há mesa nem computador entre os dois?
+- n: "1.2"
+  t: A tela no meio da conversa
+  lote: 2
+  f: "3:2"
+  p: |
+    A mesma dupla da figura anterior, nas mesmas roupas e nas mesmas cadeiras, em vista lateral e de corpo inteiro. Agora há uma mesa pequena com um computador. A médica está de lado para o paciente, digitando e olhando para a tela. O paciente parou de falar e olha para as próprias mãos.
+    A tela do computador está virada para longe de quem vê, sem nada legível.
+  v:
+    - São as mesmas pessoas da figura 1.1?
+    - A médica está de lado para o paciente?
+- n: "2.1"
+  t: "Dor localizada, irradiada e referida"
+  lote: 1
+  f: "3:2"
+  p: |
+    Três corpos adultos em silhueta neutra, de costas, lado a lado e na mesma escala, da cabeça aos pés, sem detalhes da pele. A área de dor de cada um aparece como uma mancha suave de aquarela em vermelho tijolo.
+    - Corpo 1, dor localizada: uma mancha pequena e redonda na face lateral de um joelho;
+    - Corpo 2, dor irradiada: uma faixa contínua que sai da região lombar, passa pela nádega e desce pela face de trás da coxa e da perna até o pé, sempre do mesmo lado, seguindo o nervo ciático, que aparece em amarelo pálido;
+    - Corpo 3, dor referida: o pâncreas aparece em transparência no abdome superior, e a mancha de dor está na região toracolombar das costas.
+  v:
+    - A faixa do corpo 2 é contínua e fica de um lado só?
+    - No corpo 3 a mancha está nas costas, e não no pâncreas?
+- n: "2.2"
+  t: A história que piora degrau por degrau
+  lote: 2
+  f: "3:2"
+  p: |
+    Três desenhos da mesma mulher de meia-idade, lado a lado e na mesma escala, sem fundo.
+    - Desenho 1: ela sobe um lance curto de escada com facilidade;
+    - Desenho 2: ela está parada no meio do mesmo lance, com a mão no corrimão, a outra no peito e a boca entreaberta, sem fôlego;
+    - Desenho 3: ela dorme quase sentada na cama, com as costas apoiadas em três travesseiros empilhados.
+  v:
+    - É a mesma pessoa nos três desenhos?
+    - No desenho 3 ela está recostada, e não deitada?
+- n: "3.1"
+  t: "Da cabeça aos pés, sistema por sistema"
+  lote: 1
+  f: "2:3"
+  p: |
+    Corpo inteiro de um adulto em vista frontal, em pé, braços um pouco afastados do tronco, em silhueta neutra e levemente transparente, sem detalhes da pele. Dentro da silhueta aparecem, de cima para baixo, os órgãos que o interrogatório percorre:
+    - encéfalo, olhos e laringe;
+    - tireoide na base do pescoço;
+    - pulmões e coração;
+    - fígado, estômago e intestinos;
+    - rins e bexiga;
+    - ossos e articulações do ombro, do cotovelo, da mão, do quadril, do joelho e do tornozelo em um dos lados do corpo;
+    - músculos da coxa e da perna no outro lado.
+    Atenção: o lado esquerdo do paciente fica à DIREITA da imagem. A ponta do coração aponta para a direita da imagem, e o fígado fica do lado esquerdo da imagem.
+  v:
+    - O fígado está do lado esquerdo da imagem?
+    - O coração aponta para a direita da imagem?
+- n: "4.1"
+  t: Tudo o que o paciente toma
+  lote: 1
+  f: "3:2"
+  p: |
+    Vista de cima. Uma sacola de pano aberta e, em volta dela, bem separados: três caixas de remédio lisas, duas cartelas de comprimidos pela metade, um frasco de gotas, um inalador, um frasco de colírio e um saquinho de folhas secas para chá. A mão de uma pessoa idosa entra por um lado, e a mão de uma médica, com manga branca lisa, entra pelo outro. As duas separam os itens juntas.
+    Nenhuma embalagem tem impressão, desenho ou cor de marca.
+  v:
+    - Todas as embalagens estão lisas?
+    - Há só duas mãos, cada uma com cinco dedos?

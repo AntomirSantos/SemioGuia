@@ -1,0 +1,438 @@
+- n: "5.1"
+  t: A medida da pressão arterial
+  lote: 1
+  f: "3:2"
+  p: |
+    Vista de três quartos de um homem de meia-idade sentado em uma cadeira com encosto, de corpo inteiro, ao lado de uma mesa simples. A examinadora, de jaleco branco liso, está sentada ao lado dele.
+    Posições exatas:
+    - costas dele apoiadas no encosto, os dois pés no chão, pernas descruzadas;
+    - braço nu, apoiado na mesa, palma da mão para cima, cotovelo levemente fletido;
+    - manguito em volta do braço, com a borda de baixo 2 a 3 cm acima da dobra do cotovelo, na mesma altura do coração;
+    - peça redonda do estetoscópio na dobra do cotovelo, abaixo do manguito e fora dele;
+    - manômetro na altura dos olhos da examinadora, com o mostrador liso.
+    No braço examinado, a pele é levemente transparente e mostra a artéria braquial em vermelho tijolo, que desce pela face interna do braço até a dobra do cotovelo.
+  v:
+    - O estetoscópio está fora do manguito?
+    - O braço está na altura do coração?
+    - Os pés estão no chão e as pernas descruzadas?
+- n: "5.2"
+  t: O que o manguito faz com a artéria
+  lote: 1
+  f: "3:2"
+  p: |
+    Três cortes longitudinais do mesmo braço, lado a lado, na mesma escala. Em cada corte aparecem a pele, a gordura, o músculo, o osso úmero e a artéria braquial aberta ao comprido, com o sangue dentro. O manguito envolve o braço no trecho do meio.
+    - Corte 1: manguito muito cheio. A artéria está achatada e fechada embaixo dele. Não há sangue passando para a parte de baixo;
+    - Corte 2: manguito meio cheio. A artéria está entreaberta. Um jato fino de sangue passa pelo aperto e forma redemoinhos logo depois;
+    - Corte 3: manguito quase vazio. A artéria está toda aberta, e o sangue corre em linhas paralelas e lisas.
+  v:
+    - A artéria está fechada no corte 1, entreaberta no 2 e aberta no 3?
+    - Os redemoinhos aparecem só no corte 2, depois do aperto?
+- n: "5.3"
+  t: "Manguito estreito, adequado e largo demais"
+  lote: 1
+  f: "3:2"
+  p: |
+    Três braços em vista frontal, lado a lado, do ombro até a metade do antebraço, cada um com um manguito.
+    - Braço 1: braço grosso com um manguito estreito, que cobre só uma faixa curta do braço;
+    - Braço 2: o mesmo braço grosso com um manguito adequado, bem mais largo, que cobre boa parte do braço e dá quase a volta inteira;
+    - Braço 3: braço fino e magro com esse mesmo manguito grande, que fica largo demais, cobre quase todo o braço e sobra na volta.
+  v:
+    - Os braços 1 e 2 são iguais?
+    - A diferença de largura entre os manguitos salta aos olhos?
+- n: "5.4"
+  t: Primeiro os dedos, depois o estetoscópio
+  lote: 2
+  f: "3:2"
+  p: |
+    Close do braço e do antebraço de um paciente, apoiados em uma mesa, palma da mão para cima, com o manguito no braço. A mão de um examinador aperta a pera de borracha. A outra mão palpa o pulso no punho, com as polpas do indicador e do médio.
+    A pele é levemente transparente e mostra a artéria braquial e a artéria radial em vermelho tijolo. A artéria está cheia acima do manguito e vazia e fina abaixo dele.
+    Atenção: a artéria radial corre no punho do lado do POLEGAR do paciente.
+  v:
+    - Os dedos estão do lado do polegar?
+    - A artéria está fina só abaixo do manguito?
+- n: "5.5"
+  t: O sangue que desce quando a pessoa se levanta
+  lote: 2
+  f: "3:2"
+  p: |
+    Dois corpos adultos em silhueta neutra e transparente, vistos de lado, na mesma escala, com o coração e as grandes veias visíveis em azul acinzentado.
+    - Corpo 1, deitado de costas: as veias têm calibre parecido do pé à cabeça, e o coração está bem cheio;
+    - Corpo 2, em pé: as veias das pernas e do abdome estão largas e cheias, as veias do tórax e do pescoço estão finas, e o coração está menos cheio.
+  v:
+    - No corpo em pé, as veias das pernas estão claramente mais cheias?
+- n: "6.1"
+  t: Os dedos no pulso radial
+  lote: 1
+  f: "3:2"
+  p: |
+    Close da mão e do punho ESQUERDOS de um paciente, palma para cima, apoiados em uma superfície lisa. A pele é levemente transparente e mostra os ossos rádio e ulna, os tendões flexores e a artéria radial em vermelho tijolo.
+    A mão DIREITA do examinador palpa o pulso:
+    - polpas do indicador e do médio sobre a artéria radial, no sulco entre o tendão flexor e a borda do osso rádio;
+    - polegar apenas apoiado por trás, no dorso do punho;
+    - anular e mínimo relaxados, sem apertar.
+    Atenção: a artéria radial fica do lado do POLEGAR do paciente, nunca do lado do dedo mínimo.
+  v:
+    - Os dedos estão do lado do polegar do paciente?
+    - São dois dedos sobre a artéria?
+    - O polegar do examinador está atrás do punho?
+- n: "6.2"
+  t: Contar no peito e no punho ao mesmo tempo
+  lote: 1
+  f: "3:2"
+  p: |
+    Homem deitado de costas, tórax descoberto, em vista de três quartos, da cabeça à cintura, com o braço direito estendido ao lado do corpo. O tórax é levemente transparente e mostra as costelas e o coração. A examinadora, de jaleco branco liso, está em pé do lado direito dele e faz duas coisas ao mesmo tempo:
+    - com uma mão, segura a peça do estetoscópio sobre a ponta do coração, no 5º espaço intercostal esquerdo, na linha que desce do meio da clavícula;
+    - com a outra mão, palpa o pulso radial do punho direito dele, com o indicador e o médio.
+  v:
+    - O estetoscópio está do lado esquerdo do tórax do paciente?
+    - As duas mãos trabalham ao mesmo tempo?
+- n: "6.3"
+  t: A onda que corre pela parede da artéria
+  lote: 2
+  f: "3:2"
+  p: |
+    Três desenhos iguais, um embaixo do outro. Cada um mostra o coração à esquerda e uma artéria comprida em corte longitudinal, que sai da aorta e segue na horizontal até uma mão aberta à direita.
+    - Desenho de cima: a parede da artéria está dilatada logo na saída do coração;
+    - Desenho do meio: a dilatação já está na metade do caminho, e o trecho perto do coração voltou ao calibre normal;
+    - Desenho de baixo: a dilatação chegou ao punho.
+  v:
+    - A dilatação muda de lugar de um desenho para o outro?
+    - Fora da dilatação o calibre é o normal?
+- n: "7.1"
+  t: Três lugares para medir a temperatura
+  lote: 1
+  f: "3:2"
+  p: |
+    Três closes lado a lado, com pessoas adultas.
+    - Close 1, axila: braço fechado sobre o tórax, com a ponta de um termômetro digital no fundo do oco da axila;
+    - Close 2, boca: perfil em corte, com os lábios fechados e a ponta do termômetro embaixo da língua, encostada no assoalho da boca;
+    - Close 3, ouvido: termômetro de ouvido encaixado na entrada do conduto, visto de lado.
+    Os visores estão apagados e lisos.
+  v:
+    - A ponta está mesmo no fundo da axila?
+    - Na boca, a ponta está embaixo da língua?
+- n: "7.2"
+  t: Contar a respiração sem avisar
+  lote: 1
+  f: "3:2"
+  p: |
+    Paciente adulta recostada no leito, distraída, com o tórax coberto por uma camisola lisa. A examinadora, de jaleco branco liso, mantém dois dedos no punho dela, como se ainda contasse o pulso. Mas os olhos da examinadora estão no tórax da paciente.
+    Duas linhas tracejadas e finas acompanham o contorno do tórax: uma na posição de repouso e outra um pouco mais alta, na inspiração.
+  v:
+    - A examinadora olha para o tórax, e não para o punho?
+    - As duas linhas tracejadas mostram o tórax subindo?
+- n: "7.3"
+  t: A pele quando a febre sobe e quando ela cede
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois blocos de pele em corte, lado a lado, ampliados e na mesma escala. Em cada um aparecem epiderme, derme, gordura, um pelo com seu pequeno músculo eretor, vasos sanguíneos na derme e uma glândula de suor com o ducto até a superfície.
+    - Bloco 1, febre subindo: vasos da derme muito finos e com pouco sangue, pelo em pé, pele seca, glândula de suor vazia;
+    - Bloco 2, febre cedendo: vasos da derme largos e cheios de sangue, pelo deitado, gotas de suor saindo pelo ducto e pousadas na superfície.
+  v:
+    - Os vasos são finos no bloco 1 e largos no bloco 2?
+    - O suor aparece só no bloco 2?
+- n: "8.1"
+  t: "Fácies: hipocrática, renal, basedowiana e mixedematosa"
+  lote: 1
+  f: "1:1"
+  p: |
+    Quatro rostos de adultos fictícios, de frente, em grade de 2 por 2, no mesmo tamanho e com a mesma luz, do pescoço para cima.
+    - Alto à esquerda, hipocrática: olhos fundos, parados e sem expressão, nariz afilado, lábios finos;
+    - Alto à direita, renal: inchaço mole em volta dos olhos, mais forte nas pálpebras de baixo, e pele pálida;
+    - Baixo à esquerda, basedowiana: rosto magro, olhos salientes, pálpebras muito abertas com o branco do olho visível acima da íris, expressão de espanto;
+    - Baixo à direita, mixedematosa: rosto arredondado, nariz e lábios grossos, pálpebras inchadas, pele seca e grossa, ar apático.
+    Traços realistas e respeitosos, sem caricatura.
+  v:
+    - O branco acima da íris aparece só no rosto basedowiano?
+    - O inchaço em volta dos olhos é claro no rosto renal?
+- n: "8.2"
+  t: "Fácies: cushingoide, acromegálica, parkinsoniana e esclerodérmica"
+  lote: 1
+  f: "1:1"
+  p: |
+    Quatro rostos de adultos fictícios, em grade de 2 por 2, no mesmo tamanho e com a mesma luz da figura anterior, do pescoço para cima.
+    - Alto à esquerda, cushingoide: rosto redondo como lua cheia, traços apagados, bochechas avermelhadas;
+    - Alto à direita, acromegálica: saliência óssea acima dos olhos, maçãs do rosto proeminentes, queixo grande e projetado, nariz e orelhas aumentados;
+    - Baixo à esquerda, parkinsoniana: cabeça inclinada para a frente, olhar fixo, sobrancelhas elevadas, testa enrugada, rosto sem expressão;
+    - Baixo à direita, esclerodérmica: pele lisa, dura e esticada, lábios finos e repuxados, nariz afinado, pouca expressão.
+    Traços realistas e respeitosos, sem caricatura.
+  v:
+    - O queixo grande aparece só no rosto acromegálico?
+    - A pele do último rosto parece esticada?
+- n: "8.3"
+  t: "Fácies: leonina, adenoidiana e de depressão"
+  lote: 2
+  f: "3:2"
+  p: |
+    Três rostos fictícios, de frente, lado a lado, no mesmo tamanho e com a mesma luz, do pescoço para cima.
+    - Rosto 1, leonina: homem adulto com pele grossa, nódulos na testa, nas bochechas e no queixo, sobrancelhas sem pelos, nariz alargado, lábios grossos, barba rala;
+    - Rosto 2, adenoidiana: menino de uns 8 anos, nariz pequeno e afilado, boca entreaberta;
+    - Rosto 3, de depressão: mulher adulta com a cabeça baixa, cantos da boca caídos, olhar sem brilho e parado em um ponto distante.
+    Traços realistas e respeitosos, sem caricatura.
+  v:
+    - O rosto leonino está sem sobrancelhas?
+    - O menino respira pela boca?
+- n: "8.4"
+  t: Quatro atitudes que contam uma história
+  lote: 1
+  f: "1:1"
+  p: |
+    Quatro desenhos em grade de 2 por 2, na mesma escala. As pessoas estão vestidas com roupa lisa. Só o leito ou o colchão aparece, sem fundo.
+    - Alto à esquerda: adulto sentado na beira do leito, pés no chão, mãos apoiadas no colchão, tronco um pouco para a frente, com falta de ar;
+    - Alto à direita: adulto de joelhos sobre o colchão, tronco dobrado sobre as coxas, peito encostado no colchão e rosto apoiado nas mãos;
+    - Baixo à esquerda: criança agachada de cócoras, abraçando os joelhos, com lábios e pontas dos dedos levemente azulados;
+    - Baixo à direita: adulto deitado de costas com o corpo rígido e arqueado para trás, tocando o colchão só com a parte de trás da cabeça e com os calcanhares.
+  v:
+    - No último desenho só a cabeça e os calcanhares tocam o colchão?
+    - A criança está de cócoras, e não ajoelhada?
+- n: "8.5"
+  t: "Três biotipos, três corações"
+  lote: 2
+  f: "3:2"
+  p: |
+    Três homens adultos em pé, de frente, de bermuda lisa, lado a lado. O tronco é levemente transparente e mostra as costelas, o coração e o estômago.
+    - Homem 1, brevilíneo: baixo, pescoço curto e grosso, tórax largo, membros curtos. O coração fica mais deitado, na horizontal;
+    - Homem 2, mediolíneo: proporções equilibradas. O coração fica inclinado, na posição intermediária;
+    - Homem 3, longilíneo: alto, pescoço longo, tórax estreito, membros longos. O coração fica em pé, na vertical.
+    Atenção: a ponta do coração aponta para a DIREITA da imagem nos três.
+  v:
+    - O coração muda de inclinação de um homem para o outro?
+    - A ponta aponta para a direita da imagem nos três?
+- n: "9.1"
+  t: Onde encostar para medir a altura e onde passar a fita na cintura
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois desenhos lado a lado.
+    - Desenho 1: adulto descalço, de perfil, com roupa leve, em pé contra uma haste vertical lisa. Cinco pontos encostam na haste: calcanhares, panturrilhas, glúteos, escápulas e ombros. Joelhos esticados, braços ao longo do corpo, olhar para a frente na horizontal;
+    - Desenho 2: tronco de um adulto em vista frontal, com roupa de baixo lisa até o quadril. Em transparência aparecem a última costela e a crista do osso da bacia. Uma fita métrica lisa, sem números, contorna o abdome na horizontal, exatamente no meio do caminho entre a última costela e a crista da bacia.
+  v:
+    - Os cinco pontos encostam na haste?
+    - A fita está no meio do caminho entre a costela e a bacia?
+- n: "9.2"
+  t: A prega que demora a voltar
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois closes da região logo abaixo da clavícula de uma pessoa idosa, no mesmo ângulo.
+    - Close 1: o indicador e o polegar de um examinador pinçam uma prega grossa, que inclui a gordura embaixo da pele;
+    - Close 2: os dedos já soltaram e estão afastados, mas a prega continua levantada.
+  v:
+    - A prega está abaixo da clavícula, e não no braço?
+    - No close 2 os dedos não tocam mais a pele?
+- n: "9.3"
+  t: Rosto hidratado e rosto desidratado
+  lote: 1
+  f: "3:2"
+  p: |
+    O mesmo rosto adulto, de frente, em dois desenhos lado a lado, com a boca aberta e a língua para fora.
+    - Desenho 1, hidratado: olhos na posição normal, lábios lisos, língua e boca úmidas e rosadas;
+    - Desenho 2, desidratado: olhos fundos, com sombra em volta, lábios secos e rachados, língua seca e áspera.
+  v:
+    - É a mesma pessoa nos dois desenhos?
+    - Os olhos estão claramente mais fundos no desenho 2?
+- n: "9.4"
+  t: A fita na panturrilha esquerda
+  lote: 2
+  f: "3:2"
+  p: |
+    Pessoa idosa magra, sentada, vista de lado, com roupa leve. O joelho está em ângulo reto, e os pés estão apoiados no chão, um pouco afastados. As mãos de um examinador passam uma fita métrica lisa, sem números, em volta da parte mais larga da panturrilha esquerda.
+  v:
+    - É a perna esquerda da pessoa?
+    - A fita está na parte mais larga da panturrilha?
+- n: "10.1"
+  t: Seis lesões da pele em corte
+  lote: 1
+  f: "3:2"
+  p: |
+    Seis blocos de pele em corte, iguais em tamanho, em duas fileiras de três. Em cada bloco aparecem a epiderme, a derme e a gordura.
+    Fileira de cima:
+    - Bloco 1, mancha: área avermelhada no mesmo nível da pele, sem relevo;
+    - Bloco 2, pápula: elevação sólida, pequena e superficial;
+    - Bloco 3, nódulo: caroço sólido e fundo, dentro da camada de gordura, que quase não aparece na superfície.
+    Fileira de baixo:
+    - Bloco 4, vesícula: elevação pequena com líquido claro dentro;
+    - Bloco 5, bolha: elevação grande, bem maior que a vesícula, com líquido claro dentro;
+    - Bloco 6, pústula: elevação pequena com pus amarelado dentro.
+  v:
+    - A mancha não tem relevo?
+    - O nódulo está na gordura, e a pápula, na superfície?
+    - A bolha é bem maior que a vesícula?
+- n: "10.2"
+  t: Quando a pele perde ou repara tecido
+  lote: 2
+  f: "3:2"
+  p: |
+    Seis blocos de pele em corte, no mesmo estilo e tamanho da figura anterior, em duas fileiras de três.
+    Fileira de cima:
+    - Bloco 1, erosão: falta só a epiderme, e a derme está inteira;
+    - Bloco 2, úlcera: a perda atravessa a epiderme e chega à derme;
+    - Bloco 3, fissura: fenda estreita e linear na pele.
+    Fileira de baixo:
+    - Bloco 4, escama: lâminas finas e secas que se soltam da superfície;
+    - Bloco 5, crosta: camada seca e amarelada de secreção sobre uma ferida;
+    - Bloco 6, queloide: cicatriz saliente, firme e lisa, mais larga que o corte original.
+  v:
+    - A erosão para na epiderme e a úlcera chega à derme?
+- n: "10.3"
+  t: A borda da pálpebra na anemia
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois closes de um olho direito, lado a lado, no mesmo ângulo. O paciente olha para cima. Um dedo com luva puxa a pálpebra inferior para baixo e mostra a face interna dela.
+    - Close 1, normal: a faixa da borda da pálpebra é bem vermelha e contrasta com a parte de trás, perto do globo, que é mais clara;
+    - Close 2, anemia: o contraste sumiu, e toda a face interna tem a mesma cor rosa pálida.
+  v:
+    - No close 1 aparecem duas faixas de cor diferentes?
+    - No close 2 há uma cor só, bem pálida?
+- n: "10.4"
+  t: Onde a icterícia aparece primeiro
+  lote: 1
+  f: "3:2"
+  p: |
+    Três closes da mesma pessoa, de pele parda, lado a lado.
+    - Close 1: olho aberto, com toda a parte branca amarelada;
+    - Close 2: boca aberta com a ponta da língua levantada até o céu da boca, mostrando o freio da língua e o assoalho amarelados;
+    - Close 3: céu da boca amarelado, visto de baixo.
+    O amarelo é natural e discreto, igual nos três.
+  v:
+    - O branco do olho está amarelo por inteiro?
+    - O freio da língua aparece esticado e amarelado?
+- n: "10.5"
+  t: Cianose central e cianose periférica
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois desenhos lado a lado. Cada um mostra a parte de baixo de um rosto, com a boca aberta e a língua para fora, e ao lado uma mão com as unhas visíveis.
+    - Desenho 1, central: lábios, língua e unhas azulados, mão aberta e relaxada;
+    - Desenho 2, periférica: lábios e língua rosados e normais, só as pontas dos dedos e as unhas azuladas, mão pálida e encolhida de frio.
+  v:
+    - A língua está azulada só no desenho 1?
+    - As unhas estão azuladas nos dois?
+- n: "10.6"
+  t: Cinco unhas para reconhecer
+  lote: 1
+  f: "3:2"
+  p: |
+    Cinco dedos indicadores iguais, lado a lado, em vista de três quartos, com a unha virada para quem vê.
+    - Dedo 1: unha normal;
+    - Dedo 2, vidro de relógio: unha arredondada e convexa em todos os sentidos, com a ponta do dedo alargada;
+    - Dedo 3, unha em colher: unha fina com o centro afundado e as bordas levantadas;
+    - Dedo 4, linhas de Beau: sulcos atravessados na unha, paralelos à cutícula;
+    - Dedo 5, unha descolada: a parte da frente da unha se solta do leito e fica esbranquiçada.
+  v:
+    - A unha em colher é côncava e a do vidro de relógio é convexa?
+    - Os sulcos do dedo 4 são atravessados, e não ao comprido?
+- n: "10.7"
+  t: O teste do vidro
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois closes de pele com manchas vermelhas pequenas, lado a lado. Em cada um, um dedo aperta uma lâmina de vidro transparente sobre a pele.
+    - Close 1, a cor some: embaixo do vidro a pele fica pálida e sem manchas, e fora do vidro as manchas continuam vermelhas;
+    - Close 2, a cor fica: embaixo do vidro os pontos vermelho-arroxeados continuam iguais aos de fora.
+  v:
+    - No close 1 a pele clareia só embaixo do vidro?
+    - No close 2 os pontos continuam visíveis através do vidro?
+- n: "10.8"
+  t: "Petéquias, víbices e equimose"
+  lote: 2
+  f: "3:2"
+  p: |
+    Três recortes quadrados de pele, lado a lado, sem relevo na superfície.
+    - Recorte 1, petéquias: muitos pontos minúsculos, vermelho-arroxeados;
+    - Recorte 2, víbices: marcas arroxeadas compridas, em linha;
+    - Recorte 3, equimose: placa arroxeada grande, com a borda já amarelada.
+  v:
+    - As víbices formam linhas?
+    - A equimose é bem maior que as outras?
+- n: "11.1"
+  t: O mapa dos linfonodos que a mão alcança
+  lote: 1
+  f: "2:3"
+  p: |
+    Corpo inteiro de um adulto em vista frontal, em pé, em silhueta neutra e levemente transparente, sem detalhes da pele, com os braços um pouco afastados e as palmas para a frente. Os grupos de linfonodos aparecem como cachos de grãos em verde acinzentado, ligados por vasos linfáticos finos, dos dois lados do corpo:
+    - à frente e atrás das orelhas;
+    - embaixo do queixo e da mandíbula;
+    - ao longo do pescoço;
+    - acima das clavículas;
+    - nas axilas;
+    - na face interna do cotovelo, 2 a 3 cm acima do osso saliente;
+    - nas virilhas;
+    - atrás dos joelhos, mais claros, porque ficam na parte de trás.
+  v:
+    - Os oito grupos aparecem dos dois lados?
+    - Há grupos acima das clavículas, e não abaixo?
+- n: "11.2"
+  t: As cadeias da cabeça e do pescoço
+  lote: 1
+  f: "1:1"
+  p: |
+    Cabeça e pescoço de um adulto em perfil, até a clavícula, com a pele levemente transparente. Aparecem o músculo esternocleidomastóideo, a mandíbula, a clavícula, a artéria carótida e a veia jugular interna. Os linfonodos aparecem como grãos em verde acinzentado nestes lugares:
+    - na nuca, na base do crânio;
+    - atrás da orelha;
+    - à frente da orelha;
+    - sob o ângulo e o corpo da mandíbula;
+    - sob o queixo;
+    - ao longo do esternocleidomastóideo, junto da veia jugular;
+    - na parte de trás do pescoço, atrás desse músculo;
+    - logo acima e atrás da clavícula.
+  v:
+    - Os oito lugares têm linfonodos?
+    - O último grupo está acima da clavícula?
+- n: "11.3"
+  t: Palpar o pescoço por trás
+  lote: 1
+  f: "3:2"
+  p: |
+    Paciente adulto sentado, visto de frente em três quartos, dos ombros para cima. A examinadora está em pé atrás dele. As polpas dos dedos das duas mãos deslizam embaixo da mandíbula, dos dois lados ao mesmo tempo.
+    - pescoço do paciente um pouco dobrado para a frente, relaxado;
+    - dedos dela curvados, tocando com as polpas, e não com as unhas;
+    - em transparência, os linfonodos embaixo da mandíbula e ao longo do pescoço, em verde acinzentado.
+  v:
+    - As duas mãos palpam ao mesmo tempo?
+    - O pescoço está fletido, e não esticado para trás?
+- n: "11.4"
+  t: Palpar a axila
+  lote: 1
+  f: "3:2"
+  p: |
+    Paciente adulto sentado, de camiseta regata, em vista frontal, da cabeça à cintura. A examinadora está de frente para ele. Com uma mão, ela sustenta o braço dele, relaxado e um pouco afastado do corpo. Com a outra mão, em garra, alcança o fundo da axila e pressiona contra as costelas.
+    Em transparência, aparecem as costelas e os linfonodos da axila, em verde acinzentado.
+  v:
+    - O braço do paciente está apoiado e solto?
+    - A mão dela chega ao fundo da axila?
+- n: "11.5"
+  t: Por que o linfonodo acima da clavícula esquerda preocupa
+  lote: 1
+  f: "1:1"
+  p: |
+    Base do pescoço e parte de cima do tórax em vista frontal, com a pele transparente. Aparecem as duas clavículas, o alto do esterno, a traqueia, as veias jugulares internas e as veias subclávias em azul acinzentado, e o ducto torácico em amarelo pálido, que sobe pelo tórax e desemboca no encontro da veia jugular interna com a veia subclávia do lado ESQUERDO do paciente.
+    Logo acima e atrás da clavícula esquerda, perto dessa desembocadura, há um linfonodo aumentado, arredondado, em vermelho tijolo.
+    Atenção: o lado esquerdo do paciente fica à DIREITA da imagem. O ducto torácico desemboca e o linfonodo aparece do lado direito da imagem.
+  v:
+    - O linfonodo está do lado direito da imagem, acima da clavícula?
+    - O ducto torácico chega ao encontro das duas veias?
+- n: "11.6"
+  t: Linfonodo que tranquiliza e linfonodo que preocupa
+  lote: 2
+  f: "3:2"
+  p: |
+    Dois cortes de pele e tecidos profundos, lado a lado. Em cada um, dois dedos tentam mover um linfonodo.
+    - Corte 1: linfonodo pequeno, oval, liso e solto, com espaço em volta, que desliza entre os dedos;
+    - Corte 2: linfonodo grande, duro, irregular, grudado em outro vizinho e preso ao plano profundo, que não se move.
+  v:
+    - O linfonodo do corte 1 está solto em volta?
+    - O do corte 2 está preso ao fundo?
+- n: "11.7"
+  t: Sinal de Stemmer
+  lote: 2
+  f: "3:2"
+  p: |
+    Dois pés em vista de três quartos, lado a lado. Em cada um, o indicador e o polegar de um examinador tentam pinçar a pele do dorso do segundo dedo.
+    - Pé 1, normal: a pele fina se levanta em uma prega entre os dedos do examinador;
+    - Pé 2, linfedema: o dorso do pé está inchado como uma corcova, os dedos do pé estão grossos e quadrados, e a pele não se deixa pinçar.
+  v:
+    - A pinça é no segundo dedo do pé?
+    - No pé 2 não se forma prega?

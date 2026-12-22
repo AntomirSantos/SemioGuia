@@ -1,0 +1,210 @@
+- n: "28.1"
+  t: O mapa dos pulsos
+  lote: 1
+  f: "2:3"
+  p: |
+    Corpo inteiro de um adulto em vista frontal, em pé, em silhueta neutra e transparente, sem detalhes da pele, com os braços um pouco afastados e as palmas para a frente. Por dentro aparecem o coração, um esqueleto bem claro e a árvore arterial completa em vermelho tijolo, dos dois lados do corpo:
+    - artérias temporais à frente das orelhas e carótidas no pescoço;
+    - subclávias atrás das clavículas e braquiais na face interna do braço;
+    - radiais, do lado do polegar, e ulnares, do lado do dedo mínimo;
+    - aorta abdominal, que se divide na altura do umbigo nas duas ilíacas;
+    - femorais nas virilhas, poplíteas atrás dos joelhos;
+    - tibiais posteriores atrás dos maléolos mediais e pediosas no dorso dos pés.
+    Atenção: o lado esquerdo do paciente fica à DIREITA da imagem.
+  v:
+    - A aorta se divide na altura do umbigo?
+    - Com a palma para a frente, a radial está do lado do polegar?
+- n: "28.2"
+  t: Os quatro pulsos do membro inferior
+  lote: 1
+  f: "1:1"
+  p: |
+    Quatro closes da perna de um adulto com short liso, em grade de 2 por 2. Em cada um, os dedos de um examinador palpam o pulso, e a artéria aparece em transparência, em vermelho tijolo.
+    - Alto à esquerda, femoral: polpas do indicador, do médio e do anular na virilha, logo abaixo da dobra, no meio do caminho entre o púbis e a ponta óssea da bacia;
+    - Alto à direita, poplíteo: joelho meio dobrado, abraçado pelas duas mãos, com os polegares na frente e os outros dedos no fundo da dobra de trás;
+    - Baixo à esquerda, tibial posterior: polpas dos dedos atrás do maléolo medial, no meio do caminho até o tendão do calcâneo;
+    - Baixo à direita, pedioso: polpas dos dedos no dorso do pé, entre o primeiro e o segundo ossos longos.
+  v:
+    - No poplíteo os dedos vão para trás do joelho?
+    - O tibial posterior está atrás do maléolo de dentro do pé?
+- n: "28.3"
+  t: Manobra de Allen
+  lote: 2
+  f: "3:2"
+  p: |
+    Três desenhos da mão e do punho do mesmo paciente, palma para cima, lado a lado. O polegar de um examinador comprime a artéria radial no punho, do lado do polegar do paciente, nos três desenhos. As artérias radial e ulnar aparecem em transparência.
+    - Desenho 1: mão fechada com força;
+    - Desenho 2, resposta normal: mão aberta, com a palma toda corada de novo;
+    - Desenho 3, resposta alterada: mão aberta, com a palma ainda pálida e só algumas placas coradas.
+  v:
+    - O examinador continua apertando a radial nos três?
+    - No desenho 3 a palma está pálida e manchada?
+- n: "29.1"
+  t: O pé que empalidece no alto e avermelha embaixo
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois desenhos da mesma pessoa, com short liso, lado a lado.
+    - Desenho 1: deitada de costas, com as duas pernas erguidas a 90 graus, apoiadas pelas mãos do examinador atrás das coxas. As plantas dos pés estão viradas para quem vê. A planta do pé direito está muito pálida, e a do pé esquerdo tem cor normal;
+    - Desenho 2: sentada na beira da maca, com as pernas pendentes. O pé direito está vermelho escuro, e o esquerdo tem cor normal.
+  v:
+    - É sempre o mesmo pé que muda de cor?
+    - Só um pé está pálido no desenho 1 e vermelho no desenho 2?
+- n: "29.2"
+  t: Úlcera arterial e úlcera venosa
+  lote: 1
+  f: "3:2"
+  p: |
+    Duas pernas adultas, do meio da perna ao pé, em vista medial, lado a lado, na mesma escala.
+    - Perna 1, úlcera arterial: pele fina, lisa, pálida e sem pelos. Feridas pequenas e fundas, com o centro escuro, na ponta dos dedos do pé e no calcanhar. Sem inchaço;
+    - Perna 2, úlcera venosa: ferida larga e rasa, de fundo avermelhado e bordas nítidas, logo acima do maléolo medial. Em volta dela, pele acastanhada e grossa, com veias dilatadas e inchaço no tornozelo.
+  v:
+    - A ferida da perna 1 está nos dedos e no calcanhar?
+    - A ferida da perna 2 está acima do maléolo de dentro?
+- n: "29.3"
+  t: A artéria que vai se fechando
+  lote: 1
+  f: "3:2"
+  p: |
+    Três cortes longitudinais da mesma artéria da perna, lado a lado, com o músculo da panturrilha ao lado de cada um.
+    - Corte 1: artéria aberta, parede lisa, sangue passando com folga, músculo vermelho e saudável;
+    - Corte 2: placa amarelada na parede, que ocupa mais da metade da passagem. O sangue passa por um canal estreito, e o músculo está mais pálido;
+    - Corte 3: placa e coágulo que fecham a artéria por completo. Pequenas artérias tortuosas contornam o ponto fechado, e o músculo está muito pálido.
+  v:
+    - A passagem diminui do corte 1 para o corte 3?
+    - No corte 3 há pequenos vasos contornando o bloqueio?
+- n: "29.4"
+  t: As três cores do fenômeno de Raynaud
+  lote: 2
+  f: "3:2"
+  p: |
+    Três mãos iguais, em vista dorsal, dedos esticados, lado a lado.
+    - Mão 1: dedos brancos, com limite nítido no meio dos dedos;
+    - Mão 2: os mesmos dedos azulados;
+    - Mão 3: os mesmos dedos bem vermelhos.
+  v:
+    - A mudança de cor fica nos dedos, e não na mão toda?
+    - A ordem é branco, azul e vermelho?
+- n: "29.5"
+  t: Gangrena seca e gangrena úmida
+  lote: 2
+  f: "3:2"
+  p: |
+    Dois pés adultos em vista de três quartos, lado a lado, em desenho sóbrio de atlas, sem sangue.
+    - Pé 1, gangrena seca: dois dedos pretos, secos e encolhidos, com um sulco nítido que os separa da pele normal;
+    - Pé 2, gangrena úmida: dedos e parte do dorso do pé inchados e escuros, com pequenas bolhas e limite borrado com a pele avermelhada em volta.
+  v:
+    - O limite é nítido no pé 1 e borrado no pé 2?
+- n: "29.6"
+  t: Livedo reticular e acrocianose
+  lote: 2
+  f: "3:2"
+  p: |
+    Dois closes lado a lado.
+    - Close 1, livedo reticular: perna com manchas arroxeadas em malha de rede, que contornam áreas centrais mais claras, com aspecto de mármore;
+    - Close 2, acrocianose: duas mãos azuladas por igual, dos dedos até os punhos. Acima dos punhos a pele é normal.
+  v:
+    - O livedo forma uma rede?
+    - A cor azulada para nos punhos?
+- n: "30.1"
+  t: A bomba da panturrilha e as válvulas
+  lote: 1
+  f: "3:2"
+  p: |
+    Três cortes longitudinais da mesma veia da perna, em azul acinzentado, com as válvulas em forma de pequenos bolsos aos pares e o músculo da panturrilha dos dois lados.
+    - Corte 1, músculo contraído: o músculo aperta a veia, as válvulas de cima estão abertas e o sangue sobe;
+    - Corte 2, músculo relaxado: as válvulas estão fechadas, as duas abas se tocam, e o sangue não desce;
+    - Corte 3, veia doente: a veia está larga e tortuosa, as abas das válvulas não se encostam, e o sangue desce e se acumula embaixo.
+  v:
+    - No corte 2 as abas se tocam?
+    - No corte 3 sobra um espaço entre as abas?
+- n: "30.2"
+  t: "Doença venosa, da veia fina à úlcera"
+  lote: 1
+  f: "3:2"
+  p: |
+    Cinco pernas adultas em vista medial, do joelho ao pé, lado a lado, na mesma escala.
+    - Perna 1: veias finas e avermelhadas em forma de teia;
+    - Perna 2: varizes grossas e tortuosas, salientes na pele;
+    - Perna 3: inchaço na perna e no tornozelo;
+    - Perna 4: manchas acastanhadas acima do maléolo medial, com a parte de baixo da perna estreita e dura, como o gargalo de uma garrafa;
+    - Perna 5: úlcera rasa e larga acima do maléolo medial, com a pele acastanhada em volta.
+  v:
+    - A perna 4 é estreita embaixo e larga em cima?
+    - A úlcera está acima do maléolo de dentro?
+- n: "30.3"
+  t: Medir as duas panturrilhas no mesmo nível
+  lote: 1
+  f: "3:2"
+  p: |
+    Duas pernas da mesma pessoa em vista frontal, do joelho aos pés, lado a lado. Uma delas está claramente mais inchada e avermelhada que a outra. A saliência óssea do alto da tíbia, logo abaixo da patela, está visível nas duas.
+    - uma fita métrica lisa, sem números, contorna cada panturrilha exatamente na mesma altura;
+    - uma linha horizontal tracejada e fina passa pelas duas fitas;
+    - outra linha horizontal tracejada e fina passa pelas duas saliências ósseas.
+  v:
+    - As duas fitas estão na mesma altura?
+    - Só uma perna está inchada?
+- n: "30.4"
+  t: O trombo na veia profunda
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois desenhos lado a lado.
+    - Desenho 1: perna adulta em vista posterior, com a pele e os músculos transparentes, mostrando as veias profundas da panturrilha e a veia poplítea. Um coágulo comprido e escuro ocupa a veia profunda, e as veias da pele estão mais cheias;
+    - Desenho 2: a veia aberta ao comprido, ampliada, com o coágulo preso à parede e uma ponta solta que balança no sangue.
+  v:
+    - O coágulo está em uma veia profunda, entre os músculos?
+- n: "30.5"
+  t: Quatro manobras da panturrilha
+  lote: 2
+  f: "1:1"
+  p: |
+    Quatro closes da perna de um adulto deitado, em grade de 2 por 2, com as mãos de um examinador.
+    - Alto à esquerda: perna esticada, a mão empurra o pé para cima, em direção à canela;
+    - Alto à direita: joelho dobrado, pé apoiado na maca, a mão balança a panturrilha para os lados;
+    - Baixo à esquerda: a mão comprime a panturrilha de trás para a frente, contra o osso;
+    - Baixo à direita: o polegar comprime o centro da planta do pé.
+  v:
+    - No primeiro o pé vai para cima, e não para baixo?
+- n: "30.6"
+  t: A perna branca e a perna azul
+  lote: 2
+  f: "3:2"
+  p: |
+    Duas pessoas em silhueta, da cintura aos pés, em vista frontal, com short liso, lado a lado. Em cada uma, uma perna é normal e a outra está inchada desde a raiz da coxa.
+    - Pessoa 1: a perna inchada está esbranquiçada e lisa;
+    - Pessoa 2: a perna inchada está muito mais volumosa, azul-arroxeada, com algumas bolhas e pequenas áreas escuras no pé.
+  v:
+    - O inchaço vai da coxa ao pé?
+    - A cor da perna doente é branca em uma e azul na outra?
+- n: "31.1"
+  t: "O membro que espera, o que não espera e o que já se perdeu"
+  lote: 1
+  f: "3:2"
+  p: |
+    Três pernas adultas, do joelho ao pé, em vista frontal, lado a lado, em desenho sóbrio de atlas.
+    - Perna 1, viável: pele um pouco pálida, sem manchas;
+    - Perna 2, sob ameaça imediata: pele muito pálida e fria, com placas azuladas nos dedos e no dorso do pé. Uma mão toca a ponta dos dedos com uma mecha de algodão;
+    - Perna 3, inviável: pele arroxeada em manchas de mármore até acima do tornozelo, com pequenas bolhas, pé imóvel e caído.
+  v:
+    - A gravidade aumenta da esquerda para a direita?
+- n: "31.2"
+  t: Embolia ou trombose
+  lote: 1
+  f: "3:2"
+  p: |
+    Duas artérias da coxa em corte longitudinal, lado a lado, cada uma com uma bifurcação embaixo.
+    - Artéria 1, embolia: parede fina, lisa e saudável. Um coágulo solto, que veio de longe, ficou preso bem na bifurcação e fechou a passagem;
+    - Artéria 2, trombose: parede grossa, com várias placas amareladas. Um coágulo se formou em cima de uma placa e fechou a passagem no meio do trajeto.
+  v:
+    - Na artéria 1 a parede é lisa e o coágulo está na bifurcação?
+    - Na artéria 2 há placas na parede?
+- n: "31.3"
+  t: O dedo azul que vem de longe
+  lote: 2
+  f: "3:2"
+  p: |
+    Perna adulta em vista posterior, da metade da coxa ao pé, com a pele transparente. A artéria poplítea, atrás do joelho, tem uma dilatação arredondada com coágulo grudado na parede. Pequenos fragmentos do coágulo descem pela artéria até o pé. Um dedo do pé está azul-arroxeado, e os outros têm cor normal.
+  v:
+    - A dilatação está atrás do joelho?
+    - Só um dedo está azulado?

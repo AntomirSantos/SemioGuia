@@ -1,0 +1,209 @@
+- n: "24.1"
+  t: As nove regiões e o que há embaixo delas
+  lote: 1
+  f: "1:1"
+  p: |
+    Abdome de um adulto em vista frontal, da metade do tórax até o alto das coxas, com a parede transparente e a região genital fora do quadro ou coberta por um tecido liso. Aparecem o rebordo das costelas, os ossos da bacia e as vísceras no lugar: fígado e vesícula biliar, estômago, baço, cólon em moldura, intestino delgado no centro, ceco com o apêndice e bexiga.
+    Quatro linhas tracejadas e finas dividem o abdome em nove regiões:
+    - uma horizontal que une os pontos em que as linhas do meio das clavículas cruzam o rebordo das costelas;
+    - uma horizontal que une os pontos mais altos das cristas da bacia;
+    - duas quase verticais, que descem desses pontos do rebordo até o púbis.
+    Atenção: o fígado, a vesícula, o ceco e o apêndice ficam do lado ESQUERDO da imagem. O estômago, o baço e o cólon sigmoide ficam do lado DIREITO da imagem.
+  v:
+    - O fígado está do lado esquerdo da imagem?
+    - São só quatro linhas e nove regiões?
+    - O apêndice está embaixo, do lado esquerdo da imagem?
+- n: "24.2"
+  t: Cinco formas de abdome
+  lote: 1
+  f: "3:2"
+  p: |
+    Cinco desenhos na mesma escala, do tórax ao joelho, com um pano liso sobre o quadril.
+    - Desenho 1, plano: pessoa deitada de costas, vista de lado, com o abdome levemente abaulado;
+    - Desenho 2, globoso: pessoa deitada de costas, vista de lado, com o abdome alto e redondo por inteiro;
+    - Desenho 3, escavado: pessoa muito magra deitada de costas, vista de lado, com o abdome afundado, mais baixo que as costelas e a bacia;
+    - Desenho 4, de batráquio: pessoa deitada de costas, vista de cima, com os flancos alargados para os lados e o centro achatado;
+    - Desenho 5, em avental: pessoa em pé, de perfil, com a parede do abdome pendurada sobre as coxas.
+  v:
+    - No desenho 4 o abdome se espalha para os lados?
+    - Só o desenho 5 está em pé?
+- n: "24.3"
+  t: Os sinais de Cullen e de Grey-Turner
+  lote: 2
+  f: "3:2"
+  p: |
+    Dois abdomes de adultos, lado a lado, com um pano liso sobre o quadril.
+    - Abdome 1, vista frontal: mancha arroxeada em volta do umbigo;
+    - Abdome 2, vista lateral: mancha arroxeada extensa no flanco, entre as costelas e a bacia, com o umbigo e o centro do abdome de cor normal.
+  v:
+    - A mancha do primeiro está só em volta do umbigo?
+    - A do segundo está no flanco?
+- n: "24.4"
+  t: Três caminhos para o sangue desviar
+  lote: 2
+  f: "3:2"
+  p: |
+    Três troncos adultos em vista frontal, lado a lado, do pescoço ao quadril, com um pano liso sobre o quadril. As veias da pele estão dilatadas e tortuosas, em azul acinzentado.
+    - Tronco 1, obstrução na veia porta: veias em volta do umbigo, que se espalham como raios de uma roda e sobem para o epigástrio e para a frente do tórax;
+    - Tronco 2, obstrução na veia cava inferior: veias na parte de baixo do abdome, nos flancos e na frente do tórax;
+    - Tronco 3, obstrução na veia cava superior: veias na parte de cima do tórax, nos braços e no pescoço, com o pescoço inchado. O abdome não tem veias dilatadas.
+  v:
+    - No primeiro as veias saem do umbigo como raios?
+    - No terceiro as veias estão só na metade de cima?
+- n: "25.1"
+  t: Os dois limites do fígado
+  lote: 1
+  f: "1:1"
+  p: |
+    Metade direita do tórax e do abdome de um adulto em vista frontal, da clavícula à bacia, com a pele transparente, mostrando as costelas, o pulmão direito e o fígado. Uma linha vertical tracejada e fina desce do meio da clavícula direita e atravessa o fígado de cima a baixo.
+    As mãos de um examinador percutem sobre essa linha, no ponto em que o pulmão termina e o fígado começa, entre as costelas. A borda de baixo do fígado acompanha o rebordo das costelas.
+    Atenção: é o lado DIREITO do paciente. O esterno e a linha do meio ficam do lado direito da imagem.
+  v:
+    - O pulmão está por cima e o fígado por baixo, sob as costelas?
+    - As mãos percutem no limite entre os dois?
+- n: "25.2"
+  t: A macicez que muda de lugar
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois cortes transversais do abdome, como fatias, lado a lado, na mesma escala, com a parede, a coluna, as alças do intestino cheias de ar e um líquido amarelo-claro livre dentro da cavidade. O nível do líquido é sempre uma linha horizontal.
+    - Corte 1, paciente deitado de costas, com a coluna embaixo: o líquido ocupa os dois flancos, e as alças boiam no alto, perto do umbigo;
+    - Corte 2, o mesmo paciente deitado de lado: o corte aparece girado, com um flanco embaixo e o outro em cima. O líquido está todo no flanco de baixo, e as alças boiam no flanco de cima.
+  v:
+    - O nível do líquido é horizontal nos dois?
+    - As alças ficam sempre por cima do líquido?
+- n: "25.3"
+  t: O piparote
+  lote: 1
+  f: "3:2"
+  p: |
+    Paciente adulto deitado de costas, com o abdome aumentado, visto de cima, do tórax ao quadril, com um pano liso sobre o quadril. Três mãos tocam o abdome:
+    - a mão de um auxiliar apoia a borda do dedo mínimo, como uma parede, na vertical sobre a linha do meio do abdome;
+    - a mão esquerda do examinador está aberta e apoiada no flanco esquerdo do paciente;
+    - a mão direita do examinador dá um peteleco com o dedo médio no flanco direito do paciente.
+    O examinador está do lado direito do paciente.
+  v:
+    - Há uma mão no meio do abdome, apoiada de lado?
+    - O peteleco e a mão aberta estão em lados opostos?
+- n: "25.4"
+  t: Traube livre e Traube ocupado
+  lote: 2
+  f: "3:2"
+  p: |
+    Dois troncos adultos em vista frontal, lado a lado, da metade do tórax ao umbigo, com a pele transparente, mostrando as costelas, o estômago com uma bolha de ar no alto e o baço.
+    - Tronco 1, normal: a bolha de ar do estômago ocupa a área embaixo das costelas de baixo, e o baço é pequeno e fica para trás;
+    - Tronco 2, baço aumentado: o baço cresceu para a frente e para baixo, e cobriu a área da bolha de ar.
+    Atenção: o estômago e o baço ficam do lado DIREITO da imagem.
+  v:
+    - O baço está do lado direito da imagem?
+    - No tronco 2 o baço cobre a bolha de ar?
+- n: "26.1"
+  t: O fígado que vem ao encontro dos dedos
+  lote: 1
+  f: "3:2"
+  p: |
+    Paciente adulto deitado de costas, visto de cima e um pouco de lado, do tórax ao quadril, com um pano liso sobre o quadril. O examinador está do lado direito dele. A pele é transparente e mostra as costelas e o fígado.
+    - mão esquerda do examinador: por baixo do paciente, na região lombar direita, empurrando para cima;
+    - mão direita do examinador: apoiada no abdome, do lado direito do paciente, abaixo do rebordo das costelas, com as pontas dos dedos voltadas para as costelas;
+    - a borda de baixo do fígado encosta nas pontas dos dedos, durante a inspiração.
+  v:
+    - Uma mão está por baixo e a outra por cima?
+    - Os dedos estão do lado do fígado, à direita do paciente?
+- n: "26.2"
+  t: O baço na posição de Schuster
+  lote: 1
+  f: "3:2"
+  p: |
+    Paciente adulto deitado sobre o lado DIREITO do corpo, visto de frente, de corpo inteiro, com roupa leve e o abdome à mostra.
+    - perna direita, a de baixo, esticada;
+    - coxa esquerda, a de cima, dobrada em ângulo reto sobre o abdome;
+    - braço esquerdo erguido, com a mão sobre a cabeça.
+    O examinador está de frente para ele. Uma mão empurra as costelas do lado esquerdo do paciente para baixo, em direção ao abdome. A outra palpa logo abaixo do rebordo das costelas esquerdas. O baço aumentado aparece em transparência, em vermelho arroxeado, com a ponta encostando nos dedos.
+  v:
+    - O paciente está deitado sobre o lado direito?
+    - A perna de cima está dobrada e a de baixo esticada?
+    - O braço esquerdo está sobre a cabeça?
+- n: "26.3"
+  t: As mãos em garra
+  lote: 2
+  f: "3:2"
+  p: |
+    Paciente adulto deitado de costas, visto de cima e um pouco de lado, do ombro ao quadril. A examinadora está em pé ao lado do ombro direito dele, voltada para os pés do paciente. As duas mãos dela, lado a lado e com os dedos curvados em gancho, entram por baixo do rebordo das costelas direitas. O fígado aparece em transparência, encostando nas pontas dos dedos.
+  v:
+    - Os dedos puxam de baixo para cima, por baixo das costelas direitas?
+    - Ela está voltada para os pés do paciente?
+- n: "26.4"
+  t: "Pulsação expansiva, pulsação transmitida"
+  lote: 2
+  f: "3:2"
+  p: |
+    Dois cortes transversais do abdome superior, lado a lado, com a parede, a coluna e a aorta em vermelho tijolo na frente da coluna. As duas mãos de um examinador estão apoiadas na parede, uma de cada lado da aorta. Linhas tracejadas e finas mostram a posição das mãos antes do batimento.
+    - Corte 1, aneurisma: a aorta está muito larga e empurra para os lados. As mãos se afastaram uma da outra;
+    - Corte 2, aorta normal com uma massa sólida na frente dela: a massa sobe, e as mãos só subiram, sem se afastar.
+  v:
+    - As mãos se afastam só no corte 1?
+    - A aorta do corte 1 é bem mais larga?
+- n: "26.5"
+  t: Sinal de Courvoisier
+  lote: 2
+  f: "3:2"
+  p: |
+    Fígado, vesícula biliar, vias biliares, pâncreas e duodeno isolados, em vista anterior. Há um tumor na cabeça do pâncreas, que aperta a parte final do ducto colédoco. Acima do aperto, as vias biliares estão largas, cheias de bile verde-amarelada. A vesícula está grande, lisa e esticada, passando da borda de baixo do fígado.
+  v:
+    - O aperto está na cabeça do pâncreas?
+    - A vesícula está bem maior que o normal e lisa?
+- n: "27.1"
+  t: "Descompressão brusca: o peritônio que dói na volta"
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois cortes do abdome visto de lado, um ao lado do outro, com a pele, a gordura, o músculo, o peritônio como uma membrana fina e avermelhada, e uma alça inflamada encostada nele.
+    - Corte 1: os dedos de um examinador afundam a parede devagar, e o peritônio está esticado para baixo junto com ela;
+    - Corte 2: a mão foi retirada de repente e está no ar. A parede e o peritônio voltam em um salto, e a área inflamada está mais avermelhada.
+  v:
+    - No corte 1 a parede está afundada?
+    - No corte 2 a mão já não toca a pele?
+- n: "27.2"
+  t: Os endereços da dor
+  lote: 1
+  f: "1:1"
+  p: |
+    Abdome de um adulto em vista frontal, do rebordo das costelas às cristas da bacia, com a parede transparente e um pano liso sobre o quadril. Aparecem o rebordo das costelas, a borda de fora dos músculos retos, o umbigo, as duas pontas ósseas da frente da bacia, o fígado com a vesícula biliar, o ceco com o apêndice inflamado e o cólon sigmoide.
+    Uma linha tracejada e fina vai da ponta óssea da bacia do lado direito do paciente até o umbigo.
+    Três discos lisos e translúcidos, do mesmo tamanho, nestas posições exatas:
+    - no encontro do rebordo das costelas com a borda de fora do músculo reto direito, sobre a vesícula;
+    - sobre a linha tracejada, no terço mais perto da ponta óssea da bacia, sobre o apêndice;
+    - no quadrante de baixo do lado esquerdo do paciente, sobre o cólon sigmoide.
+    Atenção: o lado direito do paciente fica à ESQUERDA da imagem. Os dois primeiros discos ficam do lado esquerdo da imagem, e o terceiro, do lado direito.
+  v:
+    - Dois discos estão do lado esquerdo da imagem e um do lado direito?
+    - O disco do apêndice está mais perto da bacia que do umbigo?
+- n: "27.3"
+  t: Os sinais do psoas e do obturador
+  lote: 1
+  f: "3:2"
+  p: |
+    Dois desenhos de um adulto com roupa leve, lado a lado. O músculo testado aparece em transparência, em vermelho tijolo, com o apêndice inflamado encostado nele.
+    - Desenho 1, psoas: paciente deitado sobre o lado ESQUERDO. O examinador, atrás dele, segura a bacia com uma mão e, com a outra, puxa a perna direita esticada para trás. O músculo psoas vai da coluna lombar até o alto do fêmur;
+    - Desenho 2, obturador: paciente deitado de costas, com o quadril e o joelho direitos dobrados em ângulo reto. O examinador segura o joelho e o tornozelo e gira a coxa para dentro, de modo que o pé vai para FORA. O músculo obturador interno está dentro da bacia.
+  v:
+    - No desenho 1 a perna de cima vai para trás?
+    - No desenho 2 o pé vai para fora, e não para dentro?
+- n: "27.4"
+  t: Sinal de Murphy
+  lote: 1
+  f: "3:2"
+  p: |
+    Paciente adulta deitada de costas, vista de cima e um pouco de lado, da cabeça ao quadril, com roupa leve levantada só no abdome. Os dedos da mão de um examinador comprimem o ponto em que o rebordo das costelas direitas encontra a borda do músculo reto. A pele é transparente e mostra o fígado e a vesícula biliar inflamada, avermelhada, que desceu na inspiração e encosta nos dedos. A paciente parou de inspirar no meio, com o rosto contraído de dor.
+  v:
+    - Os dedos estão embaixo das costelas, do lado direito dela?
+    - A vesícula encosta nos dedos?
+- n: "27.5"
+  t: "Punho-percussão lombar"
+  lote: 1
+  f: "3:2"
+  p: |
+    Paciente adulto sentado, visto de costas, dos ombros ao quadril, com o dorso descoberto. A pele é transparente e mostra as últimas costelas, a coluna e os dois rins. O examinador bate de leve, com a borda da mão fechada, do lado do dedo mínimo, no ângulo entre a última costela e a coluna. A outra mão dele apoia o ombro do paciente.
+  v:
+    - O golpe é com a lateral da mão fechada?
+    - O ponto fica entre a última costela e a coluna, sobre o rim?
