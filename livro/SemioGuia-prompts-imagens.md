@@ -22,17 +22,17 @@ Outro jeito: anexe este arquivo no ChatGPT e peça "Gere a Figura 5.1, seguindo 
 
 - **Mudou o estilo:** "Refaça no mesmo estilo da primeira imagem desta conversa: traço fino de nanquim marrom, aquarela leve e fundo creme liso #FFFBF7. Mantenha a cena igual."
 - **Apareceu texto:** "Apague todo texto, letra, número, seta e legenda da imagem. Não mude mais nada."
-- **Os lados estão trocados:** "Os lados estão trocados. O lado esquerdo do paciente fica à DIREITA da imagem. Corrija só isso e mantenha o resto igual."
+- **Lados trocados:** "Os lados estão trocados. O lado esquerdo do paciente fica à DIREITA da imagem. Corrija só isso e mantenha o resto igual."
 - **Apareceu cenário:** "Tire o cenário, os móveis e a sombra no chão que eu não pedi. O fundo é creme liso, #FFFBF7. Mantenha o resto igual."
-- **Ficou com cara de 3D:** "Está com aparência de 3D. Refaça como desenho à mão: linha fina de nanquim marrom e aquarela transparente, sem reflexos e sem degradê digital."
+- **Cara de 3D:** "Está com aparência de 3D. Refaça como desenho à mão: linha fina de nanquim marrom e aquarela transparente, sem reflexos e sem degradê digital."
 - **Cortou a borda:** "Afaste a cena até sobrar 10% de margem livre em volta de tudo. Mantenha o resto igual."
-- **Os desenhos se misturaram:** "Separe os desenhos, na mesma escala e na ordem que eu pedi, com um espaço vazio entre eles. Mantenha o estilo."
+- **Desenhos misturados:** "Separe os desenhos, na mesma escala e na ordem que eu pedi, com um espaço vazio entre eles. Mantenha o estilo."
 
 ## O que não está aqui
 
-- Os gráficos e esquemas com números ou nomes: ondas de pulso, curvas de febre, ritmos respiratórios, sopros no ciclo, teste do relógio, curva de crescimento. Eu desenho esses em vetor, com as medidas certas.
+- Gráficos e esquemas com números ou nomes: ondas de pulso, curvas de febre, ritmos respiratórios, sopros no ciclo, teste do relógio, curva de crescimento. O Claude desenha em vetor, com as medidas certas.
 - O Dino, que usa só as poses oficiais da marca.
-- Os rótulos, as setas e as linhas de chamada. Eu coloco no livro, em cima da imagem limpa.
+- Rótulos, setas e linhas de chamada. Entram no livro, por cima da imagem limpa.
 - Imagens de puberdade e da genitália externa. O livro usa peças de anatomia em corte e esquemas simples.
 
 ---
@@ -3880,9 +3880,9 @@ Proibido: qualquer texto, letra, número, seta ou legenda; logotipo ou marca d'�
 
 Composição centralizada com 10% de margem livre em volta, para eu acrescentar os rótulos depois. Imagem em alta resolução.
 
-Duas pernas de adultos deitados de bruços, com os pés para fora da maca, vistas de lado, uma embaixo da outra. A mão de um examinador aperta o meio da panturrilha. O músculo e o tendão do calcâneo aparecem em transparência.
-- Perna de cima, tendão inteiro: com o aperto, a ponta do pé se move para baixo, afastando-se da canela;
-- Perna de baixo, tendão rompido: há uma falha no tendão, 2 a 6 cm acima do calcanhar, e o pé não se move.
+Duas pernas de adultos deitados de bruços, com os pés para fora da maca, vistas de lado, uma embaixo da outra. A mão de um examinador aperta o meio da panturrilha. O músculo e o tendão do calcâneo aparecem em transparência. Uma linha tracejada e fina mostra o pé em repouso, com a ponta virada para o chão.
+- Perna de cima, tendão inteiro: com o aperto, a ponta do pé saiu da linha tracejada, afastou-se da canela e aponta para longe do corpo;
+- Perna de baixo, tendão rompido: há uma falha no tendão, 2 a 6 cm acima do calcanhar, e o pé continua parado sobre a linha tracejada.
 
 Formato: paisagem, 3:2.
 ```
@@ -3890,6 +3890,7 @@ Formato: paisagem, 3:2.
 Confira antes de aceitar:
 
 - O paciente está de bruços, com o pé para fora da maca?
+- Só o pé de cima saiu da linha tracejada?
 - A falha está um pouco acima do calcanhar?
 
 ### Figura 37.3: Os pontos ósseos que pedem radiografia

@@ -270,11 +270,12 @@
   lote: 1
   f: "3:2"
   p: |
-    Duas pernas de adultos deitados de bruços, com os pés para fora da maca, vistas de lado, uma embaixo da outra. A mão de um examinador aperta o meio da panturrilha. O músculo e o tendão do calcâneo aparecem em transparência.
-    - Perna de cima, tendão inteiro: com o aperto, a ponta do pé se move para baixo, afastando-se da canela;
-    - Perna de baixo, tendão rompido: há uma falha no tendão, 2 a 6 cm acima do calcanhar, e o pé não se move.
+    Duas pernas de adultos deitados de bruços, com os pés para fora da maca, vistas de lado, uma embaixo da outra. A mão de um examinador aperta o meio da panturrilha. O músculo e o tendão do calcâneo aparecem em transparência. Uma linha tracejada e fina mostra o pé em repouso, com a ponta virada para o chão.
+    - Perna de cima, tendão inteiro: com o aperto, a ponta do pé saiu da linha tracejada, afastou-se da canela e aponta para longe do corpo;
+    - Perna de baixo, tendão rompido: há uma falha no tendão, 2 a 6 cm acima do calcanhar, e o pé continua parado sobre a linha tracejada.
   v:
     - O paciente está de bruços, com o pé para fora da maca?
+    - Só o pé de cima saiu da linha tracejada?
     - A falha está um pouco acima do calcanhar?
 - n: "37.3"
   t: Os pontos ósseos que pedem radiografia

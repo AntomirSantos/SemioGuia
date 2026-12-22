@@ -1,0 +1,695 @@
+<title>Imagens do SemioGuia</title>
+<meta name="claude:search" content="Mesa de trabalho das 214 ilustrações do livro de semiologia. Cada figura tem o prompt completo para copiar no ChatGPT, as perguntas de conferência e o lugar para devolver a imagem pronta. O progresso fica guardado na página.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&family=Source+Serif+4:opsz,wght@8..60,400&display=swap">
+<style>
+:root{
+  color-scheme:light dark;
+  --mesa:light-dark(#E3ECEC,#0A1E25);
+  --folha:light-dark(#FFFEFC,#102C36);
+  --papel:#FFFBF7;
+  --nanquim:#4A3327;
+  --tinta:light-dark(#16272D,#E9F1F1);
+  --tinta-2:light-dark(#465A61,#A9BFC5);
+  --linha:light-dark(#C3D3D5,#2A4F5A);
+  --petroleo:light-dark(#0F4C5C,#93D3DF);
+  --petroleo-forte:light-dark(#0A3947,#B4E3EB);
+  --sobre:light-dark(#FFFFFF,#06222B);
+  --leve:light-dark(#EEF4F4,#1B3F4B);
+  --pronta:light-dark(#146F48,#69D8A6);
+  --erro:light-dark(#A32F1C,#FF9F90);
+  --raio:14px;
+}
+:root[data-theme="light"]{color-scheme:light}
+:root[data-theme="dark"]{color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--mesa);color:var(--tinta);
+  font:500 16px/1.5 Nunito,system-ui,sans-serif;
+  padding:14px max(5vw,16px,env(safe-area-inset-right,0px)) 96px max(5vw,16px,env(safe-area-inset-left,0px));
+}
+.tudo{max-width:1240px;margin:0 auto}
+h1,h2,h3,h4,p,ul,ol{margin:0}
+h1,h2,h3,h4{text-wrap:balance;line-height:1.2;font-weight:800}
+button,input{font:inherit;color:inherit}
+[hidden]{display:none!important}
+.oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+:focus-visible{outline:3px solid var(--petroleo);outline-offset:2px;border-radius:8px}
+svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+
+claude-header{display:flex;align-items:center;gap:12px;min-height:44px;--claude-color:var(--petroleo);--claude-font-family:Nunito,system-ui,sans-serif}
+.marca{font-weight:800;color:var(--petroleo);margin-right:auto}
+.topo{display:grid;gap:14px;margin:10px 0 22px}
+.topo h1{font-size:clamp(1.9rem,1.4rem + 2.2vw,2.75rem);letter-spacing:-.015em}
+.topo p{margin-top:6px;max-width:56ch;color:var(--tinta-2);font-size:1.05rem}
+.placar{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:baseline;font-variant-numeric:tabular-nums}
+.placar b{font-weight:800;font-size:1.35rem;color:var(--petroleo)}
+.placar span{color:var(--tinta-2)}
+
+.bancada{display:grid;gap:26px}
+.folha{background:var(--folha);border:1px solid var(--linha);border-radius:var(--raio);padding:18px;min-width:0}
+
+.onde{display:flex;align-items:flex-start;gap:8px}
+.onde p{margin-right:auto;font-size:.95rem;color:var(--tinta-2);padding-top:10px}
+.quad{display:inline-grid;place-items:center;width:44px;height:44px;border:1px solid var(--linha);background:none;border-radius:10px;cursor:pointer;color:var(--petroleo)}
+.quad:hover{background:var(--leve);border-color:var(--petroleo)}
+.figura-n{color:var(--parte);font-weight:800;margin-top:6px}
+.folha h2{font-size:clamp(1.35rem,1.15rem + .9vw,1.75rem);outline:none;margin-top:2px}
+.ficha{color:var(--tinta-2);font-size:.95rem;margin-top:6px}
+.ficha code{font:inherit;font-weight:700;color:var(--tinta);white-space:nowrap}
+
+.acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:10px 18px;border-radius:11px;border:1px solid var(--linha);background:none;color:var(--petroleo);font-weight:700;cursor:pointer;text-decoration:none;text-align:center}
+.bt:hover{border-color:var(--petroleo);background:var(--leve)}
+.acoes .bt{flex:1 1 auto}
+.bt.cheio{background:var(--petroleo);border-color:var(--petroleo);color:var(--sobre)}
+.acoes .bt.cheio{flex:3 1 220px}
+.bt.cheio:hover{background:var(--petroleo-forte);border-color:var(--petroleo-forte)}
+.bt:disabled{opacity:.55;cursor:default}
+.bt.texto{border-color:transparent;padding-inline:8px;min-height:44px;font-size:.95rem}
+.bt.texto:hover{text-decoration:underline;background:none}
+.bt.perigo{color:var(--erro)}
+
+.chapa{position:relative;margin:18px auto 0;background:var(--papel);color:var(--nanquim);border:1px solid color-mix(in srgb,var(--nanquim) 45%,var(--papel));border-radius:4px;width:min(100%,calc(var(--teto,380px)*var(--prop)));aspect-ratio:var(--prop);display:grid;place-items:center;overflow:hidden}
+.chapa::before{content:"";position:absolute;inset:10%;border:1px dashed color-mix(in srgb,var(--nanquim) 38%,var(--papel));border-radius:2px;pointer-events:none}
+.chapa.com-imagem::before{display:none}
+.chapa.alvo{outline:3px solid var(--petroleo);outline-offset:3px}
+.chapa img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.chapa .miolo{position:relative;display:grid;justify-items:center;gap:10px;padding:14%;text-align:center;font-size:.95rem;line-height:1.35}
+.chapa .bt{color:#0F4C5C;border-color:#0F4C5C;background:#FFFEFC}
+.chapa .bt:hover{background:#E8F1F2}
+.chapa-pe{display:flex;flex-wrap:wrap;gap:2px 8px;justify-content:center;align-items:center;margin-top:8px;min-height:0}
+.nota{color:var(--tinta-2);font-size:.95rem;text-align:center}
+.nota.ruim{color:var(--erro)}
+
+.folha h3{font-size:1.05rem;margin:22px 0 8px}
+.confere{padding-left:20px;display:grid;gap:6px}
+.confere li::marker{color:var(--petroleo)}
+.manter{display:flex;gap:10px;align-items:center;min-height:44px;margin-top:6px;color:var(--tinta-2);font-size:.95rem;cursor:pointer}
+.manter input{width:20px;height:20px;margin:0;flex:none;accent-color:var(--petroleo);cursor:pointer}
+.frases{display:flex;flex-wrap:wrap;gap:8px}
+.frases .bt{min-height:44px;padding:8px 14px;font-size:.95rem}
+details.prompt{margin-top:20px;border-top:1px solid var(--linha)}
+details.prompt summary{cursor:pointer;min-height:48px;display:flex;align-items:center;gap:8px;font-weight:700;color:var(--petroleo);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary .gira{transition:transform .18s}
+details[open]>summary .gira{transform:rotate(90deg)}
+.texto-prompt{font:400 1.0625rem/1.6 "Source Serif 4",Georgia,serif;white-space:pre-wrap;overflow-wrap:anywhere;max-width:68ch;padding-bottom:10px}
+.resto{display:flex;flex-wrap:wrap;gap:0 10px;border-top:1px solid var(--linha);padding-top:8px;margin-top:4px}
+
+.indice{min-width:0}
+.indice h2{font-size:1.4rem}
+.filtros{display:grid;gap:12px;margin:12px 0 16px}
+.campo{display:grid;gap:4px}
+.campo label{font-weight:700;font-size:.95rem}
+.campo input{width:100%;min-height:48px;border:1px solid var(--linha);border-radius:11px;background:var(--folha);padding:10px 14px;font-size:1rem}
+.campo input::placeholder{color:var(--tinta-2);opacity:1}
+fieldset{border:0;padding:0;margin:0;min-width:0;display:flex;flex-wrap:wrap;gap:8px}
+legend{padding:0;margin-bottom:4px;font-weight:700;font-size:.95rem}
+.opcao{position:relative;display:inline-flex}
+.opcao input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.opcao span{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:8px 14px;border:1px solid var(--linha);border-radius:11px;background:var(--folha);font-weight:700;font-variant-numeric:tabular-nums}
+.opcao input:checked+span{background:var(--petroleo);border-color:var(--petroleo);color:var(--sobre)}
+.opcao input:focus-visible+span{outline:3px solid var(--petroleo);outline-offset:2px}
+.opcao:hover span{border-color:var(--petroleo)}
+
+.partes{display:grid;gap:10px}
+.parte{background:var(--folha);border:1px solid var(--linha);border-radius:var(--raio)}
+.parte>summary{list-style:none;cursor:pointer;padding:13px 14px;display:grid;grid-template-columns:20px 1fr auto;gap:8px 10px;align-items:center}
+.parte>summary .gira{color:var(--parte)}
+.parte>summary h3{font-size:1.05rem;margin:0}
+.parte>summary .conta{font-variant-numeric:tabular-nums;color:var(--tinta-2);font-size:.95rem;white-space:nowrap}
+.fita{grid-column:2/-1;display:flex;flex-wrap:wrap;gap:3px}
+.fita i{height:11px;width:16px;border:1.5px solid var(--parte);border-radius:2px}
+.fita i.q{width:11px}.fita i.r{width:8px}
+.fita i.ok{background:var(--parte)}
+.fita i.cl{background:repeating-linear-gradient(135deg,var(--parte) 0 1.5px,transparent 1.5px 4px)}
+.fita i.fora{opacity:.32}
+.grupo{padding:0 8px 8px}
+.grupo h4{font-size:.95rem;color:var(--tinta-2);font-weight:700;padding:10px 6px 4px}
+.linha{display:grid;grid-template-columns:56px 1fr 24px;gap:12px;align-items:center;width:100%;min-height:60px;padding:6px;border:0;background:none;border-radius:10px;text-align:left;cursor:pointer}
+.linha:hover{background:var(--leve)}
+.linha[aria-current="true"]{background:color-mix(in srgb,var(--parte) 14%,var(--folha))}
+.mini{justify-self:center;display:grid;place-items:center;height:44px;aspect-ratio:var(--prop);max-width:56px;background:var(--papel);border:1px solid color-mix(in srgb,#4A3327 40%,#FFFBF7);border-radius:3px;overflow:hidden;color:#4A3327;font-weight:700;font-size:.8125rem;font-variant-numeric:tabular-nums}
+.mini.larga{height:38px}
+.mini img{width:100%;height:100%;object-fit:cover}
+.linha b{font-weight:700;display:block;line-height:1.3;overflow-wrap:anywhere}
+.linha small{font-size:.875rem;color:var(--tinta-2)}
+.linha svg{color:var(--pronta)}
+.vazio{padding:22px 4px;display:grid;gap:10px;justify-items:start}
+
+.ajuda{margin-top:34px;display:grid;gap:26px;border-top:1px solid var(--linha);padding-top:26px}
+.ajuda h2{font-size:1.2rem;margin-bottom:10px}
+.ajuda ul{padding-left:20px;display:grid;gap:8px;max-width:64ch}
+.ajuda li::marker{color:var(--petroleo)}
+.ajuda .bt{display:flex;width:fit-content;padding-left:0}
+.espaco{color:var(--tinta-2);font-size:.95rem;font-variant-numeric:tabular-nums}
+
+.recado{position:fixed;z-index:5;left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));margin:auto;width:fit-content;max-width:min(560px,calc(100% - 32px));background:light-dark(#0A3947,#DDF1F4);color:light-dark(#FFFFFF,#06222B);padding:12px 18px;border-radius:12px;font-weight:700;box-shadow:0 8px 28px rgb(0 0 0/.28);pointer-events:none;transition:opacity .18s,transform .18s}
+.recado[data-some]{opacity:0;transform:translateY(8px)}
+.recado.ruim{background:light-dark(#8C2614,#FFD9D2);color:light-dark(#FFFFFF,#4A0F05)}
+.faixa{background:var(--folha);border:1px solid var(--linha);border-radius:11px;padding:12px 16px;margin-bottom:18px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+
+@media (min-width:1000px){
+  .topo{grid-template-columns:1fr auto;align-items:end;margin-bottom:26px}
+  .placar{flex-direction:column;gap:0;align-items:flex-end}
+  .bancada{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);align-items:start;gap:30px}
+  .mesa{position:sticky;top:min(16px,calc(100vh - var(--alt,0px) - 16px));padding:24px}
+  .ajuda{grid-template-columns:1fr 1fr}
+  .espaco{grid-column:1/-1}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="copiar" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></symbol>
+  <symbol id="visto" viewBox="0 0 24 24"><path d="M4.5 12.5l5 5L19.5 7"/></symbol>
+  <symbol id="enviar" viewBox="0 0 24 24"><path d="M12 15V4M7.5 8.5L12 4l4.5 4.5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></symbol>
+  <symbol id="fora" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol id="antes" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="depois" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="lapis" viewBox="0 0 24 24"><path d="M4 20l1-4L16.5 4.5a1.8 1.8 0 0 1 2.6 0l.4.4a1.8 1.8 0 0 1 0 2.6L8 19l-4 1z"/></symbol>
+</svg>
+
+<div class="tudo">
+  <claude-header><span class="marca">SemioGuia, o livro</span></claude-header>
+  <header class="topo">
+    <div>
+      <h1>Imagens do livro</h1>
+      <p>Copie o prompt, gere no ChatGPT e devolva a imagem aqui. As prontas entram no livro com rótulos e setas.</p>
+    </div>
+    <div class="placar" id="placar" aria-live="polite">
+      <div><b id="n-ess">0</b> <span id="t-ess">essenciais prontas</span></div>
+      <div><b id="n-tot">0</b> <span id="t-tot">no total</span></div>
+    </div>
+  </header>
+
+  <div class="faixa" id="faixa" role="status" hidden><span id="faixa-t"></span><button class="bt texto" id="faixa-b" type="button" hidden>Tentar de novo</button></div>
+
+  <main class="bancada" id="bancada" hidden>
+    <section class="folha mesa" id="mesa" aria-labelledby="titulo">
+      <div class="onde">
+        <p id="onde"></p>
+        <button class="quad" id="b-antes" type="button" aria-label="Figura anterior"><svg class="i"><use href="#antes"/></svg></button>
+        <button class="quad" id="b-depois" type="button" aria-label="Figura seguinte"><svg class="i"><use href="#depois"/></svg></button>
+      </div>
+      <p class="figura-n" id="numero"></p>
+      <h2 id="titulo" tabindex="-1"></h2>
+      <p class="ficha" id="ficha"></p>
+
+      <div class="acoes" id="acoes">
+        <button class="bt cheio" id="b-seguinte" type="button" hidden></button>
+        <button class="bt cheio" id="b-copiar" type="button"><svg class="i"><use href="#copiar"/></svg><span>Copiar prompt</span></button>
+        <a class="bt" id="b-chatgpt" href="https://chatgpt.com/" target="_blank" rel="noopener"><svg class="i"><use href="#fora"/></svg>Abrir o ChatGPT</a>
+      </div>
+
+      <label class="manter"><input type="checkbox" id="manter"><span>Começar pedindo o mesmo estilo da imagem anterior</span></label>
+
+      <div class="chapa" id="chapa"></div>
+      <div class="chapa-pe" id="chapa-pe"></div>
+      <input class="oculto" id="arquivo" type="file" accept="image/png,image/jpeg,image/webp" tabindex="-1" aria-hidden="true">
+
+      <h3>Confira antes de aceitar</h3>
+      <ul class="confere" id="confere"></ul>
+
+      <h3>Saiu errado? Copie a correção</h3>
+      <div class="frases" id="frases"></div>
+
+      <details class="prompt" id="d-prompt">
+        <summary><svg class="i gira"><use href="#depois"/></svg>Ler o prompt completo</summary>
+        <p class="texto-prompt" id="texto-prompt" tabindex="-1"></p>
+      </details>
+      <div class="resto" id="resto"></div>
+    </section>
+
+    <section class="indice" aria-labelledby="t-indice">
+      <h2 id="t-indice">Todas as figuras</h2>
+      <div class="filtros">
+        <div class="campo">
+          <label for="busca">Buscar</label>
+          <input id="busca" type="search" placeholder="Tema, capítulo ou número" autocomplete="off" enterkeyhint="search">
+        </div>
+        <fieldset id="lotes"><legend>Mostrar</legend></fieldset>
+        <div><label class="opcao"><input type="checkbox" id="faltam"><span>Só as que faltam</span></label></div>
+      </div>
+      <div class="partes" id="partes"></div>
+      <div class="vazio" id="vazio" hidden><p>Nenhuma figura com esse filtro.</p><button class="bt" id="limpar" type="button">Limpar filtros</button></div>
+    </section>
+  </main>
+
+  <section class="ajuda" id="ajuda" hidden>
+    <div>
+      <h2>Para o livro sair com um traço só</h2>
+      <ul>
+        <li>Gere tudo na mesma conversa do ChatGPT. A partir da segunda imagem, o prompt já começa pedindo o mesmo estilo da anterior.</li>
+        <li>Comece pelas essenciais. Todo capítulo tem pelo menos uma.</li>
+        <li>Se algo sair errado, peça uma correção por vez.</li>
+        <li>No computador, dá para colar a imagem com Ctrl+V ou arrastar para a moldura.</li>
+        <li>Para enviar várias de uma vez, use nos arquivos o nome indicado em cada figura. <button class="bt texto" id="b-varias" type="button"><svg class="i"><use href="#enviar"/></svg>Enviar várias</button></li>
+      </ul>
+      <input class="oculto" id="varias" type="file" accept="image/png,image/jpeg,image/webp" multiple tabindex="-1" aria-hidden="true">
+    </div>
+    <div>
+      <h2>O que não precisa ser gerado</h2>
+      <ul id="fora-lista"></ul>
+    </div>
+    <p class="espaco" id="espaco" hidden></p>
+  </section>
+</div>
+<div class="recado" id="recado" role="status" data-some></div>
+
+<script>
+{
+document.documentElement.lang = 'pt-BR';
+const $ = id => document.getElementById(id);
+const CORES = {0:'#0F4C5C',1:'#6A1DA5',2:'#2F74BC',3:'#A94F73',4:'#C04040',5:'#2C7F61',6:'#A86A12',7:'#4C7A2C',8:'#A83399',9:'#1717E8',10:'#3D69E1',11:'#77770A',12:'#117E87',13:'#0F4C5C'};
+const PROP = {'1:1':'1','3:2':'1.5','2:3':'.6667'};
+const MANTER = 'Mantenha o mesmo estilo da imagem anterior.';
+const NOME = /(capa|abertura-\d\d|fig-\d\d-\d)/;
+const calmo = matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+let D = null, figuras = [], porId = new Map(), linhas = new Map(), tacos = new Map();
+let estados = new Map(), envios = new Map(), filas = new Map();
+let modo = 'carregando';           // carregando | vivo | local
+let colecao = null, cofre = null, soLeitura = false;
+let chaveChapa = '', atual = null, escolheu = false, confirmando = false, aviso = null;
+const filtro = {lote:'1', faltam:false, busca:''};
+
+/* utilidades */
+const guarda = {
+  ler(k){ try { return localStorage.getItem('semio-imagens:' + k) } catch { return null } },
+  por(k, v){ try { localStorage.setItem('semio-imagens:' + k, v) } catch {} }
+};
+let manter = guarda.ler('manter');
+const espera = ms => new Promise(r => setTimeout(r, ms));
+function el(tag, props = {}, ...filhos){
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) {
+    if (k === 'class') e.className = v;
+    else if (k === 'style') e.style.cssText = v;
+    else if (k.startsWith('on')) e.addEventListener(k.slice(2), v);
+    else if (v === true) e.setAttribute(k, '');
+    else if (v !== false && v != null) e.setAttribute(k, v);
+  }
+  e.append(...filhos.filter(f => f != null));
+  return e;
+}
+function icone(nome, extra = ''){
+  const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  s.setAttribute('class', 'i ' + extra); s.setAttribute('aria-hidden', 'true');
+  const u = document.createElementNS('http://www.w3.org/2000/svg', 'use');
+  u.setAttribute('href', '#' + nome); s.append(u); return s;
+}
+const semAcento = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const corParte = p => `--parte:light-dark(${CORES[p]},color-mix(in oklab,${CORES[p]} 48%,white))`;
+const rotulo = n => /^\d/.test(n) ? 'Figura ' + n : n;
+const curto = n => n === 'Capa' ? '' : n.replace('Abertura ', 'A');
+const resolvida = id => { const e = estados.get(id); return !!e && !!(e.feita || e.claude) };
+const querManter = () => manter === null ? [...estados.values()].some(e => e.feita) : manter === '1';
+const montar = f => `${querManter() ? MANTER + '\n\n' : ''}${D.estilo}\n\n${f.p}\n\n${D.formatos[f.f][1]}`;
+
+let relogio = 0;
+function recado(texto, ruim = false){
+  const r = $('recado');
+  r.textContent = texto; r.classList.toggle('ruim', ruim);
+  r.setAttribute('role', ruim ? 'alert' : 'status');
+  delete r.dataset.some;
+  clearTimeout(relogio); relogio = setTimeout(() => { r.dataset.some = '' }, ruim || texto.length > 60 ? 7000 : 3200);
+}
+async function copiar(texto){
+  try { await navigator.clipboard.writeText(texto); return true } catch {}
+  const t = el('textarea', {readonly:true, style:'position:fixed;top:0;left:0;opacity:0', 'aria-hidden':'true'});
+  const foco = document.activeElement;
+  t.value = texto; document.body.append(t); t.select(); t.setSelectionRange(0, texto.length);
+  let ok = false; try { ok = document.execCommand('copy') } catch {}
+  t.remove(); foco?.focus?.({preventScroll:true});
+  return ok;
+}
+
+/* escolha da figura */
+let volta = 0;
+function botaoCopiar(){ clearTimeout(volta); $('b-copiar').replaceChildren(icone('copiar'), el('span', {}, 'Copiar prompt')) }
+function ordemVisivel(){ return figuras.filter(f => filtro.lote === '0' || String(f.lote) === filtro.lote) }
+function proximaQueFalta(){
+  const lista = ordemVisivel(); if (!lista.length) return null;
+  const pos = figuras.indexOf(porId.get(atual));
+  const depois = lista.filter(f => figuras.indexOf(f) > pos), antes = lista.filter(f => figuras.indexOf(f) < pos);
+  return [...depois, ...antes].find(f => !resolvida(f.id)) || null;
+}
+function escolher(id, {rolar = true} = {}){
+  if (!porId.has(id)) return;
+  if (atual) linhas.get(atual)?.removeAttribute('aria-current');
+  atual = id; confirmando = false; aviso = null; botaoCopiar();
+  linhas.get(id)?.setAttribute('aria-current', 'true');
+  guarda.por('ultima', id);
+  try { history.replaceState(null, '', '#' + id) } catch {}
+  pintarMesa();
+  if (rolar) {
+    const alto = $('mesa').getBoundingClientRect();
+    if (alto.top < 0 || alto.top > innerHeight * .4) $('mesa').scrollIntoView({behavior: calmo ? 'auto' : 'smooth', block:'start'});
+    $('titulo').focus({preventScroll:true});
+  }
+}
+
+/* mesa de trabalho */
+function pintarMesa(){
+  const f = porId.get(atual), i = figuras.indexOf(f);
+  $('mesa').style.cssText = corParte(f.parte) + ';--alt:' + ($('mesa').style.getPropertyValue('--alt') || '0px');
+  const parte = D.partes.find(p => p[0] === f.parte)[1];
+  $('onde').textContent = f.lote === 3 ? 'Abertura das partes' : f.cap && f.cap !== 'Antes de começar' && f.cap !== 'O roteiro completo' ? f.cap : (f.parte ? `Parte ${f.parte}: ${parte}` : f.cap || parte);
+  $('numero').textContent = rotulo(f.n);
+  $('titulo').textContent = f.t;
+  $('ficha').replaceChildren(`${D.formatos[f.f][0]} ${f.f}, ${D.lotes[f.lote].toLowerCase()}. Salve como `, el('code', {}, f.id + '.png'));
+  $('confere').replaceChildren(...f.v.map(q => el('li', {}, q)));
+  chaveChapa = '';
+  $('b-antes').disabled = i === 0; $('b-depois').disabled = i === figuras.length - 1;
+  pintarEstado();
+}
+function dataCurta(iso){ const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString('pt-BR', {day:'numeric', month:'long'}) }
+function pintarEstado(){
+  const f = porId.get(atual); if (!f) return;
+  const e = estados.get(atual) || {}, envio = envios.get(atual);
+  const podeEnviar = !!cofre && modo === 'vivo' && !soLeitura, podeMarcar = modo !== 'carregando' && !soLeitura;
+
+  const seg = resolvida(atual) && !envio ? proximaQueFalta() : null;
+  $('b-seguinte').hidden = !seg;
+  if (seg) $('b-seguinte').replaceChildren(icone('copiar'), el('span', {}, `Copiar a próxima, ${rotulo(seg.n)}`));
+  $('b-copiar').classList.toggle('cheio', !seg);
+  $('manter').checked = querManter();
+  if ($('texto-prompt').textContent !== montar(f)) $('texto-prompt').textContent = montar(f);
+
+  const chave = JSON.stringify([atual, e, envio, confirmando, aviso, modo, podeEnviar, podeMarcar]);
+  if (chave === chaveChapa) return;
+  chaveChapa = chave;
+
+  const ch = $('chapa'), pe = $('chapa-pe');
+  ch.style.cssText = `--prop:${PROP[f.f]}`;
+  ch.classList.toggle('com-imagem', !!e.asset && !envio);
+  const nos = [], base = [];
+  if (envio) nos.push(el('div', {class:'miolo'}, envio));
+  else if (e.asset) {
+    const im = el('img', {src:'/_blob/' + encodeURIComponent(e.asset), alt:`${rotulo(f.n)}: ${f.t}`});
+    im.addEventListener('error', () => { ch.classList.remove('com-imagem'); ch.replaceChildren(el('div', {class:'miolo'}, 'A imagem está guardada, mas não carregou agora.')) });
+    nos.push(im);
+    if (podeEnviar) {
+      if (confirmando) base.push(el('span', {class:'nota'}, 'Tirar esta imagem?'),
+        el('button', {class:'bt texto perigo', type:'button', onclick: tirarImagem}, 'Tirar'),
+        el('button', {class:'bt texto', type:'button', onclick: () => { confirmando = false; pintarEstado(); $('b-tirar')?.focus() }}, 'Manter'));
+      else base.push(el('button', {class:'bt texto', type:'button', onclick: () => $('arquivo').click()}, 'Trocar imagem'),
+        el('button', {class:'bt texto', id:'b-tirar', type:'button', onclick: () => { confirmando = true; pintarEstado(); $('chapa-pe').querySelector('.perigo')?.focus() }}, 'Tirar imagem'));
+    }
+  } else {
+    const m = el('div', {class:'miolo'});
+    if (e.claude) m.append('Esta fica com o Claude, em vetor.');
+    else if (e.feita) m.append(`Marcada como pronta${dataCurta(e.em) ? ' em ' + dataCurta(e.em) : ''}, sem a imagem aqui.`);
+    if (podeEnviar) m.append(el('button', {class:'bt', type:'button', onclick: () => $('arquivo').click()}, icone('enviar'), 'Enviar imagem'));
+    else if (!e.claude && !e.feita) m.append(modo === 'carregando' ? 'Abrindo o seu progresso.' : 'A linha tracejada é a margem livre de 10%.');
+    nos.push(m);
+  }
+  if (aviso && aviso.id === atual) base.unshift(el('p', {class:'nota' + (aviso.ruim ? ' ruim' : ''), style:'flex-basis:100%'}, aviso.texto));
+  ch.replaceChildren(...nos); pe.replaceChildren(...base);
+
+  const r = $('resto'), outros = [];
+  if (podeMarcar && !envio && !e.asset) {
+    if (e.feita || e.claude) outros.push(el('button', {class:'bt texto', type:'button', onclick: () => marcar(null)}, 'Voltar para as que faltam'));
+    else outros.push(
+      el('button', {class:'bt texto', type:'button', onclick: () => marcar('feita')}, 'Marcar como pronta sem enviar'),
+      el('button', {class:'bt texto', type:'button', onclick: () => marcar('claude')}, 'Não deu certo, deixar para o Claude'));
+  }
+  r.replaceChildren(...outros); r.hidden = !outros.length;
+}
+
+/* índice */
+function pintarIndice(){
+  const casa = $('partes'); casa.replaceChildren(); linhas.clear(); tacos.clear();
+  for (const [p, nome] of D.partes) {
+    const fs = figuras.filter(f => f.parte === p); if (!fs.length) continue;
+    const fita = el('span', {class:'fita', 'aria-hidden':'true'});
+    for (const f of fs) { const i = el('i', {class: f.f === '1:1' ? 'q' : f.f === '2:3' ? 'r' : ''}); tacos.set(f.id, i); fita.append(i) }
+    const corpo = el('div', {class:'grupo'});
+    let cap = null;
+    for (const f of fs) {
+      if (f.cap && f.cap !== cap) { cap = f.cap; corpo.append(el('h4', {'data-cap': cap}, cap)) }
+      const mini = el('span', {class:'mini' + (f.f === '3:2' ? ' larga' : ''), style:`--prop:${PROP[f.f]}`}, curto(f.n));
+      const b = el('button', {class:'linha', type:'button', onclick: () => { escolheu = true; escolher(f.id) }},
+        mini, el('span', {}, el('b', {}, f.t), el('small', {}, '')), el('span', {}));
+      linhas.set(f.id, b); corpo.append(b);
+    }
+    const s = el('summary', {}, icone('depois', 'gira'), el('h3', {}, p ? `${p}. ${nome}` : nome), el('span', {class:'conta'}), fita);
+    casa.append(el('details', {class:'parte', 'data-p': p, style: corParte(p)}, s, corpo));
+  }
+}
+function atualizarLinha(f){
+  const b = linhas.get(f.id), e = estados.get(f.id) || {}, t = tacos.get(f.id);
+  const [mini, texto, fim] = b.children;
+  t.classList.toggle('ok', !!e.feita); t.classList.toggle('cl', !!e.claude && !e.feita);
+  texto.lastChild.textContent = `${D.formatos[f.f][0]}, ${D.lotes[f.lote].toLowerCase()}` + (e.feita ? ', pronta' : e.claude ? ', com o Claude' : '');
+  const chave = e.mini || '';
+  if (mini.dataset.mini !== chave) {
+    mini.dataset.mini = chave;
+    if (chave) { const im = el('img', {src:'/_blob/' + encodeURIComponent(chave), alt:'', loading:'lazy'}); im.addEventListener('error', () => mini.replaceChildren(curto(f.n))); mini.replaceChildren(im) }
+    else mini.replaceChildren(curto(f.n));
+  }
+  const marca = e.feita ? 'visto' : e.claude ? 'lapis' : '';
+  if (fim.dataset.m !== marca) { fim.dataset.m = marca; fim.replaceChildren(...(marca ? [icone(marca)] : [])) }
+}
+function atualizarTudo(){
+  figuras.forEach(atualizarLinha);
+  const conta = (fs) => fs.filter(f => resolvida(f.id)).length;
+  const ess = figuras.filter(f => f.lote === 1);
+  $('n-ess').textContent = modo === 'carregando' ? '…' : conta(ess);
+  $('t-ess').textContent = `de ${ess.length} essenciais prontas`;
+  $('n-tot').textContent = modo === 'carregando' ? '…' : conta(figuras);
+  $('t-tot').textContent = `de ${figuras.length} no total`;
+  filtrar(); pintarEstado();
+}
+function filtrar(){
+  const q = semAcento(filtro.busca.trim()), termos = q.split(/\s+/).filter(Boolean);
+  let total = 0;
+  for (const d of $('partes').children) {
+    const fs = figuras.filter(f => f.parte === +d.dataset.p);
+    let vis = 0, prontas = 0, base = 0; const caps = new Set();
+    for (const f of fs) {
+      const noLote = filtro.lote === '0' || String(f.lote) === filtro.lote;
+      const bate = termos.every(t => f.busca.includes(t));
+      const mostra = (q ? bate : noLote) && (!filtro.faltam || !resolvida(f.id));
+      linhas.get(f.id).hidden = !mostra;
+      tacos.get(f.id).classList.toggle('fora', q ? !bate : !noLote);
+      if (mostra) { vis++; if (f.cap) caps.add(f.cap) }
+      if (q ? bate : noLote) { base++; if (resolvida(f.id)) prontas++ }
+    }
+    d.hidden = !vis; total += vis;
+    d.querySelectorAll('h4').forEach(h => { h.hidden = !caps.has(h.dataset.cap) });
+    d.querySelector('.conta').textContent = modo === 'carregando' ? `${base}` : `${prontas} de ${base}`;
+    if (q) d.open = !!vis;
+  }
+  $('vazio').hidden = total > 0;
+}
+
+/* gravação */
+async function tentar(fn){
+  try { return await fn() }
+  catch (e) { if (e?.code === 'unavailable' || e?.code === 'store_unavailable') { await espera(600 + Math.random() * 900); return fn() } throw e }
+}
+function gravar(id, dados){
+  if (modo === 'local') {
+    dados ? estados.set(id, dados) : estados.delete(id);
+    guarda.por('estados', JSON.stringify([...estados])); atualizarTudo(); return Promise.resolve();
+  }
+  const p = (filas.get(id) || Promise.resolve()).catch(() => {}).then(() => tentar(() => dados ? colecao.doc(id).set(dados) : colecao.doc(id).delete()));
+  filas.set(id, p); return p;
+}
+const ERROS = {
+  too_large:'A imagem passa de 32 MB. Exporte uma versão menor.',
+  quota_or_state:'O espaço da página acabou. Peça ao Claude para baixar as imagens e liberar lugar.',
+  quota_exceeded:'O espaço da página acabou. Peça ao Claude para baixar as imagens e liberar lugar.',
+  rate_limited:'Muitos envios seguidos. Espere um minuto e tente de novo.',
+  resource_exhausted:'Muitas mudanças seguidas. Espere um minuto e tente de novo.',
+  upstream_auth:'Sua sessão expirou. Recarregue a página e entre de novo.',
+  not_granted:'Esta conta não pode enviar imagens nesta página.',
+  revoked:'A página perdeu o acesso ao progresso. Recarregue para continuar.',
+  imagem:'Não consegui abrir esse arquivo. Envie um PNG, JPG ou WebP.'
+};
+const mensagem = e => e?.code === 'unsupported_type' ? e.message : ERROS[e?.code] || 'Não consegui guardar. Confira a internet e tente de novo.';
+
+async function marcar(tipo){
+  const id = atual;
+  try {
+    await gravar(id, tipo ? {[tipo]: true, em: new Date().toISOString()} : null);
+    recado(tipo === 'feita' ? `${rotulo(porId.get(id).n)} marcada como pronta.` : tipo ? `${rotulo(porId.get(id).n)} fica com o Claude.` : `${rotulo(porId.get(id).n)} voltou para as que faltam.`);
+  } catch (e) {
+    if (e?.code === 'invalid_argument') { soLeitura = true; pintarEstado(); recado('Você pode ver esta página, mas não mudar o progresso.', true) }
+    else recado(mensagem(e), true);
+  }
+}
+function desenhar(fonte, w, h, q){
+  const c = el('canvas'); c.width = w; c.height = h;
+  const g = c.getContext('2d'); g.fillStyle = '#FFFBF7'; g.fillRect(0, 0, w, h);
+  g.imageSmoothingQuality = 'high'; g.drawImage(fonte, 0, 0, w, h);
+  return new Promise((ok, no) => c.toBlob(b => b ? ok(b) : no({code:'imagem'}), 'image/jpeg', q));
+}
+async function preparar(arq){
+  let im;
+  try { im = await createImageBitmap(arq) } catch { throw {code:'imagem'} }
+  const w = im.width, h = im.height, k = Math.min(1, 360 / Math.max(w, h));
+  const cheia = arq.size > 1600000 || arq.type === 'image/webp' ? await desenhar(im, w, h, .93) : arq;
+  const mini = await desenhar(im, Math.round(w * k), Math.round(h * k), .82);
+  im.close?.(); return {cheia, mini, w, h};
+}
+function passo(id, texto){ texto ? envios.set(id, texto) : envios.delete(id); if (id === atual) pintarEstado() }
+async function enviar(id, arq){
+  const f = porId.get(id), antigo = estados.get(id) || {};
+  if (envios.has(id)) return false;
+  const novos = [];
+  try {
+    if (id === atual) botaoCopiar();
+    passo(id, 'Preparando a imagem…');
+    const {cheia, mini, w, h} = await preparar(arq);
+    passo(id, 'Enviando…');
+    const a = await tentar(() => cofre.upload(cheia)); novos.push(a.id);
+    let m = null; try { m = await tentar(() => cofre.upload(mini)); novos.push(m.id) } catch {}
+    passo(id, 'Guardando…');
+    await gravar(id, {feita:true, asset:a.id, mini:m ? m.id : null, w, h, em:new Date().toISOString()});
+    for (const v of [antigo.asset, antigo.mini]) if (v) cofre.delete(v).catch(() => {});
+    const prop = w / h, pede = +PROP[f.f];
+    aviso = Math.abs(prop / pede - 1) > .12 ? {id, texto:`A imagem veio ${prop > 1.12 ? 'em paisagem' : prop < .88 ? 'em retrato' : 'quadrada'}, e a figura pede ${D.formatos[f.f][0].toLowerCase()} ${f.f}. Dá para usar, mas refazer no formato certo fica melhor.`} : null;
+    medir(); return true;
+  } catch (e) {
+    for (const v of novos) cofre.delete(v).catch(() => {});
+    aviso = {id, texto: mensagem(e), ruim:true};
+    if (id !== atual) recado(`${rotulo(f.n)}: ${mensagem(e)}`, true);
+    return false;
+  } finally {
+    passo(id, null);
+    if (id === atual && document.activeElement === document.body) ($('b-seguinte').hidden ? $('titulo') : $('b-seguinte')).focus({preventScroll:true});
+  }
+}
+async function receber(arquivos, varias = false){
+  const lista = [...arquivos].filter(a => /^image\/(png|jpeg|webp)$/.test(a.type));
+  if (!lista.length) return recado('Escolha uma imagem PNG, JPG ou WebP.', true);
+  if (!cofre || modo !== 'vivo') return recado('O envio ainda não está disponível nesta página.', true);
+  const pares = [], semNome = [];
+  for (const a of lista) { const m = (a.name || '').toLowerCase().match(NOME); m && porId.has(m[1]) ? pares.push([m[1], a]) : semNome.push(a) }
+  if (lista.length === 1 && semNome.length && !varias) pares.push([atual, semNome[0]]);
+  else if (!pares.length) return recado('Nenhum arquivo tem o nome de uma figura, como fig-05-1.png.', true);
+  let ok = 0;
+  for (const [id, a] of pares) if (await enviar(id, a)) ok++;
+  const sobra = lista.length > 1 && semNome.length ? ` ${semNome.length} sem nome de figura ${semNome.length > 1 ? 'ficaram' : 'ficou'} de fora.` : '';
+  if (ok) recado((ok === 1 ? `${rotulo(porId.get(pares[0][0]).n)} guardada.` : `${ok} imagens guardadas.`) + sobra);
+}
+async function tirarImagem(){
+  const id = atual, e = estados.get(id) || {}; confirmando = false;
+  try {
+    await gravar(id, null);
+    for (const v of [e.asset, e.mini]) if (v) cofre.delete(v).catch(() => {});
+    recado(`Imagem da ${rotulo(porId.get(id).n)} retirada.`); medir();
+  } catch (x) { recado(mensagem(x), true) }
+  pintarEstado();
+}
+async function medir(){
+  try {
+    const {usage:u} = await cofre.list(), mb = b => (b / 1048576).toLocaleString('pt-BR', {maximumFractionDigits:b < 10485760 ? 1 : 0});
+    $('espaco').textContent = `Imagens guardadas nesta página: ${mb(u.bytes)} MB de ${mb(u.maxBytes)} MB.`; $('espaco').hidden = !u.files;
+  } catch {}
+}
+
+/* início */
+function faixa(texto, acao){ $('faixa').hidden = !texto; $('faixa-t').textContent = texto || ''; $('faixa-b').hidden = !acao; $('faixa-b').onclick = acao || null }
+function primeira(){
+  const pedida = location.hash.slice(1), ultima = guarda.ler('ultima');
+  if (porId.has(pedida)) { escolheu = true; return pedida }
+  if (porId.has(ultima)) return ultima;
+  return (ordemVisivel().find(f => !resolvida(f.id)) || figuras[0]).id;
+}
+function chegouProgresso(){
+  if (!escolheu && (!guarda.ler('ultima') || resolvida(atual))) { const f = ordemVisivel().find(x => !resolvida(x.id)); if (f) escolher(f.id, {rolar:false}) }
+}
+async function ligar(){
+  const c = window.claude;
+  const db = c?.use ? await c.use('db').catch(() => null) : null;
+  if (!db) {
+    modo = 'local'; $('b-varias').hidden = true;
+    try { estados = new Map(JSON.parse(guarda.ler('estados') || '[]')) } catch {}
+    faixa('O progresso está guardado só neste aparelho. Para enviar imagens, abra a página entrando na sua conta do Claude.');
+    atualizarTudo(); chegouProgresso(); return;
+  }
+  colecao = db.collection('figuras');
+  let primeiro = true;
+  const demora = setTimeout(() => faixa('Ainda não consegui abrir o seu progresso. Os prompts já podem ser copiados.'), 10000);
+  colecao.onSnapshot(s => {
+    estados = new Map(s.docs.map(d => [d.id, d.data()]));
+    if (!s.metadata.fromCache) { clearTimeout(demora); if (modo !== 'vivo') { modo = 'vivo'; faixa('') } }
+    atualizarTudo();
+    if (primeiro && modo === 'vivo') { primeiro = false; chegouProgresso() }
+  }, e => { clearTimeout(demora); soLeitura = true; faixa(e?.code === 'revoked' ? ERROS.revoked : 'Não consegui abrir o progresso salvo. Recarregue a página para tentar de novo.'); pintarEstado() });
+  cofre = await c.use('assets').catch(() => null);
+  pintarEstado(); if (cofre) medir();
+  $('b-varias').hidden = !cofre;
+}
+async function abrir(){
+  faixa('Abrindo as figuras…');
+  try {
+    const r = await fetch('dados.json'); if (!r.ok) throw 0;
+    D = await r.json();
+  } catch { return faixa('Não consegui abrir a lista de figuras.', abrir) }
+  faixa('');
+  figuras = D.figuras; porId = new Map(figuras.map(f => [f.id, f]));
+  const nomes = new Map(D.partes);
+  for (const f of figuras) f.busca = semAcento([rotulo(f.n), f.n, f.t, f.cap, nomes.get(f.parte), f.id].join(' '));
+  const n = l => figuras.filter(f => f.lote === l).length;
+  const opcoes = [['1', 'Essenciais', n(1)], ['2', 'Reforço', n(2)], ['3', 'Aberturas', n(3)], ['0', 'Todas', figuras.length]];
+  $('lotes').append(...opcoes.map(([v, t, q]) => el('label', {class:'opcao'},
+    el('input', {type:'radio', name:'lote', value:v, checked: v === filtro.lote, onchange: e => { filtro.lote = e.target.value; filtrar(); pintarEstado() }}), el('span', {}, `${t} ${q}`))));
+  $('frases').append(...D.correcoes.map(([t, frase]) => el('button', {class:'bt', type:'button', onclick: async () => {
+    (await copiar(frase)) ? recado('Correção copiada. Cole no ChatGPT.') : recado(frase, true) }}, t)));
+  $('fora-lista').append(...D.fora.map(t => el('li', {}, t)));
+  pintarIndice();
+  atual = null; escolher(primeira(), {rolar:false});
+  $('bancada').hidden = false; $('ajuda').hidden = false;
+  const d = $('partes').querySelector(`[data-p="${porId.get(atual).parte}"]`); if (d) d.open = true;
+  atualizarTudo();
+  new ResizeObserver(() => $('mesa').style.setProperty('--alt', $('mesa').offsetHeight + 'px')).observe($('mesa'));
+  ligar();
+}
+
+/* botões */
+async function copiarPrompt(f){
+  escolheu = true;
+  const texto = montar(f), ok = await copiar(texto);
+  if (f.id !== atual) escolher(f.id);
+  const b = $('b-copiar');
+  if (ok) {
+    b.replaceChildren(icone('visto'), el('span', {}, 'Copiado, agora cole no ChatGPT'));
+    recado(f.n === 'Capa' ? 'Prompt da capa copiado.' : `Prompt da ${rotulo(f.n)} copiado.`);
+    clearTimeout(volta); volta = setTimeout(botaoCopiar, 3200);
+  } else {
+    $('d-prompt').open = true; const alvo = $('texto-prompt'); alvo.focus();
+    const r = document.createRange(); r.selectNodeContents(alvo); const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+    recado('Não consegui copiar sozinho. O texto está selecionado: toque em Copiar.', true);
+  }
+}
+$('b-copiar').onclick = () => copiarPrompt(porId.get(atual));
+$('b-seguinte').onclick = () => { const f = proximaQueFalta(); if (f) copiarPrompt(f) };
+$('manter').onchange = e => { manter = e.target.checked ? '1' : '0'; guarda.por('manter', manter); pintarEstado() };
+const anda = k => { const f = figuras[figuras.indexOf(porId.get(atual)) + k]; if (f) { escolheu = true; escolher(f.id, {rolar:false}) } };
+$('b-antes').onclick = () => anda(-1);
+$('b-depois').onclick = () => anda(1);
+$('arquivo').onchange = e => { const a = [...e.target.files]; e.target.value = ''; if (a.length) { escolheu = true; receber(a) } };
+$('varias').onchange = e => { const a = [...e.target.files]; e.target.value = ''; if (a.length) receber(a, true) };
+$('b-varias').onclick = () => $('varias').click();
+$('busca').oninput = e => { const tinha = filtro.busca.trim(); filtro.busca = e.target.value; filtrar();
+  if (tinha && !filtro.busca.trim()) for (const d of $('partes').children) d.open = +d.dataset.p === porId.get(atual).parte };
+$('faltam').onchange = e => { filtro.faltam = e.target.checked; filtrar() };
+$('limpar').onclick = () => { filtro.busca = ''; $('busca').value = ''; filtro.faltam = false; $('faltam').checked = false; filtro.lote = '0'; $('lotes').querySelector('[value="0"]').checked = true; filtrar(); $('busca').focus() };
+addEventListener('hashchange', () => { const id = location.hash.slice(1); if (id !== atual && porId.has(id)) { escolheu = true; escolher(id) } });
+addEventListener('paste', e => { const a = [...(e.clipboardData?.files || [])]; if (a.length && D) { e.preventDefault(); escolheu = true; receber(a.slice(0, 1)) } });
+const chapa = $('chapa');
+for (const t of ['dragenter', 'dragover']) chapa.addEventListener(t, e => { if (e.dataTransfer?.types?.includes('Files')) { e.preventDefault(); chapa.classList.add('alvo') } });
+for (const t of ['dragleave', 'drop']) chapa.addEventListener(t, () => chapa.classList.remove('alvo'));
+chapa.addEventListener('drop', e => { e.preventDefault(); if (e.dataTransfer.files.length) { escolheu = true; receber(e.dataTransfer.files) } });
+abrir();
+}
+</script>

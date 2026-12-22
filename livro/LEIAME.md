@@ -46,3 +46,19 @@ sem obra citada no corpo, segurança no texto principal (`#alarme`), avançado e
 `#alem`. Todo sinal do app vira um `#sinal` com o nome idêntico. Número ou
 critério que não esteja no app entra em `#conferir[...]` e sai na lista final.
 No treino, cada alternativa errada ganha o motivo do erro.
+
+## Imagens
+
+As ilustrações anatômicas são geradas pelo autor no ChatGPT, no estilo de atlas
+do Mini Guia de ECG. O roteiro sai das fichas em `imagens/fichas/*.yaml`:
+
+```bash
+python3 livro/imagens/roteiro.py     # SemioGuia-prompts-imagens.md e dados da página
+```
+
+Cada ficha tem número, título, lote (1 essencial, 2 reforço, 3 abertura),
+formato, cena e perguntas de conferência. O gerador junta o bloco de estilo, a
+cena e o formato, e para se achar travessão, número repetido, pedido de texto na
+imagem ou capítulo sem figura. `imagens/pagina.html` é a página de trabalho com
+os prompts para copiar e o lugar para devolver as imagens. Rótulos, setas,
+gráficos e o Dino entram no livro, nunca na imagem gerada.

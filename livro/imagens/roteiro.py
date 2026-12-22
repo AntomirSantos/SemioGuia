@@ -5,7 +5,7 @@
 
 Saídas:
   livro/SemioGuia-prompts-imagens.md   roteiro completo, com um prompt pronto por figura
-  livro/gerado/imagens/figuras.json    os mesmos dados, um registro por linha, para a página
+  livro/gerado/imagens/dados.json      os mesmos dados, para a página (livro/imagens/pagina.html)
 
 Cada prompt = bloco de estilo + cena da ficha + formato. O título da figura fica fora do
 prompt de propósito, para não ser desenhado como texto.
@@ -54,17 +54,17 @@ PARTES = [
 CORRECOES = [
     ('Mudou o estilo', 'Refaça no mesmo estilo da primeira imagem desta conversa: traço fino de nanquim marrom, aquarela leve e fundo creme liso #FFFBF7. Mantenha a cena igual.'),
     ('Apareceu texto', 'Apague todo texto, letra, número, seta e legenda da imagem. Não mude mais nada.'),
-    ('Os lados estão trocados', 'Os lados estão trocados. O lado esquerdo do paciente fica à DIREITA da imagem. Corrija só isso e mantenha o resto igual.'),
+    ('Lados trocados', 'Os lados estão trocados. O lado esquerdo do paciente fica à DIREITA da imagem. Corrija só isso e mantenha o resto igual.'),
     ('Apareceu cenário', 'Tire o cenário, os móveis e a sombra no chão que eu não pedi. O fundo é creme liso, #FFFBF7. Mantenha o resto igual.'),
-    ('Ficou com cara de 3D', 'Está com aparência de 3D. Refaça como desenho à mão: linha fina de nanquim marrom e aquarela transparente, sem reflexos e sem degradê digital.'),
+    ('Cara de 3D', 'Está com aparência de 3D. Refaça como desenho à mão: linha fina de nanquim marrom e aquarela transparente, sem reflexos e sem degradê digital.'),
     ('Cortou a borda', 'Afaste a cena até sobrar 10% de margem livre em volta de tudo. Mantenha o resto igual.'),
-    ('Os desenhos se misturaram', 'Separe os desenhos, na mesma escala e na ordem que eu pedi, com um espaço vazio entre eles. Mantenha o estilo.'),
+    ('Desenhos misturados', 'Separe os desenhos, na mesma escala e na ordem que eu pedi, com um espaço vazio entre eles. Mantenha o estilo.'),
 ]
 
 FORA = [
-    'Os gráficos e esquemas com números ou nomes: ondas de pulso, curvas de febre, ritmos respiratórios, sopros no ciclo, teste do relógio, curva de crescimento. Eu desenho esses em vetor, com as medidas certas.',
+    'Gráficos e esquemas com números ou nomes: ondas de pulso, curvas de febre, ritmos respiratórios, sopros no ciclo, teste do relógio, curva de crescimento. O Claude desenha em vetor, com as medidas certas.',
     'O Dino, que usa só as poses oficiais da marca.',
-    'Os rótulos, as setas e as linhas de chamada. Eu coloco no livro, em cima da imagem limpa.',
+    'Rótulos, setas e linhas de chamada. Entram no livro, por cima da imagem limpa.',
     'Imagens de puberdade e da genitália externa. O livro usa peças de anatomia em corte e esquemas simples.',
 ]
 
@@ -213,11 +213,12 @@ def principal():
     regs = [{'id': nome_arquivo(x['n']), 'n': x['n'], 't': x['t'], 'parte': parte_de(x['n']),
              'cap': titulo_capitulo(x['n'], caps), 'lote': x['lote'], 'f': x['f'],
              'p': x['p'].strip(), 'v': x['v']} for x in lista]
-    (saida / 'figuras.json').write_text(
-        '[\n' + ',\n'.join(json.dumps(r, ensure_ascii=False) for r in regs) + '\n]\n', encoding='utf-8')
-    (saida / 'comum.json').write_text(json.dumps({
-        'estilo': ESTILO, 'formatos': FORMATOS, 'partes': [[p, t] for p, t, _ in PARTES],
-        'correcoes': CORRECOES, 'fora': FORA}, ensure_ascii=False, indent=1), encoding='utf-8')
+    comum = {'estilo': ESTILO, 'formatos': FORMATOS, 'lotes': LOTES, 'partes': [[p, t] for p, t, _ in PARTES],
+             'correcoes': CORRECOES, 'fora': FORA}
+    cabeca = json.dumps(comum, ensure_ascii=False, indent=1)[:-2]
+    (saida / 'dados.json').write_text(
+        cabeca + ',\n "figuras": [\n' + ',\n'.join(json.dumps(r, ensure_ascii=False) for r in regs) + '\n]}\n',
+        encoding='utf-8')
     q = Counter(x['lote'] for x in lista)
     print(f'{len(lista)} figuras: ' + ', '.join(f'{LOTES[k].lower()} {q[k]}' for k in sorted(q)))
     print('capítulos:', len({r["cap"] for r in regs if r["cap"]}))
