@@ -1,0 +1,31 @@
+pose: lupa
+porque:
+  precordio-1:
+    A: "O 3º espaço junto ao esterno é região da base do coração, não da ponta. E três polpas já é demais."
+    B: "O ictus é do ventrículo esquerdo e fica à esquerda. Batida que ocupa a palma só existe em grandes dilatações."
+    C: "Embaixo do xifoide se procura o ventrículo direito, não a ponta do esquerdo."
+  precordio-2:
+    B: "A hipertensão espessa o ventrículo esquerdo. Você sentiria uma ponta forte, e não a beira do esterno subindo."
+    C: "Na insuficiência aórtica, o ictus desce e sai do lugar. Aqui ele está na posição habitual."
+    D: "O derrame afasta o coração da parede. Os movimentos ficam mais fracos, não mais amplos."
+  precordio-3:
+    A: "É o contrário. Virar para a esquerda aproxima o coração da parede e ajuda a encontrar o ictus."
+    B: "O diâmetro também se mede de lado. É nessa posição que valem os 4 cm."
+    C: "De lado, o ictus desliza de 1 a 2 cm para fora, e não para dentro."
+  precordio-4:
+    A: "Na estenose mitral, falta sangue ao ventrículo esquerdo. Ele não tem motivo para crescer nem para bater forte."
+    C: "Um ictus vigoroso é comum em magros. Mas, em quem tem estenose mitral, o esperado é o oposto."
+    D: "A sínfise pericárdica prende o coração. O sinal clássico é o ictus que não se move com a posição."
+  precordio-5:
+    A: "Isso descreve a pele. O frêmito vem do sangue em turbilhão, não da superfície."
+    C: "É assim que se descreve o pulso. O frêmito pede lugar, momento e intensidade."
+    D: "Mobilidade é atributo do ictus, e irradiação se descreve no sopro."
+  precordio-6:
+    A: "A percussão não provoca arritmia. O motivo do abandono foi a imprecisão."
+    B: "Nem nesses grupos ela é confiável. Só os corações muito grandes escapam do erro."
+    D: "O foco aórtico acessório serve para ouvir sopro. Ele não delimita as bordas do coração."
+abertas:
+  - p: "Você não achou o ictus de um homem obeso, nem de lado. O que escreve no prontuário, e o que ainda precisa examinar no precórdio dele?"
+    r: "Escrevo “ictus não palpável em decúbito dorsal e lateral esquerdo”. Não escrevo “precórdio normal”. Ainda faltam a beira esquerda do esterno, o 2º espaço dos dois lados, o epigástrio, a fúrcula e os frêmitos. A gordura pode explicar o achado. Mesmo assim, confiro se há enfisema ou sinais de derrame pericárdico."
+  - p: "Dois hipertensos. O primeiro tem um ictus de duas polpas, no 5º espaço, muito forte. O segundo tem um ictus de quatro polpas, no 7º espaço, na linha axilar anterior. O que mudou de um coração para o outro?"
+    r: "O primeiro tem a parede espessada, sem a câmara alargada: o ictus é propulsivo, mas não saiu do lugar. O segundo já dilatou: a ponta desceu, foi para fora e ficou larga. Antes de concluir, confiro no segundo se escoliose, derrame, ascite ou obesidade não empurraram o coração."

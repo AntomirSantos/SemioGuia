@@ -1,0 +1,31 @@
+pose: jaleco
+porque:
+  sopros-1:
+    A: "Volume não separa os mecanismos. Os dois podem ser altos ou baixos."
+    B: "O tom também não separa. Quem muda com a troca do receptor são os sopros da diástole: o ruflar é grave, o aspirativo é agudo."
+    C: "A respiração separa lado direito de lado esquerdo. Não separa ejeção de regurgitação."
+  sopros-2:
+    A: "A irradiação depende da intensidade e da direção do sangue. Ela não define grau."
+    C: "Ouvir com o receptor afastado é o que define o grau 6."
+    D: "O grau 1 pede silêncio, mas isso depende do ouvido e do ambiente. A fronteira que a mão confirma é a do frêmito."
+  sopros-3:
+    A: "Sopro esquerdo que chega até ali não aumenta na inspiração. Ele fica igual ou diminui."
+    C: "A cardiomiopatia hipertrófica se revela com menos retorno venoso, como na Valsalva. Inspirar traz mais sangue ao lado direito."
+    D: "O sopro inocente muda com a posição. Crescer na inspiração, na área tricúspide, tem uma origem definida."
+  sopros-4:
+    A: "O da insuficiência mitral aumenta quando se aperta a mão, não com a Valsalva."
+    B: "Com menos sangue para ejetar, o sopro da estenose aórtica diminui."
+    D: "O da insuficiência tricúspide cresce quando chega mais sangue ao lado direito. A Valsalva faz o contrário."
+  sopros-5:
+    A: "Esse é o retrato da insuficiência mitral importante. Holossistólico, frêmito e irradiação nunca são inocentes."
+    B: "Nenhum sopro diastólico é inocente, por mais baixo que seja. Esse descreve a insuficiência aórtica."
+    D: "Esse é o canal arterial. O único contínuo inocente é o rumor venoso, no pescoço."
+  sopros-6:
+    B: "Quanto mais forte o sopro, mais longe ele chega. A irradiação depende, sim, da intensidade."
+    C: "Os focos não ficam em cima das valvas. São os pontos em que o som de cada uma chega melhor."
+    D: "A irradiação também depende do ouvido de quem examina. O valor dela está em seguir a direção do sangue."
+abertas:
+  - p: "Uma criança de 6 anos com febre tem um sopro sistólico suave, grau 2, que diminui quando ela senta. Bulhas normais, sem frêmito. Você já pode escrever “sopro inocente”?"
+    r: "Ainda não. O som tem todas as características, mas a febre aumenta a velocidade do sangue e pode criar ou reforçar um sopro. Registro a descrição completa, trato a febre, penso em anemia e ausculto de novo depois. “Inocente” é a conclusão, e não a primeira impressão. Enquanto isso, conto o achado aos pais, sem alarme."
+  - p: "Você ouve um sopro diastólico. Cite as duas perguntas que separam insuficiência aórtica de estenose mitral, e como examinar cada uma."
+    r: "Primeira: há pausa depois de B2? Na insuficiência aórtica, o sopro cola em B2. Na estenose mitral, há um intervalo. Segunda: o som é agudo ou grave? O aspirativo da aórtica é agudo: uso o diafragma, com o paciente sentado, inclinado para a frente e sem ar no peito, junto ao esterno. O ruflar da mitral é grave: uso a campânula de leve, na ponta, com o paciente virado para a esquerda."

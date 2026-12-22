@@ -1,0 +1,31 @@
+pose: apontando
+porque:
+  jugular-1:
+    A: "Isso é a carótida: uma onda só, que se palpa e não muda. E a compressão leve não a apaga nem a reforça."
+    C: "O movimento marcante da veia é para dentro. E, quando a pessoa senta, a coluna desce."
+    D: "A coluna varia com a respiração, mas não desaparece. O normal é baixar na inspiração."
+  jugular-2:
+    A: "Deitado, o pescoço de qualquer pessoa enche. Isso é normal."
+    B: "Com a cabeça mais baixa que o corpo, o sangue desce para lá. Encher é o esperado."
+    D: "Veia vazia não é turgência, em nenhuma posição."
+  jugular-3:
+    A: "No tamponamento, o coração não consegue nem começar a encher. O afundamento y some."
+    B: "Na fibrilação atrial, some a onda a, e o x′ encolhe. O y domina, mas sem queda brusca."
+    C: "A estenose pulmonar dá onda a gigante, antes de B1. O problema dela não é o enchimento."
+  jugular-4:
+    B: "Essa é a resposta normal. Subir por um ou dois batimentos e voltar não conta."
+    C: "Apertar o abdome empurra sangue para cima. A coluna não some."
+    D: "Queda da sistólica acima de 10 mmHg, na inspiração, é pulso paradoxal. É outro sinal, da artéria."
+  jugular-5:
+    A: "Isso é o pulso paradoxal. É da artéria, e se mede com o manguito."
+    B: "Isso é a respiração de Kussmaul, da acidose. O nome é o mesmo, o sinal é outro."
+    C: "Falta de onda a é fibrilação atrial."
+  jugular-6:
+    A: "É o contrário. Se o ventrículo direito fosse a causa, a coluna estaria alta."
+    C: "No tamponamento, a jugular está cheia em quase todos os casos."
+    D: "Acrescenta muito. É no paciente semissentado que a turgência se define."
+abertas:
+  - p: "Um colega diz que não vê a jugular de uma paciente a 45°, e conclui que a pressão é normal. Que dois movimentos você faz, e o que cada resposta significa?"
+    r: "Primeiro, deito mais a paciente. Se a coluna aparece perto do ângulo esternal, a pressão é normal. Se não aparece, sento a paciente. Se o topo surge no pescoço, a coluna estava escondida atrás da mandíbula, e a pressão é alta. A 45° sem topo visível, o exame ainda não foi feito."
+  - p: "Compare o edema de uma pessoa com insuficiência cardíaca e o de uma com síndrome nefrótica: onde, em que horário e o que o pescoço mostra."
+    r: "O da insuficiência cardíaca fica nas pernas, ou no sacro de quem está acamado, e piora à tarde, por causa da gravidade. Vem com jugular cheia e fígado aumentado. O da síndrome nefrótica aparece no rosto e nas pálpebras, é pior de manhã e costuma ser intenso. A jugular não ajuda a explicá-lo, porque a origem está no rim."

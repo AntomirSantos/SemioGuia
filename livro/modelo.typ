@@ -242,7 +242,7 @@
       columns: colunas, inset: (x: 6.5pt, y: 5.2pt), align: left + top,
       stroke: (x, y) => if y == 0 { none } else { (bottom: .6pt + linha) },
       fill: (x, y) => if y == 0 { petroleo } else if calc.even(y) { rgb("#F5F8F8") } else { white },
-      table.header(..celulas.pos().slice(0, nc).map(c => text(fill: white, weight: 800, c))),
+      table.header(..celulas.pos().slice(0, nc).map(c => { show strong: s => text(fill: white, weight: 900, s.body); text(fill: white, weight: 800, c) })),
       ..celulas.pos().slice(nc),
     )
   }))
