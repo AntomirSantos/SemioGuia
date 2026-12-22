@@ -223,8 +223,8 @@
     text(fill: white, weight: 800, size: 10.4pt, titulo)
   })
   block(above: 0pt, below: 0pt, inset: (x: 12pt, top: 9pt, bottom: 10pt), {
-    cena
-    block(above: 9pt, below: 9pt, fill: creme, radius: 4pt, inset: (x: 9pt, y: 7pt), width: 100%, sticky: true,
+    block(above: 0pt, below: 0pt, sticky: true, cena) // a cena anda com a pergunta; o raciocínio pode virar a página
+    block(above: 9pt, below: 9pt, fill: creme, radius: 4pt, inset: (x: 9pt, y: 7pt), width: 100%,
       [#text(weight: 900, fill: coral-esc)[Leia, pense, depois confira.] #text(weight: 700, pergunta)])
     block(above: 0pt, below: 7pt, sticky: true, text(weight: 900, fill: petroleo)[Raciocínio comentado])
     firme(raciocinio)
@@ -237,12 +237,23 @@
   junto(limite: 5.4cm, quebra => block(above: 0pt, below: 0pt, width: 100%, breakable: quebra, {
     set text(font: "Nunito", size: 8.75pt, fill: tinta, hyphenate: false); set par(justify: false, leading: .52em, spacing: .5em)
     if titulo != none { block(above: 0pt, below: 5pt, sticky: true, text(weight: 800, size: 9.6pt, fill: petroleo, titulo)) }
+    let cols = if type(colunas) == array { colunas } else { (auto,) * colunas }
+    let linhas = celulas.pos().slice(nc).chunks(nc)
+    let nl = linhas.len()
+    // coluna invisível, de largura zero: segura juntas as 3 primeiras linhas e as 2 últimas
+    let presa(k) = table.cell(rowspan: k, breakable: false, inset: 0pt, stroke: none, fill: none)[]
+    let corpo = linhas.enumerate().map(((i, l)) => {
+      if nl < 6 { if i == 0 { (..l, presa(nl)) } else { l } }
+      else if i == 0 { (..l, presa(3)) } else if i < 3 { l }
+      else if i == nl - 2 { (..l, presa(2)) } else if i == nl - 1 { l }
+      else { (..l, presa(1)) }
+    }).flatten()
     table(
-      columns: colunas, inset: (x: 6.5pt, y: 5.2pt), align: left + top,
+      columns: (..cols, 0pt), inset: (x: 6.5pt, y: 5.2pt), align: left + top,
       stroke: (x, y) => if y == 0 { none } else { (bottom: .6pt + linha) },
       fill: (x, y) => if y == 0 { petroleo } else if calc.even(y) { rgb("#F5F8F8") } else { white },
-      table.header(..celulas.pos().slice(0, nc).map(c => { show strong: s => text(fill: white, weight: 900, s.body); text(fill: white, weight: 800, c) })),
-      ..celulas.pos().slice(nc),
+      table.header(..celulas.pos().slice(0, nc).map(c => { show strong: s => text(fill: white, weight: 900, s.body); text(fill: white, weight: 800, c) }), presa(1)),
+      ..corpo,
     )
   }))
 }
@@ -284,9 +295,12 @@
 
 /// Abertura de parte (sistema), com o mapa dos capítulos dela.
 #let etapa-de(n) = if n <= 2 { (1, "Compreender") } else if n <= 6 { (2, "Interpretar") } else if n <= 12 { (3, "Reconhecer alterações") } else { (4, "Aplicar clinicamente") }
+/// Quantos capítulos existem antes de cada parte (1 a 13).
+#let antes-da-parte = (0, 4, 11, 15, 19, 23, 27, 31, 37, 42, 48, 52, 55)
 #let parte(n, frase, corpo) = {
   pagebreak(weak: true)
   parte-st.update(str(n))
+  cap-n.update(antes-da-parte.at(n - 1)) // o número do capítulo é o do livro inteiro, também num volume avulso
   let dados = partes.at(str(n))
   [#metadata((n: n, titulo: dados.titulo))<parte>]
   page(margin: 0pt, header: none, footer: none, background: none, {

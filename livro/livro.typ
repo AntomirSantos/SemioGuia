@@ -39,6 +39,54 @@
   include "capitulos/11-linfonodos.typ"
 }
 
+#if 3 in alvo {
+  parte(3, "O que a cabeça e o pescoço entregam antes da pergunta.")[
+    Olhos, ouvidos, boca, nariz e tireoide. São áreas pequenas, vistas de perto, e quase todo sinal ali tem um vizinho que o imita. Você vai aprender a olhar com luz, com método e com comparação.
+
+    #objetivos([ler um rosto sem se prender ao que chama a atenção;], [separar o olho vermelho que espera do que não espera;], [examinar boca, nariz e ouvidos na ordem certa;], [achar a tireoide pedindo um gole de água.])
+  ]
+  include "capitulos/12-cranio-e-face.typ"
+  include "capitulos/13-olhos.typ"
+  include "capitulos/14-boca-nariz-e-ouvidos.typ"
+  include "capitulos/15-tireoide-e-pescoco.typ"
+}
+
+#if 4 in alvo {
+  parte(4, "Sons curtos, com hora marcada.")[
+    O coração se examina com a mão, com o ouvido e com os olhos no pescoço. Quase todo erro aqui é de *tempo*: ouvir certo e colocar no momento errado do ciclo. Por isso esta parte ensina primeiro a achar a sístole.
+
+    #objetivos([localizar o ictus e dizer se ele é normal;], [encontrar a sístole antes de dar nome a qualquer som;], [descrever um sopro em sete palavras;], [estimar a pressão do lado direito olhando a jugular.])
+  ]
+  include "capitulos/16-inspecao-e-palpacao-do-precordio.typ"
+  include "capitulos/17-ausculta-cardiaca.typ"
+  include "capitulos/18-sopros-cardiacos.typ"
+  include "capitulos/19-pulso-venoso-jugular-e-turgencia.typ"
+}
+
+#if 5 in alvo {
+  parte(5, "Ar, líquido e pulmão sólido: três jeitos de conduzir som.")[
+    Quatro técnicas fazem a mesma pergunta por caminhos diferentes: *o que existe entre a parede e a via aérea?* Quando duas respostas combinam, você tem um diagnóstico. Quando brigam, você tem uma pista.
+
+    #objetivos([reconhecer o esforço respiratório da porta do quarto;], [usar o frêmito para separar pneumonia de derrame;], [percutir com um som que se repete;], [dar o nome certo a cada ruído, e saber o que o silêncio quer dizer.])
+  ]
+  include "capitulos/20-inspecao-do-torax.typ"
+  include "capitulos/21-palpacao-do-torax.typ"
+  include "capitulos/22-percussao-do-torax.typ"
+  include "capitulos/23-ausculta-pulmonar.typ"
+}
+
+#if 6 in alvo {
+  parte(6, "Olhar, ouvir, percutir e só então apertar.")[
+    No abdome, a ordem muda, porque a mão altera o que o ouvido escuta. Aqui você aprende a olhar uma barriga de lado, a separar gás de líquido e a decidir quem não pode voltar para casa.
+
+    #objetivos([dizer do que é feita uma barriga grande;], [medir o fígado e achar o baço;], [saber se a dor é da parede ou é de dentro;], [escolher entre casa, imagem e centro cirúrgico.])
+  ]
+  include "capitulos/24-inspecao-e-ausculta-do-abdome.typ"
+  include "capitulos/25-percussao-do-abdome.typ"
+  include "capitulos/26-palpacao-do-abdome.typ"
+  include "capitulos/27-abdome-agudo-e-sinais-peritoneais.typ"
+}
+
 // ------------------------------------------------------------ fim do livro
 #pagebreak(weak: true)
 #[#metadata("fim")<fim-capitulos>]
