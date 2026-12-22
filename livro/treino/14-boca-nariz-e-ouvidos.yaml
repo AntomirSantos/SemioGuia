@@ -1,0 +1,31 @@
+pose: lupa
+porque:
+  bno-1:
+    B: "Afta não dura dois meses. Esperar mais três é dar tempo a um câncer."
+    C: "Cândida faz mancha branca que sai, ou área vermelha. Não faz ferida única, parada por dois meses."
+    D: "É o contrário: ferida que não dói e não fecha preocupa mais."
+  bno-2:
+    A: "Koplik são pontinhos com halo vermelho, em quem está doente, com febre."
+    B: "A leucoplasia é uma placa, e não um grupo de pontinhos amarelados."
+    D: "O líquen plano costuma formar linhas esbranquiçadas em rede, e não pontos amarelos."
+  bno-3:
+    A: "É um dos testes que melhor afastam uma doença no exame físico."
+    C: "O sussurro não separa os tipos de perda. Quem faz isso é o diapasão."
+    D: "O diapasão classifica a perda já encontrada. Depois de um sussurro normal, ele não acrescenta."
+  bno-4:
+    A: "Na mastoidite, quem dói é o osso atrás da orelha, e aqui ele está indolor."
+    B: "A dor da articulação aparece à palpação na frente do trago e ao abrir a boca, não ao puxar a orelha."
+    C: "Na otite média, o problema está atrás do tímpano. Puxar a orelha não dói."
+  bno-5:
+    A: "A rinite alérgica é dos dois lados, com secreção clara e sem cheiro."
+    C: "A adenoide entope os dois lados."
+    D: "O sangramento do nariz é reconhecido como sangue, e não como secreção amarelada por duas semanas."
+  bno-6:
+    A: "Nela, as placas ficam sobre a amígdala. Aqui elas já passaram."
+    B: "O sinal da vela escorre pela parede de trás, e não forma membrana."
+    D: "As massas caseosas são grãos dentro das criptas, sem febre e sem membrana."
+abertas:
+  - p: "Um homem de 70 anos erra metade dos trios do sussurro à direita. No diapasão, a via óssea é maior que a aérea à direita, e o Weber vai para a direita. Que tipo de perda é essa, e qual é a primeira causa que você procura?"
+    r: "É perda condutiva à direita. O osso ganha do ar, porque a porta da frente emperrou, e o Weber vai para o ouvido ruim, como se espera nesse tipo. A primeira causa a procurar é a rolha de cera, comum e fácil de resolver. Se o conduto estiver livre, pense em otite média e otosclerose."
+  - p: "Você encontra uma placa branca na bochecha de um fumante. Descreva os dois passos que você dá antes de usar a palavra leucoplasia."
+    r: "Primeiro, raspar com o abaixador. Se sair e deixar a mucosa vermelha, é candidíase. Segundo, se não sair, afastar o que explica uma área branca: linha alba, grânulos de Fordyce, atrito de dente ou prótese, líquen plano. A leucoplasia é o que sobra, e pode virar câncer. Por isso, a avaliação com biópsia não espera."

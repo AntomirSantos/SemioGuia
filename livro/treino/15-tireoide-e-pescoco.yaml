@@ -1,0 +1,31 @@
+pose: apontando
+porque:
+  tir-1:
+    A: "Nem todo ajuste de posição alcança uma glândula escondida atrás da clavícula. Não palpar não prova que é normal."
+    B: "Nascer sem tireoide é raríssimo, e a distância entre os reparos fala da posição, não do volume."
+    D: "A tireoide alta é o contrário: mais de 10 cm de distância, e aparece demais."
+  tir-2:
+    B: "Quem volta quando você aperta é a laringocele ou o divertículo de Zenker."
+    C: "Levantar os braços é a manobra de Pemberton, para bócio que desce ao tórax."
+    D: "O cisto não tem sopro. Sopro no pescoço fala de vaso ou de glândula com muito fluxo."
+  tir-3:
+    A: "A doença de Graves dá bócio difuso, mas a maioria dos bócios difusos tem função normal."
+    B: "A consistência não revela a função. A tireoidite de Hashimoto pode até começar com hormônio alto."
+    C: "Faltar sopro e nódulo não prova função normal. A avaliação continua fora do pescoço."
+  tir-4:
+    A: "É o oposto. A tireoide não tem movimento próprio: ela sobe com a traqueia."
+    C: "O bócio que mergulha continua preso à traqueia. O padrão descrito é de algo que não está no elevador."
+    D: "Aderência explicaria não subir, mas é rara dos dois lados. E a massa daqui sobe, só que menos e fora de hora."
+  tir-5:
+    A: "Na doença de Graves, um anticorpo manda produzir. Aqui falta a matéria-prima, e crescer não resolve."
+    B: "A glândula cresce tentando compensar, mas sem iodo não consegue."
+    D: "Não é um padrão da falta de iodo. O hormônio continua baixo enquanto o iodo faltar."
+  tir-6:
+    A: "Não é exclusivo da doença de Graves: apareceu em 30% dos idosos com bócio nodular tóxico."
+    C: "O rumor venoso normal é das crianças. Em idoso, um sopro precisa de explicação."
+    D: "O bócio que mergulha dá sinais de compressão, e não um sopro próprio."
+abertas:
+  - p: "Um rapaz magro foi encaminhado com “bócio”. O pomo de Adão está a 11 cm da fúrcula, e cada lobo é menor que a ponta do polegar dele. O que você escreve na resposta ao colega?"
+    r: "Que é uma tireoide alta, de tamanho normal. Com mais de 10 cm entre o pomo de Adão e a fúrcula, a glândula fica exposta e parece grande. A régua do polegar mostra que os lobos não estão aumentados. É um pseudobócio. Registro também o exame da função: pulso, tremor, pele e pálpebras."
+  - p: "Uma mulher de 34 anos tem pulso de 72 bpm, não treme e tem a tireoide de tamanho normal. Ela teme ter hipertireoidismo, porque emagreceu. Como você usa o exame para responder?"
+    r: "Os três achados puxam a probabilidade para baixo: tireoide normal e pulso abaixo de 90 diminuem bastante, e a falta de tremor diminui um pouco. O hipertireoidismo fica pouco provável. A queixa, porém, continua de pé: o emagrecimento precisa de outra explicação. Se a dúvida persistir, um exame de sangue encerra a questão."
