@@ -1,0 +1,31 @@
+pose: pensando
+porque:
+  antrop-1:
+    A: "A obesidade grau I começa em 30,0 kg/m². Com 27,4, ele está na faixa de sobrepeso."
+    B: "A faixa normal termina em 24,9 kg/m². E 106 cm já passa da faixa de risco apenas aumentado, que vai de 94 a 102 cm."
+    D: "A cintura dele está bem acima do corte de 102 cm. Nada dentro da faixa de referência."
+  antrop-2:
+    A: "O enchimento capilar não mostrou valor para isso, e a confusão, quando presente, não aumenta a probabilidade."
+    B: "Os sulcos na língua ajudam pela ausência, não pela presença. A fraqueza não informa em nenhuma direção."
+    C: "A fala arrastada, quando presente, nada acrescenta, e a pele fria não está entre os sinais que discriminam."
+  antrop-3:
+    B: "A prega se pinça sem dificuldade. O problema é a interpretação: a pele velha volta devagar mesmo com água de sobra."
+    C: "O antebraço é um dos piores locais, em qualquer idade. No idoso, piora."
+    D: "O tipo de desidratação se define pelo sódio e varia. Não há regra de que a do idoso seja hipotônica."
+  antrop-4:
+    A: "A massa é a última etapa. Quando ela cai de forma visível, a função já se perdeu há tempo."
+    B: "A força é a segunda etapa. Entra depois da marcha."
+    C: "É um exame de imagem para medir massa, útil em casos selecionados. Não abre a investigação à beira do leito."
+  antrop-5:
+    A: "A abdominal não tem ponto de corte nenhum."
+    C: "Está invertido. Os cortes de 94 e 102 cm são da cintura."
+    D: "As duas se medem com a pessoa em pé. O que muda é o local da fita."
+  antrop-6:
+    A: "Foi o contrário. Ela previu pouco, e nenhum dos achados chegou perto de 8."
+    B: "Também não protegeu. O achado mistura dois grupos opostos, e um apaga o outro."
+    D: "Essa condição não foi descrita. O problema é não saber se o emagrecimento foi desejado."
+abertas:
+  - p: "Um homem mede 1,70 m, tem IMC de 24,8 kg/m² e cintura de 98 cm. Ele comemora o \"peso normal\". O que você explica?"
+    r: "A cintura dele passa da metade da altura: 98 dividido por 170 dá 0,58, acima do corte de 0,5. Além disso, 98 cm já é risco aumentado para homem. O IMC normal não mostra onde a gordura está, e a dele está no lugar que mais preocupa."
+  - p: "Por que uma pessoa com cirrose pode ganhar peso e, ao mesmo tempo, piorar a desnutrição?"
+    r: "Porque ela retém líquido, com edema e ascite. A balança sobe com a água enquanto o músculo diminui. O que vale é o peso seco, descontado o líquido, junto com o exame da musculatura."

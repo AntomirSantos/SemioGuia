@@ -1,0 +1,25 @@
+pose: pensando
+porque:
+  pulso-1:
+    A: "Contar pulso não envolve manguito."
+    B: "A radial é palpável de imediato, na maioria das pessoas."
+    C: "O ritmo normal é regular desde o primeiro segundo. O minuto serve para achar a exceção."
+  pulso-2:
+    B: "30 mmHg é um valor extremo. Esperar por ele deixa passar quase todos os casos."
+    C: "O que se mede é a queda da sistólica, não a subida da diastólica."
+    D: "Alguma variação existe em qualquer pessoa saudável. O que conta é a queda maior que 10 mmHg."
+  pulso-3:
+    A: "No alternante, toda contração chega ao punho, só que com força diferente. As contagens seriam iguais."
+    C: "O paradoxal é a queda da pressão na inspiração, não a diferença entre peito e punho."
+    D: "Filiforme descreve uma onda pequena e mole. Não fala de contagem."
+  pulso-4:
+    A: "Na estenose, o sangue passa apertado: a onda é pequena, lenta e demorada. É quase o oposto."
+    B: "O tamponamento estreita a pressão diferencial e dá pulso paradoxal."
+    D: "O choque por perda de volume dá pulso fino e diferencial estreita."
+  pulso-5:
+    B: "No bigeminado, a batida fraca chega cedo, e o intervalo é irregular. E ele vem de extrassístole, não de bloqueio."
+    C: "No hiato, os sons somem por um trecho. Aqui eles se revezam."
+    D: "Bisferiens é a onda com dois picos na mesma batida. Não é alternância entre batidas."
+abertas:
+  - p: "Você conta 110 batimentos no coração e 88 no pulso. Qual é o déficit, e qual é o próximo passo?"
+    r: "O déficit é de 22 por minuto. Verifique o ritmo: se for totalmente irregular, trate como fibrilação atrial até prova em contrário e peça um eletrocardiograma."

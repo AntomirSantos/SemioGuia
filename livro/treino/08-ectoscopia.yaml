@@ -1,0 +1,29 @@
+pose: pensando
+porque:
+  ecto-1:
+    A: "Ortopneica é a posição de quem senta para respirar. E obnubilação é o degrau mais leve, de quem ainda está alerta."
+    B: "Na sonolência, a pessoa desperta fácil, com a voz ou o toque. Aqui foi preciso estímulo doloroso."
+    C: "A atitude antálgica é escolhida para fugir da dor. Quem fica como foi deixado não escolheu nada."
+  ecto-2:
+    B: "O Glasgow mede a consciência, não a impressão global. Não resolve a concordância."
+    C: "Ele tem valor prognóstico nos dois sentidos, inclusive quando o estado geral é bom em uma doença grave."
+    D: "Quase perfeita seria perto de 1. O valor encontrado foi de 0,52 a 0,64."
+  ecto-3:
+    A: "Não há contratura. A criança escolhe se agachar porque melhora."
+    B: "Genupeitoral é de joelhos, com o tronco dobrado, e ajuda no derrame pericárdico. É outra posição e outra doença."
+    D: "Parkinson não é doença de criança, e a rigidez não alivia a falta de oxigênio."
+  ecto-4:
+    A: "O biotipo não mede risco cardiovascular."
+    C: "Nenhum tipo de corpo substitui peso, altura e circunferências."
+    D: "O ângulo mede a forma do tórax, não a intensidade da falta de ar."
+  ecto-5:
+    A: "Nem todo idoso anda assim, em nenhuma idade. Por isso o rótulo só vem depois de excluir doença."
+    B: "Pouco balanço dos braços levanta a suspeita, mas um sinal só não fecha o diagnóstico."
+    C: "A concordância baixa pede descrição melhor, não o abandono do exame."
+  ecto-6:
+    B: "Uma medida isolada não mostra mudança. Você precisa do antes e do depois."
+    C: "Nenhuma luz mostra o rosto de cinco anos atrás. A foto mostra."
+    D: "A posição não revela a evolução. Fácies se avalia de frente e de perfil, de preferência com a pessoa sentada."
+abertas:
+  - p: "Reescreva este registro para que outro examinador consiga usá-lo: \"paciente em MEG, sonolento, marcha alterada\"."
+    r: "Um exemplo: \"Mau estado geral: prostrado, sudoreico, não senta sem ajuda. Desperta com chamado em voz alta, responde a uma pergunta e volta a dormir. Anda com base alargada, passos irregulares e apoio na parede\". Cada adjetivo ganhou a prova que o sustenta."

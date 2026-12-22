@@ -1,0 +1,25 @@
+pose: pensando
+porque:
+  pa-1:
+    A: "Rápido demais: a cada batida o ponteiro já caiu vários milímetros, e o primeiro som se perde."
+    B: "Dez vezes mais rápido que o correto. Os 20 a 30 mmHg são o quanto se insufla acima do valor palpado."
+    C: "Poupa segundos e perde a medida."
+  pa-2:
+    B: "Quem subestima é o manguito grande demais, e em grau menor."
+    C: "O estetoscópio bem posicionado não corrige uma bolsa que não transmite a pressão."
+    D: "O erro atinge os dois números, não só a mínima."
+  pa-3:
+    B: "Dói, assusta o paciente e não é necessário. A palpação diz até onde insuflar em cada pessoa."
+    C: "A fase IV resolve outro problema: o som que não some até o zero."
+    D: "O hiato aparece em qualquer braço."
+  pa-4:
+    A: "A pré-hipertensão termina em 139 × 89."
+    C: "O estágio 2 começa em 160 × 100."
+    D: "Não é isolada, porque a mínima também está alta. Além disso, na classificação atual ela entra no estágio da máxima."
+  pa-5:
+    A: "Mínima zero não existe na vida real. O som persistiu, a pressão não sumiu."
+    B: "Não é erro de posição: acontece na gestação, na anemia grave e na circulação acelerada."
+    D: "A fase III é a dos batimentos nítidos. O marco útil é o abafamento, a fase IV."
+abertas:
+  - p: "Uma pessoa tem medidas de 146 × 84 em uma única consulta, sem lesão de órgão-alvo. Que classe é essa, e o que falta para o diagnóstico?"
+    r: "Estágio 1, porque vale a faixa mais alta e a sistólica está entre 140 e 159. Falta confirmar: medidas elevadas em outra visita, ou MAPA ou MRPA."
