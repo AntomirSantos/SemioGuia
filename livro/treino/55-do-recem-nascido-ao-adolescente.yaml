@@ -1,0 +1,31 @@
+pose: jaleco
+porque:
+  cri-fases-1:
+    B: "Medir segmentos ajuda quando há suspeita de osso curto. Não é o rastreio de todos."
+    C: "O Babinski do recém-nascido não conclui nada sozinho."
+    D: "Se fosse assim, só quem tem sopro seria examinado. O rastreio é para todos."
+  cri-fases-2:
+    A: "O dedo separa muito bem: o broto é um disco firme, e a gordura, não."
+    C: "Não se espreme a mama de uma criança. Secreção não define broto."
+    D: "O broto pode começar de um lado só, e isso é normal."
+  cri-fases-3:
+    A: "Quem abre a puberdade do menino é o testículo, e não o pênis."
+    B: "Aos 12 anos ele está dentro da janela, e já começou."
+    D: "Tanner é exame clínico, com a prancha ao lado. Não precisa de hormônio."
+  cri-fases-4:
+    A: "Um sinal sozinho, sem estirão nem pelos, não confirma nada."
+    B: "A janela abre aos 8 anos. Aos 6, é cedo, e merece acompanhamento."
+    C: "Heterossexual seria um sinal masculino em uma menina. Broto não é isso."
+  cri-fases-5:
+    B: "No menino, o auge vem no estágio 4. Ele ainda está no 2."
+    C: "Crescer devagar em G2 é o esperado. Isso não prova falta de hormônio."
+    D: "Ele já começou: G2 é puberdade em andamento, dentro da janela."
+  cri-fases-6:
+    A: "Sumir no prazo é sinal de cérebro que amadurece."
+    B: "O prazo é de 5 a 6 meses. Durar até 2 anos é que seria estranho."
+    D: "Ele some muito antes de a criança andar."
+abertas:
+  - p: "Um bebê de 8 meses tem a ponta do coração no 4º espaço, na linha do meio da clavícula. É coração grande?"
+    r: "Não. No lactente, esse é o endereço normal. O 5º espaço, do lado de dentro, só vale a partir da idade pré-escolar. Procurar no lugar do adulto cria doença que não existe."
+  - p: "Por que a puberdade precoce preocupa mais no menino do que na menina?"
+    r: "Porque na menina a maioria não tem causa encontrada, e no menino mais de 90% têm. Essa causa pode estar no cérebro. Por isso, nele, a investigação é obrigatória."

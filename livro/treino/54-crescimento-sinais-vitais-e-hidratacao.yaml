@@ -1,0 +1,31 @@
+pose: pensando
+porque:
+  cri-cresc-1:
+    A: "O corte de 100 bpm é do adulto. Aos 6 meses, a faixa vai até 185."
+    B: "150 está um pouco acima da média, e não abaixo dela."
+    D: "Dá para interpretar sozinha, desde que você saiba a idade."
+  cri-cresc-2:
+    B: "Na fibrilação atrial não há padrão nenhum. Aqui o ritmo segue a respiração."
+    C: "O vínculo com a respiração tranquiliza. Não acusa o coração."
+    D: "Não há erro de técnica. E criança de 5 anos não prende a respiração sob comando."
+  cri-cresc-3:
+    A: "Com 30 cm como corte, muita microcefalia passaria em branco."
+    B: "Com 35 cm, você rotularia bebês normais. E 5 anos é só para quem tem atraso."
+    C: "Metade das crianças normais está abaixo do percentil 50."
+  cri-cresc-4:
+    A: "Criança é rápida, mas tem teto. Os dois números passaram dele."
+    C: "A faixa que vale é a dos 3 anos, e não a dos 6 meses."
+    D: "As faixas existem, para o coração e para a respiração."
+  cri-cresc-5:
+    B: "É o contrário: o choro sobe a pressão."
+    C: "Estetoscópio pequeno não cala o choro. O erro continua."
+    D: "Não se seda para medir a pressão. Espera-se, ou distrai-se."
+  cri-cresc-6:
+    A: "O percentil 3 pede um olhar. O trajeto decide a pressa."
+    B: "A segunda caiu do 50 para o 3. Isso pede investigação."
+    D: "A que sempre correu baixa e paralela costuma ser só pequena."
+abertas:
+  - p: "Uma criança de 2 anos com diarreia chorava muito e agora está quieta no colo. A mãe acha que ela melhorou. E você?"
+    r: "Eu me preocupo mais. Criança desidratada que para de chorar pode ter ficado sem força. Olho moleira, se ainda aberta, lágrima, olhos, urina e resposta a mim, e começo a repor volume."
+  - p: "Por que um peso isolado não diz se a criança cresce bem?"
+    r: "Porque crianças normais têm pesos muito diferentes. O que mostra saúde é manter o próprio trilho. Um peso “normal” pode esconder uma queda, e um peso baixo pode ser só o jeito daquela família."

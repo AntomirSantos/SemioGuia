@@ -1,0 +1,31 @@
+pose: apontando
+porque:
+  cri-abord-1:
+    B: "Registrar a frase dela é bom, mas entre aspas. Ela não é o achado."
+    C: "Quem convive com a criança pode informar. Só é preciso separar fato de opinião."
+    D: "Choro tem dezenas de causas, da fome à otite. Primeiro os fatos."
+  cri-abord-2:
+    A: "Insistir na ordem do adulto faz perder o coração e a pressão assim que ele chorar."
+    B: "É o contrário. Quem começa pela garganta só consegue examinar uma criança aos gritos."
+    C: "O choro ajuda só o pulmão. Atrapalha todo o resto."
+  cri-abord-3:
+    A: "Aos 2 anos, só metade da fala precisa ser compreensível."
+    C: "O limite é de 4 anos, e não de 2."
+    D: "Trocar letras é articulação. Gagueira é fluência."
+  cri-abord-4:
+    A: "O sigilo é a regra, mas cede diante do risco de vida."
+    B: "Contar escondido destrói a confiança de que o tratamento vai precisar."
+    D: "No risco de vida, a autorização dela não é necessária. O aviso, sim."
+  cri-abord-5:
+    A: "Criança levada sem aviso chega assustada, e não espontânea."
+    B: "Avisar no caminho não dá tempo de perguntar nem de se acostumar."
+    C: "Mentir sobre o destino ensina que o consultório é uma armadilha."
+  cri-abord-6:
+    A: "Ela pode contar a história, e ainda assim você precisa saber quem ela é."
+    C: "A caderneta não prova vínculo com ninguém."
+    D: "Negar atendimento não protege a criança. Atenda e verifique."
+abertas:
+  - p: "Por que examinar o coração antes da garganta?"
+    r: "Porque o choro esconde sopros, acelera o coração e sobe a pressão, e a garganta quase sempre faz chorar. Começando pelo que o choro estraga, eu consigo as duas coisas. Na ordem contrária, perco a primeira."
+  - p: "O que você diz aos pais e ao adolescente antes do tempo a sós?"
+    r: "Digo a todos, juntos, que vou conversar com ele sozinho e que o que ele disser fica entre nós. E digo a exceção: se houver risco para a vida dele ou de outra pessoa, eu conto, e ele será o primeiro a saber."
