@@ -1,0 +1,31 @@
+pose: apontando
+porque:
+  palp-torax-1:
+    B: "A consolidação aumenta o frêmito, mas aqui a diferença está onde é esperada. Sem tosse, febre ou outro achado, é o normal."
+    C: "No derrame, a perda fica na base do lado doente. Aqui, o que chama a atenção é o ápice direito mais forte."
+    D: "O frêmito normal não é igual dos dois lados. À direita, em cima, ele é mais forte."
+  palp-torax-2:
+    A: "É o contrário. O pulmão murcho perdeu o ar e ficou denso."
+    C: "Atelectasia e derrame são coisas diferentes. Podem andar juntos, mas um não obriga o outro."
+    D: "O pulmão encolhe e se afasta, e a sua mão não se satura com vibração."
+  palp-torax-3:
+    A: "Doença do ápice reduz a expansão no ápice. A base continuaria se movendo."
+    C: "O ar do pneumotórax sobe e compromete o lado inteiro, não só a base."
+    D: "Doença difusa dos dois pulmões daria perda dos dois lados."
+  palp-torax-4:
+    A: "O edema afunda e deixa a marca do dedo. Ele não estala."
+    B: "O frêmito brônquico é uma vibração que vem com a inspiração e muda com a tosse."
+    D: "O frêmito pleural é um roçar que acompanha a respiração, e não bolhas sob a pele."
+  palp-torax-5:
+    A: "Na pneumonia, a dor ao apertar aparece igual em quem tem e em quem não tem."
+    B: "Na embolia, também. Dor reproduzida não afasta a doença."
+    C: "Na doença coronariana crônica, o achado não discrimina."
+  palp-torax-6:
+    A: "Fossas supraclaviculares são o lugar dos dedos na manobra dos ápices. E a aderência não é por causa do frio."
+    B: "Nas bases, o exame se faz por trás. Os polegares ficam junto à coluna."
+    D: "Essa é a posição para os ápices. E aderir serve para acompanhar a parede, não para travar músculo."
+abertas:
+  - p: "Um paciente tem febre, tosse e frêmito mais forte na base direita. Outro tem falta de ar e frêmito ausente na base direita. O que você imagina que existe em cada tórax?"
+    r: "No primeiro, pulmão sólido com o brônquio aberto: uma pneumonia. A madeira maciça conduz bem. No segundo, algo se pôs entre o pulmão e a parede, e na base penso primeiro em líquido, o derrame. Pode ser também um brônquio fechado. A percussão é o próximo passo para separar."
+  - p: "Você examinou a expansão das bases e os polegares não se mexeram em nenhum lado. O paciente respira bem e não tem queixa. O que conferir na sua técnica?"
+    r: "Confiro se os dedos estavam grudados à pele ou só pousados, porque mão pousada escorrega e não acompanha a parede. Confiro se os polegares estavam na altura da 9ª ou 10ª vértebra torácica. E peço respirações fundas, já que na respiração calma o movimento pode ser pequeno. Depois repito, comparando os dois lados."

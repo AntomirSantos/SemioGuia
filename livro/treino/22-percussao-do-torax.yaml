@@ -1,0 +1,31 @@
+pose: jaleco
+porque:
+  perc-torax-1:
+    A: "A palma apoiada segura a vibração, como a mão em cima de um tambor. O som sai abafado em qualquer lugar."
+    C: "Mais dedos na pele abafam mais. Um só, bem encostado, basta."
+    D: "Golpe com o punho é para a região lombar, atrás de dor nos rins. Não serve para ouvir o pulmão."
+  perc-torax-2:
+    A: "Ali fica o lobo superior, que soa claro. E Traube é timpânico, não maciço."
+    B: "Essa é a região do esterno e do coração. A submacicez é dela, e não de Traube."
+    C: "Traube termina na linha axilar anterior, e o som dele não é o do pulmão."
+  perc-torax-3:
+    B: "A percussão enxerga no máximo 15% das pneumonias. Som normal não as afasta."
+    C: "Muita gente com doença obstrutiva tem som normal, sobretudo no começo."
+    D: "Tem, sim, e contra o derrame é muito bom. É o melhor uso da percussão."
+  perc-torax-4:
+    A: "A força muda tudo. O golpe leve dá um som mais surdo."
+    C: "Bater leve não alcança mais fundo. E a ideia de profundidade fixa tem prova fraca."
+    D: "A ordem ajuda a organizar, mas não cria macicez. A força desigual cria."
+  perc-torax-5:
+    A: "O istmo de Krönig é uma faixa clara sobre o ápice, e não um triângulo maciço embaixo."
+    B: "A ressonância skódica é som aberto demais, logo acima do derrame. Aqui o som é maciço."
+    D: "O sinal de Signorelli é a macicez da coluna. O derrame continua de um lado só."
+  perc-torax-6:
+    A: "Está trocado. O musical, com nota definida, é o timpânico."
+    B: "Também trocado. O enfisema dá hipersonoridade, e o pneumotórax costuma dar timpanismo."
+    C: "Não são sinônimos. Um aponta ar nos alvéolos, o outro, ar preso numa cavidade."
+abertas:
+  - p: "Você percute uma pessoa com febre e tosse, e o som é claro em todo o tórax. O colega conclui que não há pneumonia. O que você responde?"
+    r: "Que a percussão quase nunca vê pneumonia: só de 0% a 15% das áreas. Som claro torna o derrame pouco provável, e só isso. Para pneumonia, continuo com a inspeção, a expansão, a ausculta e, se a suspeita permanecer, a radiografia."
+  - p: "Macicez na base direita. Cite dois passos do exame, sem aparelho, que separam líquido de pulmão sólido."
+    r: "O frêmito: mais forte no pulmão sólido com o brônquio aberto, fraco ou ausente no líquido. E a posição: se a coluna está maciça e clareia quando o paciente se inclina para a frente, é líquido livre. Se continua maciça, é condensação. A dureza sob o dedo também favorece o líquido."

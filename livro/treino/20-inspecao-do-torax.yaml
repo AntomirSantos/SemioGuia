@@ -1,0 +1,31 @@
+pose: lupa
+porque:
+  insp-torax-1:
+    B: "A respiração assíncrona muda a expiração, com um tranco da barriga. Aqui o problema está na inspiração."
+    C: "Deitado, a barriga deveria subir na inspiração. Afundar é o contrário do normal."
+    D: "No paradoxo costal, quem se fecha são as costelas. Você precisa das mãos nos rebordos para vê-lo."
+  insp-torax-2:
+    A: "A anemia não impede a hemoglobina de perder oxigênio. O problema é haver pouca hemoglobina para dar cor."
+    C: "A cianose do anêmico pode ser central. Ela só aparece mais tarde."
+    D: "A palidez dificulta um pouco a leitura, mas não é o motivo. Falta pigmento azul para ver."
+  insp-torax-3:
+    A: "Obstáculo acima da divisão da traqueia atrapalha os dois pulmões. A tiragem seria dos dois lados."
+    B: "Brônquios finos estreitos por toda parte também dão tiragem dos dois lados, como na asma."
+    D: "O derrame grande empurra a parede para fora e apaga a tiragem. Os espaços ficam cheios, não fundos."
+  insp-torax-4:
+    A: "É o contrário. Muita gente com obstrução tem tórax de forma normal, sobretudo no começo."
+    C: "Índice abaixo de 0,7 é um tórax raso. O tonel é o oposto: quase tão fundo quanto largo."
+    D: "Nenhum achado de inspeção substitui a espirometria. A cifose, aliás, ajuda a criar a ilusão do tonel."
+  insp-torax-5:
+    A: "Medir ângulo exige instrumento, e o transferidor não se usa à beira do leito."
+    B: "A cor da unha fala de cianose, não de baqueteamento."
+    C: "A temperatura da ponta do dedo não tem relação com o alargamento dele."
+  insp-torax-6:
+    A: "A ponta da escápula é onde as bases começam."
+    B: "No 4º espaço, você ainda está na metade de cima do pulmão."
+    C: "Abaixo dessa linha ainda há quase todo o lobo inferior."
+abertas:
+  - p: "Dois pacientes na sala de espera. O primeiro tem tórax em tonel e lê uma revista. O segundo tem tórax de forma normal, está inclinado para a frente e fala duas palavras por vez. Quem você chama antes, e por quê?"
+    r: "O segundo. O esforço mede a gravidade, e ele está inclinado, usando os braços, sem ar para terminar a frase. O tórax em tonel do primeiro é moldura: pode ser enfisema antigo ou só idade, e quase não muda a probabilidade de doença. Lendo tranquilo, ele pode esperar."
+  - p: "Descreva o sinal de Schamroth para um colega, por telefone, e diga o que fazer se ele for positivo."
+    r: "Peça que o paciente encoste as unhas dos dois anelares, dorso com dorso. Entre elas deve aparecer uma pequena janela em losango. Se a janela não existe, há baqueteamento. O passo seguinte é a radiografia de tórax, porque a maioria tem doença respiratória. Penso também em endocardite e cirrose, e pergunto se a família tem dedos assim."

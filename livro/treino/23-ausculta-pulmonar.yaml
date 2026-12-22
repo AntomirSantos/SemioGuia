@@ -1,0 +1,31 @@
+pose: lupa
+porque:
+  ausc-pulm-1:
+    A: "O derrame também é maciço, mas apaga o frêmito. Aqui ele aumentou."
+    C: "No pneumotórax há ar demais. O som é de tambor, não surdo."
+    D: "Na atelectasia por brônquio fechado, o frêmito cai. O brônquio aberto é que o faz subir."
+  ausc-pulm-2:
+    B: "Está trocado. Quem puxa é a atelectasia. Quem empurra é o líquido."
+    C: "O pneumotórax não dá macicez. E ar em grande volume empurra, nunca retrai."
+    D: "A consolidação aumenta o frêmito, e nos dois pacientes ele sumiu."
+  ausc-pulm-3:
+    A: "Os finos não dependem de catarro. Eles não mudam com a tosse."
+    B: "O atrito não muda com a tosse. O que o faz sumir é o líquido que separa as pleuras."
+    D: "A tosse não apaga qualquer som. Ela tira do lugar a secreção, e só os grossos dependem disso."
+  ausc-pulm-4:
+    A: "Os dois dependem da voz e do mesmo filtro. O que muda é o tom de que cada um precisa."
+    C: "Os dois existem em qualquer pessoa. A voz grave só deixa o frêmito mais fácil de sentir."
+    D: "O líquido sozinho já produz egofonia na faixa de cima. Não é preciso haver pneumonia."
+  ausc-pulm-5:
+    A: "O volume do chiado não acompanha a gravidade. Quem acompanha é a duração e o tom."
+    B: "Se fosse obstrução alta, haveria estridor, na inspiração e no pescoço."
+    C: "O sibilo muda, sim, durante a crise. Ele some quando o ar deixa de passar."
+  ausc-pulm-6:
+    A: "Os dois são agudos e musicais. Pelo tom, não dá para separar."
+    B: "Está invertido. O do pescoço e da inspiração é o estridor."
+    C: "Dá para separar com o estetoscópio e com o relógio da respiração. Não precisa de aparelho."
+abertas:
+  - p: "Um homem de 58 anos, fumante, tem chiado em um único ponto do pulmão direito. O chiado não muda com a tosse nem com o broncodilatador. Por que isso preocupa mais do que chiado nos dois pulmões?"
+    r: "Porque asma e bronquite estreitam a árvore inteira e chiam em toda parte. Um chiado fixo, num ponto só, sugere algo dentro daquele brônquio ou apertando-o por fora. Num fumante, penso primeiro em tumor, e depois em corpo estranho. Não insisto no broncodilatador: peço imagem e encaminho."
+  - p: "Você tem três informações: percussão surda na base esquerda, frêmito ausente e traqueia desviada para a direita. Monte o diagnóstico, passo a passo."
+    r: "Surda quer dizer menos ar. Sem frêmito, não é pneumonia com o brônquio aberto: sobram derrame e atelectasia. A traqueia foi para o lado oposto, ou seja, foi empurrada. Quem empurra é o líquido. É um derrame pleural grande à esquerda. Na atelectasia, a traqueia seria puxada para a esquerda."

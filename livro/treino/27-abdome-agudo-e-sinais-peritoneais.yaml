@@ -1,0 +1,31 @@
+pose: pensando
+porque:
+  abd-agudo-1:
+    A: "Ela aumenta só um pouco a probabilidade. A parede rígida e a percussão dolorosa pesam mais."
+    B: "A ausência diminui um pouco, e não exclui. Muita peritonite passa sem ela."
+    C: "Tem algum valor. O problema é informar pouco e doer muito."
+  abd-agudo-2:
+    A: "Se a dor fosse do peritônio, o músculo contraído protegeria, e ela diminuiria."
+    C: "O teste não mede força. Ele pergunta de onde vem a dor."
+    D: "É a única manobra da lista que fala contra peritonite, e com peso."
+  abd-agudo-3:
+    A: "Esse é o sinal do psoas: a coxa vai para trás e estica o músculo."
+    B: "Esse é o sinal de Murphy, da vesícula."
+    D: "Soltar de repente é o sinal de Blumberg. No de Rovsing, a mão aperta o lado oposto."
+  abd-agudo-4:
+    B: "No idoso, a barriga mole e sem dor não afasta colecistite nem peritonite."
+    C: "A descompressão brusca é fraca em qualquer idade, e pior ainda quando a parede responde pouco."
+    D: "Dizer que a dor é da parede exige o teste de levantar a cabeça. E ela nem refere dor à palpação."
+  abd-agudo-5:
+    A: "O sinal de Gersuny é a crepitação do fecaloma sob a mão. Não é achado do fígado."
+    B: "Blumberg é a dor ao soltar a mão. Aqui o achado é um som."
+    C: "O semicírculo de Skoda é a fronteira do líquido na ascite."
+  abd-agudo-6:
+    A: "Ruídos ausentes não mudam a probabilidade de peritonite nesses estudos."
+    C: "Ela ajuda na obstrução, e por isso continua no roteiro."
+    D: "Ruído alto fala de obstrução ou diarreia, e não de peritonite."
+abertas:
+  - p: "Seu colega quer adiar o analgésico “para o cirurgião poder examinar”. O que você responde?"
+    r: "Que os estudos não sustentam isso. Tratar a dor não reduziu a precisão dos sinais nem do diagnóstico. O paciente mais confortável até deixa a parede relaxar, e o exame fica melhor. Eu registro o exame antes, dou o analgésico e repito a palpação depois."
+  - p: "Descreva, em ordem, como você examinaria uma pessoa com dor na fossa ilíaca direita há 12 horas, do momento em que entra no quarto até a primeira manobra que pode doer."
+    r: "Da porta, vejo se está imóvel, com o joelho dobrado, e se a barriga sobe com a respiração. Peço que aponte com um dedo e que tussa, olhando o rosto. Ausculto. Percuto de leve, longe da dor. Só então palpo, começando pelo lado esquerdo, o que já pesquisa o sinal de Rovsing. O ponto de McBurney fica para o fim."

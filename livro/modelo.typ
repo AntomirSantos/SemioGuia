@@ -226,8 +226,7 @@
     cena
     block(above: 9pt, below: 9pt, fill: creme, radius: 4pt, inset: (x: 9pt, y: 7pt), width: 100%, sticky: true,
       [#text(weight: 900, fill: coral-esc)[Leia, pense, depois confira.] #text(weight: 700, pergunta)])
-    text(weight: 900, fill: petroleo)[Raciocínio comentado]
-    v(-2pt)
+    block(above: 0pt, below: 7pt, sticky: true, text(weight: 900, fill: petroleo)[Raciocínio comentado])
     firme(raciocinio)
   })
 })
@@ -410,8 +409,7 @@
       }
     })
   }
-  if t.abertas.len() > 0 {
-    block(above: 15pt, below: 0pt, sticky: true, { icone("message-circle", petroleo, tam: 10pt); h(4pt); rotulo("Explique com as suas palavras", petroleo) })
+  let abertas = {
     for (i, q) in t.abertas.enumerate() {
       let n = t.questoes.len() + i + 1
       block(above: 8pt, below: 0pt, breakable: false, grid(columns: (15pt, 1fr), column-gutter: 4pt,
@@ -420,12 +418,19 @@
     }
   }
   let campo(w) = box(width: w, height: 8pt, stroke: (bottom: .7pt + cinza))
+  // perguntas abertas e a faixa de revisão andam juntas: a faixa nunca sobra sozinha numa página
+  block(above: 15pt, below: 0pt, width: 100%, breakable: false, {
+  if t.abertas.len() > 0 {
+    block(above: 0pt, below: 0pt, sticky: true, { icone("message-circle", petroleo, tam: 10pt); h(4pt); rotulo("Explique com as suas palavras", petroleo) })
+    abertas
+  }
   block(above: 17pt, below: 0pt, width: 100%, breakable: false, fill: creme, radius: 5pt, inset: (x: 10pt, y: 8pt), {
     set text(size: 8.6pt, fill: cinza)
     grid(columns: (auto, 1fr, 1fr, 1fr, 1fr, auto), column-gutter: 9pt, align: bottom,
       { icone("calendar-days", petroleo, tam: 10pt); h(3pt); text(weight: 900, fill: petroleo)[Revisei em] },
       ..("1 dia", "3 dias", "7 dias", "21 dias").map(d => [#d #campo(1.05cm)]),
       [acertos #campo(.6cm) de #t.questoes.len()])
+  })
   })
 }
 

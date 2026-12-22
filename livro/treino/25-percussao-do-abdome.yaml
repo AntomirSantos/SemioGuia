@@ -1,0 +1,31 @@
+pose: apontando
+porque:
+  perc-abd-1:
+    A: "O lado direito é do fígado. O baço fica à esquerda."
+    C: "O 6º espaço ainda é normal. O limite só está baixo quando passa dele."
+    D: "O 6º espaço está dentro do esperado. E o limite de cima quase não ajuda a dizer que o fígado é grande."
+  perc-abd-2:
+    A: "Foi estudada, sim, e o que mais ajuda é justamente a falta de macicez."
+    B: "Está invertido. O ar flutua no centro, e o líquido desce para os lados."
+    C: "Tambor nos flancos não confirma líquido de nenhum tipo. Fala contra ele."
+  perc-abd-3:
+    B: "A mão no meio não move alças. Ela bloqueia a onda que viajaria pela parede."
+    C: "A mão não serve para aliviar a dor, e sim para evitar um falso positivo."
+    D: "Ninguém conta ondas. Basta sentir se o choque chega ao outro lado."
+  perc-abd-4:
+    A: "Mesmo com muito líquido livre, a curva se abriria para cima, e não para o púbis."
+    B: "A barriga está volumosa e a macicez é extensa. Não é pouco líquido."
+    D: "Alças cheias de líquido mudam de posição e não formam uma massa de limites precisos."
+  perc-abd-5:
+    A: "Golpe forte piora a medida: o fígado parece menor. Precisão não é o ponto forte dela."
+    C: "Ela localiza o órgão e revela o fígado pequeno da cirrose. Isso é útil."
+    D: "É o contrário. A concordância com a imagem é melhor nos fígados doentes."
+  perc-abd-6:
+    A: "Traube livre é quando o tambor está lá. Aqui ele sumiu."
+    B: "O piparote é a onda do líquido que atravessa a barriga. Não tem relação com a base do tórax."
+    D: "A ressonância skódica é som aberto demais, e aqui o som é surdo."
+abertas:
+  - p: "Uma mulher tem a barriga grande e surda no meio, embaixo do umbigo. O surdo não muda quando ela se vira. Que três perguntas ou passos vêm antes da palavra “tumor”?"
+    r: "Quando urinou pela última vez: peço que esvazie a bexiga e percuto de novo. Se pode estar grávida: faço o teste. E se há limites precisos, com a curva aberta para baixo, o que aponta para um cisto de ovário. Só depois disso falo em massa a investigar, com a ultrassonografia."
+  - p: "Por que um limite superior do fígado no 7º espaço não significa fígado aumentado?"
+    r: "Porque esse é só o topo do fígado, e ele está mais baixo que o normal. Ou o fígado desceu inteiro, ou encolheu, como na cirrose. Para dizer que é grande, eu precisaria juntar a borda de baixo e, na dúvida, a imagem."

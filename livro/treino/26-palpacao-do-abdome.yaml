@@ -1,0 +1,31 @@
+pose: jaleco
+porque:
+  palp-abd-1:
+    B: "As duas podem ocupar um ponto ou a barriga toda. O tamanho da área não separa."
+    C: "A parede fica mais tensa na inspiração em qualquer pessoa. A fase da respiração não separa medo de defesa."
+    D: "Está trocado. Quem dói quando a mão solta de repente é o peritônio inflamado."
+  palp-abd-2:
+    A: "Se a dor viesse do peritônio, o músculo contraído protegeria, e ela diminuiria."
+    B: "Ninguém está medindo força. O que importa é o que acontece com a dor."
+    D: "Na obstrução, a dor vem em ondas, com o intestino, e não com a contração do músculo."
+  palp-abd-3:
+    A: "De bruços, ninguém palpa o baço. E Traube se percute com o paciente de costas."
+    C: "Para o fígado do obeso, a alternativa são as mãos em garra, com o paciente deitado."
+    D: "Punho sob as costas é outra posição, e também para o baço. Não é a de Schuster, nem é para os rins."
+  palp-abd-4:
+    A: "A distância é só uma parte, e a que menos ajuda. A mão sente borda, superfície e dureza."
+    B: "A percussão não mede dureza. Quem sente é a mão."
+    C: "Fígado palpável pode ser normal. Tratar os dois como sinônimos é a pegadinha do capítulo."
+  palp-abd-5:
+    A: "Em magros, a aorta normal pulsa com força. Intensidade não separa."
+    B: "O sopro não ajudou no diagnóstico de aneurisma."
+    D: "A aorta se divide na altura do umbigo. O aneurisma palpável fica acima dele."
+  palp-abd-6:
+    B: "O fígado desce com a inspiração, mas não escapa para cima entre as duas mãos."
+    C: "A vesícula distendida fica sob o rebordo costal, na frente. Não é captada pela mão de trás."
+    D: "O polo de baixo do rim direito é uma estrutura normal que se palpa em pessoas magras."
+abertas:
+  - p: "Você palpa a borda do fígado a 3 cm do rebordo em um homem com enfisema. Que passo do exame falta antes de escrever “hepatomegalia”?"
+    r: "Achar o limite de cima com a percussão. No enfisema, o pulmão cheio de ar empurra o diafragma, e o fígado inteiro desce. Se o som só fica surdo no 7º espaço, o fígado está caído, e não aumentado. Também descrevo a consistência, porque ela informa mais do que a distância."
+  - p: "Um paciente com dor na barriga endurece a parede assim que você toca. Descreva três coisas que você faz para saber se é medo ou defesa."
+    r: "Aqueço as mãos, começo longe da dor e converso sobre outro assunto. Peço que respire fundo e dobre as pernas. E faço a manobra de Galambos: aperto outra região enquanto palpo a que interessa. Se cede com qualquer um desses truques, era voluntária. Se não cede, é defesa, e trato como peritônio inflamado."

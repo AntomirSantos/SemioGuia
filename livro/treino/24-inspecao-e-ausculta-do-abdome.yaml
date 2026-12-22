@@ -1,0 +1,31 @@
+pose: pensando
+porque:
+  insp-abd-1:
+    A: "O ruído continua sendo do intestino. O problema é que a mão o acordou."
+    B: "A ausculta não mostra se um órgão cresceu. Isso é tarefa da percussão e da palpação."
+    D: "A percussão não cria sopros. O sopro vem do sangue nos vasos."
+  insp-abd-2:
+    B: "É o oposto. Só 6% dos obstruídos têm ondas visíveis, então a falta delas não exclui nada."
+    C: "Magros podem ter ondas sem doença, mas não com a mesma frequência, nem com cólica e ruídos altos."
+    D: "O delgado também produz ondas visíveis, em volta do umbigo."
+  insp-abd-3:
+    A: "Na cava superior, as veias ficam no alto do tórax e o sangue desce."
+    B: "Um bloqueio no pescoço ou no tórax não desenha veias em volta do umbigo."
+    C: "O desenho normal é discreto, simétrico e de veias retas."
+  insp-abd-4:
+    A: "O sopro não ajudou no diagnóstico de aneurisma. O que ajuda é a mão, que sente a massa se expandir."
+    C: "O que aumenta muito a probabilidade de estreitamento da artéria do rim é o sopro contínuo, até a diástole."
+    D: "De 4% a 20% das pessoas saudáveis têm sopro no abdome."
+  insp-abd-5:
+    B: "O som pode ser parecido nos dois. Numa hérnia com alça, também há gás."
+    C: "Muitas hérnias voltam para dentro com pressão. Reduzir não separa as duas."
+    D: "Ruído dentro da hérnia pode existir, mas não é o que separa. O que separa é o anel."
+  insp-abd-6:
+    A: "Ruído metálico é um som agudo, e aqui não há som nenhum."
+    B: "A patinhação também é som: o do líquido parado no estômago."
+    C: "O borborigmo é o ronco da fome. O paciente está em silêncio."
+abertas:
+  - p: "Um colega palpou um abdome doloroso e só depois auscultou. Ele anotou “ruídos presentes, sem íleo”. Que crítica você faria?"
+    r: "Palpar e percutir estimulam o intestino. Os ruídos que ele ouviu podem ter sido provocados pela mão. Eu voltaria mais tarde, auscultaria sem tocar antes, por mais tempo, e só então escreveria. Na próxima vez, a ausculta vem antes."
+  - p: "Descreva o que muda na dor, nos ruídos e na inspeção quando o intestino está paralisado e quando está entupido."
+    r: "Paralisado: dor contínua, poucos ruídos ou nenhum, barriga distendida e sem ondas. Entupido: dor em cólica, que vai e volta, ruídos altos e agudos no começo, às vezes metálicos, e ondas visíveis nos magros. O contexto ajuda: pós-operatório e potássio baixo num caso, cicatriz antiga e hérnia no outro."
