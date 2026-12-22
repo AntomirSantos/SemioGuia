@@ -59,6 +59,15 @@
   if query(l).len() > 0 { link(l)[capítulo~#ordem.at(id)] } else [capítulo~#ordem.at(id)]
 }
 
+/// Números de capítulo, com link quando ele está no mesmo volume: #cs(8, 48).
+#let slug-de = ordem.pairs().fold((:), (m, p) => { m.insert(str(p.at(1)), p.at(0)); m })
+#let cs(..ns) = context {
+  ns.pos().map(n => {
+    let l = label("cap-" + slug-de.at(str(n))); let t = text(font: "Nunito", weight: 800, fill: petroleo, str(n))
+    if query(l).len() > 0 { link(l, t) } else { t }
+  }).join(text(fill: cinza)[, ])
+}
+
 /// Trecho que ainda precisa de confirmação médica.
 #let conferir(corpo) = [#corpo#h(1pt)#box(baseline: -2.5pt, inset: (x: 2.2pt, y: 1pt), radius: 2pt, fill: coral-cl, text(font: "Nunito", size: 5.6pt, weight: 800, fill: coral-esc)[a conferir])#metadata(corpo)<conferir>]
 
@@ -215,6 +224,30 @@
   text(size: 8.8pt, fill: rgb("#CFE0E3"))[*Limite:* #limite]
 })
 
+/// Uma posição do exame completo: quadrados para marcar, o gesto e os capítulos.
+/// `itens` são pares: o que fazer, (capítulos,).
+#let posto(n, titulo, onde, ..itens) = junto(limite: 4.6cm, quebra => block(width: 100%, above: 0pt, below: 0pt, breakable: quebra, {
+  set text(font: "Nunito", size: 9.4pt, fill: tinta, hyphenate: false); set par(justify: false, leading: .56em)
+  let xs = itens.pos().chunks(2)
+  block(width: 100%, above: 0pt, below: 0pt, sticky: true, fill: petroleo, radius: 5pt, inset: (x: 9pt, y: 6pt), grid(columns: (auto, 1fr, auto), column-gutter: 7pt, align: horizon,
+    box(width: 16pt, height: 16pt, radius: 50%, fill: amarelo, align(center + horizon, text(weight: 900, fill: petroleo, size: 9.4pt, n))),
+    text(weight: 900, fill: white, size: 10.8pt, titulo), text(fill: rgb("#CFE0E3"), size: 8.2pt, onde)))
+  for (i, x) in xs.enumerate() {
+    block(width: 100%, above: 0pt, below: 0pt, breakable: false, sticky: i < 2 or i == xs.len() - 2, stroke: (bottom: .6pt + linha), inset: (x: 9pt, y: 5.2pt), grid(
+      columns: (9pt, 1fr, auto), column-gutter: 7pt, align: (left + top, left + top, right + top),
+      box(width: 8pt, height: 8pt, radius: 1.5pt, stroke: .9pt + petroleo), x.at(0), text(size: 8.2pt, fill: cinza)[cap. #cs(..x.at(1))]))
+  }
+}))
+
+/// Convite para uma tela do app, com o código para abrir no celular.
+#let noapp(titulo, caminho, corpo) = block(width: 100%, above: 1.3em, below: 1.3em, breakable: false, stroke: .8pt + linha, radius: 5pt, inset: 9pt,
+  grid(columns: (1fr, 1.65cm), column-gutter: 10pt, align: horizon, {
+    let url = "https://antomirsantos.github.io/SemioGuia/" + caminho
+    set text(font: "Nunito", size: 9.2pt, hyphenate: false); set par(justify: false, leading: .58em)
+    icone("smartphone", petroleo, tam: 10.5pt); h(4pt); rotulo("No SemioGuia", petroleo); h(6pt); text(weight: 800, size: 10.3pt, fill: petroleo, titulo); linebreak(); v(1pt)
+    corpo; [ ]; link(url)[#text(fill: petroleo, weight: 800)[Abrir no app]]
+  }, link("https://antomirsantos.github.io/SemioGuia/" + caminho, image("gerado/qr/" + caminho + ".svg", width: 1.65cm))))
+
 /// Caso do plantão: cena, pergunta, e o raciocínio comentado em ordem.
 #let caso(titulo, cena, pergunta, raciocinio) = block(width: 100%, above: 1.5em, below: 1.5em, stroke: 1pt + petroleo, radius: 6pt, clip: true, {
   set text(font: "Nunito", size: 9.6pt, fill: tinta, hyphenate: false); set par(justify: false, leading: .61em, spacing: .85em)
@@ -260,10 +293,10 @@
 
 /// Figura no alto ou no pé da página mais próxima; o texto ocupa o espaço que sobra.
 /// Na página de abertura do capítulo ela vai sempre para o pé, nunca acima do título.
-#let figura(nome, largura: 82%, legenda) = context {
+#let figura(nome, largura: 82%, onde: none, legenda) = context {
   let pg = here().page()
   let abertura = query(<cap>).any(c => c.location().page() == pg)
-  place(if abertura { bottom } else { auto }, float: true, clearance: 1.5em, block(width: 100%, breakable: false, {
+  place(if onde != none { onde } else if abertura { bottom } else { auto }, float: true, clearance: 1.5em, block(width: 100%, breakable: false, {
     align(center, block(fill: white, stroke: .8pt + linha, radius: 6pt, inset: 9pt, width: largura, image("gerado/fig/" + nome + ".svg", width: 100%)))
     v(-3pt)
     align(center, block(width: 92%, {

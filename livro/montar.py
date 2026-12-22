@@ -19,6 +19,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(AQUI)
 GER = os.path.join(AQUI, 'gerado')
 C = json.load(open(os.path.join(RAIZ, 'assets/generated/content.json'), encoding='utf-8'))
+PROPRIOS = ['o-exame-completo', 'da-queixa-ao-exame']  # capítulos 56 e 57, escritos só para o livro
 
 
 def topicos():
@@ -115,6 +116,18 @@ def exportar_treino():
         abertas = [{'pergunta': mk(b['pergunta']), 'resposta': mk(b['resposta'])} for b in t['blocos'] if b['tipo'] == 'pense']
         abertas += [{'pergunta': mk(a['p']), 'resposta': mk(a['r'])} for a in (y.get('abertas') or [])]
         saida[id_] = {'pose': y.get('pose', 'pensando'), 'questoes': questoes, 'abertas': abertas}
+    for id_ in PROPRIOS:  # capítulos que só existem no livro: as questões estão inteiras no YAML
+        arqs = glob.glob(os.path.join(AQUI, 'treino', f'*-{id_}.yaml'))
+        if not arqs:
+            continue
+        y = yaml.safe_load(open(arqs[0], encoding='utf-8'))
+        questoes = []
+        for q in y['questoes']:
+            alts = [{'texto': mk(a), 'porque': mk(pq) if pq else ''} for a, pq in q['alternativas'].values()]
+            correta = 'ABCDE'.index(q['correta'])
+            faltas += [f"{q['id']} {'ABCDE'[k]}" for k, a in enumerate(alts) if k != correta and not a['porque']]
+            questoes.append({'id': q['id'], 'enunciado': mk(q['enunciado']), 'alternativas': alts, 'correta': correta, 'explicacao': mk(q['explicacao'])})
+        saida[id_] = {'pose': y['pose'], 'questoes': questoes, 'abertas': [{'pergunta': mk(a['p']), 'resposta': mk(a['r'])} for a in y['abertas']]}
     json.dump(saida, open(os.path.join(GER, 'treino.json'), 'w', encoding='utf-8'), ensure_ascii=False)
     return sum(len(v['questoes']) for v in saida.values()), faltas
 
@@ -125,11 +138,14 @@ def exportar_qr():
         if any(b['tipo'] == 'som' for b in t['blocos']):
             url = 'https://antomirsantos.github.io/SemioGuia/topico/' + t['id']
             segno.make(url, error='l').save(os.path.join(GER, 'qr', t['id'].replace('/', '_') + '.svg'), border=0, dark='#0F4C5C', scale=4)
+    for tela in ('exame-completo', 'casos'):
+        segno.make('https://antomirsantos.github.io/SemioGuia/' + tela, error='l').save(os.path.join(GER, 'qr', tela + '.svg'), border=0, dark='#0F4C5C', scale=4)
 
 
 def exportar_apoio():
     """Número de cada capítulo, trechos a conferir e o QR do app."""
-    json.dump({t['id'].split('/')[-1]: i for i, (_, _, t) in enumerate(topicos(), 1)}, open(os.path.join(GER, 'ordem.json'), 'w', encoding='utf-8'))
+    slugs = [t['id'].split('/')[-1] for _, _, t in topicos()] + PROPRIOS
+    json.dump({s: i for i, s in enumerate(slugs, 1)}, open(os.path.join(GER, 'ordem.json'), 'w', encoding='utf-8'))
     arq = os.path.join(AQUI, 'a-conferir.yaml')
     json.dump(yaml.safe_load(open(arq, encoding='utf-8')) or [], open(os.path.join(GER, 'a-conferir.json'), 'w', encoding='utf-8'), ensure_ascii=False)
     segno.make('https://antomirsantos.github.io/SemioGuia/', error='l').save(os.path.join(GER, 'qr/app.svg'), border=0, dark='#0F4C5C', scale=4)

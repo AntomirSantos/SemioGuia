@@ -115,6 +115,87 @@ def _():
     return o
 
 
+# ------------------------------------------- 56: as oito posições do exame
+@fig('o-exame-completo-1', 680, 556)
+def _():
+    W, H, G = 164, 244, 8
+    o = ''
+    leito = lambda x1, x2, y=128: lin(x1, y, x2, y, PET2, 6)
+
+    def medico(x, y, mx, my, op=.95):
+        """Examinador em segundo plano, com um braço até (mx, my)."""
+        return (f'<g opacity="{op}">' + cir(x, y - 74, 11, PETC, None) + membro([(x, y - 50), (x, y - 24)], PETC, 20)
+                + membro([(x, y - 22), (x, y - 2)], PETC, 14) + membro([(x, y - 54), ((x + mx) / 2, max(y - 40, (y - 54 + my) / 2 + 6)), (mx, my)], PETC, 8) + '</g>')
+
+    def porta():
+        d = ret(24, 26, 46, 104, PETCC, PETC, 2.5, 3) + cir(62, 82, 2.5, PET2, None) + leito(14, 150, 132)
+        d += cir(102, 38, 12, PET, None) + membro([(101, 60), (99, 88)], PET, 21)
+        d += membro([(98, 92), (88, 110), (78, 128)], PET, 11) + membro([(100, 92), (110, 110), (118, 128)], PET, 11)
+        d += membro([(100, 58), (86, 78)], PET2, 7) + membro([(102, 58), (118, 76)], PET2, 7)
+        return d
+
+    def sentado(x, inc=0):
+        """Paciente de perfil, sentado, voltado para a direita; `inc` inclina o tronco."""
+        import math as m
+        a = m.radians(inc); tx, ty = x + 34 * m.sin(a), 92 - 34 * m.cos(a); hx, hy = x + 58 * m.sin(a) + 2, 92 - 58 * m.cos(a) - 2
+        d = cir(round(hx, 1), round(hy, 1), 12, PET, None) + membro([(x, 88), (round(tx, 1), round(ty, 1))], PET, 21)
+        d += membro([(x + 2, 95), (x + 32, 95), (x + 33, 122)], PET, 12) + membro([(x + 33, 125), (x + 42, 125)], PET, 8)
+        return d
+
+    banco = lambda x1, x2: lin(x1, 106, x2, 106, PET2, 6) + lin(x1 + 8, 108, x1 + 8, 132, PET2, 4) + lin(14, 134, 150, 134, PETC, 3)
+
+    def frente():
+        return medico(134, 132, 92, 78) + banco(24, 82) + sentado(56) + membro([(58, 62), (74, 78), (90, 76)], PET2, 7)
+
+    def costas():
+        return medico(30, 132, 66, 66) + banco(56, 116) + sentado(88) + membro([(90, 62), (102, 80), (114, 84)], PET2, 7)
+
+    def curva_():
+        return medico(134, 132, 92, 74) + banco(20, 78) + sentado(48, 32) + membro([(66, 66), (70, 84), (80, 90)], PET2, 7)
+
+    def cabeceira():
+        d = lin(24, 62, 74, 120, PET2, 6) + lin(74, 120, 152, 120, PET2, 6) + lin(74, 122, 74, 134, PET2, 4) + lin(144, 122, 144, 134, PET2, 4)
+        d += cir(35, 48, 12, PET, None) + membro([(50, 68), (78, 100)], PET, 21) + membro([(82, 107), (146, 107)], PET, 12)
+        d += curva('M96 114 C96 98 90 86 78 78', 76, 77, 212, CORAL, 3, 9)
+        return d
+
+    def deitado():
+        d = medico(98, 104, 92, 90) + leito(14, 152, 120) + lin(24, 122, 24, 134, PET2, 4) + lin(142, 122, 142, 134, PET2, 4)
+        d += cir(28, 100, 12, PET, None) + membro([(52, 105), (88, 105)], PET, 21) + membro([(92, 108), (146, 108)], PET, 12)
+        return d
+
+    def lado():
+        d = leito(14, 152, 120) + lin(24, 122, 24, 134, PET2, 4) + lin(142, 122, 142, 134, PET2, 4)
+        d += cir(30, 96, 12, PET, None) + membro([(54, 102), (88, 102)], PET, 22) + membro([(56, 106), (72, 112)], PET2, 8)
+        d += membro([(92, 104), (118, 88), (134, 110)], PET2, 12) + membro([(92, 106), (112, 100), (126, 112)], PET, 12)
+        d += curva('M62 74 C76 56 104 56 116 72', 118, 75, 58, CORAL, 3.4, 10)
+        return d
+
+    def pe():
+        d = leito(30, 134, 134) + cir(82, 34, 12, PET, None) + membro([(82, 58), (82, 82)], PET, 25)
+        d += membro([(68, 54), (60, 84)], PET2, 8) + membro([(96, 54), (104, 84)], PET2, 8)
+        d += membro([(76, 88), (74, 128)], PET, 11) + membro([(88, 88), (90, 128)], PET, 11)
+        return d
+
+    cel = [('Da porta', porta, ['aparência', 'andar e fala', 'peso e altura']),
+           ('De frente', frente, ['mãos, pulso, pressão', 'rosto, olhos e boca', 'pescoço, braços']),
+           ('De costas', costas, ['pele e coluna', 'pulmão', 'rins e sacro']),
+           ('Inclinado', curva_, ['base do coração,', 'depois de soltar o ar']),
+           ('Cabeceira', cabeceira, ['jugular: ajuste a altura', 'até ver o topo']),
+           ('Deitado', deitado, ['coração, mamas, barriga', 'virilhas, pernas, pés', 'reflexos']),
+           ('De lado', lado, ['virado para a esquerda:', 'ponta do coração, com', 'a campânula leve']),
+           ('De pé', pe, ['veias, virilha, coluna', 'equilíbrio e marcha', 'pressão aos 3 minutos'])]
+    for i, (t, f, its) in enumerate(cel):
+        x, y = (i % 4) * (W + G), (i // 4) * (H + G)
+        g = ret(0, 0, W, H, CREME, None, r=12) + f'<g transform="translate(0,34)">{f()}</g>'
+        g += num(20, 21, i + 1) + txt(39, 27, t, 16.5, PET, 900, 'start')
+        g += txt(W / 2, 192, its, 14, CINZA, 700)
+        o += f'<g transform="translate({x},{y})">{g}</g>'
+    y = 2 * (H + G)
+    o += ret(0, y, 680, 44, CORALC, None, r=12) + txt(340, y + 28, 'Por último, e só com motivo e nova licença: genital, exame ginecológico, toque retal', 15.5, CORALE, 800)
+    return o
+
+
 if __name__ == '__main__':
     aqui = os.path.dirname(os.path.abspath(__file__))
     quais = sys.argv[1:] or list(FIG)

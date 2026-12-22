@@ -1,0 +1,55 @@
+# Questões próprias do livro: o capítulo reúne os gestos dos outros 55.
+pose: lupa
+questoes:
+  - id: livro-56-1
+    enunciado: "Por que o exame completo segue a posição do paciente, e não a ordem dos sistemas?"
+    correta: B
+    alternativas:
+      A: ["Porque os sistemas não ajudam a raciocinar", "Ajudam, e muito. É por sistema que você pensa e escreve. Só o gesto segue a posição."]
+      B: ["Porque cada mudança de posição custa tempo, dor e cansaço ao paciente", ""]
+      C: ["Porque assim dá para pular as etapas menos importantes", "É o contrário. A ordem existe para nada ser pulado."]
+      D: ["Porque o registro também deve seguir a posição", "Não. No papel, quem lê procura cada achado no lugar do sistema dele."]
+    explicacao: "Sentar, deitar e levantar várias vezes cansa, dói e descobre o corpo. Fazer de uma vez tudo o que cabe em cada posição poupa o paciente e poupa a sua memória."
+  - id: livro-56-2
+    enunciado: "Mulher de 78 anos, com falta de ar, não consegue deitar. O que você faz com o exame da barriga e com a ausculta da ponta do coração?"
+    correta: C
+    alternativas:
+      A: ["Deita a paciente por poucos minutos, para completar a sequência", "Deitar piora a falta de ar, e pode ser perigoso. A sequência se adapta à paciente."]
+      B: ["Escreve “sem alterações”, já que não há queixa nessas regiões", "Isso é registrar um exame que não foi feito. Quem ler depois vai confiar nele."]
+      C: ["Faz sentada o que for possível, registra o que faltou e completa quando ela melhorar", ""]
+      D: ["Adia o exame inteiro para o dia seguinte", "O exame sentado já responde às perguntas mais urgentes. Adiar tudo atrasa o cuidado."]
+    explicacao: "Quem não tolera deitar está dando um sinal, e não um obstáculo. Quase tudo do coração e do pulmão se examina com a pessoa sentada. O que ficou de fora vai para o registro, com o motivo."
+  - id: livro-56-3
+    enunciado: "Qual achado pede que o paciente se incline para a frente e solte todo o ar?"
+    correta: A
+    alternativas:
+      A: ["O sopro fino da insuficiência aórtica, junto ao esterno", ""]
+      B: ["A terceira bulha, na ponta", "Ela é grave e mora na ponta. Pede o decúbito lateral esquerdo e a campânula leve."]
+      C: ["O ruflar da estenose mitral", "Também é grave e fica na ponta. É outro que aparece com o paciente virado para a esquerda."]
+      D: ["O topo da coluna jugular", "Esse depende da altura da cabeceira, e não de inclinar o tronco."]
+    explicacao: "Inclinado e sem ar no peito, o paciente aproxima a base do coração da parede. Sobra menos pulmão no caminho. É a posição das lesões aórticas e do atrito pericárdico."
+  - id: livro-56-4
+    enunciado: "Você lê na ficha: “linfonodos sem alterações”. O que falta para essa frase servir a alguém?"
+    correta: D
+    alternativas:
+      A: ["O tamanho em centímetros dos linfonodos normais", "Só se mede o que foi palpado. Se nada foi sentido, não há o que medir."]
+      B: ["A técnica usada para palpar", "A técnica é a mesma para todos. O que muda a leitura é o lugar examinado."]
+      C: ["Nada: a frase está completa", "Quem lê não sabe se a pessoa palpou só o pescoço ou todas as cadeias."]
+      D: ["Dizer quais cadeias foram palpadas", ""]
+    explicacao: "Um “sem alterações” só vale para o lugar examinado. “Sem linfonodos palpáveis no pescoço, atrás das clavículas, nas axilas e nas virilhas” conta o que foi feito e deixa um ponto de partida para comparar."
+  - id: livro-56-5
+    enunciado: "Paciente acamado, que geme a cada vez que é movido. Você vai virá-lo uma vez só, para a esquerda. O que dá para examinar nessa posição?"
+    correta: B
+    alternativas:
+      A: ["Só a ponta do coração", "Ela é só o começo. As costas e o sacro também ficaram ao seu alcance."]
+      B: ["A ponta do coração, as costas, o sacro e, com motivo, o reto", ""]
+      C: ["A jugular e a barriga", "As duas pedem o paciente de barriga para cima."]
+      D: ["O baço, na posição de Schuster", "Schuster é do outro lado: deitado sobre a direita."]
+    explicacao: "De lado, para a esquerda, a ponta do coração encosta na parede. As costas ficam livres para o pulmão, a pele e o sacro. E é a mesma posição de Sims, usada no toque. Uma virada, quatro exames."
+abertas:
+  - p: "Diga as oito posições em voz alta, na ordem, sem olhar."
+    r: "Da porta, de frente, de costas, inclinado, com a cabeceira erguida, deitado, de lado para a esquerda e de pé. O que constrange fica para o fim. Travou? Releia a figura e tente outra vez amanhã."
+  - p: "Por que a barriga se escuta antes de apertar?"
+    r: "Porque apertar muda o que você vai ouvir, e a dor que você provoca faz a parede se defender. Por isso a ordem é perguntar onde dói, olhar, escutar, percutir e palpar."
+  - p: "Você não examinou o reto. O que escreve?"
+    r: "Escrevo que não examinei, e por quê: “toque retal não realizado, sem indicação hoje” ou “recusado pelo paciente depois da explicação”. O próximo colega precisa saber que aquela gaveta continua fechada."
