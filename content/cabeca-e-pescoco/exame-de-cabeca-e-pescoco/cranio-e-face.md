@@ -232,7 +232,7 @@ titulo: Seios da face e articulação temporomandibular
 
 ::: ilustracao
 svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 208" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none" text-anchor="middle">
       <text x="76" y="14">pontos sinusais</text>
       <text x="216" y="14">articulação temporomandibular</text>
@@ -292,7 +292,8 @@ svg: |
     <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none">
       <text x="14" y="164">1 seios frontais: compressão da parte óssea da sobrancelha, de baixo para cima</text>
       <text x="14" y="176">2 seios maxilares: compressão da região malar, de baixo para cima</text>
-      <text x="14" y="188">3 ATM lateral, 1 cm à frente do trago   ·   4 ATM posterior, pela entrada do conduto</text>
+      <text x="14" y="188">3 ATM lateral, 1 cm à frente do trago</text>
+      <text x="14" y="200">4 ATM posterior, pela entrada do conduto</text>
     </g>
   </svg>
 legenda: "Quatro pontos que a mão alcança e o olho não. Os dois primeiros só existem depois que o seio se desenvolve, o que explica por que a manobra não vale em crianças pequenas. Os dois últimos são feitos duas vezes cada, com a boca fechada e com a boca aberta."

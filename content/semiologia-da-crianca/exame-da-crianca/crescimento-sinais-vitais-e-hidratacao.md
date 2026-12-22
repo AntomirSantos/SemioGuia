@@ -62,11 +62,11 @@ titulo: O essencial
 ::: conceito
 titulo: O sinal vital que só a criança tem
 texto: |
-  O adulto tem quatro sinais vitais clássicos; a criança tem um a mais: **o crescimento**. Nenhum número isolado da consulta pediátrica informa tanto quanto a comparação do peso e da estatura de hoje com os de todas as consultas anteriores, e é por isso que o capítulo 179 chama a avaliação do crescimento e do desenvolvimento de ação básica de saúde em pediatria.
+  O adulto tem quatro sinais vitais clássicos; a criança tem um a mais: **o crescimento**. Nenhum número isolado da consulta pediátrica informa tanto quanto a comparação do peso e da estatura de hoje com os de todas as consultas anteriores, e é por isso que a avaliação do crescimento e do desenvolvimento é ação básica de saúde em pediatria.
 
   A régua de fundo é vertiginosa e vale memorizar: o peso de nascimento está **dobrado por volta do 4º ao 5º mês, é o triplo ao completar 1 ano e o quádruplo aos 2**; do segundo ano até a puberdade, o ganho esperado cai para **2 a 5,5 kg por ano**. Quem cresce assim não pode ser avaliado contra uma tabela fixa, precisa de **curvas**. As disponíveis: a curva de Marcondes, as do CDC e as da **OMS**, estas propostas em 2006 a partir de um estudo mundial iniciado em 1996, com países das seis grandes regiões do globo. O gesto: plotar o peso ou a estatura na curva correspondente à idade e ao sexo, a cada consulta, e ler o resultado em **percentis ou escores Z** (quantos desvios padrão separam a medida da média). Essas curvas já estão impressas na **Caderneta de Saúde da Criança**, a mesma que carrega o Apgar e as vacinas do tópico anterior.
 
-  **O que este tópico ensina:** o que muda na antropometria quando o paciente é uma criança (peso, comprimento deitado, estatura e perímetro cefálico); a leitura das curvas e do estado nutricional pelos quadros do capítulo 179; as **faixas de frequência cardíaca e respiratória por idade**, com sua atribuição exata; e o que muda na medida da pressão arterial. A febre da criança e a avaliação da hidratação já têm donos neste guia: este tópico remete e costura, sem duplicar.
+  **O que este tópico ensina:** o que muda na antropometria quando o paciente é uma criança (peso, comprimento deitado, estatura e perímetro cefálico); a leitura das curvas e do estado nutricional pelos quadros deste tópico; as **faixas de frequência cardíaca e respiratória por idade**, com sua atribuição exata; e o que muda na medida da pressão arterial. A febre da criança e a avaliação da hidratação já têm donos neste guia: este tópico remete e costura, sem duplicar.
 
   **Onde estão os números deste capítulo.** Todos brasileiros: os quadros de referência e a tabela pediátrica de frequência respiratória que duas fontes compartilham, apresentados lado a lado com os tetos de uma terceira, porque divergem. As referências deste guia não têm seção sistemática de semiologia pediátrica com razões de verossimilhança: para as faixas desta página não há razões de verossimilhança, só valores de referência atribuídos.
 :::
@@ -92,12 +92,12 @@ passos:
   - "Em dúvida sobre o crescimento, repita a medida 3 vezes no mesmo dia, aceite variação menor que 0,3 cm e registre a média."
   - "Meça o perímetro cefálico com fita métrica inextensível em toda consulta até os 2 anos, até os 5, se houver déficit a acompanhar."
   - "Plote peso, comprimento ou estatura e perímetro cefálico nas curvas da Caderneta de Saúde da Criança, na idade exata da consulta."
-  - "Leia o escore Z de cada medida e classifique o estado nutricional pelos quadros do capítulo 179."
+  - "Leia o escore Z de cada medida e classifique o estado nutricional pelos quadros deste tópico."
   - "Compare com as plotagens anteriores: interessa o canal em que a criança vinha e se ela o abandonou."
   - "Diante de queda de canal, meça também a velocidade: quanto cresceu, em quanto tempo, e como isso se compara ao esperado para a fase."
   - "Registre valores, data e instrumento: a próxima consulta depende de poder confiar na sua medida."
 observar: |
-  A balança e a régua produzem os únicos números da consulta que atravessam anos sem perder valor. O capítulo 179 mostra o custo do registro malfeito: a classificação nutricional inteira, dos quadros de desnutrição à obesidade, depende de plotagens comparáveis entre si.
+  A balança e a régua produzem os únicos números da consulta que atravessam anos sem perder valor. O registro malfeito tem custo: a classificação nutricional inteira, dos quadros de desnutrição à obesidade, depende de plotagens comparáveis entre si.
 :::
 
 ::: ilustracao
@@ -139,7 +139,7 @@ itens:
   - "Comprimento medido deitado até os 2 anos; estatura em pé depois, com técnica completa."
   - "Perímetro cefálico medido com fita em toda consulta até os 2 anos, até os 5 se houver déficit."
   - "Todas as medidas plotadas nas curvas da caderneta, na idade e no sexo corretos."
-  - "Escore Z lido e estado nutricional classificado pelos quadros do capítulo 179."
+  - "Escore Z lido e estado nutricional classificado pelos quadros deste tópico."
   - "Trajetória comparada às consultas anteriores: canal mantido ou cruzamento de escores identificado."
   - "Frequência cardíaca contada em 1 minuto, antes do choro, e interpretada pela faixa etária."
   - "Frequência respiratória contada em 1 minuto e comparada ao teto da idade."
@@ -249,9 +249,9 @@ texto: |
 titulo: Alta estatura e a puberdade como relógio do estirão
 nivel: avancado
 texto: |
-  O extremo oposto da curva também tem critério: pelo capítulo 101, a estatura que passa de **3 desvios padrão acima da média etária**, ou de **2 desvios padrão acima da curva-alvo familiar**, pede, na criança e no adolescente, investigação endocrinológica: é a janela do gigantismo, quando o excesso de hormônio do crescimento age antes do fechamento das cartilagens.
+  O extremo oposto da curva também tem critério: a estatura que passa de **3 desvios padrão acima da média etária**, ou de **2 desvios padrão acima da curva-alvo familiar**, pede, na criança e no adolescente, investigação endocrinológica: é a janela do gigantismo, quando o excesso de hormônio do crescimento age antes do fechamento das cartilagens.
 
-  E há um relógio que a curva de estatura do adolescente obedece (e que não é o calendário. Pelo capítulo 180, o **estirão**) a fase de maior crescimento depois do primeiro ano de vida, está vinculado aos **estágios de maturação sexual, não à idade cronológica**: na menina, começa nas fases iniciais da puberdade e tem pico antes da menarca, que chega já na desaceleração; no menino, começa e culmina mais tarde. A consequência semiológica: **a curva de estatura do adolescente só se interpreta junto com o estadiamento puberal**, um menino de 13 anos "parado" na curva pode ser simplesmente um menino que ainda não entrou no estirão.
+  E há um relógio a que a curva de estatura do adolescente obedece, e que não é o calendário. O **estirão**, a fase de maior crescimento depois do primeiro ano de vida, está vinculado aos **estágios de maturação sexual, não à idade cronológica**: na menina, começa nas fases iniciais da puberdade e tem pico antes da menarca, que chega já na desaceleração; no menino, começa e culmina mais tarde. A consequência semiológica: **a curva de estatura do adolescente só se interpreta junto com o estadiamento puberal**, um menino de 13 anos "parado" na curva pode ser simplesmente um menino que ainda não entrou no estirão.
 
   As janelas normais de início da puberdade, pelo mesmo capítulo, funcionam como alarmes nas duas direções: o broto mamário surge dos **8 aos 13 anos** nas meninas; o aumento dos testículos, dos **9 aos 14 anos** nos meninos. Início antes ou depois dessas janelas é a puberdade precoce ou atrasada, cuja semiologia, com os estágios de Tanner, é matéria do próximo tópico.
 :::
@@ -276,7 +276,7 @@ texto: |
   2. **Classificar sem plotar.** Peso e estatura soltos não dizem quase nada; o diagnóstico nutricional pelos quadros de referência exige o escore Z da curva certa: idade e sexo conferidos.
   3. **Olhar o ponto e ignorar o trajeto.** A criança no percentil 3 que sempre correu paralela ao padrão preocupa menos que a criança do percentil 50 que vinha do 90. Cruzar escores para baixo é o achado.
   4. **Medir a pressão da criança chorando**, ou com manguito de adulto. Um erro soma até 50 mmHg; o outro falseia a medida por desproporção. Os dois fabricam hipertensos.
-  5. **Diagnosticar arritmia na frequência que respira.** A arritmia sinusal da criança é achado normal; suspeitar de doença a cada variação inspiratória é não conhecer o capítulo 179.
+  5. **Diagnosticar arritmia na frequência que respira.** A arritmia sinusal da criança é achado normal; suspeitar de doença a cada variação inspiratória é não conhecer o ritmo da infância.
   6. **Esquecer o perímetro cefálico depois da maternidade.** A medida acompanha até os 2 anos, e microcefalia e macrocefalia se diagnosticam pela fita e pela curva, não pelo olhar.
 :::
 
@@ -323,12 +323,12 @@ perguntas:
   - id: cri-cresc-2
     enunciado: Durante a ausculta de uma criança de 5 anos, você nota que a frequência cardíaca aumenta na inspiração e diminui na expiração, de forma repetida e previsível. Qual é o significado?
     alternativas:
-      - "Arritmia sinusal (ou respiratória): achado normal na infância, segundo o capítulo 179"
+      - "Arritmia sinusal (ou respiratória): achado normal na infância"
       - "Fibrilação atrial, que deve ser confirmada por eletrocardiograma antes de qualquer conduta"
       - "Sinal precoce de miocardite, dado o vínculo do ritmo com o ciclo respiratório"
       - "Artefato de técnica: a ausculta deve ser repetida em apneia voluntária"
     corretaIndex: 0
-    explicacao: "O capítulo 179 é explícito: a arritmia sinusal ou respiratória é normal na infância, o coração acelera a cada inspiração e desacelera a cada expiração. É ritmo acoplado à respiração, previsível, e não exige investigação. A fibrilação atrial produz irregularidade sem padrão; e pedir apneia voluntária a uma criança de 5 anos para 'corrigir' um achado fisiológico é resolver um problema que não existe."
+    explicacao: "A arritmia sinusal ou respiratória é normal na infância: o coração acelera a cada inspiração e desacelera a cada expiração. É ritmo acoplado à respiração, previsível, e não exige investigação. A fibrilação atrial produz irregularidade sem padrão; e pedir apneia voluntária a uma criança de 5 anos para 'corrigir' um achado fisiológico é resolver um problema que não existe."
   - id: cri-cresc-3
     enunciado: Em um recém-nascido a termo, qual valor de perímetro cefálico define microcefalia, e até quando a medida deve ser acompanhada em toda criança?
     alternativas:
@@ -348,14 +348,14 @@ perguntas:
     corretaIndex: 1
     explicacao: "Aos 3 anos, as duas réguas convergem: por uma tabela, acima de 12 meses a FR máxima esperada é 40 irpm; pela tabela comum às outras duas referências, o pré-escolar respira de 20 a 35 irpm: 46 irpm é taquipneia pelas duas. Para a FC, a tabela de referência enquadra os 3 anos entre as linhas dos 2 anos (90 a 150) e dos 4 anos (72 a 135): 170 bpm ultrapassa ambas. O espectro dos 6 meses não serve de consolo: a faixa é a da idade da criança. Febre acelera coração e respiração, mas isso não anula o achado: explica-o, e ele continua sendo dado de gravidade a integrar ao estado geral."
   - id: cri-cresc-5
-    enunciado: Ao medir a pressão arterial de um lactente que chora vigorosamente, o valor obtido vem bem acima do esperado. O que diz a técnica do capítulo 47?
+    enunciado: Ao medir a pressão arterial de um lactente que chora vigorosamente, o valor obtido vem bem acima do esperado. O que a técnica correta recomenda?
     alternativas:
       - "O choro pode elevar a pressão em até 50 mmHg; a medida deve ser evitada durante o choro, com a criança distraída e o manguito adequado ao braço"
       - "O choro reduz a pressão por vasodilatação periférica, de modo que o valor real é ainda maior"
       - "O valor é confiável desde que obtido pelo método auscultatório com estetoscópio pediátrico, técnica que não sofre influência do estado emocional da criança nem exige colaboração para fornecer números fidedignos"
       - "Deve-se sedar levemente a criança para obter uma medida fidedigna"
     corretaIndex: 0
-    explicacao: "O capítulo 47 lista os cuidados pediátricos: manguito ajustado às dimensões do braço (comprimento e largura, em três tamanhos) distração para diminuir os movimentos, e evitar a medida com a criança chorando, porque o choro pode elevar a pressão em até 50 mmHg. Nas crianças muito pequenas usa-se com frequência o método palpatório para a sistólica (5 a 10 mmHg abaixo do auscultatório) e a fase IV de Korotkoff como diastólica. Sedar para medir pressão não é conduta de semiologia."
+    explicacao: "Os cuidados pediátricos são três: manguito ajustado às dimensões do braço (comprimento e largura, em três tamanhos), distração para diminuir os movimentos, e evitar a medida com a criança chorando, porque o choro pode elevar a pressão em até 50 mmHg. Nas crianças muito pequenas usa-se com frequência o método palpatório para a sistólica (5 a 10 mmHg abaixo do auscultatório) e a fase IV de Korotkoff como diastólica. Sedar para medir pressão não é conduta de semiologia."
   - id: cri-cresc-6
     enunciado: Duas crianças de 4 anos têm estatura no percentil 3. A primeira sempre correu paralela ao padrão, com velocidade de crescimento normal; a segunda estava no percentil 50 aos 2 anos. Como as fontes orientam a leitura?
     alternativas:

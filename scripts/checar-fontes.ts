@@ -17,7 +17,7 @@ const PADROES: Array<[string, RegExp]> = [
   ['Tabela do livro', /Tabela \d+\.\d+/],
   ['Figura do livro', /Figura \d/],
   ['Quadro do livro', /Quadro \d/],
-  ['capítulo do livro', /\bcap\. ?\d/],
+  ['capítulo do livro', /\bcap(\.|[ií]tulos?) ?\d/i],
   ['boxe do livro', /\bboxe\b/i],
   ['quatro obras', /quatro obras/],
   ['fontes adotadas', /fontes adotadas/],

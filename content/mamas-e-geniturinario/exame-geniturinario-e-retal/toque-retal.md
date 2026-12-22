@@ -180,15 +180,15 @@ svg: |
     <path d="M 293 112 L 296 108 L 299 112" stroke-width="1" />
     <path d="M 232 170 L 214 170" stroke-width="1.2" />
     <path d="M 218 167 L 214 170 L 218 173" stroke-width="1" />
-    <path d="M 226 137 L 229 138" stroke-width="0.8" />
+    <path d="M 230 113 L 235 128" stroke-width="0.8" />
     <g font-family="sans-serif" font-size="7" fill="currentColor" stroke="none">
-      <text x="252" y="192">margem anal</text>
-      <text x="200" y="128">próstata, na</text>
-      <text x="200" y="137">parede anterior,</text>
-      <text x="200" y="146">a 3 a 4 cm</text>
+      <text x="254" y="193" text-anchor="end">margem anal</text>
+      <text x="234" y="92" text-anchor="end">próstata, na</text>
+      <text x="234" y="101" text-anchor="end">parede anterior,</text>
+      <text x="234" y="110" text-anchor="end">a 3 a 4 cm</text>
       <text x="288" y="102">cranial</text>
       <text x="196" y="180">anterior</text>
-      <text x="238" y="86">alcance ~10 cm</text>
+      <text x="243" y="82">alcance ~10 cm</text>
     </g>
   </svg>
 legenda: "Esquema do toque retal. À esquerda, duas das posições descritas nas referências deste guia: a de Sims, decúbito lateral esquerdo com as coxas fletidas, a mais cômoda e a única possível no paciente debilitado, e a genupeitoral, considerada por uma delas a mais adequada por estirar os órgãos pélvicos, ao custo de maior constrangimento; outra referência acrescenta a supina com coxas fletidas e a ortostática curvada sobre a maca. À direita, o corte sagital esquemático: o dedo entra pela margem anal e dirige-se para cima e para a frente; a próstata é palpada através da parede anterior do reto, com o ápice a 3 ou 4 cm da margem, e o alcance útil do dedo é de cerca de 10 cm, o trajeto em que também se leem o tônus do canal, as paredes da ampola e o fundo de saco."

@@ -72,7 +72,7 @@ titulo: O essencial
 ::: conceito
 titulo: Um exame que muda de forma com a idade
 texto: |
-  Os dois tópicos anteriores ensinaram o encontro (a anamnese por interposta pessoa, a ordem que se curva ao choro) e as réguas (curvas, escores, frequências por idade). Este tópico fecha o capítulo com o que falta: **o que se examina de diferente em cada fase**. O recém-nascido tem um exame quase próprio: uma triagem de malformações, um quadril que precisa ser testado e reflexos que só ele tem. Do lactente ao escolar, o próprio capítulo 179 desarma a expectativa: a propedêutica geral, cardiorrespiratória e abdominal **não muda de modo importante**, o que muda são detalhes de posição e de calendário. E o adolescente reintroduz um exame novo: o **estadiamento puberal**, que o capítulo 180 inclui no exame físico completo de todo paciente dessa idade.
+  Os dois tópicos anteriores ensinaram o encontro (a anamnese por interposta pessoa, a ordem que se curva ao choro) e as réguas (curvas, escores, frequências por idade). Este tópico fecha o capítulo com o que falta: **o que se examina de diferente em cada fase**. O recém-nascido tem um exame quase próprio: uma triagem de malformações, um quadril que precisa ser testado e reflexos que só ele tem. Do lactente ao escolar, a expectativa se desarma: a propedêutica geral, cardiorrespiratória e abdominal **não muda de modo importante**, o que muda são detalhes de posição e de calendário. E o adolescente reintroduz um exame novo: o **estadiamento puberal**, que faz parte do exame físico completo de todo paciente dessa idade.
 
   Este é também o tópico em que o guia **paga dívidas antigas**. O capítulo de mamas adiou nominalmente para cá a telarca, os estágios do desenvolvimento puberal e a puberdade precoce; o de genitália e o de exame ginecológico adiaram a genitália infantil, a criptorquidia do lactente e os estágios de Tanner; o sistema nervoso deixou "fora deste guia" o exame motor do recém-nascido, sem dizer se algum dia entraria. Cada uma dessas promessas é resolvida aqui: ensinada quando as fontes dão base, ou devolvida com o motivo dito ao leitor.
 
@@ -82,7 +82,7 @@ texto: |
 ::: conceito
 titulo: "O primeiro exame do recém-nascido: uma triagem que não volta"
 texto: |
-  O capítulo 179 dá ao primeiro exame físico do recém-nascido um estatuto especial: é a oportunidade de identificar **malformações** e problemas próprios da idade, dos que pedem acompanhamento longo aos que exigem intervenção imediata. As medidas corporais (peso, comprimento, perímetros cefálico e torácico) abrem o exame e já moram no tópico anterior; o que segue é a inspeção que só o recém-nascido recebe:
+  O primeiro exame físico do recém-nascido tem um estatuto especial: é a oportunidade de identificar **malformações** e problemas próprios da idade, dos que pedem acompanhamento longo aos que exigem intervenção imediata. As medidas corporais (peso, comprimento, perímetros cefálico e torácico) abrem o exame e já moram no tópico anterior; o que segue é a inspeção que só o recém-nascido recebe:
 
   - **Pele:** cor, icterícia (graduada por um esquema de zonas, nomeado aqui como referência) e cianose; turgor e descamação; **manchas mongólicas** e **eritema tóxico**, achados habituais; equimoses, hematomas e pequenas lesões cortocontusas que o parto pode deixar.
   - **Rastreio de anomalias genéticas:** a obra manda procurar ativamente fronte proeminente, micro ou macrocrania, alterações do dorso nasal, **pregas epicânticas** e **hipertelorismo**, orelhas implantadas baixas, **micrognatia**, língua protrusa e **pescoço alado**. E confere a perviedade dos orifícios: uma sonda fina, introduzida com delicadeza, afasta a **atresia de cóanos** nas narinas e a **imperfuração anal**.
@@ -125,10 +125,10 @@ texto: |
 ::: conceito
 titulo: "Os reflexos próprios do recém-nascido: o adiamento decidido"
 texto: |
-  O tópico de força, tônus e reflexos deixou o exame motor do recém-nascido "fora deste guia", sem prometer fase. A auditoria do capítulo 179 decidiu a contingência em duas partes. **O que a obra dá em nível de exame clínico geral, o guia ensina aqui:**
+  O tópico de força, tônus e reflexos deixou o exame motor do recém-nascido "fora deste guia", sem prometer fase. A resposta vem em duas partes. **O que cabe no exame clínico geral, o guia ensina aqui:**
 
   - **Reflexo de Moro**: deflagrado por um som mais intenso ou por movimentação súbita do recém-nascido, faz a coluna arquear-se para trás e os braços e mãos se abrirem, **como num abraço**. Deve estar ativo no recém-nascido, e segue observável **até o 5º ou 6º mês**.
-  - **Preensão palmar**, **braçada** e **passada** (a marcha reflexa): os demais reflexos primitivos que a obra manda pesquisar, junto com o **tônus cervical**.
+  - **Preensão palmar**, **braçada** e **passada** (a marcha reflexa): os demais reflexos primitivos a pesquisar, junto com o **tônus cervical**.
   - **O repertório postural esperado:** até a 4ª semana, atitude fletida, cabeça que gira de um lado a outro em decúbito ventral e que pende quando o bebê é suspenso na posição ventral; em decúbito dorsal, flexão com alguma rigidez, olhar que fixa faces ou luz na linha de visão, o fenômeno dos **olhos de boneca** ao virar o corpo, e a **preferência visual pela face humana**.
   - **Uma regra de interpretação** que vale ouro: hipertonias, hipotonias, movimentos anormais e os reflexos tendinosos e cutâneo-plantar devem ser lidos **no contexto geral do exame**, isolados, nessa idade, **não fecham diagnóstico nem definem conduta**.
 
@@ -147,7 +147,7 @@ causas:
 :::
 
 ::: perola
-texto: "O capítulo 179 blinda o examinador contra o erro mais tentador do exame neurológico neonatal: valorizar demais um reflexo isolado. Um cutâneo-plantar 'estranho' ou um tendinoso vivo, nessa idade, não conclui nada sozinho, quem decide é o conjunto: tônus, postura, reflexos primitivos e o comportamento visual do bebê, lidos como uma cena única."
+texto: "O erro mais tentador do exame neurológico neonatal é valorizar demais um reflexo isolado. Um cutâneo-plantar 'estranho' ou um tendinoso vivo, nessa idade, não conclui nada sozinho, quem decide é o conjunto: tônus, postura, reflexos primitivos e o comportamento visual do bebê, lidos como uma cena única."
 :::
 
 ::: manobra
@@ -189,7 +189,7 @@ titulo: Do lactente ao escolar
 ::: conceito
 titulo: O que muda quando a criança cresce, e o que não muda
 texto: |
-  Aqui o capítulo 179 surpreende pela economia: passada a fase neonatal, a propedêutica (a geral, a cardiorrespiratória, a abdominal) **segue sem diferenças de peso** do lactente ao escolar. As grandes mudanças já têm dono neste guia: a ordem do exame e o manejo do choro no tópico de abordagem (com o lactente examinado por decúbitos e a criança maior por segmentos), as curvas e as frequências no tópico de crescimento. O que este tópico acrescenta é o **calendário** do que se fecha, desce e migra:
+  Aqui a semiologia surpreende pela economia: passada a fase neonatal, a propedêutica (a geral, a cardiorrespiratória, a abdominal) **segue sem diferenças de peso** do lactente ao escolar. As grandes mudanças já têm dono neste guia: a ordem do exame e o manejo do choro no tópico de abordagem (com o lactente examinado por decúbitos e a criança maior por segmentos), as curvas e as frequências no tópico de crescimento. O que este tópico acrescenta é o **calendário** do que se fecha, desce e migra:
 
   - **As fontanelas se fecham**, e o capítulo de anomalias genéticas dá as datas: a **posterior por volta do 2º mês**; a **anterior aos 18 meses**, sem ultrapassar **4 a 5 cm** em condições normais. Até lá, a fontanela patente é janela de exame: hipertensa e abaulada ou deprimida, com as leituras que os tópicos de crânio e de hidratação já ensinaram, e depois deixa de existir como ponto de exame.
   - **O ictus migra**: do 3º espaço lateral à hemiclavicular no recém-nascido ao 5º espaço medial a ela no escolar, pela rota da tabela deste tópico. O precórdio "desviado" de um lactente pode ser apenas o precórdio da idade.
@@ -224,7 +224,7 @@ texto: |
 
 ::: ilustracao
 svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 208" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
       <text x="10" y="13">Linha do tempo da puberdade: idades em anos</text>
     </g>
@@ -265,8 +265,8 @@ svg: |
       <text x="247.25" y="140.0" text-anchor="middle">faciais</text>
     </g>
     <g font-family="sans-serif" font-size="7" fill="currentColor" stroke="none">
-      <text x="10" y="188.5">barra · janela normal de início (antes: puberdade precoce; depois: atrasada)</text>
-      <text x="10" y="197.5">círculo · idade média do evento, pela referência principal</text>
+      <text x="10" y="195">barra · janela normal de início (antes: puberdade precoce; depois: atrasada)</text>
+      <text x="10" y="204">círculo · idade média do evento, pela referência principal</text>
     </g>
   </svg>
 legenda: "Esquema conceitual da sequência puberal, com as janelas e médias de referência em eixo etário linear. Nas meninas, a barra cheia é a janela normal de início do broto mamário (8 a 13 anos; média 9,7) e a linha tracejada o intervalo possível da menarca (9 a 16; média 12,2). Nos meninos, a barra é a janela do aumento testicular (9 a 14; média 10,9) e os três círculos marcam as idades médias dos pelos pubianos (11,9), axilares (12,9) e faciais (14,5). Início antes da janela caracteriza puberdade precoce; depois dela, atrasada. A mesma referência, em outra seção, dá 9,5 a 13,5 anos para o marco testicular: divergência registrada no texto."
@@ -277,14 +277,14 @@ titulo: "Estadiar é examinar: os critérios de Tanner"
 texto: |
   Tanner e Marshall (1962) dividiram a maturação sexual em **cinco estágios**, avaliados por três eixos: o **desenvolvimento mamário** (M1 a M5) e os **pelos pubianos** (P1 a P5) no sexo feminino; o **aspecto dos genitais** (G1 a G5) e os pelos pubianos no masculino. As referências deste guia apresentam os estágios em **pranchas ilustradas**, e é com uma dessas pranchas ao lado que se estadia; este guia não as reproduz nem as reinventa em texto. O resultado se anota de forma composta, **G2P3**, por exemplo, num caso clínico registrado: testículos já puberais com pênis ainda infantil (G2) e pelos grossos, escuros e encaracolados pouco acima da base do pênis (P3). O que as referências dão em texto, e o exame usa todos os dias:
 
-  - **Telarca não é gordura.** A manobra do capítulo 99 separa o broto mamário da **lipomastia**: com a paciente deitada e as mãos sob a nuca, o examinador pinça a região mamária entre o primeiro e o segundo dedos, procurando **atrás da aréola** um tecido mais endurecido, por vezes doloroso, o broto. Na lipomastia, esse disco não existe. É também a resposta para o "nódulo" da menina que inicia a puberdade: o broto **é** um nódulo fisiológico retroareolar, o desenvolvimento mamário tem essa fase, e reconhecê-la evita rotular como doença um tecido normal do desenvolvimento.
+  - **Telarca não é gordura.** A palpação separa o broto mamário da **lipomastia**: com a paciente deitada e as mãos sob a nuca, o examinador pinça a região mamária entre o primeiro e o segundo dedos, procurando **atrás da aréola** um tecido mais endurecido, por vezes doloroso, o broto. Na lipomastia, esse disco não existe. É também a resposta para o "nódulo" da menina que inicia a puberdade: o broto **é** um nódulo fisiológico retroareolar, o desenvolvimento mamário tem essa fase, e reconhecê-la evita rotular como doença um tecido normal do desenvolvimento.
   - **Pubarca exige pelo puberal.** Só conta o pelo **grosso e pigmentado**; a penugem fina e clara, ainda que abundante, não estadia. O padrão final adulto masculino é losangular, subindo pela linha média.
   - **O volume testicular se mede.** O início puberal masculino é o testículo acima de **2,5 mℓ ou 4 cm³**; outra referência arredonda o marco em **4 mℓ**, e a aferição se faz com **orquidômetro**: o de Takihara numa referência, o de Prader em outra. **Assimetria** importa: tamanhos e consistências se descrevem, porque o lado maior pode ser tumor e o menor, atrofia.
   - **O estirão obedece ao estágio, não à idade.** O tópico anterior deu a tese; aqui vão os números: na menina, o estirão começa nas fases iniciais da puberdade, em geral no estágio **2**, tem o pico no estágio **3**, e a menarca chega na desaceleração, com o estágio **4**; no menino, início no estágio **3** e pico no **4**, com pico de **10 a 12 cm/ano** no sexo masculino e **8 a 10** no feminino, crescendo primeiro mãos e pés (a sequência distal-proximal que explica o adolescente momentaneamente desarmônico). Em G2, a velocidade ainda é a infantil, de 4 a 6 cm/ano: um menino de 13 anos "parado" na curva pode só não ter chegado ao seu estágio.
 :::
 
 ::: conceito
-titulo: "O exame físico do adolescente: o que o capítulo 180 acrescenta"
+titulo: "O exame físico do adolescente: o que se acrescenta"
 texto: |
   A semiotécnica do adolescente é a do adulto: completo e detalhado, **incluindo o estadiamento puberal** pelos critérios de Tanner, com as recomendações de pudor, porta fechada, acompanhante profissional e direito de recusa que o tópico de abordagem já ensinou. As particularidades que as referências listam:
 
@@ -307,11 +307,11 @@ titulo: Onde este tópico encontra os outros
 texto: |
   - **Exame das mamas** e **Nódulo mamário** adiaram para cá a telarca, os estágios puberais, a assimetria da adolescente e os nódulos próprios do desenvolvimento: pagos neste tópico com a manobra da telarca, o estadiamento e o broto como nódulo fisiológico. A ginecomastia continua morando lá.
   - **Genitália masculina e hérnias** adiou a genitália infantil, a criptorquidia do lactente e os estágios de Tanner: pagos aqui com o exame genital do recém-nascido, o calendário de descida dos dois primeiros anos e o estadiamento; a semiotécnica da criptorquidia e do testículo retrátil permanece lá.
-  - **Exame ginecológico** adiou o exame da criança e os estágios de Tanner: pagos com a genitália feminina do recém-nascido, a vulva da adolescente e as indicações de encaminhamento do capítulo 180.
-  - **Força, tônus e reflexos** e **Marcha e sinais meníngeos** deixaram fora o exame motor do recém-nascido e a marcha da criança pequena: este tópico ensina os reflexos primitivos e o repertório postural que o capítulo 179 dá, e declara o que segue fora e por quê.
+  - **Exame ginecológico** adiou o exame da criança e os estágios de Tanner: pagos com a genitália feminina do recém-nascido, a vulva da adolescente e as indicações de encaminhamento.
+  - **Força, tônus e reflexos** e **Marcha e sinais meníngeos** deixaram fora o exame motor do recém-nascido e a marcha da criança pequena: este tópico ensina os reflexos primitivos e o repertório postural, e declara o que segue fora e por quê.
   - **Abordagem e anamnese da criança** ensina a ordem do exame, o choro, a genitália dúbia como prudência e a privacidade do adolescente que este tópico pressupõe.
   - **Crescimento, sinais vitais e hidratação** dá as curvas, as frequências e as janelas de início da puberdade, e recebe daqui os estágios que fazem a curva do adolescente ser legível.
-  - O caso **Febre em uma criança de 3 anos** se passa na fase em que este tópico pouco acrescenta ao exame, exatamente como o capítulo 179 prevê: entre o recém-nascido e o adolescente, o que muda é a régua, não a propedêutica.
+  - O caso **Febre em uma criança de 3 anos** se passa na fase em que este tópico pouco acrescenta ao exame, exatamente como se espera: entre o recém-nascido e o adolescente, o que muda é a régua, não a propedêutica.
 :::
 
 ::: secao
@@ -322,13 +322,13 @@ titulo: Aprofundamento
 titulo: "Puberdade precoce: confirmar antes de investigar"
 nivel: avancado
 texto: |
-  Caracteres sexuais secundários **antes dos 8 anos na menina e dos 9 no menino** definem a puberdade precoce, e o primeiro passo diante da queixa, ensina o capítulo 101, é **confirmá-la no exame físico**: são comuns as "puberdades precoces" que a palpação desfaz, como a lipomastia tomada por ginecomastia, ou por telarca.
+  Caracteres sexuais secundários **antes dos 8 anos na menina e dos 9 no menino** definem a puberdade precoce, e o primeiro passo diante da queixa é **confirmá-la no exame físico**: são comuns as "puberdades precoces" que a palpação desfaz, como a lipomastia tomada por ginecomastia, ou por telarca.
 
   Confirmado o achado, o raciocínio se organiza em camadas:
 
   - **As variações isoladas são mais comuns que a doença.** Telarca, pubarca ou menarca **precoces e isoladas** (sem os demais caracteres, sem aceleração do crescimento) são variações do desenvolvimento, **mais frequentes que a puberdade precoce verdadeira**, e ocorrem sem que o eixo hipotálamo-hipófise-gonadal tenha despertado antes da hora. O capítulo de mamas define a telarca prematura exatamente assim: desenvolvimento mamário antes dos 8 anos **sem outros sinais**.
   - **Central ou periférica, no mesmo corpo, com pesos diferentes por sexo.** A puberdade precoce central (dependente de gonadotrofinas, sempre isossexual) é **idiopática em 70 a 95% das meninas**, e tem **causa identificável em mais de 90% dos meninos**: o mesmo quadro que tranquiliza numa menina obriga a procurar lesão de sistema nervoso central num menino. A periférica pode ser isossexual ou **heterossexual** (caracteres discordantes do sexo, como a virilização da hiperplasia suprarrenal congênita).
-  - **O exame procura o excesso de esteroides e suas pistas:** acne, oleosidade de pele e cabelo, pelos e odor axilares, musculatura aumentada, e lesões cutâneas que assinam síndromes, como as manchas café com leite de McCune-Albright e da neurofibromatose. A anamnese do capítulo 99 completa: idade puberal dos familiares (há formas familiares autossômicas dominantes), consanguinidade, antecedentes de doença do SNC, sintomas de hipotireoidismo e exposição a esteroides exógenos, inclusive as formulações transdérmicas de adultos que contaminam crianças por contato.
+  - **O exame procura o excesso de esteroides e suas pistas:** acne, oleosidade de pele e cabelo, pelos e odor axilares, musculatura aumentada, e lesões cutâneas que assinam síndromes, como as manchas café com leite de McCune-Albright e da neurofibromatose. A anamnese completa: idade puberal dos familiares (há formas familiares autossômicas dominantes), consanguinidade, antecedentes de doença do SNC, sintomas de hipotireoidismo e exposição a esteroides exógenos, inclusive as formulações transdérmicas de adultos que contaminam crianças por contato.
   - **A idade óssea arbitra:** radiografia de mãos e punhos; idade óssea **avançada** em relação à cronológica sugere ativação central com exposição relevante a esteroides. O custo de errar é estatura: a fusão precoce das epífises rouba centímetros da altura final.
 :::
 
@@ -336,7 +336,7 @@ texto: |
 titulo: Puberdade atrasada, e a minipuberdade que veio antes
 nivel: avancado
 texto: |
-  A ausência dos primeiros caracteres **depois dos 13 anos na menina e dos 14 no menino** caracteriza a puberdade atrasada, pelo capítulo 114. No exame, o dado central é o mesmo do estadiamento: **o marco inicial veio ou não veio?** Broto mamário na menina, volume testicular no menino, e a curva de crescimento ao lado, porque o retardo constitucional (a variante do normal que o tópico anterior descreveu na baixa estatura) é explicação frequente, e o estirão que "não chegou" pode estar apenas esperando seu estágio.
+  A ausência dos primeiros caracteres **depois dos 13 anos na menina e dos 14 no menino** caracteriza a puberdade atrasada. No exame, o dado central é o mesmo do estadiamento: **o marco inicial veio ou não veio?** Broto mamário na menina, volume testicular no menino, e a curva de crescimento ao lado, porque o retardo constitucional (a variante do normal que o tópico anterior descreveu na baixa estatura) é explicação frequente, e o estirão que "não chegou" pode estar apenas esperando seu estágio.
 
   Dois complementos das fontes ampliam a leitura:
 
@@ -436,7 +436,7 @@ perguntas:
       - "Pseudopuberdade heterossexual, típica da hiperplasia suprarrenal congênita"
       - "Telarca precoce: variação isolada do desenvolvimento, mais frequente que a puberdade precoce verdadeira e sem ativação prematura do eixo; a criança merece exame completo e acompanhamento"
     corretaIndex: 3
-    explicacao: "O capítulo 101 ensina que as variações isoladas (telarca, pubarca e menarca precoces) são mais frequentes que a puberdade precoce verdadeira e dispensam ativação prematura do eixo; o capítulo 146 define a telarca prematura como desenvolvimento mamário antes dos 8 anos sem outros sinais. O que sustentaria a suspeita de puberdade precoce verdadeira seria o conjunto: aceleração da velocidade de crescimento (o primeiro sinal feminino pelo capítulo 99, quase concomitante à telarca), pubarca com pelo grosso e pigmentado, avanço da idade óssea. Heterossexual seria a virilização, que não há."
+    explicacao: "As variações isoladas (telarca, pubarca e menarca precoces) são mais frequentes que a puberdade precoce verdadeira e dispensam ativação prematura do eixo; a telarca prematura é o desenvolvimento mamário antes dos 8 anos sem outros sinais. O que sustentaria a suspeita de puberdade precoce verdadeira seria o conjunto: aceleração da velocidade de crescimento (que uma das fontes põe como o primeiro sinal feminino, quase junto da telarca), pubarca com pelo grosso e pigmentado, avanço da idade óssea. Heterossexual seria a virilização, que não há."
   - id: cri-fases-5
     enunciado: Um menino de 13 anos e meio está "parado" na curva de estatura. O exame mostra estágio G2 de Tanner. O que isso diz sobre o estirão?
     alternativas:

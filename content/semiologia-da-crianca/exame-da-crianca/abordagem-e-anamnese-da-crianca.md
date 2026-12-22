@@ -76,8 +76,8 @@ titulo: A anamnese por interposta pessoa, e suas armadilhas
 texto: |
   A anamnese pediátrica tem armadilhas próprias, e valem decorar:
 
-  - **Interpretar não é relatar.** Pais (e avós, principalmente) tendem a entregar conclusões em vez de observações. O recém-nascido chora mais que o habitual e a família já traduz: "está com dor de ouvido", a partir de indícios frágeis ou de pura suposição. O capítulo 179 dá o exemplo clássico na direção oposta: a mãe relata que o bebê está "com dor"; posto ao seio, ele mama, sacia-se e dorme (a queixa era fome. O examinador recebe a interpretação, agradece) e volta ao dado bruto: o que exatamente a criança fez, quando, por quanto tempo.
-  - **A anamnese é totalmente dirigida.** Não existe relato espontâneo da criança pequena; cada informação precisa ser perguntada. Isso cobra método: o interrogatório por sistemas do recém-nascido, no capítulo 179, pergunta ativamente pelo sono (o recém-nascido dorme cerca de 16,5 horas por dia na primeira semana, 15,5 ao fim do primeiro mês), pela amamentação, pelas características das fezes e dos vômitos, pelo número de micções no dia, e, no menino, pela força do jato urinário: jato fraco e curto levanta a possibilidade de válvula de uretra posterior.
+  - **Interpretar não é relatar.** Pais (e avós, principalmente) tendem a entregar conclusões em vez de observações. O recém-nascido chora mais que o habitual e a família já traduz: "está com dor de ouvido", a partir de indícios frágeis ou de pura suposição. O exemplo clássico vai na direção oposta: a mãe relata que o bebê está "com dor"; posto ao seio, ele mama, sacia-se e dorme (a queixa era fome). O examinador recebe a interpretação, agradece e volta ao dado bruto: o que exatamente a criança fez, quando, por quanto tempo.
+  - **A anamnese é totalmente dirigida.** Não existe relato espontâneo da criança pequena; cada informação precisa ser perguntada. Isso cobra método: o interrogatório por sistemas do recém-nascido pergunta ativamente pelo sono (o recém-nascido dorme cerca de 16,5 horas por dia na primeira semana, 15,5 ao fim do primeiro mês), pela amamentação, pelas características das fezes e dos vômitos, pelo número de micções no dia, e, no menino, pela força do jato urinário: jato fraco e curto levanta a possibilidade de válvula de uretra posterior.
   - **Não interrompa.** A observação de Groopman (2008): o tempo médio entre o médico perguntar aos pais o que está acontecendo e atropelá-los com a pergunta seguinte é de **18 segundos**, e informações importantes viriam depois, se o relato pudesse continuar.
   - **A criança também fala.** A partir dos **3 a 4 anos de idade**, vale estabelecer diálogo com a própria criança durante a consulta. Ela deixa progressivamente de ser só o assunto da conversa. Um marco ajuda a calibrar a expectativa: aos 2 anos, cerca de metade da fala da criança deve ser inteligível; aos 4, quase toda, e vale lembrar que a **dislalia fisiológica**, a troca ou supressão de sílabas e letras ("potão" por portão), é normal até os 4 anos.
 
@@ -87,12 +87,12 @@ texto: |
 ::: conceito
 titulo: Os segmentos que só a anamnese pediátrica tem
 texto: |
-  A estrutura geral (queixa, HDA, interrogatório, antecedentes) é a mesma que o sistema Anamnese deste guia já ensinou, incluindo os antecedentes fisiológicos de gestação e nascimento e os marcos gerais do desenvolvimento. O que o capítulo 179 acrescenta é profundidade proporcional à idade: quanto mais nova a criança, mais a história começa **antes dela**.
+  A estrutura geral (queixa, HDA, interrogatório, antecedentes) é a mesma que o sistema Anamnese deste guia já ensinou, incluindo os antecedentes fisiológicos de gestação e nascimento e os marcos gerais do desenvolvimento. O que a pediatria acrescenta é profundidade proporcional à idade: quanto mais nova a criança, mais a história começa **antes dela**.
 
   - **Gestação:** duração (pré ou pós-termo), intercorrências como diabetes gestacional e infecção urinária próxima ao parto, via de parto, os exames da gestante (toxoplasmose, hepatites B e C, HIV, HTLV, citomegalovírus, sífilis, rubéola) alterações fetais à ultrassonografia e o tipo sanguíneo materno ABO-Rh.
   - **Parto e período neonatal:** intercorrências (aspiração de mecônio, trabalho de parto prolongado), o **índice de Apgar registrado na Caderneta de Saúde da Criança**, choro ao nascer, necessidade de reanimação ou oxigênio, passagem por terapia intensiva (peça o relatório), icterícia, peso, estatura e idade gestacional ao nascimento.
   - **Alimentação:** se está em aleitamento materno exclusivo, a melhor opção até o sexto mês de vida; se desmamou, o motivo; se usa outro leite, qual, como é diluído, preparado e oferecido. As condutas de puericultura ficam fora deste guia; a pergunta, não.
-  - **Vacinação:** verifica-se **na Caderneta de Saúde da Criança**, contra o Calendário Nacional de Imunizações, que o capítulo 179 reproduz e este guia trata como **moldura nomeada**: o calendário muda com os anos (a própria obra registra mudanças recentes de esquema), e decorá-lo aqui envelheceria o tópico sem ensinar semiologia. O gesto clínico é abrir a caderneta em toda consulta.
+  - **Vacinação:** verifica-se **na Caderneta de Saúde da Criança**, contra o Calendário Nacional de Imunizações, que este guia trata como **moldura nomeada**: o calendário muda com os anos, com mudanças recentes de esquema, e decorá-lo aqui envelheceria o tópico sem ensinar semiologia. O gesto clínico é abrir a caderneta em toda consulta.
   - **Desenvolvimento neuropsicomotor:** a abordagem começa com uma pergunta aberta (*"o que ele está fazendo atualmente?"*) e compara a resposta com uma escala de padrões; a tabela do Ministério da Saúde (2002) serve a essa avaliação, outra moldura nomeada. Na criança maior, o desempenho escolar vira o termômetro do desenvolvimento. Os marcos com idade da anamnese geral já moram no tópico de antecedentes do sistema Anamnese e não se repetem aqui.
 
   A anamnese do **lactente** acrescenta o cotidiano: sono, alimentação, funções fisiológicas, prevenção de acidentes domésticos, e, com o mesmo peso, os **laços afetivos**: o que os pais sentem em relação ao filho, como leem o temperamento dele, como reagem ao choro. Nos lactentes maiores, a obra manda procurar a ansiedade de separação e a insegurança diante de estranhos, e explicá-las aos pais, porque são esperadas. No **pré-escolar e escolar** entram o treinamento esfincteriano, o despertar noturno, as triagens sensoriais que verificam as condições para a aprendizagem, a adaptação à escola, os colegas, as notas e o absenteísmo.
@@ -109,7 +109,7 @@ titulo: Como examinar
 ::: conceito
 titulo: O choro como dado, e a ordem que se curva a ele
 texto: |
-  O capítulo 179 trata o choro como uma variável de exame, não como um contratempo. Três consequências práticas:
+  Na criança, o choro é uma variável de exame, não um contratempo. Três consequências práticas:
 
   1. **Não se intimidar.** Criança amedrontada, irritada, em choro franco ou agitada é condição habitual da prática, e o exame físico deve ser realizado por inteiro mesmo assim.
   2. **Reordenar a sequência.** Para garantir o exame de todos os sistemas no melhor momento, pode ser necessário abandonar a ordem clássica da semiologia. Se a criança ainda não chora, examinam-se primeiro **os itens que o choro estraga**: a ausculta do coração (um sopro dificilmente se caracteriza numa criança chorando), as frequências respiratória e cardíaca, a tensão do abdome, as fontanelas e a pressão arterial.
@@ -220,7 +220,7 @@ texto: |
   - **O lado do responsável.** A regra: a autorização da presença de um acompanhante na consulta cabe ao paciente capaz de decidir e, quando ele não o é, ao seu **responsável legal**, e a lógica é a que rege toda decisão da consulta pediátrica: quem responde pela criança é quem a lei designa. Soma-se uma camada que surpreende quem nunca a leu: as **dicas de segurança** que o Conselho Federal de Medicina divulgou diante do número de crianças desaparecidas, pedir a documentação do acompanhante quando não for pai, mãe ou parente próximo, desconfiar de informações desencontradas ou de quem não responde perguntas básicas sobre a criança, e observar se ela demonstra medo, choro ou aparência assustada diante de quem a traz. A semiotécnica também é instrumento de direitos humanos.
   - **O lado da criança.** Ela não assina nada, mas as fontes lhe dão voz em três pontos: o diálogo direto a partir dos 3 a 4 anos; a **informação prévia** de todo procedimento desagradável; e o limite simétrico, nem os pais nem a criança podem suprimir etapas do exame. Respeito não é negociar o exame; é explicá-lo, adiá-lo para o melhor momento e executá-lo com o mínimo de desconforto.
 
-  Um caso particular do capítulo 179 mostra o peso clínico dessa prudência: diante de **genitália de aspecto dúbio** no recém-nascido, não se declara o sexo até a avaliação completa, em alguns casos, só o cariótipo responde. A frase dita no afogadilho da sala de parto pode custar caro; o silêncio técnico, aqui, é a conduta.
+  Um caso particular mostra o peso clínico dessa prudência: diante de **genitália de aspecto dúbio** no recém-nascido, não se declara o sexo até a avaliação completa, em alguns casos, só o cariótipo responde. A frase dita no afogadilho da sala de parto pode custar caro; o silêncio técnico, aqui, é a conduta.
 :::
 
 ::: conceito
@@ -258,7 +258,7 @@ texto: |
 titulo: A relação médico-família, quando o médico não pode se retirar
 nivel: avancado
 texto: |
-  Três teses do capítulo 179 e do capítulo 4 completam o quadro da relação:
+  Três teses completam o quadro da relação:
 
   - **A assistência é global por definição.** Invoca-se Pedro de Alcântara: a saúde da criança abrange o orgânico e o psíquico, o preventivo e o curativo, dimensões que se determinam mutuamente e que só ganham sentido lidas contra as particularidades daquela criança, da condição socioeconômica e cultural da sua família e do meio em que vive. O que cerca a criança (o clima emocional da casa, o espaço físico, o tecido social) molda corpo e psiquismo em formação, e a marca acompanha a vida toda.
   - **O medo tem história.** Crianças temem o médico e os aparelhos porque temem o desconhecido, e porque, em muitas culturas, foram ameaçadas com ele: *"se não ficar quieto, vai tomar injeção"*. A resposta é a bondade operacionalizada: atenção, manuseio delicado, respeito pela insegurança natural. Conquistar a confiança de uma criança é mais que um ato profissional.
@@ -269,7 +269,7 @@ texto: |
 titulo: O adolescente que consulta por conflito
 nivel: avancado
 texto: |
-  O capítulo 180 descreve um motivo de consulta que não aparece nos formulários: o conflito entre pais e filho, traduzido em queixas vagas, nervosismo, agressividade, "fechamento". Nesses casos há quase sempre uma pressão, declarada ou velada, para que o médico **tome partido**, e a obra proíbe as alianças: o papel do profissional é compreender o conflito e facilitar que as duas partes o compreendam.
+  Há um motivo de consulta que não aparece nos formulários: o conflito entre pais e filho, traduzido em queixas vagas, nervosismo, agressividade, "fechamento". Nesses casos há quase sempre uma pressão, declarada ou velada, para que o médico **tome partido**, e a obra proíbe as alianças: o papel do profissional é compreender o conflito e facilitar que as duas partes o compreendam.
 
   A postura tem calibragem fina. O adolescente contesta o mundo adulto (e ora vê o médico como parte dele, ora como emissário da família) mas, ao mesmo tempo, precisa que esse mundo reconheça suas ansiedades e ofereça **limites e segurança**. É por isso que a obra manda o médico **manter a postura de adulto**, não imitar o adolescente, acolher sem autoritarismo, sem preconceito e sem julgamento, com linguagem clara e simples. E registra um desfecho conhecido de quem atende jovens: estados de ansiedade que se desfazem depois de uma consulta em que o médico não fez nada de excepcional, apenas ouviu e dialogou.
 
