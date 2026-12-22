@@ -5,6 +5,8 @@
 
 Saídas:
   livro/SemioGuia-prompts-imagens.md   roteiro completo, com um prompt pronto por figura
+  livro/SemioGuia-imagens-parte-1.md   metade das figuras, para anexar inteira no ChatGPT
+  livro/SemioGuia-imagens-parte-2.md   a outra metade
   livro/gerado/imagens/dados.json      os mesmos dados, para a página (livro/imagens/pagina.html)
 
 Cada prompt = bloco de estilo + cena da ficha + formato. O título da figura fica fora do
@@ -205,8 +207,59 @@ def markdown(lista, caps):
     return '\n'.join(L).rstrip() + '\n'
 
 
+def metade(lista, caps, k, ini, fim):
+    """Metade k do roteiro (figuras ini a fim), curta o bastante para anexar no ChatGPT.
+
+    O bloco de estilo aparece uma vez só, e as regras do alto dizem ao ChatGPT como usá-lo.
+    """
+    total, lote = len(lista), lista[ini - 1:fim]
+    q = Counter(x['lote'] for x in lote)
+    L = [f'# SemioGuia: imagens do livro, parte {k} de 2 (imagens {ini} a {fim})', '',
+         '## Como usar', '',
+         f'1. Abra uma conversa nova no ChatGPT, anexe este arquivo e escreva: "Siga as instruções do arquivo e comece pela imagem {ini}."',
+         '2. Confira cada imagem com as perguntas que vêm com ela. Se algo saiu errado, use uma das frases de correção.',
+         '3. Gostou? Salve com o nome do arquivo indicado e escreva "próxima".',
+         '4. O desenho começou a mudar de estilo, ou a conversa ficou longa? Abra outra, anexe de novo este arquivo e uma imagem que você aprovou, '
+         'e escreva: "Siga as instruções do arquivo, no mesmo estilo da imagem anexada, e continue da imagem 30" (com o número em que você parou).',
+         '5. Se quiser começar pelo mais importante, escreva "só as essenciais".', '',
+         f'Nesta parte: {len(lote)} imagens, sendo {q[1]} essenciais, {q[2]} de reforço e {q[3]} de abertura.', '',
+         '## Instruções para o ChatGPT', '',
+         'Você vai gerar as ilustrações de um livro de semiologia, uma por vez.', '',
+         '1. Em todo pedido de imagem, use o ESTILO inteiro, depois a CENA, palavra por palavra, e depois o formato. Não resuma, não traduza e não acrescente elementos.',
+         '2. Gere uma imagem por mensagem, na ordem da lista. Nunca junte duas imagens da lista em uma só.',
+         '3. Número, título e nome do arquivo servem só para organizar. Não os desenhe na imagem.',
+         '4. Depois de cada imagem, escreva apenas o número, o nome do arquivo e as perguntas de conferência dela. Espere a minha resposta.',
+         '5. Quando eu escrever "próxima", gere a seguinte. Quando eu escrever um número, gere aquela. Quando eu escrever "só as essenciais", pule as de reforço e as de abertura.',
+         '6. Quando eu pedir uma correção, mude só o que eu pedi e mantenha o resto igual.',
+         '7. Mantenha em todas o mesmo traço, as mesmas cores e o mesmo fundo da primeira imagem que eu aprovar.', '',
+         '## ESTILO (vale para todas as imagens)', '', '```text', ESTILO, '```', '',
+         '## Frases de correção', '']
+    L += [f'- **{t}:** "{f}"' for t, f in CORRECOES] + ['']
+    parte = cap = None
+    for i, x in enumerate(lote, ini):
+        p = parte_de(x['n'])
+        if p != parte:
+            parte, cap = p, None
+            nome = next(t for n, t, _ in PARTES if n == p)
+            L += ['---', '', f'# Parte {p} do livro: {nome}' if p else f'# {nome}', '']
+        c = titulo_capitulo(x['n'], caps)
+        if c and c != cap:
+            cap = c
+            L += [f'## {c}', '']
+        L += [f"### Imagem {i} de {total} · {rotulo(x['n'])}: {x['t']}", '',
+              f"Arquivo: `{nome_arquivo(x['n'])}.png` · {LOTES[x['lote']]}", '',
+              '**CENA:**', '', x['p'].strip(), '', FORMATOS[x['f']][1], '',
+              '**Confira:** ' + ' '.join(x['v']), '']
+    return '\n'.join(L).rstrip() + '\n'
+
+
 def principal():
     lista, caps = fichas(), capitulos()
+    meio = (len(lista) + 1) // 2
+    for k, ini, fim in ((1, 1, meio), (2, meio + 1, len(lista))):
+        texto = metade(lista, caps, k, ini, fim)
+        (LIVRO / f'SemioGuia-imagens-parte-{k}.md').write_text(texto, encoding='utf-8')
+        print(f'parte {k}: imagens {ini} a {fim}, de {rotulo(lista[ini - 1]["n"])} a {rotulo(lista[fim - 1]["n"])}, {len(texto) // 1000} mil caracteres')
     (LIVRO / 'SemioGuia-prompts-imagens.md').write_text(markdown(lista, caps), encoding='utf-8')
     saida = LIVRO / 'gerado' / 'imagens'
     saida.mkdir(parents=True, exist_ok=True)
