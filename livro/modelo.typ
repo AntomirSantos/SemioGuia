@@ -763,6 +763,8 @@
   show strong: set text(fill: rgb("#0B3B48"))
   // "RV 9,9" nunca se separa no fim da linha
   show regex("RV [0-9]+(,[0-9]+)?"): it => box(it)
+  // "++" e "+++" (reflexos e cruzes) não se partem entre duas linhas
+  show regex("[0-9]?\\+{2,4}"): it => box(it)
   show link: it => it
   corpo
 }
