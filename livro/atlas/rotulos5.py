@@ -142,4 +142,5 @@ def hernia():
     p.salva()
 
 
-for n in sys.argv[1:]: globals()[n]()
+if __name__ == '__main__':
+    for n in sys.argv[1:]: globals()[n]()
