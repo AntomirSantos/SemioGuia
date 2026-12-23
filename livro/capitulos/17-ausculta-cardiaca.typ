@@ -177,6 +177,8 @@ Como não confundir os três sons do começo da diástole? O *desdobramento de B
 
 *Clique mesossistólico.* Estalo agudo no meio ou no fim da sístole, na ponta ou no foco tricúspide. Muda com a posição e com a respiração. Sugere prolapso da valva, mesmo sem sopro.
 
+#figura("ausculta-cardiaca-2", largura: 100%)[O endereço de cada som a mais. O traço largo é *grave*: peça a campânula, bem leve. O traço fino é *agudo*: peça o diafragma. Compare sempre com a primeira linha.]
+
 *Rumor venoso.* Zumbido grave e contínuo na raiz do pescoço, mais forte acima da clavícula direita. É normal. Aumenta quando o paciente senta e some quando ele deita, quando gira o pescoço ou quando você comprime de leve a jugular direita.
 
 *Galope de soma.* Na taquicardia, a diástole encurta e B3 e B4 se fundem num som só. Só se confirma quando a frequência cai.

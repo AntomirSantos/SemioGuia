@@ -77,7 +77,7 @@ Quanto menor a criança, mais longe você volta. Peça a *Caderneta de Saúde da
 
 A calma de uma criança é um sorvete no sol. *Aproveite antes que derreta.* Com ela quieta, examine primeiro *o que o choro estraga*.
 
-#figura("abordagem-e-anamnese-da-crianca-1")[Leia da esquerda para a direita. O que o choro estraga vem primeiro, e o que dói vem por último.]
+#figura("abordagem-e-anamnese-da-crianca-1", largura: 100%)[O sorvete é a calma da criança, e ela derrete. O que o choro estraga vem primeiro. O que incomoda vem por último.]
 
 #tabela("A ordem que se curva ao choro", (1.15fr, 2.6fr),
   [Quando], [Examine],

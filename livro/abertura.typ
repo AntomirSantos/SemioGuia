@@ -128,13 +128,7 @@ Um alarme *sensível* dispara com qualquer esbarrão. Ele toca à toa. Mas, se e
 
 A *razão de verossimilhança (RV)* junta as duas em um número. Ela diz quanto o achado muda a probabilidade da doença. Cada sinal tem duas: uma para quando está presente e outra para quando está ausente. #idx("razão de verossimilhança")
 
-#tabela("Como ler uma RV neste livro", (1.25fr, 1.6fr, 1.35fr, 1.6fr),
-  [RV acima de 1], [A probabilidade], [RV abaixo de 1], [A probabilidade],
-  [*acima de 10*], [Aumenta muito], [*abaixo de 0,1*], [Diminui muito],
-  [*5 a 10*], [Aumenta bastante], [*0,1 a 0,2*], [Diminui bastante],
-  [*2 a 5*], [Aumenta um pouco], [*0,2 a 0,5*], [Diminui um pouco],
-  [*1 a 2*], [Quase não muda], [*0,5 a 1*], [Quase não muda],
-)
+#figura("antes-de-comecar-1", largura: 100%)[A régua deste livro. *Quanto mais longe do 1, mais o achado pesa.* Volte a esta página sempre que encontrar uma RV.]
 
 === O mesmo sinal, em dois lugares
 

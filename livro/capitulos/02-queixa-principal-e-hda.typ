@@ -61,7 +61,7 @@ Todo sintoma se descreve do mesmo jeito. Este é o esquema mínimo, e ele vale p
 
 O último item é o mais esquecido. Uma história que para na semana passada não diz em que estado o paciente chegou.
 
-#figura("queixa-principal-e-hda-1")[Os atributos convergem para o mesmo sintoma. Repare que a descrição só fecha com a situação atual.]
+#figura("queixa-principal-e-hda-1", largura: 100%)[Os atributos convergem para o mesmo sintoma. Repare que a descrição só fecha com a situação atual.]
 
 === Quando o sintoma é dor
 

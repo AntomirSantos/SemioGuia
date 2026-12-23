@@ -148,13 +148,7 @@ Mau cheiro, pus e vermelhidão que sobe: *emergência hoje*. #conferir[Hospital,
 
 O *índice tornozelo-braço (ITB)* divide a pressão do tornozelo pela do braço. A do tornozelo se mede com um Doppler portátil. #idx("índice tornozelo-braço")
 
-#tabela("Como ler o índice tornozelo-braço", (1fr, 2.6fr),
-  [Valor], [O que quer dizer],
-  [*Abaixo de 0,9*], [Há doença arterial, mesmo sem queixa],
-  [*0,5 a 0,8*], [Faixa típica de quem claudica],
-  [*Abaixo de 0,5*], [A perna está ameaçada],
-  [*Acima de 1,3*], [*Não é saúde.* A artéria está dura como cano, e o manguito não a fecha],
-)
+#figura("insuficiencia-arterial-cronica-3", largura: 100%)[Cada faixa conta uma história. O exemplo, 84 no tornozelo e 140 no braço, cai onde costuma estar *quem claudica*. #conferir[Entre 0,9 e 1,3, o índice não aponta doença arterial.]]
 
 O valor alto demais aparece em diabéticos e em quem tem doença renal crônica. Justamente os de maior risco.
 

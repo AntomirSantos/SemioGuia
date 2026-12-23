@@ -59,7 +59,7 @@ Registre ainda *quem contou a história* e o quanto ela parece confiável. O pac
 
 Volte ao mapa. Se você começa perguntando pela rua três, nunca descobre que existia um rio. Primeiro o paciente desenha o contorno. Depois você completa os detalhes.
 
-#figura("a-entrevista-clinica-1")[A entrevista abre larga, com perguntas abertas, e vai se fechando com perguntas dirigidas. Repare na etapa 4: você devolve a história antes de encerrar.]
+#figura("a-entrevista-clinica-1", largura: 100%)[A entrevista abre larga, com perguntas abertas, e vai se fechando com perguntas dirigidas. Repare na etapa 4: você devolve a história antes de encerrar.]
 
 #fazer("A entrevista, do começo ao fim")[
 + Arrume a sala e o material antes de chamar. Garanta silêncio e privacidade.

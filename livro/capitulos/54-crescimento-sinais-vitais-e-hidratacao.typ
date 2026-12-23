@@ -61,7 +61,7 @@ A caderneta usa o *escore Z*. Ele diz a quantos degraus da média a criança est
 
 Repare: depois dos 5 anos, *os mesmos degraus sobem um nome*.
 
-#figura("crescimento-sinais-vitais-e-hidratacao-1")[Compare *a direção* das duas linhas. A criança “a” muda de trilho. A “b” corre embaixo, sempre paralela.]
+#figura("crescimento-sinais-vitais-e-hidratacao-1", largura: 100%)[Compare *a direção* das duas linhas. A criança “a” muda de trilho. A “b” corre embaixo, sempre paralela.]
 
 #tabela("Três linhas, três histórias", (1.5fr, 1.35fr, 1.9fr),
   [A linha], [Quer dizer], [Pense em],

@@ -51,7 +51,7 @@ Na sístole, o sangue sai. As portas de saída deveriam estar abertas, e as de e
 
 Um buraco entre os ventrículos também assobia na sístole. É a *comunicação interventricular*.
 
-#figura("sopros-cardiacos-1")[Olhe para o espaço entre as bulhas, e não para a altura das ondas. É o lugar que aponta o mecanismo.]
+#figura("sopros-cardiacos-1", largura: 100%)[Olhe para o espaço entre as bulhas, e não para a altura das ondas. É o lugar que aponta o mecanismo.]
 
 === Na sístole: diamante ou platô
 

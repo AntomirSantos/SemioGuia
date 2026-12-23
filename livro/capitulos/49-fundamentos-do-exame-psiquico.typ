@@ -19,7 +19,7 @@ Pense em um *teatro*, e em você na plateia.
 
 Essa ordem é a do exame. Se a luz está fraca, não julgue os atores. Um paciente desatento erra tudo o que vem depois, *sem que nada do resto esteja doente*.
 
-#figura("fundamentos-do-exame-psiquico-1")[Leia de cima para baixo. A primeira fileira é este capítulo: luz, holofote e cenário. A de baixo é o próximo: os atores.]
+#figura("fundamentos-do-exame-psiquico-1", largura: 100%)[Leia de cima para baixo. As três placas são este capítulo: luz, holofote e cenário. Quem está no palco é o próximo: os atores.]
 
 === Não é exame de psiquiatra
 

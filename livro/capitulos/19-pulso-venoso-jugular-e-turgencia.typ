@@ -54,7 +54,7 @@ A carótida passa ao lado. Se você confunde as duas, tudo o que vem depois est�
 
 Em pessoas saudáveis, o topo fica a 1 ou 2 cm do ângulo esternal, na vertical. *Mais de 3 cm é pressão elevada.* #idx("ângulo esternal")
 
-#figura("pulso-venoso-jugular-e-turgencia-1")[O nível conta quanto. O desenho conta como. Repare que o olho enxerga dois afundamentos por batimento, e o primeiro é o maior.]
+#figura("pulso-venoso-jugular-e-turgencia-1", largura: 100%)[O nível conta quanto. O desenho conta como. Repare que o olho enxerga dois afundamentos por batimento, e o primeiro é o maior.]
 
 #sinal("Turgência jugular",
   [As veias do pescoço *continuam cheias* com o dorso a cerca de 45° do leito, ou com o paciente sentado. O topo passa de 3 cm acima do ângulo esternal.],

@@ -73,6 +73,8 @@ Um pulso rápido, totalmente irregular, com ondas de força diferente a cada bat
 
 A onda tem desenho. Alguns desenhos quase dizem o nome da doença.
 
+#figura("frequencia-cardiaca-e-pulso-2", largura: 100%)[O desenho que o dedo sente. Repare nos pontos vermelhos: no *alternante*, o intervalo é sempre o mesmo. No *bigeminado*, a batida fraca vem antes da hora.]
+
 #tabela("Tipos de onda e o que eles sugerem", (1.05fr, 1.9fr, 1.6fr),
   [Pulso], [Como você sente], [Pense em],
   [*Célere*, em martelo d'água], [Sobe e some de repente, com pressão diferencial larga], [Insuficiência aórtica. Também fístula arteriovenosa, anemia grave e hipertireoidismo],

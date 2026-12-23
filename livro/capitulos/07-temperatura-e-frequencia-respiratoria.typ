@@ -66,7 +66,7 @@ Idosos, diabéticos, pacientes em choque ou muito debilitados podem ter infecç�
 
 === O desenho da curva
 
-#figura("temperatura-e-frequencia-respiratoria-2")[A linha tracejada é a temperatura normal. Pergunte sempre: a curva encosta nela ou não?]
+#figura("temperatura-e-frequencia-respiratoria-2", largura: 100%)[A linha tracejada é a temperatura normal. Pergunte sempre: a curva encosta nela ou não?]
 
 #tabela("Padrões de febre", (1fr, 2fr, 2fr),
   [Padrão], [O que a temperatura faz], [Exemplos],
@@ -119,7 +119,7 @@ Um número para o plantão: *25 irpm ou mais, de forma persistente*, separa melh
 
 === O desenho da respiração
 
-#figura("temperatura-e-frequencia-respiratoria-3")[Cada onda é uma incursão. Esses desenhos só aparecem para quem observa o minuto inteiro.]
+#figura("temperatura-e-frequencia-respiratoria-3", largura: 100%)[Cada onda é uma incursão. Esses desenhos só aparecem para quem observa o minuto inteiro.]
 
 #sinal("Respiração de Cheyne-Stokes",
   [As incursões *crescem até um máximo e depois diminuem*, podendo chegar a uma pausa. Então o ciclo recomeça.],

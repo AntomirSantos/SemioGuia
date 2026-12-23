@@ -76,7 +76,7 @@ E o relógio, no meio, tem uma segunda função. Ocupado em desenhar, ninguém f
 
 Desenhar um relógio exige entender a ordem, planejar o espaço, lembrar da forma e mover a mão. Muita coisa em um papel só. #idx("teste do relógio")
 
-#figura("escalas-cognitivas-a-beira-do-leito-1")[Olhe *a ordem e a borda*. À esquerda, os números seguem o sentido certo. À direita, giram ao contrário.]
+#figura("escalas-cognitivas-a-beira-do-leito-1", largura: 100%)[Olhe *a ordem e a borda*. À esquerda, os números seguem o sentido certo. À direita, giram ao contrário.]
 
 No método mais simples (Wolf-Klein), basta que *a maioria dos 12 números esteja na ordem e perto da borda*. Espaço mal dividido ainda é normal. *Faltou ponteiro? Ainda é normal.* Anormal é outra coisa: números em coluna, no sentido contrário, ausentes, ou um desenho que não é relógio.
 

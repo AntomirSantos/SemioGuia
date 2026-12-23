@@ -75,6 +75,8 @@ E pergunte se ele está tomando de fato. A diferença entre o prescrito e o toma
 
 Comece pelos pais e irmãos. Depois abra para cônjuge, filhos, avós, tios e primos. Para quem já morreu, faça duas perguntas: *de quê, e com que idade?* As duas respostas valem mais que uma lista de doenças.
 
+#figura("antecedentes-e-habitos-1", largura: 100%)[Uma família inventada. Repare no lado do pai: duas mortes pelo coração, *e cedo*. “O pai morreu do coração” não contaria isso. #conferir[Os símbolos são os usuais na árvore da família: quadrado, círculo e um risco para quem morreu.]]
+
 Pergunte pelo nome das mais comuns: hipertensão, diabetes, câncer, doença das coronárias, acidente vascular cerebral, colesterol alto, enxaqueca, tuberculose e alergias. Os cânceres de cólon, mama e colo do útero merecem pergunta própria.
 
 Diante de doença hereditária, como anemia falciforme, hemofilia ou rins policísticos, desenhe a árvore da família. E lembre que nem tudo é gene: tuberculose em casa e sífilis, hepatite B ou HIV no parceiro também entram aqui.

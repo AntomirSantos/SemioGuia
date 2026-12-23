@@ -16,6 +16,17 @@ PELE, PELEC = '#E9C7AE', '#F6E3D6'
 BRANCO = '#FFFFFF'
 
 
+FIG = {}
+
+
+def fig(nome, w, h):
+    """Registra a figura `nome`, de `w` por `h` unidades."""
+    def deco(f):
+        FIG[nome] = (w, h, f)
+        return f
+    return deco
+
+
 def svg(w, h, miolo):
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" '
             f'fill="none" stroke-linecap="round" stroke-linejoin="round">\n{miolo}\n</svg>\n')
@@ -96,3 +107,18 @@ def recorte(x, y, w, h, r, miolo, _n=[0]):
     i = f'rec{_n[0]}-{x}-{y}'
     return (f'<clipPath id="{i}"><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}"/></clipPath>'
             f'<g clip-path="url(#{i})">{miolo}</g>')
+
+
+def linha(pts, cor=PET, e=3.5, f='none', tr=None, op=None):
+    """Linha pelos pontos, sem suavizar (as curvas já vêm amostradas)."""
+    return cam('M' + ' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts), cor, e, f, tr, op)
+
+
+def area(pts, base, f, op=None):
+    """Área entre a linha e a altura `base`."""
+    return cam('M' + f'{pts[0][0]:.1f} {base} L' + ' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts) + f' L{pts[-1][0]:.1f} {base} Z', None, 0, f, op=op)
+
+
+def amostra(f, a, b, n=200):
+    """Pontos (x, f(x)) de a até b."""
+    return [(a + (b - a) * i / n, f(a + (b - a) * i / n)) for i in range(n + 1)]

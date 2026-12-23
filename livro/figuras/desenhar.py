@@ -5,16 +5,6 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from tracos import *  # noqa: E402,F403
 
-FIG = {}
-
-
-def fig(nome, w, h):
-    def deco(f):
-        FIG[nome] = (w, h, f)
-        return f
-    return deco
-
-
 # ------------------------------------------------ 55: a hora da puberdade
 @fig('do-recem-nascido-ao-adolescente-1', 680, 430)
 def _():
@@ -226,6 +216,9 @@ def _():
         o += cir(px, py, 11, CORALE, BRANCO, 2) + txt(px, py + 5.5, str(k), 14.5, BRANCO, 900)
     return o
 
+
+import esquemas  # noqa: E402,F401
+import graficos  # noqa: E402,F401
 
 if __name__ == '__main__':
     aqui = os.path.dirname(os.path.abspath(__file__))

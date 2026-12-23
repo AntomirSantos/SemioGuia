@@ -16,7 +16,7 @@ Pense em um computador que vai mal. Na tela, tudo parece igual: ele erra, trava 
 
 Quem está de fora vê a mesma coisa: um idoso “confuso”, “esquecido”, “parado”. As três se tratam de jeitos diferentes, e *só uma é urgência*.
 
-#figura("delirium-demencia-e-depressao-1")[A altura é a intensidade do quadro. Compare *a pressa* de cada curva: o delirium sobe em horas e oscila, a depressão sobe em semanas, a demência sobe devagar, por anos.]
+#figura("delirium-demencia-e-depressao-1", largura: 100%)[A altura é a intensidade do quadro. Compare *a pressa* de cada curva: o delirium sobe em horas e oscila, a depressão sobe em semanas, a demência sobe devagar, por anos.]
 
 #tabela("Os três lado a lado", (1.15fr, 1.45fr, 1.45fr, 1.45fr),
   [], [Delirium], [Demência], [Depressão],

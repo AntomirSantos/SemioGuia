@@ -43,7 +43,7 @@ E, para cada som estranho, *quatro coordenadas*: *onde* está, *quando* aparece 
   [*Murmúrio vesicular*], [*Quase todo o tórax*], [Grave e macio. A inspiração é mais longa, sem pausa],
 )
 
-#figura("ausculta-pulmonar-1")[Compare a largura das duas fases. No murmúrio vesicular, a inspiração domina. No som traqueal, a expiração domina, depois de uma pausa.]
+#figura("ausculta-pulmonar-1", largura: 100%)[Compare a largura das duas fases. No murmúrio vesicular, a inspiração domina. No som traqueal, a expiração domina, depois de uma pausa.]
 
 Três coisas podem estar erradas com o som da respiração: ele está *fraco*, *longo* ou *fora do lugar*.
 
