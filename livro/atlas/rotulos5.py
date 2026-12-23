@@ -102,7 +102,7 @@ def dedos():
         if n == 'cisne':
             p.seta([(m[0], m[1] - 50), (m[0], m[1] - 17)], c, 3.2, cab=11); p.seta([(t[0] + 17, t[1] - 22), (t[0] + 17, t[1] + 14)], c, 3.2, cab=11); p.linhas(m[0] + 14, m[1] - 78, ('interfalangiana', 'proximal (IFP)'), 14.6, PET, 900, 'middle', halo=True); p.linhas(t[0] + 6, t[1] + 32, ('interfalangiana', 'distal (IFD)'), 14.6, PET, 900, 'middle')
         else:
-            p.seta([(m[0] - 4, m[1] + 48), (m[0] - 4, m[1] + 15)], c, 3.2, cab=11); p.linhas(m[0] + 1, m[1] + 64, ('interfalangiana', 'proximal (IFP)'), 14.6, PET, 900, 'middle', halo=True); p.seta([(t[0] + 2, t[1] + 40), (t[0] + 9, t[1] + 9)], c, 3.2, cab=11); p.linhas(t[0] + 4, t[1] + 56, ('interfalangiana', 'distal (IFD)'), 14.6, PET, 900, 'middle')
+            p.seta([(m[0] - 4, m[1] + 48), (m[0] - 4, m[1] + 15)], c, 3.2, cab=11); p.linhas(m[0] + 1, m[1] + 64, ('interfalangiana', 'proximal (IFP)'), 14.6, PET, 900, 'middle', halo=True); p.seta([(t[0] + 8, t[1] - 14), (t[0] + 8, 73)], c, 3.2, cab=11); p.linhas(622, 44, ('interfalangiana', 'distal (IFD)'), 14.6, PET, 900, 'middle', halo=True)
         if n == 'cisne': p.chamada(x + 4, 52, ('dorso da mão para cima',), (a[0] - 8, a[1] - 15), saida=(x + 60, 57), cor=NAN, tam=13.6, peso=700, corl=NAN)
         p.linhas(x, 34 + h + 26, l, 15, NAN, 800)
     p.salva()

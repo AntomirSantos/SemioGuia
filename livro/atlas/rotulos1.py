@@ -2,6 +2,14 @@
 from placa import *
 import sys
 MCL, EAX, ESC = 76, 138, 80
+COSTELAS = {1: (-44.0, 1310.6), 2: (-58.0, 1282.6), 3: (-58.0, 1252.1), 4: (-58.0, 1217.6), 5: (-58.0, 1181.7), 6: (-58.0, 1150.5), 7: (-58.0, 1121.9)}
+def ausculta():
+    p = Placa(680, 342, 'ausculta-cardiaca-1'); g = p.prancha('insp-frente', 0, 0, 398, corte=(.0, .01, 1, .985)); a, b = g((MCL, 0, 1374)), g((MCL, 0, 1163))
+    p.traco([a, (b[0], b[1] - 12)], CREME, 3.4, alfa=.75); p.traco([a, (b[0], b[1] - 12)], PET, 1.5, '5 4'); p.traco([a, (a[0] + 22, a[1] - 13)], PET, .9); p.texto(a[0] + 26, a[1] - 13, 'linha hemiclavicular', 12.4, PET, 700)
+    for n, (x, z) in COSTELAS.items(): q = g((x, 0, z)); p.texto(q[0], q[1] + 3.6, f'{n}ª', 10.4, NAN, 800, 'middle')
+    for i, (x, z, t, ls) in enumerate(((-26, 1263, 'Aórtico', ('2º espaço intercostal,', 'à direita do esterno')), (26, 1263, 'Pulmonar', ('2º espaço intercostal,', 'à esquerda do esterno')), (30, 1229, 'Aórtico acessório', ('3º a 4º espaço intercostal,', 'à esquerda do esterno')), (15, 1180, 'Tricúspide', ('base do apêndice xifoide,', 'à esquerda')), (MCL, 1163, 'Mitral', ('5º espaço intercostal,', 'em cima do ictus')))):
+        y = 30 + 66 * i; p.cheio(g((x, 0, z)), i + 1, 11.4, PET); p.cheio((432, y - 5), i + 1, 11, PET); p.texto(450, y, t, 14.8, PET, 900); p.linhas(450, y + 18, ls, 12.8)
+    p.salva()
 def precordio():
     p = Placa(680, 378, 'inspecao-e-palpacao-do-precordio-1')
     for i, (n, t, cor, ls, alvo) in enumerate((('precordio-a', 'Coração normal', VERDE, ('Ictus na linha,', 'no 5º espaço'), (76, -200, 1163)), ('precordio-b', 'Ventrículo esquerdo dilatado', COR, ('Ictus desceu e', 'saiu da linha'), (106, -190, 1139)))):
@@ -64,5 +72,5 @@ def nove():
     for n, t in ((2, 'epigástrio'), (5, 'mesogástrio'), (8, 'hipogástrio')): p.texto(C[n][0], C[n][1] + 27, t, 13.4, PET, 900, 'middle', halo=True)
     for n, q in C.items(): p.cheio(q, n, 12)
     p.texto(2, 14, 'direita do paciente', 12.4, CINZA, 700); p.texto(678, 14, 'esquerda', 12.4, CINZA, 700, 'end'); p.salva()
-F_ = dict(precordio=precordio, inspecao=inspecao, palpacao=palpacao, percussao=percussao, hepat=hepat, agudo=agudo, nove=nove)
+F_ = dict(precordio=precordio, inspecao=inspecao, palpacao=palpacao, percussao=percussao, hepat=hepat, agudo=agudo, nove=nove, ausculta=ausculta)
 for n in (sys.argv[1:] or F_): F_[n]()

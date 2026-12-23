@@ -245,8 +245,6 @@ def _():
     for x, y, h, t, d, c, f, r in ((0, 204, 168, 'Ilusão', ['o objeto existe,', 'e foi deformado'], VE, '#E8F8EF', 'comum em gente sadia'), (240, 226, 146, 'Alucinação', ['nada ali, e ela', 'vive como real'], CORALE, CORALC, 'pesa muito'), (468, 226, 146, 'Alucinose', ['nada ali, e ela', 'estranha o que vê'], AZUL, AZULC, 'procure causa orgânica')):
         o += ret(x, y, W, h, f, None, r=12) + txt(x + W / 2, y + 30, t, 20, c, 900) + txt(x + W / 2, y + 54, d, 15, PET, 700)
         o += ret(x + 10, y + h - 42, W - 20, 32, c, None, r=8) + txt(x + W / 2, y + h - 21, r, 15, BRANCO, 800)
-    # o casaco na cadeira
-    o += lin(92, 316, 92, 290, PET2, 0.01)
     return o
 
 

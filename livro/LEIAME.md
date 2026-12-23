@@ -17,6 +17,7 @@ python3 livro/montar.py --lista      # a lista de conferência, só para o autor
 python3 livro/montar.py --so 17 18   # rascunho de alguns capítulos
 python3 livro/montar.py --etapa 1    # um volume só com as partes daquela etapa
 python3 livro/conferir.py            # sinais, números, casos, blocos, travessão, RV
+python3 livro/album.py               # álbum numerado das figuras, para o autor comentar
 ```
 
 `--png` também solta as páginas em imagem, em `livro/gerado/`.
