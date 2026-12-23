@@ -183,6 +183,15 @@ def pinca(p, l, alvo, ponta, eixo, aberta=0., antebraco=None, braco=None, cotove
     return round(float(falta), 1)
 
 
+def polegar_em(d, l, alvo, eixo, dorso, ante, folga=7., flex=None, polegar=(4, 6, 4, 0), abre=1):
+    """mão do examinador que aperta com a polpa do polegar. eixo: da base para a ponta do polegar; dorso: para onde a unha olha; ante: do cotovelo ao punho; folga: da pele ao meio da ponta"""
+    import maos
+    un = lambda v: G(v, float) / np.linalg.norm(v); fx = flex or {'indicador': (52, 62, 30), 'medio': (58, 68, 34), 'anelar': (62, 72, 36), 'minimo': (64, 74, 38)}
+    def base(a, b): a = un(a); b = G(b, float); b = un(b - (b @ a) * a); return np.stack([a, b, np.cross(a, b)], 1)
+    a0, n0 = G([0., -1, 0]), G([0., 0, -1]); membro(d, l, antebraco=a0); mao(d, l, a0, n0); dedos(d, l, fx, polegar, abre=abre); o = f'polegar3.{l}'; fr = maos.quadros(d)[l]['polegar'][2]; A = d._fk()[0][d.ix[o]]; R = base(eixo, dorso) @ base(A @ fr['e'], A @ fr['N']).T
+    membro(d, l, braco=ante, antebraco=ante); mao_solta(d, l, R @ a0, R @ n0, ante); dedos(d, l, fx, polegar, abre=abre); d.base = (d.base[0], np.zeros(3)); d.T = None; q = d.junta(o); t = d.junta(o, True); d.base = (d.base[0], G(alvo, float) + un(dorso) * folga - (.45 * q + .55 * t)); d.T = None; return d
+
+
 def na_pele(p, r):
     """vértice da pele mais perto de r (coordenadas de repouso), já na pose"""
     return p.pele()[0][((p.a0 - G(r, float)) ** 2).sum(1).argmin()]

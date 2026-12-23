@@ -79,10 +79,10 @@ class Tronco:
         gr = grupo or (lambda n: 1 if n in CORACAO else 2 if n in ARTS else 3 if n in ('FJ3645', 'FJ3482', 'FJ3583') else 4 if n in FIGADO else 10 + c.nomes.index(n)); sp = (.26 if extra is None else extra) * sombra_projetada(np.where(I >= 0, Z, np.nan), self.mm)
         pinta(self.F, self.vi, Z, N, I, c.nomes, lambda n: mt[n], vis=vis, alfa=np.full((H, W), alfa, np.float32) if np.ndim(alfa) == 0 else alfa.astype(np.float32), some=some.astype(np.float32), hachura=hachura, linha=linha, quina=quina, extra=sp.astype(np.float32), corfun=cf, ganho=ganho, base=base, lapis=lapis, grupo=gr, comp=comp, cisco=cisco); self.Zo_, self.Io_ = Z, I
         return (Z, N, I, c.nomes) if devolve else None
-    def coracao(self, some=None, deforma=None, alfa=1., vasos=True, extra=.28):
+    def coracao(self, some=None, deforma=None, alfa=1., vasos=True, extra=.28, cisco=40):
         def cf(cc, T, tipo, c, I):
             ix = [c.nomes.index(k) for k in CORON if k in c.nomes]; d = cv2.distanceTransform((~np.isin(I, ix)).astype(np.uint8), cv2.DIST_L2, 5) * self.mm; w = (P.sobe(4.6 - d + 3.4 * (self.r1 - .5), 0, 4.2) * (tipo == 'coracao') * .74)[..., None]; return cc * (1 - w) + P.paleta(np.clip(T + .06, 0, 1), 'gordura') * w
-        it = [(CORACAO, 'coracao'), (CORON, 'arteria')] + ([(VEIAS, 'veia'), (ARTS, 'arteria'), (['FJ2541'], 'traqueia')] if vasos else [(['FJ2966', 'FJ3645'], 'veia'), (['FJ3413', 'FJ3411'], 'arteria')]); return self.orgaos(it, alfa, some, deforma=deforma, corfun=cf, base=.04, comp=20, lapis=.22, extra=extra, devolve=True)
+        it = [(CORACAO, 'coracao'), (CORON, 'arteria')] + ([(VEIAS, 'veia'), (ARTS, 'arteria'), (['FJ2541'], 'traqueia')] if vasos else [(['FJ2966', 'FJ3645'], 'veia'), (['FJ3413', 'FJ3411'], 'arteria')]); return self.orgaos(it, alfa, some, deforma=deforma, corfun=cf, base=.04, comp=20, lapis=.22, extra=extra, devolve=True, cisco=cisco)
     # ---- ossos
     def ossos(self, nomes, alfa=1., some=None, vis=None, extra=None, linha=.85, longe=True, suave=4, devolve=False, clarear=0., atras=None, lapis=.26, hachura=.34):
         c = self.camada(nomes, suave); Z, N, I = mapas(self.vi, c, max(1, int(3 * self.e))); H, W = self.H, self.W; ex = np.clip((40 - Z) / 150, 0, .5) if longe and not self.costas else np.zeros((H, W)); ex = np.nan_to_num(ex) if extra is None else np.maximum(np.nan_to_num(ex), extra); arco = {CARTIL[l, i]: 5000 + (l == 'left') for l in ('left', 'right') for i in (7, 8, 9, 10)}
