@@ -38,7 +38,7 @@ Volte à mangueira. Pise nela até fechar: não passa água, silêncio. Vá solt
 
 O manguito é o pé. Os sons que surgem enquanto você solta são os *sons de Korotkoff*. Só dois momentos decidem os números. #idx("sons de Korotkoff")
 
-#figura("pressao-arterial-2")[As cinco fases. A máxima é o primeiro som (fase I). A mínima é o silêncio (fase V). As fases do meio só confirmam que você está no caminho.]
+#figura("pressao-arterial-2", onde: "aqui")[As cinco fases. A máxima é o primeiro som (fase I). A mínima é o silêncio (fase V). As fases do meio só confirmam que você está no caminho.]
 
 === Como medir do jeito certo
 

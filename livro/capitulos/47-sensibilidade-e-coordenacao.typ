@@ -19,7 +19,7 @@ Pense na dormência como uma *roupa*. O corte da roupa diz quem a costurou.
 - *Metade do rosto de um lado, metade do corpo do outro:* o tronco do cérebro.
 #idx("polineuropatia", "nível sensitivo", "hemi-hipoestesia")
 
-#figura("sensibilidade-e-coordenacao-1")[Três roupas, três lugares. Procure a *borda*: ela termina na perna, em uma linha do tronco ou no meio do corpo?]
+#figura("sensibilidade-e-coordenacao-1", onde: top)[Três roupas, três lugares. Procure a *borda*: ela termina na perna, em uma linha do tronco ou no meio do corpo?]
 
 Repare no que decide: *onde a perda termina*. A intensidade quase não ajuda. O desenho faz o diagnóstico.
 

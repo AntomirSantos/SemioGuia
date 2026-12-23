@@ -17,8 +17,6 @@ O tempo também revela *o que* saiu da conta. Gordura e músculo saem devagar, e
 
 A *antropometria* é a parte do exame que transforma impressão em número. São cinco medidas: peso, altura, índice de massa corporal, cintura e panturrilha. Nenhuma exige aparelho caro. Todas exigem técnica, porque o erro de uma medida mal feita costuma ser maior que a mudança que você quer achar. #idx("antropometria")
 
-#figura("antropometria-e-hidratacao-1")[À esquerda, os cinco pontos que encostam na parede: calcanhares, panturrilhas, glúteos, escápulas e ombros. À direita, onde passa a fita da cintura: no meio entre a última costela e a crista ilíaca, e não no umbigo.]
-
 #fazer("Medir peso, altura e circunferências")[
 + *Peso:* balança calibrada, descalço, pouca roupa, no centro da plataforma, braços ao longo do corpo.
 + *Altura:* cinco pontos na parede, joelhos esticados, pés juntos, olhar para a frente. Desça a régua até tocar a cabeça.
@@ -28,6 +26,8 @@ A *antropometria* é a parte do exame que transforma impressão em número. São
 + *Quem não fica em pé:* escreva o método usado, cama-balança ou estimativa. Colchão, lençol e bolsa coletora entram no peso.
 + Anote data, hora e método. A próxima medida depende disso.
 ]
+
+#figura("antropometria-e-hidratacao-1", onde: "aqui")[À esquerda, os cinco pontos que encostam na parede: calcanhares, panturrilhas, glúteos, escápulas e ombros. À direita, onde passa a fita da cintura: no meio entre a última costela e a crista ilíaca, e não no umbigo.]
 
 A balança expõe a pessoa a um julgamento sobre o próprio corpo. Pergunte se ela quer saber o valor e evite comentários. Em quem tem transtorno alimentar, pesar de costas para o visor é um cuidado com efeito clínico real.
 

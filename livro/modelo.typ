@@ -387,17 +387,21 @@
   let linha-de(num, tit, loc, cor) = block(above: if denso { 3.6pt } else { 5.4pt }, below: 0pt, link(loc, grid(columns: (21pt, 1fr, auto), column-gutter: 3pt,
     text(weight: 900, fill: cor, num), { text(weight: 600, tit); h(5pt); box(width: 1fr, repeat(gap: 3pt, text(fill: linha)[.])) },
     h(5pt) + text(weight: 800, fill: petroleo, str(counter(page).at(loc).first())))))
-  let fins = query(<fim-capitulos>)
+  let blocos = () // cada parte fica inteira, com os seus capítulos, na mesma página
+  let aberta = false
   for e in itens {
     let val = e.value
     if e.label == <parte> {
-      block(above: if denso { 8pt } else { 13pt }, below: 0pt, sticky: true, { box(fill: partes.at(str(val.n)).cor, radius: 3pt, inset: (x: 6pt, y: 3pt), text(fill: white, weight: 900, size: 8.4pt)[PARTE #val.n]); h(7pt); text(weight: 900, size: 11.2pt, fill: petroleo, val.titulo) })
-    } else if e.label == <cap> { linha-de(str(val.n), val.titulo, e.location(), partes.at(val.parte).cor) }
-    else {
-      if fins.len() > 0 and val.id == "gabarito" { v(9pt) }
-      linha-de("", val.titulo, e.location(), petroleo)
+      aberta = true
+      blocos.push((acima: if denso { 8pt } else { 13pt }, corpo: block(above: 0pt, below: 0pt, { box(fill: partes.at(str(val.n)).cor, radius: 3pt, inset: (x: 6pt, y: 3pt), text(fill: white, weight: 900, size: 8.4pt)[PARTE #val.n]); h(7pt); text(weight: 900, size: 11.2pt, fill: petroleo, val.titulo) })))
+    } else {
+      let fim = e.label == <secao> and val.id == "gabarito"
+      if fim { aberta = false }
+      let l = if e.label == <cap> { linha-de(str(val.n), val.titulo, e.location(), partes.at(val.parte).cor) } else { linha-de("", val.titulo, e.location(), petroleo) }
+      if aberta { blocos.last().corpo += l } else { blocos.push((acima: if fim { 14pt } else if denso { 3.6pt } else { 5.4pt }, corpo: l)) }
     }
   }
+  for b in blocos { block(above: b.acima, below: 0pt, breakable: false, width: 100%, b.corpo) }
 }
 
 /// Uma linha da legenda das caixas, em "Como estudar com este livro".
