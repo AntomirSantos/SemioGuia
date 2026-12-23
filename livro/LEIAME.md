@@ -81,6 +81,25 @@ O lado direito do paciente fica à esquerda da página, como no exame. Se existe
 SVG com o nome da figura em `figuras/`, ele vale no lugar do desenho de `content/`.
 O desenho repete a legenda e o texto do capítulo: mudou um, confira os outros.
 
+## Pranchas pintadas
+
+As figuras de anatomia e de exame são pranchas em aquarela feitas em `atlas/`. O
+desenho parte de modelos 3D abertos, em medida real, e recebe acabamento de atlas:
+aquarela, lápis de cor, nanquim marrom e sombra. O rótulo é texto do SVG, por
+cima da pintura.
+
+- `raios.py`, `cena.py` e `tronco.py`: leem os modelos e montam as camadas.
+- `pintura.py`, `luz.py` e `rende.py`: tinta, traço e luz de estúdio (Blender).
+- `pessoa.py`, `gente.py`, `maos.py`, `vestir.py` e `elenco.py`: pose, roupa, mãos e móveis.
+- `fios.py`, `cabelos.py`, `cabelo_mulher.py` e `cabelo_pinta.py`: cabelo em fios.
+- `f_*.py` e `g_*.py`: uma cena cada. `rotulos*.py` e `placa.py`: os rótulos.
+
+Os modelos não entram no repositório: BodyParts3D, © The Database Center for Life
+Science, licença CC Atribuição 4.0 (exige crédito no livro), e Human Base Meshes,
+Blender Studio, CC0. Os rostos dos personagens também ficam de fora, com o autor:
+saíram de fotos particulares. Sem eles, `atlas/` serve de registro do método.
+`desenhar.py` não apaga prancha pintada.
+
 ## Imagens
 
 As ilustrações em aquarela são geradas pelo autor no ChatGPT, no estilo de atlas

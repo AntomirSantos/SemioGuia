@@ -280,8 +280,11 @@
 /// Figura no alto ou no pé da página mais próxima; o texto ocupa o espaço que sobra.
 /// Na página de abertura do capítulo ela vai sempre para o pé, nunca acima do título.
 #let figura(nome, largura: 82%, onde: none, legenda) = {
+  let arq = "gerado/fig/" + nome + ".svg"
+  // prancha pintada (tem imagem embutida): vai solta na página, sem cartão, porque já tem o fundo do papel
+  let solta = read(arq).contains("data:image/")
   let corpo = block(width: 100%, breakable: false, {
-    align(center, block(fill: white, stroke: .8pt + linha, radius: 6pt, inset: 9pt, width: largura, image("gerado/fig/" + nome + ".svg", width: 100%)))
+    align(center, if solta { block(width: largura, image(arq, width: 100%)) } else { block(fill: white, stroke: .8pt + linha, radius: 6pt, inset: 9pt, width: largura, image(arq, width: 100%)) })
     v(-3pt)
     align(center, block(width: 92%, {
       set text(font: "Nunito", size: 8.7pt, fill: cinza, hyphenate: false); set par(justify: false, leading: .55em)

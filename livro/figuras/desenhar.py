@@ -227,6 +227,10 @@ import posturas  # noqa: E402,F401
 if __name__ == '__main__':
     aqui = os.path.dirname(os.path.abspath(__file__))
     quais = sys.argv[1:] or list(FIG)
+    # figura que já virou prancha pintada (tem imagem dentro) não é trocada pelo desenho antigo, a menos que seja pedida pelo nome
+    pintada = lambda n: os.path.exists(os.path.join(aqui, n + '.svg')) and 'data:image/' in open(os.path.join(aqui, n + '.svg'), encoding='utf-8').read()
+    if not sys.argv[1:]:
+        quais = [n for n in quais if not pintada(n)]
     for n in quais:
         w, h, f = FIG[n]
         open(os.path.join(aqui, n + '.svg'), 'w', encoding='utf-8').write(svg(w, h, f()))

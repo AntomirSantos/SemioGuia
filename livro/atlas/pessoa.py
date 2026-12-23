@@ -1,0 +1,105 @@
+"""Pessoa articulada: carrega o corpo, dobra as juntas (graus) e devolve malhas em mm. x>0 = esquerda do paciente, y<0 = frente, z = altura."""
+import os, numpy as np
+AQ=os.path.dirname(os.path.abspath(__file__)); _C={}
+
+
+def rot(eixo, graus):
+    e=np.asarray(eixo,float); e=e/np.linalg.norm(e); a=np.radians(graus); K=np.array([[0,-e[2],e[1]],[e[2],0,-e[0]],[-e[1],e[0],0]]); return np.eye(3)+np.sin(a)*K+(1-np.cos(a))*K@K
+
+
+class Pessoa:
+    def __init__(self, sexo='male', nivel=2):
+        k=(sexo,nivel)
+        if k not in _C:
+            d=np.load(os.path.join(AQ,'..','3d',f'rigs_{sexo}.npz')); _C[k]={q:d[q] for q in ('ossos','pai','cab','cau',f'v{nivel}',f'f{nivel}',f'i{nivel}',f'p{nivel}','olho_L','olho_R','olhof_L','olhof_R')}
+        d=_C[k]; self.sexo,self.ossos=sexo,[str(x) for x in d['ossos']]; self.ix={n:i for i,n in enumerate(self.ossos)}; self.pai,self.cab,self.cau=d['pai'],d['cab'].astype(float),d['cau'].astype(float)
+        self.v0,self.f,self.wi,self.wp=d[f'v{nivel}'],d[f'f{nivel}'],d[f'i{nivel}'],d[f'p{nivel}']; self.a0=self.v0; self.olho0={l:(d['olho_'+l],d['olhof_'+l]) for l in 'LR'}; self.R={}; self.T=None; self.base=(np.eye(3),np.zeros(3)); self.k=self.v0[:,2].max()/1690
+    def dobra(self, osso, *giros):
+        """giros: (eixo, graus) no espaço do corpo em repouso; vários se somam em ordem."""
+        M=self.R.get(osso,np.eye(3))
+        for e,g in giros: M=rot({'x':(1,0,0),'y':(0,1,0),'z':(0,0,1)}.get(e,e) if isinstance(e,str) else e,g)@M
+        self.R[osso]=M; self.T=None; return self
+    def eixo(self, osso): d=self.cau[self.ix[osso]]-self.cab[self.ix[osso]]; return d/np.linalg.norm(d)
+    def aponta(self, osso, alvo, torce=0):
+        """Gira o osso para que fique na direção alvo (no referencial do pai em repouso)."""
+        a=self.eixo(osso); b=np.asarray(alvo,float); b=b/np.linalg.norm(b); c=np.cross(a,b); s=np.linalg.norm(c); M=np.eye(3) if s<1e-6 else rot(c/s,np.degrees(np.arctan2(s,a@b))); self.R[osso]=rot(b,torce)@M; self.T=None; return self
+    def _fk(self):
+        if self.T is not None: return self.T
+        A,b=[],[]
+        for i,n in enumerate(self.ossos):
+            p=self.pai[i]; Ap,bp=(A[p],b[p]) if p>=0 else self.base; R=self.R.get(n,np.eye(3)); h=self.cab[i]; A.append(Ap@R); b.append(bp+Ap@(h-R@h))
+        self.T=(np.array(A),np.array(b)); return self.T
+    def leva(self, pts, wi, wp):
+        A,b=self._fk(); pts=np.asarray(pts,np.float64); out=np.zeros_like(pts)
+        for j in range(wi.shape[1]): out+=wp[:,j:j+1]*(np.einsum('nij,nj->ni',A[wi[:,j]],pts)+b[wi[:,j]])
+        return out.astype(np.float32)
+    def pele(self): return self.leva(self.v0,self.wi,self.wp), self.f
+    def olhos(self):
+        A,b=self._fk(); i=self.ix['cabeca']; return {l:((self.olho0[l][0]@A[i].T+b[i]).astype(np.float32),self.olho0[l][1]) for l in 'LR'}
+    def junta(self, osso, ponta=False):
+        A,b=self._fk(); i=self.ix[osso]; return A[i]@(self.cau if ponta else self.cab)[i]+b[i]
+    def ponto(self, osso, p): A,b=self._fk(); i=self.ix[osso]; return A[i]@np.asarray(p,float)+b[i]
+    def deita(self, R, t=(0,0,0)): self.base=(np.asarray(R,float),np.asarray(t,float)); self.T=None; return self
+    def perto(self, pts, osso=None, k=4):
+        """Pesos dos vértices mais próximos (para vestir roupa, manguito, fita)."""
+        from scipy.spatial import cKDTree
+        t=cKDTree(self.v0); _,j=t.query(pts,k=1); return self.wi[j],self.wp[j]
+
+
+def senta(p, tronco=0, coxa=88, joelho=88, abre=6):
+    for l,s in (('L',1),('R',-1)):
+        q=p.eixo('coxa.'+l); p.aponta('coxa.'+l,(s*np.sin(np.radians(abre)),-np.sin(np.radians(coxa)),-np.cos(np.radians(coxa)))); p.dobra('perna.'+l)
+    return p
+
+
+# ------------------------------------------------------------ posar por direções no espaço (x = esquerda, y = trás, z = cima)
+def _g(p, osso):
+    A, b = p._fk(); i = p.pai[p.ix[osso]]; return A[i] if i >= 0 else p.base[0]
+
+
+def _nat(p, osso, alvo, torce=0):
+    """osso aponta para 'alvo' (direção global)"""
+    p.aponta(osso, _g(p, osso).T @ np.asarray(alvo, float), torce); return p
+
+
+def _palma(p, l):
+    a = p.cab[p.ix[f'medio1.{l}']] - p.cab[p.ix[f'mao.{l}']]; a /= np.linalg.norm(a); w = p.cab[p.ix[f'indicador1.{l}']] - p.cab[p.ix[f'minimo1.{l}']]; n = np.cross(a, w) * (1 if l == 'L' else -1); n -= (n @ a) * a; return a, n / np.linalg.norm(n)
+
+
+def mao(p, l, eixo, palma, divide=.5):
+    """mão com os dedos na direção 'eixo' e a palma virada para 'palma' (globais); o antebraço divide a torção"""
+    a, n = _palma(p, l); A = np.asarray(eixo, float); A = A / np.linalg.norm(A); N = np.asarray(palma, float); N = N - (N @ A) * A; N /= np.linalg.norm(N)
+    alvo = np.stack([A, N, np.cross(A, N)], 1) @ np.stack([a, n, np.cross(a, n)], 1).T; fa = 'antebraco.' + l; ma = 'mao.' + l
+    if divide:
+        R = _g(p, ma).T @ alvo; d = p.eixo(fa); u = np.cross(d, [0, 0, 1.]); u /= np.linalg.norm(u); q = R @ u; q -= (q @ d) * d; ang = np.degrees(np.arctan2(np.cross(u, q) @ d, u @ q)); p.R[fa] = p.R.get(fa, np.eye(3)) @ rot(d, ang * divide); p.T = None
+    p.R[ma] = _g(p, ma).T @ alvo; p.T = None; return p
+
+
+def dedos(p, l, flex, polegar=None, abre=0):
+    """flex: um número, ou {dedo: (mcp, pip, dip)}. polegar: (flexão1, flexão2, flexão3, oposição)"""
+    a, n = _palma(p, l)
+    for q, nome in enumerate(('indicador', 'medio', 'anelar', 'minimo')):
+        f = flex if not isinstance(flex, dict) else flex.get(nome, flex.get('todos', 0)); f = (f, f * 1.1, f * .7) if np.ndim(f) == 0 else f
+        for i in range(3):
+            o = f'{nome}{i + 1}.{l}'; e = p.eixo(o); x = np.cross(e, n); x /= np.linalg.norm(x); M = rot(x, f[i])
+            if i == 0 and abre: M = rot(n, (q - 1.5) * abre * (1 if l == 'L' else -1)) @ M
+            p.R[o] = M
+    if polegar is not None:
+        w = np.cross(n, a); 
+        for i in range(3):
+            o = f'polegar{i + 1}.{l}'; e = p.eixo(o); alvo = n * .55 - (np.cross(a, n) * (1 if l == 'L' else -1)) * -.8; x = np.cross(e, alvo); x /= np.linalg.norm(x); M = rot(x, polegar[i])
+            if i == 0 and len(polegar) > 3: M = rot(a, polegar[3] * (1 if l == 'L' else -1)) @ M
+            p.R[o] = M
+    p.T = None; return p
+
+
+def membro(p, l, coxa=None, perna=None, pe=None, braco=None, antebraco=None):
+    """direções globais dos ossos longos"""
+    for o, d in (('coxa', coxa), ('perna', perna), ('pe', pe), ('braco', braco), ('antebraco', antebraco)):
+        if d is not None: _nat(p, f'{o}.{l}', d)
+    return p
+
+
+def chao(p, z=0.):
+    """desce ou sobe a pessoa para encostar o ponto mais baixo em z"""
+    v, _ = p.pele(); p.base = (p.base[0], p.base[1] + np.array([0, 0, z - v[:, 2].min()])); p.T = None; return p

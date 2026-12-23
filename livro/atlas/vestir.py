@@ -1,0 +1,33 @@
+"""Personagem com a roupa solta pelo Blender (panos prontos em rostos/pano_*.npz)."""
+from personagens import *
+from scipy.spatial import cKDTree
+P.CORES.update({'regata': ['#F3F7F1', '#D5E3D8', '#A9C6B8', '#7FA597', '#547D72', '#34564E'], 'legging': ['#B9C6CF', '#8798A5', '#5F7382', '#43566A', '#2F3F50', '#1E2A38'], 'camiseta': ['#F7F8F6', '#DDE7EA', '#B7CDD4', '#8BA9B4', '#5E7F8C', '#3C5864']})
+
+
+def alisa_borda(v, f, vezes=24):
+    """a borda do pano segue os triângulos e fica serrilhada: alisa só a linha da borda e a faixa vizinha"""
+    v = v.astype(np.float64).copy(); e = np.sort(np.vstack([f[:, [0, 1]], f[:, [1, 2]], f[:, [2, 0]]]), 1); u, n = np.unique(e, axis=0, return_counts=True); b = u[n == 1]; ib = np.unique(b); viz = {i: [] for i in ib}
+    for i, j in b: viz[i].append(j); viz[j].append(i)
+    I = np.array([i for i in ib if len(viz[i]) == 2]); V2 = np.array([viz[i] for i in I])
+    for k in range(vezes): m = .5 * (v[V2[:, 0]] + v[V2[:, 1]]); v[I] += (.55 if k % 2 == 0 else -.0) * (m - v[I])
+    return v.astype(np.float32)
+
+
+def panos(p, nomes):
+    r = []
+    for nm in nomes: d = np.load(os.path.join(AQUI, '..', 'rostos', f'pano_{nm}.npz')); f = d['f']; v, a = d['v'], d['a']; v2 = alisa_borda(v, f); r.append((nm, v2, f, a + (v2 - v), d['wi'], d['wp']))
+    return r
+
+
+def veste_pano(p, nomes, so=None, olhos=True):
+    c = Camada(); pv, f = p.pele(); tirar = np.zeros(len(pv), bool); pn = panos(p, nomes)
+    for nm, y, g, a, wi, wp in pn:
+        e = np.sort(np.vstack([g[:, [0, 1]], g[:, [1, 2]], g[:, [2, 0]]]), 1); u, n = np.unique(e, axis=0, return_counts=True); b = np.unique(u[n == 1]); T = cKDTree(a[b]); d, _ = T.query(a, k=1); d2, _ = cKDTree(a).query(p.a0, k=1); db, _ = T.query(p.a0, k=1); tirar |= (d2 < 7) & (db > 13)
+    fica = ~tirar
+    if so is not None: fica &= so(p)
+    u, g = parte(pv, f, fica); c.junta('pele', pv[u], g, 0, p.a0[u], getattr(p, 'vfoto', p.v0)[u])
+    if olhos:
+        for l, (v, fo) in p.olhos().items(): c.junta('olho' + l, v, fo, 0, p.olho0[l][0])
+    ms = []
+    for nm, y, g, a, wi, wp in pn: w = p.leva(y, wi, wp); c.junta(nm, w, g, 0, a); ms.append((w, g))
+    return c.fecha(), [(pv, f)] + ms
