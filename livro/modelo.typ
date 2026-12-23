@@ -363,8 +363,9 @@
       v(6pt)
       context {
         let caps = query(<cap>).filter(c => c.value.parte == str(n))
+        if n == 13 { caps += query(<secao>).filter(c => c.value.id == "casos") }
         for c in caps { block(above: 7pt, below: 0pt, link(c.location(), grid(columns: (26pt, 1fr, auto), align: horizon,
-          text(weight: 900, size: 13pt, fill: dados.cor, str(c.value.n)), text(weight: 700, size: 10.8pt, c.value.titulo),
+          text(weight: 900, size: 13pt, fill: dados.cor, if "n" in c.value { str(c.value.n) }), text(weight: 700, size: 10.8pt, c.value.titulo),
           text(fill: cinza, size: 9.4pt, str(counter(page).at(c.location()).first()))))) }
       }
     })
@@ -425,6 +426,13 @@
 #let pendencias() = context {
   let marcas = query(<conferir>)
   let caps = query(<cap>)
+  let fichas = query(<mapa>)
+  // trecho dentro de uma ficha de queixa: o nome da ficha dá o contexto
+  let ficha(m) = {
+    let (p, y) = (m.location().page(), m.location().position().y)
+    let f = fichas.filter(x => x.location().page() == p and x.location().position().y <= y)
+    if f.len() > 0 [ (#f.last().value.titulo)]
+  }
   set text(font: "Nunito", size: 9.4pt, hyphenate: false); set par(justify: false, leading: .58em)
   let abertura = json("gerado/a-conferir.json").filter(x => x.cap == 0)
   if abertura.len() > 0 {
@@ -440,7 +448,7 @@
     let extra = json("gerado/a-conferir.json").filter(x => x.cap == c.value.n)
     if meus.len() + extra.len() == 0 { continue }
     block(above: 12pt, below: 5pt, sticky: true, text(weight: 900, size: 10.6pt, fill: petroleo)[Capítulo #c.value.n · #c.value.titulo])
-    for m in meus { block(above: 4pt, below: 0pt, [• página #link(m.location(), text(weight: 800, fill: coral-esc, str(counter(page).at(m.location()).first()))): “#m.value”]) }
+    for m in meus { block(above: 4pt, below: 0pt, [• página #link(m.location(), text(weight: 800, fill: coral-esc, str(counter(page).at(m.location()).first())))#ficha(m): “#m.value”]) }
     for x in extra { block(above: 4pt, below: 0pt, [• #x.texto]) }
   }
 }
@@ -570,7 +578,8 @@
   }
   if i < ne {
     let e = c.etapas.at(i)
-    if i > 0 { block(above: 1.5em, below: 0pt, sticky: true, text(weight: 900, size: 1.12em, fill: coral-esc)[A história continua]) }
+    let nova = e.textos.len() + e.dados.len() > 0
+    if i > 0 { block(above: 1.5em, below: 0pt, sticky: true, text(weight: 900, size: 1.12em, fill: coral-esc, if nova [A história continua] else [E agora?])) }
     for x in e.textos { block(above: .85em, below: 0pt, conta(x)) }
     if e.dados.len() > 0 {
       block(above: 1em, below: 0pt, width: 100%, fill: white, stroke: .8pt + linha, radius: 5pt, inset: (x: 10pt, y: 7pt), {
@@ -645,13 +654,13 @@
 
 /// Índice dos casos por queixa, com três círculos para marcar as decisões certas.
 /// `colunas`: quantos grupos em cada coluna, página por página.
-#let casos-indice(colunas: ((3, 3), (4, 4))) = {
-  set text(font: "Nunito", size: 9.3pt, hyphenate: false); set par(justify: false, leading: .46em)
+#let casos-indice(colunas: ((3, 4), (4, 3))) = {
+  set text(font: "Nunito", size: 8.9pt, hyphenate: false); set par(justify: false, leading: .46em)
   let bola = box(baseline: 12%, circle(radius: 2.8pt, stroke: .7pt + cinza))
   let grupo(g) = {
-    block(above: 14pt, below: 6pt, sticky: true, text(weight: 900, size: 10.8pt, fill: coral-esc, g.titulo))
+    block(above: 11.5pt, below: 5pt, sticky: true, text(weight: 900, size: 10.4pt, fill: coral-esc, g.titulo))
     for (i, c) in g.casos.enumerate() {
-      block(above: 6.6pt, below: 0pt, breakable: false, sticky: i == 0, context {
+      block(above: 5pt, below: 0pt, breakable: false, sticky: i == 0, context {
         let l = label("caso-" + c.id); let ha = query(l).len() > 0
         let corpo = grid(columns: (15pt, 1fr, auto, 19pt), column-gutter: 3pt, align: (left, left, right + horizon, right),
           text(weight: 900, fill: petroleo, str(c.n)), mk(c.titulo) + if c.urgente { sym.wj + box(width: 3pt) + sym.wj + icone("siren", coral-esc, tam: 7pt, base: 8%) }, range(c.etapas.len()).map(_ => bola).join(h(1.6pt)),
@@ -667,6 +676,17 @@
     grid(columns: (1fr,) * cols.len(), column-gutter: 17pt, ..partes.map(gs => gs.map(grupo).join()))
   }
   assert(k == casos-todos.len(), message: "casos-indice: grupos fora do índice")
+}
+
+/// Que casos já dá para fazer depois de cada trecho do livro: vale o maior capítulo que o caso pede.
+#let casos-plano(marcos: (11, 19, 27, 37, 48, 57)) = {
+  let cs = casos-todos.map(g => g.casos).join()
+  tabela("Que casos fazer em cada semana do plano de férias", (.8fr, 1.1fr, 3.4fr),
+    [Semana], [Capítulos], [Casos que já dá para fazer],
+    ..marcos.enumerate().map(((i, m)) => {
+      let de = if i == 0 { 1 } else { marcos.at(i - 1) + 1 }
+      ([*#(i + 1)*], [#de a #m], casos-n(..cs.filter(c => { let k = calc.max(..c.caps); k >= de and k <= m }).map(c => c.id)))
+    }).join())
 }
 
 /// Ficha de uma queixa: o que não pode esperar, o que perguntar, o que examinar e o que muda a conduta.

@@ -4,7 +4,7 @@
 
 Nos capítulos, o caso vinha com o raciocínio pronto. Aqui, *quem decide é você*. O paciente chega, você escolhe, e a história anda. Cada página termina em uma pergunta. A resposta só aparece na página seguinte.
 
-São pacientes inventados para ensinar, do plantão e do consultório, separados pela queixa. Sempre que puder, *faça o caso depois do capítulo*, e não no mesmo dia.
+São pacientes inventados para ensinar, do plantão e do consultório, separados pela queixa. Sempre que puder, *faça o caso depois do capítulo*, e não no mesmo dia. Nos dados, *PA* é a pressão arterial, *FC* a frequência do coração e *FR* a da respiração.
 
 === Como treinar
 
@@ -30,8 +30,11 @@ Eles servem para treinar o raciocínio. *Não copie a conduta de um caso para um
 #pagebreak()
 === Escolha o seu caso
 
-Pinte um círculo para cada decisão que você acertou de primeira. A sirene marca os casos de urgência.
+Pinte um círculo a cada decisão certa de primeira. A sirene marca urgência.
 
 #casos-indice()
+
+#v(1.1em)
+#casos-plano()
 
 #casos-clinicos()

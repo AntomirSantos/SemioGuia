@@ -139,10 +139,10 @@ Por isso, a ordem do exame não segue só a frequência. Segue também o tamanho
     - Glicemia~#cp(43)
   ],
   muda: [
-    - *Desmaio no esforço, com sopro:* #conferir[ecocardiograma antes da alta.]
+    - #conferir[*Desmaio no esforço, com sopro:* ecocardiograma antes da alta.]
     - *Pulso todo irregular, com déficit:* fibrilação atrial até prova em contrário.
     - *Queda de mais de 20 na máxima, ou de mais de 10 na mínima, em pé:* procure remédio, sangue e água que faltam.
-    - *Febre, agitação e bócio:* #conferir[crise da tireoide. É emergência.]
+    - #conferir[*Febre, agitação e bócio:* crise da tireoide. É emergência.]
   ])
 
 #mapa("Pressão muito alta", "pressao-alta", casos: ("crise-hipertensiva", "dor-no-alto-da-barriga-na-gestacao"),
@@ -163,8 +163,8 @@ Por isso, a ordem do exame não segue só a frequência. Segue também o tamanho
   ],
   muda: [
     - *Órgão sofrendo:* emergência. O número, sozinho, não decide.
-    - *Número alto, pessoa bem e exame normal:* #conferir[não é emergência. Ajuste o remédio e marque o retorno. Baixar depressa pode fazer mal.]
-    - *Grávida com dor de cabeça, luzes na visão ou dor no alto da barriga:* #conferir[hospital agora.]
+    - #conferir[*Número alto, pessoa bem e exame normal:* não é emergência. Ajuste o remédio e marque o retorno. Baixar depressa pode fazer mal.]
+    - #conferir[*Grávida com dor de cabeça, luzes na visão ou dor no alto da barriga:* hospital agora.]
   ])
 
 #mapa("Pressão caindo", "choque", casos: ("pressao-que-nao-subia-com-nada", "placas-que-subiram-em-dez-minutos", "pressao-que-sumia-na-inspiracao", "idoso-que-nao-teve-febre"),
@@ -187,8 +187,8 @@ Por isso, a ordem do exame não segue só a frequência. Segue também o tamanho
   muda: [
     - *Jugular cheia:* a bomba falhou ou algo a aperta. Tamponamento, pneumotórax, infarto, embolia.
     - *Jugular vazia:* falta volume, ou os vasos abriram. Hemorragia, infecção, alergia.
-    - *Placas que coçam com pressão baixa:* #conferir[anafilaxia. Adrenalina no músculo da coxa, já.]
-    - *Não sobe com soro, e a pele escureceu:* #conferir[pense na suprarrenal.]
+    - #conferir[*Placas que coçam com pressão baixa:* anafilaxia. Adrenalina no músculo da coxa, já.]
+    - #conferir[*Não sobe com soro, e a pele escureceu:* pense na suprarrenal.]
   ])
 
 === Barriga, urina e pelve
@@ -235,7 +235,7 @@ Por isso, a ordem do exame não segue só a frequência. Segue também o tamanho
   ],
   muda: [
     - *Fezes pretas como piche:* sangrou lá em cima.
-    - *Pulso rápido com pressão ainda normal:* #conferir[a perda já pode ser grande. Dois acessos e sangue reservado.]
+    - #conferir[*Pulso rápido com pressão ainda normal:* a perda já pode ser grande. Dois acessos e sangue reservado.]
     - *Sangue vivo em quem tem hemorroida:* a hemorroida não exclui o tumor.
   ])
 
@@ -256,9 +256,9 @@ Por isso, a ordem do exame não segue só a frequência. Segue também o tamanho
     - Está confuso?~#cp(43)
   ],
   muda: [
-    - *Amarelo com febre e dor:* #conferir[infecção da bile. Hospital hoje, antibiótico e drenagem.]
+    - #conferir[*Amarelo com febre e dor:* infecção da bile. Hospital hoje, antibiótico e drenagem.]
     - *Vesícula lisa e sem dor:* a bile está entupida.
-    - *Amarelo e confuso:* #conferir[falência do fígado. Hospital agora.]
+    - #conferir[*Amarelo e confuso:* falência do fígado. Hospital agora.]
     - *Só a pele amarela,* com olho e boca poupados: não é icterícia.
   ])
 
@@ -352,8 +352,8 @@ Por isso, a ordem do exame não segue só a frequência. Segue também o tamanho
   ],
   muda: [
     - *Manchas que não somem ao apertar:* emergência.
-    - *Sopro novo:* #conferir[hemoculturas antes do antibiótico.]
-    - *Dor muito maior que a mancha:* #conferir[infecção profunda. Cirurgião agora.]
+    - #conferir[*Sopro novo:* hemoculturas antes do antibiótico.]
+    - #conferir[*Dor muito maior que a mancha:* infecção profunda. Cirurgião agora.]
     - *Idoso sem febre* também pode ter infecção grave.
     - *Mais de 1 semana:* muda a lista de causas~#cp(7)
   ])
@@ -376,9 +376,9 @@ Por isso, a ordem do exame não segue só a frequência. Segue também o tamanho
   ],
   muda: [
     - *Não some, e há febre:* emergência.
-    - *Placas com falta de ar, vômito ou pressão baixa:* #conferir[anafilaxia. Adrenalina já.]
-    - *Boca em carne viva depois de um remédio:* #conferir[suspenda o remédio e encaminhe à emergência.]
-    - *Pinta que mudou de cor, borda ou tamanho:* #conferir[dermatologista sem demora.]
+    - #conferir[*Placas com falta de ar, vômito ou pressão baixa:* anafilaxia. Adrenalina já.]
+    - #conferir[*Boca em carne viva depois de um remédio:* suspenda o remédio e encaminhe à emergência.]
+    - #conferir[*Pinta que mudou de cor, borda ou tamanho:* dermatologista sem demora.]
   ])
 
 === Cabeça e mente
@@ -401,11 +401,11 @@ Por isso, a ordem do exame não segue só a frequência. Segue também o tamanho
     - Pressão~#cp(5)
   ],
   muda: [
-    - *Forte e de repente:* #conferir[tomografia hoje,] com a nuca livre ou rígida.
+    - #conferir[*Forte e de repente:* tomografia hoje, com a nuca livre ou rígida.]
     - *Febre e confusão:* meningite. Nuca livre não afasta.
-    - *Papila borrada:* #conferir[imagem hoje, antes da punção.]
+    - #conferir[*Papila borrada:* imagem hoje, antes da punção.]
     - *Pupila pequena e pálpebra caída, com dor no pescoço:* carótida.
-    - *Artéria temporal dura e dolorida:* #conferir[arterite. Há risco de perder a visão.]
+    - #conferir[*Artéria temporal dura e dolorida:* arterite. Há risco de perder a visão.]
   ])
 
 #mapa("Fraqueza, boca torta ou fala enrolada", "fraqueza", casos: ("braco-que-caiu-as-sete-da-manha", "dor-nas-costas-que-molhou-a-cama"),
@@ -426,10 +426,10 @@ Por isso, a ordem do exame não segue só a frequência. Segue também o tamanho
     - Linha de dormência no tronco~#cp(47)
   ],
   muda: [
-    - *De repente, de um lado:* AVC até prova em contrário. #conferir[Acione o protocolo na hora.]
+    - *De repente, de um lado:* AVC até prova em contrário. #conferir[Acione o protocolo de AVC na hora.]
     - *Testa lisa junto com a boca torta:* nervo da face. Proteja o olho.
-    - *Duas pernas fracas, com dormência ou urina presa:* medula. #conferir[Ressonância hoje.]
-    - *Fraqueza que sobe, sem reflexos:* #conferir[vigie a respiração.]
+    - *Duas pernas fracas, com dormência ou urina presa:* medula. #conferir[Ressonância da coluna hoje.]
+    - #conferir[*Fraqueza que sobe, sem reflexos:* vigie a respiração.]
   ])
 
 #mapa("Tontura", "tontura", casos: ("tontura-que-vinha-em-crises",),
@@ -450,7 +450,7 @@ Por isso, a ordem do exame não segue só a frequência. Segue também o tamanho
   muda: [
     - *Roda sem parar, e o olho fica firme no impulso:* AVC até prova em contrário.
     - *Cai mesmo sentado:* cerebelo ou tronco. É agora.
-    - *Crises curtas ao virar na cama:* #conferir[vertigem posicional. A manobra confirma, e outra trata.]
+    - #conferir[*Crises curtas ao virar na cama:* vertigem posicional. A manobra confirma, e outra trata.]
     - *Audição que piora a cada crise, com zumbido:* síndrome de Ménière.
   ])
 
@@ -474,11 +474,11 @@ Por isso, a ordem do exame não segue só a frequência. Segue também o tamanho
     - Pele: petéquias, picadas, suor~#cp(10)
   ],
   muda: [
-    - *Crise que passa de 5 minutos:* #conferir[não vai parar sozinha. Trate agora.]
+    - #conferir[*Crise que passa de 5 minutos:* não vai parar sozinha. Trate agora.]
     - *Pupila diferente ou um lado parado:* imagem sem demora.
     - *Pupila pequena e respiração lenta:* opioide.
-    - *Pupila pequena com muita saliva e suor:* #conferir[veneno de lavoura.]
-    - *8 pontos ou menos:* #conferir[a via aérea está em risco.]
+    - #conferir[*Pupila pequena com muita saliva e suor:* veneno de lavoura.]
+    - #conferir[*8 pontos ou menos:* a via aérea está em risco.]
   ])
 
 #mapa("Confusão ou esquecimento", "confusao", casos: ("quieta-demais-no-leito-8", "memoria-que-a-familia-notou"),
@@ -523,10 +523,10 @@ Por isso, a ordem do exame não segue só a frequência. Segue também o tamanho
     - Tremor e suor~#cp(47, 50)
   ],
   muda: [
-    - *Plano, meio ou data:* #conferir[não o deixe sozinho. Afaste os meios e chame a psiquiatria.]
+    - #conferir[*Plano, meio ou data:* não o deixe sozinho. Afaste os meios e chame a psiquiatria.]
     - *Vê bichos, treme e transpira:* falta de álcool. É o corpo, e é urgente.
     - *Dor que anda pelo corpo, com exames normais:* pergunte pelo humor.
-    - *Fase de energia demais no passado:* #conferir[pense em transtorno bipolar antes de prescrever antidepressivo.]
+    - #conferir[*Fase de energia demais no passado:* pense em transtorno bipolar antes de prescrever antidepressivo.]
   ])
 
 === Cansaço, caroço e inchaço
@@ -602,7 +602,7 @@ Por isso, a ordem do exame não segue só a frequência. Segue também o tamanho
     - *Jugular normal com barriga d'água:* fígado.
     - *Rosto inchado ao acordar:* rim.
     - *Uma perna só, há dias:* ultrassom das veias hoje.
-    - *Lábios ou língua:* #conferir[a via aérea vem primeiro.]
+    - #conferir[*Lábios ou língua:* a via aérea vem primeiro.]
   ])
 
 === Pernas, juntas e costas
@@ -626,7 +626,7 @@ Por isso, a ordem do exame não segue só a frequência. Segue também o tamanho
   ],
   muda: [
     - *Pálida, fria e sem pulso, de repente:* 4 a 6 horas. Cirurgião vascular agora.
-    - *Dor que cresce dentro do gesso:* #conferir[abra agora. Pulso presente não tranquiliza.]
+    - #conferir[*Dor que cresce dentro do gesso:* abra agora. Pulso presente não tranquiliza.]
     - *Dor deitado, que alivia com a perna pendente:* a perna está em risco.
     - *Ferida redonda que não dói:* nervo doente. Examine o outro pé.
   ])
@@ -672,7 +672,7 @@ Por isso, a ordem do exame não segue só a frequência. Segue também o tamanho
     - *Mão na barriga:* a aorta~#cp(26)
   ],
   muda: [
-    - *Períneo dormente ou urina alterada:* #conferir[ressonância e neurocirurgia hoje.]
+    - #conferir[*Períneo dormente ou urina alterada:* ressonância e neurocirurgia hoje.]
     - *Massa que pulsa, com dor:* aorta. #conferir[Cirurgia vascular agora.]
     - *Piora no repouso, em jovem:* inflamação.
     - *Nenhuma bandeira vermelha:* a maioria passa em cerca de 8 semanas.
@@ -699,7 +699,7 @@ Por isso, a ordem do exame não segue só a frequência. Segue também o tamanho
   muda: [
     - *Vermelho em volta da córnea, dor ou pupila menor:* oftalmologista hoje.
     - *Enxergar bem* não afasta doença grave.
-    - *Olho saltado, que dói e não se mexe direito:* #conferir[infecção da órbita. Hospital e imagem.]
+    - #conferir[*Olho saltado, que dói e não se mexe direito:* infecção da órbita. Hospital e imagem.]
     - #conferir[*Colírio com corticoide ou anestésico:* não prescreva por conta própria.]
   ])
 
@@ -720,7 +720,7 @@ Por isso, a ordem do exame não segue só a frequência. Segue também o tamanho
     - Linfonodos e tireoide~#cp(11, 15)
   ],
   muda: [
-    - *Baba, senta inclinado e faz ruído ao inspirar:* #conferir[não abaixe a língua. Chame quem abre a via aérea.]
+    - #conferir[*Baba, senta inclinado e faz ruído ao inspirar:* não abaixe a língua. Chame quem abre a via aérea.]
     - *Ferida na boca há 4 a 6 semanas:* biópsia.
     - *Rouquidão que não passa:* laringe e tireoide.
     - *Ouvido normal que dói:* dentes, mandíbula e garganta.
@@ -749,7 +749,7 @@ Por isso, a ordem do exame não segue só a frequência. Segue também o tamanho
   muda: [
     - *Quieta demais* é pior do que chorando.
     - *Moleira tensa com febre:* pense em meningite, mesmo sem nuca dura.
-    - *A história não explica a lesão:* #conferir[pense em violência. Proteja e notifique.]
+    - #conferir[*A história não explica a lesão:* pense em violência. Proteja e notifique.]
     - *Peso que cruzou a curva para baixo:* investigue.
     - *Febre com manchas que não somem:* emergência.
   ])

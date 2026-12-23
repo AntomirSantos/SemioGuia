@@ -73,8 +73,10 @@ Volte ao "Must know" e ao treino depois de *1, 3, 7 e 21 dias*. O que você erro
   [*3*], [20 a 27], [Examinar pulmão e abdome, e reconhecer um abdome que não espera],
   [*4*], [28 a 37], [Decidir se a perna tem um problema de artéria ou de veia, e examinar articulações],
   [*5*], [38 a 48], [Examinar mamas e geniturinário, e localizar uma lesão no sistema nervoso],
-  [*6*], [49 a 56], [Avaliar o psiquismo e a criança, e juntar tudo em um exame completo],
+  [*6*], [49 a 57], [Avaliar a mente e a criança, juntar tudo em um exame completo e partir da queixa],
 )
+
+Cada semana tem também os seus *casos clínicos*, um ou dois por dia. São 67, na parte 13. Uma tabela, logo antes do primeiro, diz quais já dá para fazer.
 
 Se você só tem quatro semanas, faça as três primeiras no ritmo da tabela. Na quarta, estude os capítulos 43 a 48, do sistema nervoso. O resto acompanha você no semestre.
 

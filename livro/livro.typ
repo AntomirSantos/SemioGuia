@@ -181,8 +181,10 @@
 #secao("Gabarito comentado", id: "gabarito", pergunta: "Leia também as alternativas erradas. É nelas que mora o aprendizado.")
 #gabarito()
 
-#secao("Índice de sinais", id: "indice-sinais", pergunta: "Todo sinal com nome, na página em que ele é explicado.")
-#indice(<sinal>)
+#if alvo != (13,) { // os capítulos 56 e 57 usam os sinais, e não os apresentam
+  secao("Índice de sinais", id: "indice-sinais", pergunta: "Todo sinal com nome, na página em que ele é explicado.")
+  indice(<sinal>)
+}
 
 #secao("Índice remissivo", id: "indice")
 #indice(<idx>)

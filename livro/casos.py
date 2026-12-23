@@ -11,10 +11,25 @@ import yaml
 AQUI = os.path.dirname(os.path.abspath(__file__))
 
 
+# Siglas que o app usa e o livro escreve por extenso (PA, FC e FR são explicadas antes do índice).
+SIGLAS = [
+    (r'PAS ≥ (\d+) com PAD ≥ (\d+) mmHg', r'sistólica de \1 ou mais com diastólica de \2 mmHg ou mais'),
+    (r'\bPAS < ', 'sistólica abaixo de '), (r'\bPAS\b', 'sistólica'), (r'\bPAD\b', 'diastólica'),
+    (r'^ECG\b', 'Eletrocardiograma'), (r'\bECG\b', 'eletrocardiograma'),
+    (r'\bno QID\b', 'no quadrante inferior direito'),
+    (r'intervalos RR irregularmente irregulares', 'intervalos entre os batimentos irregularmente irregulares'),
+    (r'\bUTI\b', 'terapia intensiva'), (r'\bUPA\b', 'unidade de pronto atendimento'),
+    (r'\bPCR\b', 'proteína C reativa'), (r'^SpO2\b', 'Saturação'), (r'\bSpO2\b', 'saturação'),
+    (r'\bAGORA\b', 'agora'), (r'\bMELHOR\b', 'melhor'), (r'\bSEU\b', 'seu'),
+]
+
+
 def limpo(s: str) -> str:
     s = re.sub(r"(?<!\w)'([^'\n]+)'(?!\w)", r'“\1”', s)
     s = re.sub(r'"([^"\n]+)"', r'“\1”', s)
     s = re.sub(r'(?<=\d) x (?=\d)', ' × ', s)
+    for de, para in SIGLAS:
+        s = re.sub(de, para, s)
     return s
 
 
