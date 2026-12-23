@@ -4,7 +4,7 @@
 // Partes do volume: todas, ou só as pedidas em `montar.py --etapa N`.
 #let alvo = sys.inputs.at("partes", default: "1,2,3,4,5,6,7,8,9,10,11,12,13").split(",").map(int)
 #let inteiro = alvo.len() == 13
-#let nomes = ("1": ("Etapa 1: Compreender", "Capítulos 1 a 11"), "3": ("Etapa 2: Interpretar", "Capítulos 12 a 27"), "7": ("Etapa 3: Reconhecer alterações", "Capítulos 28 a 55"), "13": ("Etapa 4: Aplicar clinicamente", "Capítulo 56 e casos"))
+#let nomes = ("1": ("Etapa 1: Compreender", "Capítulos 1 a 11"), "3": ("Etapa 2: Interpretar", "Capítulos 12 a 27"), "7": ("Etapa 3: Reconhecer alterações", "Capítulos 28 a 55"), "13": ("Etapa 4: Aplicar clinicamente", "Capítulos 56 e 57, e 67 casos"))
 
 #if inteiro { capa() } else { let n = nomes.at(str(alvo.first())); capa(volume: n.at(0), capitulos: n.at(1)) }
 
@@ -161,6 +161,17 @@
   include "capitulos/53-abordagem-e-anamnese-da-crianca.typ"
   include "capitulos/54-crescimento-sinais-vitais-e-hidratacao.typ"
   include "capitulos/55-do-recem-nascido-ao-adolescente.typ"
+}
+
+#if 13 in alvo {
+  parte(13, "Todas as peças, diante de uma pessoa.")[
+    Até aqui, você aprendeu gestos. Agora eles viram exame. Primeiro, o roteiro completo, na ordem que poupa o paciente. Depois, o caminho contrário: *da queixa ao gesto que decide*. No fim, 67 pacientes esperam por você.
+
+    #objetivos([fazer o exame completo sem virar o paciente duas vezes;], [escolher o que examinar quando só há cinco minutos;], [procurar primeiro o que não pode esperar;], [tomar uma decisão e dizer por quê;], [explicar por que as outras opções eram piores.])
+  ]
+  include "capitulos/56-o-exame-completo.typ"
+  include "capitulos/57-da-queixa-ao-exame.typ"
+  include "casos.typ"
 }
 
 // ------------------------------------------------------------ fim do livro

@@ -68,11 +68,11 @@
   }).join(text(fill: cinza)[, ])
 }
 
-/// Os mesmos números, entre parênteses, no fim de um item: #cp(5, 28).
-#let cp(..ns) = [#h(2pt)#box(text(size: .88em, fill: cinza)[(#cs(..ns))])]
+/// Os mesmos números, entre parênteses, no fim de um item: texto~#cp(5, 28).
+#let cp(..ns) = [#sym.wj#box(text(size: .88em, fill: cinza)[(#cs(..ns))])]
 
 /// Trecho que ainda precisa de confirmação médica.
-#let conferir(corpo) = [#corpo#h(1pt)#box(baseline: -2.5pt, inset: (x: 2.2pt, y: 1pt), radius: 2pt, fill: coral-cl, text(font: "Nunito", size: 5.6pt, weight: 800, fill: coral-esc)[a conferir])#metadata(corpo)<conferir>]
+#let conferir(corpo) = [#corpo#sym.wj#box(width: 1.6pt)#sym.wj#box(baseline: -2.5pt, inset: (x: 2.2pt, y: 1pt), radius: 2pt, fill: coral-cl, text(font: "Nunito", size: 5.6pt, weight: 800, fill: coral-esc)[a conferir])#metadata(corpo)<conferir>]
 
 // ------------------------------------------------------------------ caixas
 /// Caixa pequena não se parte entre duas páginas; caixa grande pode.
@@ -150,6 +150,8 @@
 #let procurar(titulo: none, corpo) = caixa("O que procurar", "search", verde, verde-esc, verde-cl, titulo: titulo, corpo)
 #let pegadinha(corpo) = caixa("Pegadinha", "triangle-alert", coral, coral-esc, coral-cl, inteira: true, corpo)
 #let alarme(titulo, corpo) = caixa("Ação imediata", "siren", coral-esc, coral-esc, white, titulo: titulo, traco: 1.4pt + coral-esc, corpo)
+/// Aviso que não é emergência: vale para o livro, e não para um paciente.
+#let aviso(titulo, corpo) = caixa("Atenção", "shield-alert", petroleo, petroleo, petroleo-cl, inteira: true, titulo: titulo, corpo)
 #let dica(corpo) = caixa("Dica do Dino", "lightbulb", petroleo, petroleo, creme, inteira: true, corpo)
 #let must(corpo) = caixa("Must know", "star", amarelo, amarelo-esc, amarelo-cl, corpo)
 #let ouca(id, corpo) = context {
@@ -296,17 +298,22 @@
 
 /// Figura no alto ou no pé da página mais próxima; o texto ocupa o espaço que sobra.
 /// Na página de abertura do capítulo ela vai sempre para o pé, nunca acima do título.
-#let figura(nome, largura: 82%, onde: none, legenda) = context {
-  let pg = here().page()
-  let abertura = query(<cap>).any(c => c.location().page() == pg)
-  place(if onde != none { onde } else if abertura { bottom } else { auto }, float: true, clearance: 1.5em, block(width: 100%, breakable: false, {
+#let figura(nome, largura: 82%, onde: none, legenda) = {
+  let corpo = block(width: 100%, breakable: false, {
     align(center, block(fill: white, stroke: .8pt + linha, radius: 6pt, inset: 9pt, width: largura, image("gerado/fig/" + nome + ".svg", width: 100%)))
     v(-3pt)
     align(center, block(width: 92%, {
       set text(font: "Nunito", size: 8.7pt, fill: cinza, hyphenate: false); set par(justify: false, leading: .55em)
       [#text(weight: 900, fill: petroleo)[Figura.] #legenda]
     }))
-  }))
+  })
+  if onde == "aqui" { block(above: 1.3em, below: 1.4em, width: 100%, corpo) } else {
+    context {
+      let pg = here().page()
+      let abertura = query(<cap>).any(c => c.location().page() == pg)
+      place(if onde != none { onde } else if abertura { bottom } else { auto }, float: true, clearance: 1.5em, corpo)
+    }
+  }
 }
 
 // ---------------------------------------------------------------- capítulo
@@ -571,7 +578,13 @@
         grid(columns: (1fr, 1fr), column-gutter: 12pt, row-gutter: .58em, ..e.dados.map(d => grid(columns: (8pt, 1fr), text(fill: coral-esc, weight: 900)[•], mk(d))))
       })
     }
-    block(above: 1.15em, below: 0pt, width: 100%, breakable: false, fill: creme, radius: 6pt, inset: (x: 11pt, y: 9pt), {
+    if i == 0 {
+      block(above: 1.35em, below: 0pt, width: 100%, breakable: false, {
+        block(above: 0pt, below: 0pt, sticky: true, { icone("pencil", petroleo, tam: 1.05em); h(4pt); text(weight: 900, fill: petroleo)[Pare e escreva três hipóteses.] })
+        for r in ("A mais comum:", "A que não pode esperar:", "Mais uma:") { block(above: 1.35em, below: 0pt, grid(columns: (auto, 1fr), column-gutter: 6pt, align: bottom, text(size: .94em, fill: cinza, weight: 700, r), line(length: 100%, stroke: .6pt + rgb("#B9C4C7")))) }
+      })
+    }
+    block(above: if i == 0 { 1.6em } else { 1.15em }, below: 0pt, width: 100%, breakable: false, fill: creme, radius: 6pt, inset: (x: 11pt, y: 9pt), {
       grid(columns: (auto, 1fr), column-gutter: 7pt, align: (left + top, left + horizon), bolinha(i + 1), text(weight: 900, fill: petroleo, size: 1.06em, mk(e.pergunta)))
       for (k, o) in e.opcoes.enumerate() {
         block(above: .75em, below: 0pt, grid(columns: (1.7em, 1fr), text(weight: 900, fill: coral-esc, letras.at(k) + ")"), mk(o.texto)))
@@ -620,22 +633,40 @@
   }
 }
 
+/// As três marcas dos casos, explicadas.
+#let marcas-dos-casos() = block(width: 100%, above: 1.1em, below: 1.2em, {
+  set text(font: "Nunito", size: 9.7pt, hyphenate: false); set par(justify: false, leading: .58em)
+  let linha-de(chave, corpo) = { let (ico, cor, nome) = notas.at(chave); (icone(ico, cor, tam: 13pt, base: 0%), [#text(weight: 900, fill: cor)[#upper(nome.first())#nome.slice(1).] #corpo]) }
+  grid(columns: (17pt, 1fr), row-gutter: 8pt, align: (center + horizon, left + horizon),
+    ..linha-de("otima")[É o que mais protege o paciente naquela hora.],
+    ..linha-de("aceitavel")[Tem lógica, mas perde tempo ou deixa algo de fora.],
+    ..linha-de("erro")[Atrasa o cuidado, cria um risco ou fecha a porta do diagnóstico.])
+})
+
 /// Índice dos casos por queixa, com três círculos para marcar as decisões certas.
-#let casos-indice() = {
-  set text(font: "Nunito", size: 8.9pt, hyphenate: false); set par(justify: false, leading: .46em)
-  let bola = box(baseline: 12%, circle(radius: 2.7pt, stroke: .7pt + cinza))
-  columns(2, gutter: 15pt, for g in casos-todos {
-    block(above: 12pt, below: 5pt, sticky: true, text(weight: 900, size: 10.4pt, fill: coral-esc, g.titulo))
+/// `colunas`: quantos grupos em cada coluna, página por página.
+#let casos-indice(colunas: ((3, 3), (4, 4))) = {
+  set text(font: "Nunito", size: 9.3pt, hyphenate: false); set par(justify: false, leading: .46em)
+  let bola = box(baseline: 12%, circle(radius: 2.8pt, stroke: .7pt + cinza))
+  let grupo(g) = {
+    block(above: 14pt, below: 6pt, sticky: true, text(weight: 900, size: 10.8pt, fill: coral-esc, g.titulo))
     for (i, c) in g.casos.enumerate() {
-      block(above: 5.2pt, below: 0pt, breakable: false, sticky: i == 0, context {
+      block(above: 6.6pt, below: 0pt, breakable: false, sticky: i == 0, context {
         let l = label("caso-" + c.id); let ha = query(l).len() > 0
         let corpo = grid(columns: (15pt, 1fr, auto, 19pt), column-gutter: 3pt, align: (left, left, right + horizon, right),
-          text(weight: 900, fill: petroleo, str(c.n)), mk(c.titulo) + if c.urgente { h(3pt) + icone("siren", coral-esc, tam: 7pt, base: 8%) }, range(c.etapas.len()).map(_ => bola).join(h(1.6pt)),
+          text(weight: 900, fill: petroleo, str(c.n)), mk(c.titulo) + if c.urgente { sym.wj + box(width: 3pt) + sym.wj + icone("siren", coral-esc, tam: 7pt, base: 8%) }, range(c.etapas.len()).map(_ => bola).join(h(1.6pt)),
           text(weight: 800, fill: petroleo, if ha { str(counter(page).at(l).first()) }))
         if ha { link(l, corpo) } else { corpo }
       })
     }
-  })
+  }
+  let k = 0
+  for (p, cols) in colunas.enumerate() {
+    if p > 0 { pagebreak(weak: true) }
+    let partes = (); for n in cols { partes.push(casos-todos.slice(k, k + n)); k += n }
+    grid(columns: (1fr,) * cols.len(), column-gutter: 17pt, ..partes.map(gs => gs.map(grupo).join()))
+  }
+  assert(k == casos-todos.len(), message: "casos-indice: grupos fora do índice")
 }
 
 /// Ficha de uma queixa: o que não pode esperar, o que perguntar, o que examinar e o que muda a conduta.
@@ -653,12 +684,25 @@
   block(width: 100%, above: 0pt, below: 0pt, fill: verde-cl, inset: (x: 10pt, top: 6.5pt, bottom: 7.5pt), { block(above: 0pt, below: 4.5pt, { icone("arrow-right", verde-esc, tam: 9pt); h(3.5pt); text(weight: 900, fill: verde-esc)[Muda a conduta] }); muda })
 })
 
-/// Lista das fichas de queixa, com a página.
+/// Lista das fichas de queixa, por grupo, com a página. Grupo = o título (`===`) acima da ficha.
 #let mapas-indice() = context {
-  set text(font: "Nunito", size: 9.3pt, hyphenate: false); set par(justify: false)
-  columns(2, gutter: 16pt, for m in query(<mapa>) {
-    block(above: 5pt, below: 0pt, link(m.location(), grid(columns: (1fr, auto), column-gutter: 4pt, { text(weight: 600, m.value.titulo); h(4pt); box(width: 1fr, repeat(gap: 3pt, text(fill: linha)[.])) }, text(weight: 800, fill: petroleo, str(counter(page).at(m.location()).first())))))
+  set text(font: "Nunito", size: 9pt, hyphenate: false); set par(justify: false, leading: .4em)
+  let grupos = ()
+  for m in query(<mapa>) {
+    let g = query(heading.where(level: 3).before(m.location())).last()
+    if grupos.len() == 0 or grupos.last().at(0) != g.body { grupos.push((g.body, ())) }
+    grupos.last().at(1).push(m)
+  }
+  let um(g) = block(breakable: false, above: 0pt, below: 11pt, width: 100%, {
+    block(above: 0pt, below: 5pt, text(weight: 900, size: 9.8pt, fill: coral-esc, g.at(0)))
+    for m in g.at(1) {
+      block(above: 4.6pt, below: 0pt, link(m.location(), grid(columns: (1fr, auto), column-gutter: 4pt, align: (left, right + bottom), { text(weight: 600, m.value.titulo); h(4pt); box(width: 1fr, repeat(gap: 3pt, text(fill: linha)[.])) }, text(weight: 800, fill: petroleo, str(counter(page).at(m.location()).first())))))
+    }
   })
+  let total = grupos.map(g => g.at(1).len() + 1.6).sum(default: 0)
+  let (a, b, n) = ((), (), 0)
+  for g in grupos { let k = g.at(1).len() + 1.6; if n + k / 2 <= total / 2 { a.push(g) } else { b.push(g) }; n += k }
+  block(width: 100%, breakable: false, fill: creme, radius: 6pt, inset: (x: 12pt, top: 11pt, bottom: 1pt), grid(columns: (1fr, 1fr), column-gutter: 15pt, a.map(um).join(), b.map(um).join()))
 }
 
 // ------------------------------------------------------------------ índices

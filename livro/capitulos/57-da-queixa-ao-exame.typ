@@ -20,11 +20,11 @@ O exame completo do #ver("o-exame-completo") é para quando há tempo. No plant�
 + *O que muda a conduta?* Examine o que muda o próximo passo. O resto pode ficar para depois.
 
 #alarme("Cinco sinais que valem para qualquer queixa")[
-- Respiração de *25 por minuto ou mais*, que não cede #cp(7)
-- *Confusão ou sonolência* que não existia ontem #cp(43, 52)
-- *Pressão caindo* com pulso rápido #cp(5, 6)
-- *Língua azul* #cp(20)
-- *Manchas roxas* que não somem ao apertar, em quem tem febre #cp(10)
+- Respiração de *25 por minuto ou mais*, que não cede~#cp(7)
+- *Confusão ou sonolência* que não existia ontem~#cp(43, 52)
+- *Pressão caindo* com pulso rápido~#cp(5, 6)
+- *Língua azul*~#cp(20)
+- *Manchas roxas* que não somem ao apertar, em quem tem febre~#cp(10)
 
 Achou um? A queixa espera. #conferir[Monitor, acesso venoso, oxigênio se faltar, e ajuda agora.]
 ]
@@ -33,7 +33,7 @@ Achou um? A queixa espera. #conferir[Monitor, acesso venoso, oxigênio se faltar
 
 Dentro do corpo, vários fios entram na mesma altura da medula. O cérebro conhece bem o endereço da pele, e mal o dos órgãos. Na dúvida, *ele culpa o lugar que conhece*. É a dor referida (#ver("queixa-principal-e-hda")). #idx("dor referida")
 
-#figura("da-queixa-ao-exame-1", largura: 100%, onde: auto)[Em coral, o lugar que dói. Em azul, o lugar que você também precisa examinar. *O local que dói e parece normal* é a melhor pista de que a doença mora em outro lugar.]
+#figura("da-queixa-ao-exame-1", largura: 92%, onde: "aqui")[Em coral, o lugar que dói. Em azul, o lugar que você também precisa examinar. *O local que dói e parece normal* é a melhor pista de que a doença mora em outro lugar.]
 
 === Como usar as fichas
 
@@ -41,8 +41,13 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
 
 #block(sticky: true)[As fichas são um mapa, e não uma lista completa. *O mapa não anda por você.* Achou algo fora dele? Siga o achado.]
 
-#v(4pt)
 #mapas-indice()
+
+#alem("Por que o raro vem primeiro")[
+Imagine duas doenças. A primeira explica 95 de cada 100 casos e passa sozinha. A segunda explica 1 em cada 100 e mata em horas. Quem procura só a primeira acerta quase sempre. *E perde justamente quem poderia salvar.*
+
+Por isso, a ordem do exame não segue só a frequência. Segue também o tamanho do estrago. Um gesto de dez segundos, como olhar a jugular ou apertar uma mancha, custa pouco e protege muito.
+]
 
 === Peito, ar e pressão
 
@@ -56,11 +61,11 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - #conferir[Mulher, idoso e diabético podem ter só enjoo, cansaço ou queimação.]
   ],
   examine: [
-    - Pressão *nos dois braços* e pulsos dos quatro membros #cp(5, 28)
-    - Jugular #cp(19)
-    - Sopro novo, terceira bulha, atrito #cp(17, 18)
-    - Os dois lados do tórax: movimento, som, murmúrio #cp(20, 22, 23)
-    - Uma perna inchada #cp(30)
+    - Pressão *nos dois braços* e pulsos dos quatro membros~#cp(5, 28)
+    - Jugular~#cp(19)
+    - Sopro novo, terceira bulha, atrito~#cp(17, 18)
+    - Os dois lados do tórax: movimento, som, murmúrio~#cp(20, 22, 23)
+    - Uma perna inchada~#cp(30)
   ],
   muda: [
     - #conferir[*Eletrocardiograma em até 10 minutos,* em todos.]
@@ -80,11 +85,11 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - Viagem, cirurgia, perna inchada?
   ],
   examine: [
-    - Respiração em 60 segundos. Ele termina a frase? #cp(7, 8)
-    - Esforço e cor da língua #cp(20)
-    - Ruído no pescoço ao *inspirar* #cp(23)
-    - Jugular, terceira bulha, inchaço #cp(17, 19)
-    - Os dois lados do tórax #cp(21, 22, 23)
+    - Respiração em 60 segundos. Ele termina a frase?~#cp(7, 8)
+    - Esforço e cor da língua~#cp(20)
+    - Ruído no pescoço ao *inspirar*~#cp(23)
+    - Jugular, terceira bulha, inchaço~#cp(17, 19)
+    - Os dois lados do tórax~#cp(21, 22, 23)
   ],
   muda: [
     - *Asma que parou de chiar,* com sonolência: exaustão, e não melhora.
@@ -103,11 +108,11 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - Engasgou? #conferir[Começou remédio para a pressão?]
   ],
   examine: [
-    - Ausculte, peça uma tosse, ausculte de novo #cp(23)
-    - Percuta os dois lados #cp(22)
-    - Ponta dos dedos: baqueteamento #cp(20)
-    - Linfonodos, atrás da clavícula #cp(11)
-    - Garganta e seios da face #cp(12, 14)
+    - Ausculte, peça uma tosse, ausculte de novo~#cp(23)
+    - Percuta os dois lados~#cp(22)
+    - Ponta dos dedos: baqueteamento~#cp(20)
+    - Linfonodos, atrás da clavícula~#cp(11)
+    - Garganta e seios da face~#cp(12, 14)
   ],
   muda: [
     - #conferir[*Três semanas ou mais:* pesquise tuberculose.]
@@ -126,17 +131,17 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - #conferir[Alguém da família morreu de repente, ainda jovem?]
   ],
   examine: [
-    - Pulso por 60 segundos, comparado com o coração #cp(6)
-    - Pressão deitado e *em pé, aos 3 minutos* #cp(5)
-    - Sopro. Cresce com a força? #cp(18)
-    - Tireoide, tremor, pele quente #cp(15)
-    - Palidez e, na dúvida, toque #cp(10, 42)
-    - Glicemia #cp(43)
+    - Pulso por 60 segundos, comparado com o coração~#cp(6)
+    - Pressão deitado e *em pé, aos 3 minutos*~#cp(5)
+    - Sopro. Cresce com a força?~#cp(18)
+    - Tireoide, tremor, pele quente~#cp(15)
+    - Palidez e, na dúvida, toque~#cp(10, 42)
+    - Glicemia~#cp(43)
   ],
   muda: [
     - *Desmaio no esforço, com sopro:* #conferir[ecocardiograma antes da alta.]
     - *Pulso todo irregular, com déficit:* fibrilação atrial até prova em contrário.
-    - *Queda de 20 na máxima ou de 10 na mínima, em pé:* procure remédio, sangue e água que faltam.
+    - *Queda de mais de 20 na máxima, ou de mais de 10 na mínima, em pé:* procure remédio, sangue e água que faltam.
     - *Febre, agitação e bócio:* #conferir[crise da tireoide. É emergência.]
   ])
 
@@ -150,11 +155,11 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - Pode estar grávida?
   ],
   examine: [
-    - Meça de novo, com calma, manguito certo, *nos dois braços* #cp(5)
-    - Consciência, fala e força #cp(43, 46)
-    - Fundo de olho #cp(44)
-    - Jugular, terceira bulha, estertores #cp(17, 19, 23)
-    - No jovem: pulso do punho com o da virilha #cp(28)
+    - Meça de novo, com calma, manguito certo, *nos dois braços*~#cp(5)
+    - Consciência, fala e força~#cp(43, 46)
+    - Fundo de olho~#cp(44)
+    - Jugular, terceira bulha, estertores~#cp(17, 19, 23)
+    - No jovem: pulso do punho com o da virilha~#cp(28)
   ],
   muda: [
     - *Órgão sofrendo:* emergência. O número, sozinho, não decide.
@@ -172,12 +177,12 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - Dor no peito, nas costas, na barriga?
   ],
   examine: [
-    - *Jugular: cheia ou vazia?* #cp(19)
-    - Mãos frias ou quentes. Cor da pele #cp(10)
-    - Respiração e consciência #cp(7, 43)
-    - Pulso paradoxal #cp(6)
-    - Os dois lados do tórax #cp(23)
-    - Barriga. Pode estar grávida? #cp(27, 41)
+    - *Jugular: cheia ou vazia?*~#cp(19)
+    - Mãos frias ou quentes. Cor da pele~#cp(10)
+    - Respiração e consciência~#cp(7, 43)
+    - Pulso paradoxal~#cp(6)
+    - Os dois lados do tórax~#cp(23)
+    - Barriga. Pode estar grávida?~#cp(27, 41)
   ],
   muda: [
     - *Jugular cheia:* a bomba falhou ou algo a aperta. Tamponamento, pneumotórax, infarto, embolia.
@@ -198,12 +203,12 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - Fica imóvel ou se contorce?
   ],
   examine: [
-    - Pressão, pulso, temperatura #cp(5, 6, 7)
-    - *Virilhas e bolsa,* sempre #cp(40)
-    - Cicatrizes, ondas, ruídos #cp(24)
-    - Tosse e batida leve #cp(27)
-    - Tambor sobre o fígado #cp(25)
-    - Massa que se expande #cp(26)
+    - Pressão, pulso, temperatura~#cp(5, 6, 7)
+    - *Virilhas e bolsa,* sempre~#cp(40)
+    - Cicatrizes, ondas, ruídos~#cp(24)
+    - Tosse e batida leve~#cp(27)
+    - Tambor sobre o fígado~#cp(25)
+    - Massa que se expande~#cp(26)
   ],
   muda: [
     - *Parede que não cede:* cirurgião agora.
@@ -223,10 +228,10 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - O intestino mudou? Perdeu peso?
   ],
   examine: [
-    - Pulso e pressão, deitado e em pé #cp(5, 6)
-    - Palidez #cp(10)
-    - Aranhas vasculares, baço, barriga d'água #cp(10, 25, 26)
-    - *Toque. E a luva* #cp(42)
+    - Pulso e pressão, deitado e em pé~#cp(5, 6)
+    - Palidez~#cp(10)
+    - Aranhas vasculares, baço, barriga d'água~#cp(10, 25, 26)
+    - *Toque. E a luva*~#cp(42)
   ],
   muda: [
     - *Fezes pretas como piche:* sangrou lá em cima.
@@ -244,11 +249,11 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - Perdeu peso?
   ],
   examine: [
-    - Olho, freio da língua e palato, com luz natural #cp(10)
-    - Vesícula lisa, que se palpa #cp(26)
-    - Borda do fígado e baço #cp(26)
-    - Barriga d'água #cp(25)
-    - Está confuso? #cp(43)
+    - Olho, freio da língua e palato, com luz natural~#cp(10)
+    - Vesícula lisa, que se palpa~#cp(26)
+    - Borda do fígado e baço~#cp(26)
+    - Barriga d'água~#cp(25)
+    - Está confuso?~#cp(43)
   ],
   muda: [
     - *Amarelo com febre e dor:* #conferir[infecção da bile. Hospital hoje, antibiótico e drenagem.]
@@ -267,11 +272,11 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - Perna fraca? Períneo dormente?
   ],
   examine: [
-    - Bexiga: som surdo embaixo, no meio #cp(25)
-    - Batida leve nas costas #cp(27)
-    - Próstata: tamanho, sulco, nó, dor #cp(42)
-    - Genital #cp(40)
-    - Sensibilidade em sela, reflexos #cp(33, 46)
+    - Bexiga: som surdo embaixo, no meio~#cp(25)
+    - Batida leve nas costas~#cp(27)
+    - Próstata: tamanho, sulco, nó, dor~#cp(42)
+    - Genital~#cp(40)
+    - Sensibilidade em sela, reflexos~#cp(33, 46)
   ],
   muda: [
     - *Próstata dura, com nó:* câncer até a biópsia.
@@ -291,11 +296,11 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - Ardor, secreção, febre?
   ],
   examine: [
-    - De pé, em repouso e tossindo #cp(40)
-    - Altura e posição dos testículos, reflexo cremastérico #cp(40)
-    - O dedo passa por cima do caroço? #cp(40)
-    - A luz atravessa? #cp(40)
-    - Barriga e linfonodos #cp(11, 27)
+    - De pé, em repouso e tossindo~#cp(40)
+    - Altura e posição dos testículos, reflexo cremastérico~#cp(40)
+    - O dedo passa por cima do caroço?~#cp(40)
+    - A luz atravessa?~#cp(40)
+    - Barriga e linfonodos~#cp(11, 27)
   ],
   muda: [
     - *Dor súbita na bolsa:* torção até o Doppler. #conferir[Suspeita forte não espera a imagem.]
@@ -314,10 +319,10 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - Já faz mais de 1 ano sem menstruar?
   ],
   examine: [
-    - Pulso, pressão, palidez #cp(5, 6, 10)
-    - Barriga #cp(27)
-    - Espéculo: de onde vem o sangue? #cp(41)
-    - O colo dói ao mexer? Há algo ao lado do útero? #cp(41)
+    - Pulso, pressão, palidez~#cp(5, 6, 10)
+    - Barriga~#cp(27)
+    - Espéculo: de onde vem o sangue?~#cp(41)
+    - O colo dói ao mexer? Há algo ao lado do útero?~#cp(41)
   ],
   muda: [
     - *Teste de gravidez* em toda mulher que pode engravidar.
@@ -338,19 +343,19 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - Remédio novo? Válvula, cateter, defesa baixa?
   ],
   examine: [
-    - Respiração, pressão, consciência #cp(5, 7, 43)
-    - *A pele inteira* #cp(10)
-    - Nuca #cp(48)
-    - Garganta, ouvidos, linfonodos #cp(11, 14)
-    - Sopro novo e pulmão #cp(18, 23)
-    - Barriga, batida nas costas, juntas #cp(27, 32)
+    - Respiração, pressão, consciência~#cp(5, 7, 43)
+    - *A pele inteira*~#cp(10)
+    - Nuca~#cp(48)
+    - Garganta, ouvidos, linfonodos~#cp(11, 14)
+    - Sopro novo e pulmão~#cp(18, 23)
+    - Barriga, batida nas costas, juntas~#cp(27, 32)
   ],
   muda: [
     - *Manchas que não somem ao apertar:* emergência.
     - *Sopro novo:* #conferir[hemoculturas antes do antibiótico.]
     - *Dor muito maior que a mancha:* #conferir[infecção profunda. Cirurgião agora.]
     - *Idoso sem febre* também pode ter infecção grave.
-    - *Mais de 1 semana:* muda a lista de causas #cp(7)
+    - *Mais de 1 semana:* muda a lista de causas~#cp(7)
   ])
 
 #mapa("Manchas na pele", "pele", casos: ("placas-que-subiram-em-dez-minutos", "dor-que-nao-cabia-na-mancha"),
@@ -363,11 +368,11 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - Sol, planta, animal, viagem, contato?
   ],
   examine: [
-    - *Aperte: some ou não some?* #cp(10)
-    - Tire toda a roupa #cp(10)
-    - Boca, olhos e genital #cp(13, 14, 40)
+    - *Aperte: some ou não some?*~#cp(10)
+    - Tire toda a roupa~#cp(10)
+    - Boca, olhos e genital~#cp(13, 14, 40)
     - Dor além da borda da mancha
-    - Pressão e respiração #cp(5, 7)
+    - Pressão e respiração~#cp(5, 7)
   ],
   muda: [
     - *Não some, e há febre:* emergência.
@@ -388,12 +393,12 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - #conferir[Mais de 50 anos, com dor ao mastigar?]
   ],
   examine: [
-    - Consciência e nuca #cp(43, 48)
-    - Pupilas e fundo de olho #cp(13, 44)
-    - Campo visual, um olho de cada vez #cp(44)
-    - Força e marcha #cp(46, 48)
-    - Artéria temporal, seios da face, mandíbula #cp(12)
-    - Pressão #cp(5)
+    - Consciência e nuca~#cp(43, 48)
+    - Pupilas e fundo de olho~#cp(13, 44)
+    - Campo visual, um olho de cada vez~#cp(44)
+    - Força e marcha~#cp(46, 48)
+    - Artéria temporal, seios da face, mandíbula~#cp(12)
+    - Pressão~#cp(5)
   ],
   muda: [
     - *Forte e de repente:* #conferir[tomografia hoje,] com a nuca livre ou rígida.
@@ -413,12 +418,12 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - Começou nos pés e subiu?
   ],
   examine: [
-    - Glicemia, já #cp(43)
-    - Boca torta: *olhe a testa* #cp(12, 45)
-    - Braços estendidos, olhos fechados #cp(46)
-    - Fala: entende, repete, dá nome? #cp(43)
-    - Reflexos e planta do pé #cp(46)
-    - Linha de dormência no tronco #cp(47)
+    - Glicemia, já~#cp(43)
+    - Boca torta: *olhe a testa*~#cp(12, 45)
+    - Braços estendidos, olhos fechados~#cp(46)
+    - Fala: entende, repete, dá nome?~#cp(43)
+    - Reflexos e planta do pé~#cp(46)
+    - Linha de dormência no tronco~#cp(47)
   ],
   muda: [
     - *De repente, de um lado:* AVC até prova em contrário. #conferir[Acione o protocolo na hora.]
@@ -437,10 +442,10 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - Que remédios toma?
   ],
   examine: [
-    - *Roda sem parar:* impulso da cabeça, nistagmo, altura dos olhos #cp(45)
-    - *Escurece ao levantar:* pressão em pé, pulso, palidez #cp(5, 6, 10)
-    - *Desequilibra:* Romberg, marcha, pés #cp(47, 48)
-    - Ouvido e audição #cp(14, 45)
+    - *Roda sem parar:* impulso da cabeça, nistagmo, altura dos olhos~#cp(45)
+    - *Escurece ao levantar:* pressão em pé, pulso, palidez~#cp(5, 6, 10)
+    - *Desequilibra:* Romberg, marcha, pés~#cp(47, 48)
+    - Ouvido e audição~#cp(14, 45)
   ],
   muda: [
     - *Roda sem parar, e o olho fica firme no impulso:* AVC até prova em contrário.
@@ -460,13 +465,13 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - Álcool que faltou? Comprimidos? Veneno?
   ],
   examine: [
-    - *Glicemia, já* #cp(43)
-    - Glasgow: olhos, fala, movimento #cp(43)
-    - Pupilas #cp(13, 44)
-    - Ritmo da respiração #cp(7)
-    - Um lado mexe menos? #cp(46)
-    - Nuca, *só se não houve trauma* #cp(48)
-    - Pele: petéquias, picadas, suor #cp(10)
+    - *Glicemia, já*~#cp(43)
+    - Glasgow: olhos, fala, movimento~#cp(43)
+    - Pupilas~#cp(13, 44)
+    - Ritmo da respiração~#cp(7)
+    - Um lado mexe menos?~#cp(46)
+    - Nuca, *só se não houve trauma*~#cp(48)
+    - Pele: petéquias, picadas, suor~#cp(10)
   ],
   muda: [
     - *Crise que passa de 5 minutos:* #conferir[não vai parar sozinha. Trate agora.]
@@ -487,11 +492,11 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - Anda triste, sem gosto pelas coisas?
   ],
   examine: [
-    - Glicemia, temperatura, respiração #cp(7, 43)
-    - *Atenção:* meses de trás para a frente #cp(43)
-    - Pulmão, bexiga e reto #cp(23, 25, 42)
-    - CAM antes. Mini-Cog só sem delirium #cp(51)
-    - Ouve? Enxerga? #cp(14, 44)
+    - Glicemia, temperatura, respiração~#cp(7, 43)
+    - *Atenção:* meses de trás para a frente~#cp(43)
+    - Pulmão, bexiga e reto~#cp(23, 25, 42)
+    - CAM antes. Mini-Cog só sem delirium~#cp(51)
+    - Ouve? Enxerga?~#cp(14, 44)
   ],
   muda: [
     - *Horas ou dias, oscila, desatento:* delirium. Procure a causa hoje.
@@ -507,15 +512,15 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - *Já pensou em tirar a própria vida?* Há plano, meio, data?
     - Perdeu o gosto pelas coisas? Come, dorme?
     - Já teve fase de energia demais?
-    - Quanto bebe? #cp(4)
+    - Quanto bebe?~#cp(4)
     - Alguém o machuca?
   ],
   examine: [
-    - Rosto, roupa, movimentos #cp(49)
-    - Humor, afeto, pensamento #cp(50)
-    - Vozes, visões, ideias fixas #cp(50)
-    - Tireoide #cp(15)
-    - Tremor e suor #cp(47, 50)
+    - Rosto, roupa, movimentos~#cp(49)
+    - Humor, afeto, pensamento~#cp(50)
+    - Vozes, visões, ideias fixas~#cp(50)
+    - Tireoide~#cp(15)
+    - Tremor e suor~#cp(47, 50)
   ],
   muda: [
     - *Plano, meio ou data:* #conferir[não o deixe sozinho. Afaste os meios e chame a psiquiatria.]
@@ -537,13 +542,13 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - Sono, humor, gosto pelas coisas?
   ],
   examine: [
-    - Peso de hoje e o antigo #cp(9)
-    - Palidez na pálpebra #cp(10)
-    - Boca, *sem a prótese* #cp(14)
-    - Linfonodos, atrás da clavícula #cp(11)
-    - Tireoide e pulso #cp(6, 15)
-    - Mamas, barriga e toque #cp(26, 38, 42)
-    - Coração e jugular #cp(17, 19)
+    - Peso de hoje e o antigo~#cp(9)
+    - Palidez na pálpebra~#cp(10)
+    - Boca, *sem a prótese*~#cp(14)
+    - Linfonodos, atrás da clavícula~#cp(11)
+    - Tireoide e pulso~#cp(6, 15)
+    - Mamas, barriga e toque~#cp(26, 38, 42)
+    - Coração e jugular~#cp(17, 19)
   ],
   muda: [
     - *Olho corado* não afasta anemia. Peça o hemograma.
@@ -562,11 +567,11 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - Fuma, bebe? Câncer na família?
   ],
   examine: [
-    - *Sete linhas:* onde, tamanho, toque, borda, mexe, dói, pele #cp(39)
-    - *Pescoço:* sobe com o gole? Com a língua? #cp(15)
-    - Boca inteira #cp(14)
-    - A região que o linfonodo drena #cp(11)
-    - *Mama:* sentada e deitada #cp(38)
+    - *Sete linhas:* onde, tamanho, toque, borda, mexe, dói, pele~#cp(39)
+    - *Pescoço:* sobe com o gole? Com a língua?~#cp(15)
+    - Boca inteira~#cp(14)
+    - A região que o linfonodo drena~#cp(11)
+    - *Mama:* sentada e deitada~#cp(38)
   ],
   muda: [
     - *Duro, preso ou irregular:* não espere.
@@ -586,11 +591,11 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - Remédio novo? Viagem, cirurgia?
   ],
   examine: [
-    - *Jugular:* é ela que divide as causas #cp(19)
-    - Cacifo: perna, sacro, pálpebra #cp(19)
-    - Fita métrica nas duas panturrilhas #cp(30)
-    - Barriga d'água e fígado #cp(25, 26)
-    - Pulsos, antes de comprimir #cp(28)
+    - *Jugular:* é ela que divide as causas~#cp(19)
+    - Cacifo: perna, sacro, pálpebra~#cp(19)
+    - Fita métrica nas duas panturrilhas~#cp(30)
+    - Barriga d'água e fígado~#cp(25, 26)
+    - Pulsos, antes de comprimir~#cp(28)
   ],
   muda: [
     - *Jugular cheia:* coração ou pulmão.
@@ -612,12 +617,12 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - Diabetes, cigarro?
   ],
   examine: [
-    - Pulsos, dos dois lados #cp(28)
-    - Temperatura e cor, comparando #cp(29, 31)
-    - Sensibilidade e movimento dos dedos #cp(31, 47)
-    - De pé: varizes #cp(30)
-    - Sola e entre os dedos #cp(29, 37)
-    - Ferida: onde, que borda, dói? #cp(29, 30)
+    - Pulsos, dos dois lados~#cp(28)
+    - Temperatura e cor, comparando~#cp(29, 31)
+    - Sensibilidade e movimento dos dedos~#cp(31, 47)
+    - De pé: varizes~#cp(30)
+    - Sola e entre os dedos~#cp(29, 37)
+    - Ferida: onde, que borda, dói?~#cp(29, 30)
   ],
   muda: [
     - *Pálida, fria e sem pulso, de repente:* 4 a 6 horas. Cirurgião vascular agora.
@@ -636,11 +641,11 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - Febre, secreção, diarreia, olho vermelho?
   ],
   examine: [
-    - Calor e líquido, comparando os lados #cp(32)
-    - Você move, ele move: o que prende? #cp(32)
-    - Mão: ponta, meio ou base #cp(35)
-    - Dor no joelho: *gire o quadril* #cp(36)
-    - Ombro, tornozelo e pé #cp(34, 37)
+    - Calor e líquido, comparando os lados~#cp(32)
+    - Você move, ele move: o que prende?~#cp(32)
+    - Mão: ponta, meio ou base~#cp(35)
+    - Dor no joelho: *gire o quadril*~#cp(36)
+    - Ombro, tornozelo e pé~#cp(34, 37)
   ],
   muda: [
     - *Uma junta só, quente e inchada:* punção com urgência, mesmo que pareça gota.
@@ -659,12 +664,12 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - Queda? Corticoide por muito tempo?
   ],
   examine: [
-    - De pé, com as costas descobertas #cp(33)
-    - Batida leve sobre os rins #cp(27, 33)
-    - Levante a perna esticada #cp(33, 48)
-    - Ponta dos pés e calcanhares #cp(33)
-    - Reflexos e sensibilidade em sela #cp(33, 46)
-    - *Mão na barriga:* a aorta #cp(26)
+    - De pé, com as costas descobertas~#cp(33)
+    - Batida leve sobre os rins~#cp(27, 33)
+    - Levante a perna esticada~#cp(33, 48)
+    - Ponta dos pés e calcanhares~#cp(33)
+    - Reflexos e sensibilidade em sela~#cp(33, 46)
+    - *Mão na barriga:* a aorta~#cp(26)
   ],
   muda: [
     - *Períneo dormente ou urina alterada:* #conferir[ressonância e neurocirurgia hoje.]
@@ -685,11 +690,11 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - Um olho ou os dois? Secreção?
   ],
   examine: [
-    - *Visão, um olho de cada vez,* antes de tudo #cp(44)
-    - Onde está o vermelho #cp(13)
-    - Pupila: tamanho, forma, reação #cp(13)
-    - Ilumine o olho são: dói no outro? #cp(13)
-    - O olho se move para todos os lados? Está saltado? #cp(13, 44)
+    - *Visão, um olho de cada vez,* antes de tudo~#cp(44)
+    - Onde está o vermelho~#cp(13)
+    - Pupila: tamanho, forma, reação~#cp(13)
+    - Ilumine o olho são: dói no outro?~#cp(13)
+    - O olho se move para todos os lados? Está saltado?~#cp(13, 44)
   ],
   muda: [
     - *Vermelho em volta da córnea, dor ou pupila menor:* oftalmologista hoje.
@@ -708,11 +713,11 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - Fuma e bebe?
   ],
   examine: [
-    - Placa: passa da amígdala? #cp(14)
-    - Puxe a orelha e palpe a mastoide #cp(14)
-    - Sussurro, Rinne e Weber #cp(14)
-    - Boca, sem a prótese #cp(14)
-    - Linfonodos e tireoide #cp(11, 15)
+    - Placa: passa da amígdala?~#cp(14)
+    - Puxe a orelha e palpe a mastoide~#cp(14)
+    - Sussurro, Rinne e Weber~#cp(14)
+    - Boca, sem a prótese~#cp(14)
+    - Linfonodos e tireoide~#cp(11, 15)
   ],
   muda: [
     - *Baba, senta inclinado e faz ruído ao inspirar:* #conferir[não abaixe a língua. Chame quem abre a via aérea.]
@@ -734,12 +739,12 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - Quem cuida dela?
   ],
   examine: [
-    - Respiração, esforço e cor, *antes do choro* #cp(53, 54)
-    - Moleira, olhos, turgor #cp(9, 12, 54)
-    - *A pele inteira* #cp(10)
-    - Barriga, virilhas e bolsa #cp(27, 40)
-    - Ouvidos e garganta *por último* #cp(53)
-    - Peso na curva #cp(54)
+    - Respiração, esforço e cor, *antes do choro*~#cp(53, 54)
+    - Moleira, olhos, turgor~#cp(9, 12, 54)
+    - *A pele inteira*~#cp(10)
+    - Barriga, virilhas e bolsa~#cp(27, 40)
+    - Ouvidos e garganta *por último*~#cp(53)
+    - Peso na curva~#cp(54)
   ],
   muda: [
     - *Quieta demais* é pior do que chorando.
@@ -759,33 +764,27 @@ São 30 queixas. Cada ficha tem quatro partes, sempre na mesma ordem: *o que nã
     - Um momento a sós
   ],
   examine: [
-    - Estado geral e sinais vitais, *sempre* #cp(5, 6, 7, 8)
-    - O rosto, enquanto ele fala de cada queixa #cp(49)
-    - Humor e pensamento #cp(50)
+    - Estado geral e sinais vitais, *sempre*~#cp(5, 6, 7, 8)
+    - O rosto, enquanto ele fala de cada queixa~#cp(49)
+    - Humor e pensamento~#cp(50)
     - A região da queixa principal, de verdade
   ],
   muda: [
     - *Muitas queixas:* escolham juntos o que resolver hoje, e marque a volta para o resto.
-    - *Queixa antiga que mudou de jeito:* é um evento novo #cp(2)
+    - *Queixa antiga que mudou de jeito:* é um evento novo~#cp(2)
     - *Frase dita na porta:* sente-se de novo.
     - *A família responde por ele:* faça a pergunta a ele.
   ])
 
 === O erro mais comum
 
-#pegadinha[*Parar no primeiro diagnóstico que serve.* A dor passou com antiácido? O infarto também pode aliviar por um tempo. O dedo encontrou hemorroida? O tumor pode estar 5 cm acima. Quando tudo encaixar depressa, faça uma pergunta a mais: “O que eu não olhei?”]
+#pegadinha[*Parar no primeiro diagnóstico que serve.* A dor passou com antiácido? O infarto também pode aliviar por um tempo. O dedo encontrou hemorroida? O tumor pode estar logo acima. Quando tudo encaixar depressa, faça uma pergunta a mais: “O que eu não olhei?”]
 
 #procurar(titulo: "Quatro pistas de que você está no lugar errado")[
 - O lugar que dói parece normal.
 - A dor é maior do que o exame.
 - É a segunda ou a terceira volta pela mesma queixa.
 - Um sinal vital não combina com o diagnóstico.
-]
-
-#alem("Por que o raro vem primeiro")[
-Imagine duas doenças. A primeira explica 95 de cada 100 casos e passa sozinha. A segunda explica 1 em cada 100 e mata em horas. Quem procura só a primeira acerta quase sempre. *E perde justamente quem poderia salvar.*
-
-Por isso, a ordem do exame não segue só a frequência. Segue também o tamanho do estrago. Um gesto de dez segundos, como olhar a jugular ou apertar uma mancha, custa pouco e protege muito.
 ]
 
 #passos(
