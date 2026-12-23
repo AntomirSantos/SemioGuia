@@ -126,6 +126,13 @@ def cerdas(h, w, passo, alonga, semente, horizontal=False):
     a = P.ruido(int(h / alonga) + 2 if not horizontal else h, w if not horizontal else int(w / alonga) + 2, passo, 3, semente, .7); return cv2.resize(a, (w, h), interpolation=cv2.INTER_CUBIC)
 
 
+def moldura(F, folga=.006, amp=.042, macio=.016, grao=(6, 18), lados='cbed', s=31):
+    """a tinta termina em marcas de pincel nos lados pedidos (c cima, b baixo, e esquerda, d direita)"""
+    h, w = F.h, F.w; g1, g2 = grao; ch = .4 * cerdas(h, w, g1, 15, s) + .6 * cerdas(h, w, g2, 5, s + 1); cv_ = .4 * cerdas(h, w, g1, 15, s + 10, True) + .6 * cerdas(h, w, g2, 5, s + 11, True); u, v = np.linspace(0, 1, h)[:, None], np.linspace(0, 1, w)[None]; k = h / w
+    f = lambda t, c, q: P.sobe(t * q - folga - amp * c, 0, macio); um_ = np.ones((h, w), np.float32); a = (f(u, ch, k) if 'c' in lados else um_) * (f(1 - u, ch, k) if 'b' in lados else um_) * (f(v, cv_, 1) if 'e' in lados else um_) * (f(1 - v, cv_, 1) if 'd' in lados else um_)
+    F.img = P.Folha(w, h, F.s).img * (1 - a[..., None]) + F.img * a[..., None]; return F
+
+
 def mapas(vista, cam, r=2, furo=0): return tapa(*vista.raios(cam), r, furo, vista)
 
 

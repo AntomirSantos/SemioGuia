@@ -28,6 +28,9 @@ class Palco:
             if c['p'] is not None:
                 p = c['p']; k.setdefault('lapis', lapis); k.setdefault('hachura', hachura); k.setdefault('sombra', 0. if luz else .2)
                 if p.tipo == 'mulher': k.setdefault('corpele', CM.couro(v))
+                mais, onde = k.pop('mais', None), k.pop('couro_onde', None)
+                if onde is not None and k.get('corpele') is not None: k['corpele'] = (lambda g: lambda c, T, A, sk: (lambda w: c * (1 - w) + g(c, T, A, sk) * w)(onde(A)[..., None]))(k['corpele'])
+                if mais is not None: import maos; k['corpele'] = maos.soma(k.get('corpele'), mais)
                 pinta(s.F, v, p, c['cam'], vis=vis, some=so, **k)
             else:
                 Z, N, I = cena.mapas(v, c['cam'], max(1, int(1.6 * s.e))); cor = c['cor']; cena.pinta(s.F, v, Z, N, I, c['cam'].nomes, cor if callable(cor) else (lambda n, cor=cor: cor), vis=vis, some=so, lapis=k.get('lapis', .10), hachura=k.get('hachura', .16), linha=k.get('linha', .75), quina=k.get('quina', .5), forca_oc=.5)
