@@ -77,7 +77,7 @@ def bifurca(q):
     if emb: co = S.poli([(-9.4, -4), (-7, 6), (0, 9.5), (7.4, 5.5), (9.4, -4), (9.8, -14), (12.2, -23), (7.8, -24.5), (4.0, -19.5), (0, -16.5), (-4.0, -19.5), (-7.6, -24.0), (-12, -22), (-9.8, -14)]) & luz; pl = np.zeros_like(co)
     else:
         def placa(s, y0, a, h): return luz & (np.abs(Y - y0) < h * 1.75) & (X * s > R - 2 * R * a * np.exp(-np.abs((Y - y0) / h) ** 2.6) + .7 * np.sin(Y / 2.7) * np.exp(-np.abs((Y - y0) / h) ** 2.6) + .15)
-        pl = placa(-1, 16, .40, 15) | placa(1, 18, .30, 13) | placa(1, -7, .22, 8) | (S.tubo([(-13.5, -34), (-18, -52)], [2.2, 1.6]) & luz) | placa(-1, 47, .16, 8); S.peca('placa_c', pl, 5., 2.4, 3.6, linha=1., nome='placas'); co = luz & ~pl & (np.abs(Y - 20) < 17 + 1.6 * np.cos(X / 3.4))
+        pl = placa(-1, 16, .40, 15) | placa(1, 18, .30, 13) | placa(1, -2, .22, 5.5) | (S.tubo([(-16.6, -33), (-19.6, -43), (-22.8, -55)], [1.2, 3.4, 1.2]) & luz) | placa(-1, 47, .16, 8); S.peca('placa_c', pl, 5., 2.4, 3.6, linha=1., nome='placas'); co = luz & ~pl & (np.abs(Y - 20) < 17 + 1.6 * np.cos(X / 3.4))
     S.peca('coag', co, 6., 4.2, 6., linha=1.3, nome='coagulo'); S.pinta(hachura=.22, lapis=.10); m &= ~S.engorda(co | pl, 1.2); S.hemacias(S.encolhe(m & (Y > (0 if emb else 20)), 1.2), 4.2, 1.75, 4, densidade=.85); S.hemacias(S.encolhe(m & (Y < (-10 if emb else 5)), 1.2), 4.2, 1.6, 7, densidade=.25)
     for i in range(3): S.risco([(-7 + 14 * t, (-6 if emb else 10) + 5.5 * i + 2 * np.sin(3.1 * t)) for t in np.linspace(0, 1, 16)], .5, '#D08A80', .28, claro=True)
     S.salva('i131-' + q, moldura='cb')

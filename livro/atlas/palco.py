@@ -22,6 +22,7 @@ class Palco:
         c = Camada(); [c.junta(q[0], q[1], q[2], suave, *q[3:4]) for q in (v if isinstance(v, list) else [(nome, v, f)])]; s.cam.append(dict(p=None, cam=c.fecha(), cor=cor, k=k)); return s
 
     def pinta(s, luz=True, amostras=16, peso=.5, lado=None, foco=None, some=None, escala=.6, am_fio=18, lapis=.07, hachura=.13):
+        if os.environ.get('FURO'): s.furos(); sys.exit()
         vs = [Vista(*s.cfg, s.W, s.H) for _ in s.cam]; Zs = [np.where(np.isfinite(z), z, -1e9) for z in (v.raios(c['cam'])[0] for v, c in zip(vs, s.cam))]; topo = np.max(Zs, 0); lado = LZ.lado_da_luz(s.vi) if lado is None else lado; T = None
         if luz: T = s._luz(amostras, lado, foco, escala)
         s.Z = np.where(topo > -1e8, topo, np.nan)
@@ -43,6 +44,16 @@ class Palco:
         for i, (X, esp, pelo), cor in s.fios:
             im = CP.renderiza(s.vi, X, ms, esp, cor=cor, lado=lado, pelo=pelo, amostras=am_fio); s.vi.A = vs[i].A; so = s.cam[i]['k'].get('some', some); so = so if getattr(s.cam[i]['p'], 'cabelo', '') != 'preso' else (1. if so is None else so) * CM.fora_da_orelha(vs[i]); CP.poe(s.F, s.vi, im, some=so, sombra=.14, tinta=.34 if getattr(s.cam[i]['p'], 'cabelo', '') == 'preso' else .62, raiz=CM.raiz_presa(vs[i], s.cam[i]['cam']) if getattr(s.cam[i]['p'], 'cabelo', '') == 'preso' else None, fios=X[:len(X) - pelo] if pelo < len(X) else None, cor=cor)
         return s
+
+    def furos(s, fundo=70.):
+        """só mede: em quantos mm² a roupa de baixo do médico aparece na frente do jaleco que devia cobri-la"""
+        w, h = int(s.W / s.k), int(s.H / s.k); tudo = np.max([np.where(np.isfinite(z), z, -1e9) for z in (Vista(*s.cfg, w, h).raios(c['cam'])[0] for c in s.cam)], 0)
+        for q, c in enumerate(s.cam):
+            cam = c['cam']; no = np.array([n.split('.')[0] for n in cam.nomes])
+            if 'jaleco' not in no: continue
+            so = lambda k: (lambda m: Vista(*s.cfg, w, h).raios(m))(type('M', (), dict(V=cam.V, F=cam.F[np.isin(no[cam.P], k)], N=cam.N, A=cam.A, B=cam.B, P=cam.P[np.isin(no[cam.P], k)]))()); z1 = so(['pijama', 'calca'])[0]; z2, n2, _ = so(['jaleco']); m = np.isfinite(z1) & np.isfinite(z2) & (z1 > tudo - .6) & (z2 > z1 - fundo) & (z2 < z1) & (n2[..., 2] > .15); mm = s.cfg[3] / w
+            print('FURO', ' '.join(sys.argv), 'camada', q, 'px', int(m.sum()), 'mm2', round(float(m.sum()) * mm * mm), 'onde', [tuple(np.round(np.array(np.nonzero(m))[::-1].mean(1) / (w, h), 2).tolist())] if m.any() else '', flush=True)
+            if os.environ.get('FURO') != '1': import cv2; im = np.full((h, w, 3), 255, np.uint8); im[tudo > -1e8] = 205; im[np.isfinite(z2) & (z2 > tudo - .6)] = (240, 225, 210); im[np.isfinite(z1) & (z1 > tudo - .6)] = (170, 110, 70); im[m] = (0, 0, 255); cv2.imwrite(os.path.join(PL, f"furo-{'_'.join(sys.argv[1:])}.png"), im)
 
     def _luz(s, amostras, lado, foco, escala):
         nomes, vv, ff = [], [], []; escala = escala / max(1., s.k); w, h = int(s.W * escala), int(s.H * escala); bpy, sc = cy._limpa(); v2 = Vista(*s.cfg, w, h); cy.camera(bpy, sc, v2, w, h); ce = s.vi.c if foco is None else np.asarray(foco, float); k = max(1., s.vi.mm * s.W / 900.); LZ.estudio(bpy, sc, s.vi, ce, lado=lado, forca=k ** 2, longe=k)

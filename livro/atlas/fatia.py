@@ -98,6 +98,7 @@ class Fatia:
         s.N0[m] = n[m]; s.pec.append(dict(mat=mat, m=m, linha=linha, cor=cor, tom=0., nome='topo')); s.tx, s.tp, s.tm = qx, qp, m; return m, qx, qp
 
     def pinta(s, alfa=None, some=None, hachura=.30, lapis=.14, escalas=((1.0, 1.2), (3.5, 3.5), (10, 8)), forca_oc=.55, comp=22, suave=7, borra=.22, tinta=.92, base=0., ganho=1., vira=1., contorno=1.):
+        if os.environ.get('SOPTS'): return
         h = P.borra(s.h, max(.8, borra / s.mm)); gx = cv2.Sobel(h, cv2.CV_32F, 1, 0, ksize=3, scale=1 / 8) / s.mm; gy = -cv2.Sobel(h, cv2.CV_32F, 0, 1, ksize=3, scale=1 / 8) / s.mm; N = np.stack([-gx * vira, -gy * vira, np.ones_like(gx)], -1); N /= np.linalg.norm(N, axis=-1, keepdims=True)
         if s.N0 is not None: k = np.isfinite(s.N0[..., 0]); N[k] = s.N0[k]
         M = s.I >= 0; Z = np.where(M, h, np.nan).astype(np.float32); nm = [q['nome'] for q in s.pec]; mt = {q['nome']: q['mat'] for q in s.pec}; tm = G([q['tom'] for q in s.pec] + [0.], np.float32)[s.I]
@@ -144,5 +145,7 @@ class Fatia:
         u, v = (s.X - c[0]) / r, (s.Y - c[1]) / r; q = np.sqrt(u ** 2 + np.where(v > 0, v * .82, v * 1.0) ** 2); m = P.sobe(1.05 - q, 0, .12) * forca; C = P.hexa('#CFE6EE') * (1 - .30 * P.sobe(q, .3, 1)[..., None]) ; im = s.F.img; im = im * (1 - (.72 * m)[..., None]) + C * (.72 * m)[..., None]; b = np.exp(-((q - 1) / .10) ** 2) * .7 * forca; im = im * (1 - b[..., None] * (1 - P.hexa('#4C7A8C'))); w = np.exp(-(((u + .35) / .22) ** 2 + ((v - .35) / .18) ** 2)) * .95 * forca; s.F.img = (im + (1 - im) * w[..., None]).astype(np.float32); return s
     def cola(s, img, alfa): s.F.img = s.F.img * (1 - alfa[..., None]) + img * alfa[..., None]; return s
     def salva(s, nome, reduz=None, moldura=None, **pts):
+        if pts: json.dump({k: [float(v[0]), float(v[1])] for k, v in pts.items()}, open(os.path.join(PL, nome + '-pts.json'), 'w'))
+        if os.environ.get('SOPTS'): return
         if moldura: cena.moldura(s.F, lados=moldura, amp=.035)
         c = os.path.join(PL, nome + '.png'); im = cena.acaba(s.F, c, reduz=reduz or int(s.W0 * ESC)); json.dump(dict(fatia=1, cx=s.c[0], cy=s.c[1], mm=s.mm, w=s.W, h=s.H, c=[s.c[0], s.c[1], 0], r=[1, 0, 0], u=[0, 1, 0]), open(c[:-4] + '.json', 'w')); print(nome, im.shape[1], im.shape[0], round(time.time() - s.t0, 1), 's', flush=True); return im

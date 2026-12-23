@@ -215,10 +215,15 @@ def f109():
     p.salva()
 
 
+def arco_(p, q, c=COR, e=5.6): p.seta(q, CREME, e + 3.8, curva=True); p.seta(q, c, e, curva=True)
+
+
 def f111():
-    p = Placa(680, 440, 'fig-27-3'); cab(p, 0, 404, 'Sinal do psoas', 'Deitado sobre o lado esquerdo', COR, 20, 17); g = p.prancha('i111a', 0, 34, 404, (0, 0, 1, .97)); h = p.ult[3]; k = pts('i111a'); L = lambda x, y, ls, A, an='start', c=PET: cartao(p, x, y, ls, A, an, c, 13.4)
-    a = g(k['joelho']); q = [(a[0] - 96, a[1] + 34), (a[0] - 104, a[1] - 20)]; q = [(26, 128), (20, 78)]; p.seta(q, CREME, 9.4); p.seta(q, COR, 5.6); L(400, 66, ('Psoas maior',), g(k['musculo']), 'end', COR); L(400, 110, ('Apêndice',), g(k['apend']), 'end', COR) if False else None; p.linhas(0, 34 + h + 22, ('Puxe a perna direita, esticada, para trás.', 'O apêndice inflamado encosta no músculo'), 14, NAN, 700)
-    x = 430; w = 250; cab(p, x, w, 'Sinal do obturador', '', COR, 20, 17); g = p.prancha('i111b', x, 34, w, (0, 0, 1, .98)); h = p.ult[3]; k = pts('i111b'); a = g(k['pe']); q = [(a[0] + 50, a[1] + 34), (a[0] - 2, a[1] + 40)]; p.seta(q, CREME, 9.4); p.seta(q, COR, 5.6); m = g(k['musculo']); p.lente('i111bz', x + 188, 34 + h - 50, 58, (.5, .5), .86, m, 17, cor=COR); p.linhas(x, 34 + h + 22, ('Quadril e joelho a 90°: gire a coxa', 'para dentro. O pé vai para fora'), 14, NAN, 700); p.salva()
+    p = Placa(680, 800, 'fig-27-3'); w = 680; cab(p, 0, w, 'Sinal do psoas', 'Deitado sobre o lado esquerdo, visto de cima', COR, 20, 17); g = p.prancha('i111a', 0, 34, w); h = p.ult[3]; k = {n: np.array(g(v)) for n, v in pts('i111a').items()}; L = lambda x, y, ls, A, an='start', c=PET: cartao(p, x, y, ls, A, an, c, 14)
+    q, n, f = k['quadril'], k['neutro'], k['pe']; from rotulos9 import _trac; _trac(p, [q + (n - q) * .10, q + (n - q) * .98], COR, 2.2, '9 7'); a = q + (n - q) * .86; b = q + (f - q) * .86; m = (a + b) / 2 + np.array([-17., 3.]); arco_(p, [a, m, b + (a - b) * .24]); L(a[0] + 24, a[1] - 12, ('Em repouso',), None, 'start', PET)
+    L(398, 62, ('Psoas maior',), k['musculo'], 'start', COR); L(318, 34 + h - 40, ('Apêndice', 'inflamado'), k['apend'], 'start', COR); p.linhas(0, 34 + h + 20, ('Puxe a perna direita, esticada, para trás. O músculo estica e encosta no apêndice inflamado: dói.',), 14, NAN, 700)
+    y = 34 + h + 62; cab(p, 0, w, 'Sinal do obturador', 'Deitado de costas, visto dos pés', COR, y, 17); v = 336; g = p.prancha('i111b', 0, y + 14, v, (0, .015, 1, .99)); h2 = p.ult[3]; k = {n: np.array(g(u)) for n, u in pts('i111b').items()}; n, f = k['neutro'], k['pe']; jo = k['joelho']; _trac(p, [jo + (n - jo) * .15, n], COR, 2.2, '8 6'); a = jo + (n - jo) * .92; b = jo + (f - jo) * .92; m = (a + b) / 2 + (a - jo + b - jo) / np.linalg.norm(a - jo + b - jo) * 9; arco_(p, [a, m, b + (a - b) * .10])
+    c = (536, y + 150); r = 116; z = p.lente('i111bz', *c, r, (.5, .5), .92, (k['musculo'] + k['apend']) / 2, 24, cor=COR); kz = pts('i111bz'); za, zm = z(kz['apend']), z(kz['musculo']); L(668, y + 34, ('Apêndice inflamado',), za, 'end', COR); L(668, y + 276, ('Obturador interno',), zm, 'end', COR); p.linhas(372, y + 312, ('Quadril e joelho a 90°.', 'Gire a coxa para dentro: o pé vai para fora.', 'O músculo estica e encosta no apêndice.'), 14, NAN, 700); p.h = y + 14 + h2 + 8; p.salva()
 
 
 def f112():

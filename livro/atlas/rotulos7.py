@@ -47,7 +47,7 @@ def f5():
 
 
 def f6():
-    p = Placa(680, 470, 'fig-01-2'); g = p.prancha('i6', 0, 12, 680); q = pts('i6'); a, b = g(q['cab_p']), g(q['cab_d']); p.texto(8, 34, 'O olhar fica na tela,', 17, COR, 900); p.texto(8, 56, 'e a conversa para', 17, COR, 900)
+    p = Placa(680, 470, 'fig-01-2'); g = p.prancha('i6', 0, 12, 680); q = pts('i6'); a, b = g(q['cab_p']), g(q['cab_d']); p.linhas(8, 34, ('O olhar fica na tela,', 'e a conversa para'), 17, COR, 900)
     p.texto(160, 462, 'Paciente', 15, PET, 900, 'middle'); p.texto(500, 462, 'Médico', 15, PET, 900, 'middle'); p.salva()
 
 
