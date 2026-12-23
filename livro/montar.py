@@ -5,19 +5,20 @@ Uso:
   python3 livro/montar.py --so 17 18      compila só esses capítulos (rascunho)
   python3 livro/montar.py --etapa 1       um volume com as partes daquela etapa
   python3 livro/montar.py --png ...       além do PDF, exporta as páginas em PNG
+  python3 livro/montar.py --lista         só a lista de conferência do autor, com as páginas do livro
 
-Requer: pip install typst pyyaml segno. As fontes (Nunito, Source Serif 4), os
+Requer: pip install typst pyyaml pypdf. As fontes (Nunito, Source Serif 4), os
 ícones e as poses oficiais do Dino ficam fora do Git; ver livro/LEIAME.md.
 """
 import glob, json, os, re, shutil, sys
 
-import segno
 import typst
 import yaml
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(AQUI)
 GER = os.path.join(AQUI, 'gerado')
+NOME = 'Diagno-Guia-de-Semiologia'
 C = json.load(open(os.path.join(RAIZ, 'assets/generated/content.json'), encoding='utf-8'))
 PROPRIOS = ['o-exame-completo', 'da-queixa-ao-exame']  # capítulos 56 e 57, escritos só para o livro
 
@@ -132,28 +133,17 @@ def exportar_treino():
     return sum(len(v['questoes']) for v in saida.values()), faltas
 
 
-def exportar_qr():
-    os.makedirs(os.path.join(GER, 'qr'), exist_ok=True)
-    for _, _, t in topicos():
-        if any(b['tipo'] == 'som' for b in t['blocos']):
-            url = 'https://antomirsantos.github.io/SemioGuia/topico/' + t['id']
-            segno.make(url, error='l').save(os.path.join(GER, 'qr', t['id'].replace('/', '_') + '.svg'), border=0, dark='#0F4C5C', scale=4)
-    for tela in ('exame-completo', 'casos'):
-        segno.make('https://antomirsantos.github.io/SemioGuia/' + tela, error='l').save(os.path.join(GER, 'qr', tela + '.svg'), border=0, dark='#0F4C5C', scale=4)
-
-
 def exportar_apoio():
-    """Número de cada capítulo, trechos a conferir e o QR do app."""
+    """Número de cada capítulo e trechos a conferir."""
     slugs = [t['id'].split('/')[-1] for _, _, t in topicos()] + PROPRIOS
     json.dump({s: i for i, s in enumerate(slugs, 1)}, open(os.path.join(GER, 'ordem.json'), 'w', encoding='utf-8'))
     arq = os.path.join(AQUI, 'a-conferir.yaml')
     json.dump(yaml.safe_load(open(arq, encoding='utf-8')) or [], open(os.path.join(GER, 'a-conferir.json'), 'w', encoding='utf-8'), ensure_ascii=False)
-    segno.make('https://antomirsantos.github.io/SemioGuia/', error='l').save(os.path.join(GER, 'qr/app.svg'), border=0, dark='#0F4C5C', scale=4)
 
 
-def compilar(entrada, saida, png=False, partes=None):
+def compilar(entrada, saida, png=False, partes=None, lista=False):
     fontes = [os.path.join(AQUI, 'fontes')]
-    entradas = {'partes': partes} if partes else {}
+    entradas = {**({'partes': partes} if partes else {}), **({'lista': '1'} if lista else {})}
     typst.compile(entrada, output=saida, root=AQUI, font_paths=fontes, ignore_system_fonts=True, sys_inputs=entradas)
     if png:
         pasta = os.path.join(GER, os.path.basename(saida)[:-4] + '-png')
@@ -167,7 +157,6 @@ if __name__ == '__main__':
     os.makedirs(GER, exist_ok=True)
     nf = exportar_figuras()
     nq, faltas = exportar_treino()
-    exportar_qr()
     exportar_apoio()
     try:
         from casos import exportar_casos
@@ -183,7 +172,7 @@ if __name__ == '__main__':
     if '--etapa' in sys.argv:
         # um volume por etapa, com a abertura, o gabarito e os índices dele
         for a in args:
-            out = os.path.join(RAIZ, f'SemioGuia-livro-etapa-{a}.pdf')
+            out = os.path.join(RAIZ, f'{NOME}-etapa-{a}.pdf')
             compilar(os.path.join(AQUI, 'livro.typ'), out, png, etapas[a])
             print('gerado', out)
     elif '--so' in sys.argv:
@@ -201,7 +190,19 @@ if __name__ == '__main__':
         open(tmp, 'w', encoding='utf-8').write(corpo)
         compilar(tmp, os.path.join(GER, 'rascunho.pdf'), png)
         print('gerado', os.path.join(GER, 'rascunho.pdf'))
+    elif '--lista' in sys.argv:
+        # a lista fica no fim de uma cópia do livro, para citar as páginas certas; depois sai sozinha
+        from pypdf import PdfReader, PdfWriter
+        tmp, out = os.path.join(GER, '_lista.pdf'), os.path.join(RAIZ, NOME + '-lista-de-conferencia.pdf')
+        compilar(os.path.join(AQUI, 'livro.typ'), tmp, lista=True)
+        pg = PdfReader(tmp).pages
+        ini = max(i for i, x in enumerate(pg) if (x.extract_text() or '').strip().startswith('Lista de conferência'))
+        w = PdfWriter()
+        for x in pg[ini:]:
+            w.add_page(x)
+        w.write(out)
+        print('gerado', out, len(pg) - ini, 'páginas')
     else:
-        out = os.path.join(RAIZ, 'SemioGuia-livro.pdf')
+        out = os.path.join(RAIZ, NOME + '.pdf')
         compilar(os.path.join(AQUI, 'livro.typ'), out, png)
         print('gerado', out)

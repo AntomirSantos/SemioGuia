@@ -77,8 +77,6 @@ O *sopro contínuo* atravessa a sístole, passa por cima de B2 e entra na diást
 
 #pegadinha[Chamar de contínuo o sopro de “vai e vem”. Nele há *dois* sopros, um em cada tempo, e as bulhas continuam separando um do outro. No contínuo, a cadência nunca para.]
 
-#ouca("aparelho-cardiovascular/exame-cardiaco/sopros-cardiacos")[Bulhas normais, ejeção, regurgitação, aspirativo, ruflar e contínuo. Ouça o normal primeiro: cada sopro ocupa um lugar sobre esse fundo.]
-
 === Onde nasce, para onde vai
 
 O foco em que o sopro é mais alto *não diz* de onde ele vem. Muita gente com estenose aórtica tem o sopro mais forte na ponta. Quem aponta a origem é a *irradiação*, porque o som segue o sangue. #idx("irradiação do sopro")

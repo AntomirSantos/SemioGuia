@@ -189,15 +189,9 @@
 #secao("Índice remissivo", id: "indice")
 #indice(<idx>)
 
-#secao("O que falta conferir", id: "pendencias", pergunta: "Trechos que ainda dependem de confirmação médica.")
-
-O conteúdo dos capítulos vem do SemioGuia, já revisado. Os pontos abaixo foram escritos ou generalizados para o livro e precisam de uma leitura atenta antes da publicação. Os casos do plantão são cenas criadas para ensino.
-
-#pendencias()
-
 #secao("Referências", id: "referencias")
 
-O conteúdo foi escrito com as palavras do livro, a partir destas obras e documentos. A origem de cada trecho está registrada no projeto SemioGuia.
+O conteúdo foi escrito com as palavras do livro, a partir destas obras e documentos.
 
 #block({
   set text(size: 10pt)
@@ -211,7 +205,11 @@ O conteúdo foi escrito com as palavras do livro, a partir destas obras e docume
     [Ewing JA. Detecting alcoholism: the CAGE questionnaire. _JAMA_, 1984.],
     [American Urological Association. _Evaluation and Treatment of Cryptorchidism_, diretriz.],
     [_Cryptorchidism_. _American Family Physician_, outubro de 2023.],
-    [HF_Lung_V1, base aberta de sons respiratórios (CC BY 4.0).],
-    [CirCor DigiScope Phonocardiogram Dataset, PhysioNet, sons cardíacos (ODC-BY 1.0).],
   )
 })
+
+#if sys.inputs.at("lista", default: "") == "1" { // só na lista do autor, fora do livro
+  secao("Lista de conferência", id: "pendencias", pergunta: "Para o autor: trechos que ainda dependem de confirmação médica.")
+  [As páginas são as do livro. Os trechos abaixo foram escritos ou generalizados fora do conteúdo já revisado. Confira cada um antes de publicar.]
+  pendencias()
+}

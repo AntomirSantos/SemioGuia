@@ -3,7 +3,7 @@
 // ------------------------------------------------------ sobre este livro
 #secao("Sobre este livro", id: "sobre")
 
-Este livro ensina semiologia do zero ao plantão. Ele nasceu do conteúdo revisado do SemioGuia, reescrito capítulo a capítulo, com a voz de quem ensina à beira do leito.
+Este livro ensina semiologia do zero ao plantão, com a voz de quem ensina à beira do leito.
 
 A ideia que guia tudo é simples: *primeiro o porquê, depois o critério*. Quem entende por que um sinal aparece não precisa decorar a lista. E lembra dela às três da manhã.
 
@@ -11,20 +11,12 @@ Foi escrito para estudantes, internos, residentes, médicos e enfermeiros que at
 
 === O que este livro não é
 
-É um material de estudo. Ele não substitui a supervisão, o protocolo do seu serviço nem o julgamento clínico diante do paciente.
-
-O conteúdo passa por revisão médica antes de ser publicado. O que ainda não foi confirmado aparece com o selo #conferir[deste jeito]. A lista completa está no fim, em "O que falta conferir". Os casos clínicos integrados também estão em revisão.
-
-=== O livro e o aplicativo
-
-#grid(columns: (1fr, 2.1cm), column-gutter: 14pt, align: horizon,
-  [Som não se imprime. Sempre que um capítulo depender do ouvido, você vai encontrar um quadro com um código. Aponte a câmera e ouça no SemioGuia. O aplicativo tem ainda as manobras em sequência e os casos que mudam conforme a sua decisão.],
-  link("https://antomirsantos.github.io/SemioGuia/", image("gerado/qr/app.svg", width: 2.1cm)))
+É um material de estudo. Ele não substitui a supervisão, o protocolo do seu serviço nem o julgamento clínico diante do paciente. Os pacientes dos casos foram inventados para ensinar.
 
 #v(1fr)
 #block({
   set text(font: "Nunito", size: 8.4pt, fill: cinza, hyphenate: false); set par(justify: false, leading: .56em)
-  [*Edição de estudo, em revisão. Dezembro de 2026.* \ SemioGuia · Diagno. O personagem Dino pertence à Diagno. Ícones Lucide (licença ISC). Fontes Nunito e Source Serif 4 (licença OFL).]
+  [*Edição de estudo, dezembro de 2026.* \ Diagno. O personagem Dino pertence à Diagno. Ícones Lucide (licença ISC). Fontes Nunito e Source Serif 4 (licença OFL).]
 })
 
 // ---------------------------------------------------------------- sumário
@@ -62,11 +54,11 @@ Todo capítulo tem o mesmo desenho: por que acontece, como aparece no exame, o q
 + No "Caso do plantão", *pare na pergunta*. Só depois leia o raciocínio.
 + Faça a "Hora do treino" sem consultar. No gabarito, leia também as erradas.
 
-=== Revisar é o que fixa
+=== Um plano de seis semanas
 
-Volte ao "Must know" e ao treino depois de *1, 3, 7 e 21 dias*. O que você errou recomeça a contagem. No fim de cada "Hora do treino" há uma tira para anotar as datas e os acertos.
+O livro inteiro cabe em seis semanas, com calma. A ordem importa mais que a pressa: cada semana usa o que a anterior ensinou.
 
-#tabela("Um plano para as férias: 2 capítulos por dia, 5 dias por semana", (.9fr, 1.1fr, 3fr),
+#tabela("2 capítulos por dia, 5 dias por semana", (.9fr, 1.1fr, 3fr),
   [Semana], [Capítulos], [O que você passa a conseguir],
   [*1*], [1 a 11], [Conduzir uma conversa, medir sinais vitais e descrever um paciente da porta do quarto],
   [*2*], [12 a 19], [Examinar cabeça, pescoço e coração, e colocar cada som no lugar],

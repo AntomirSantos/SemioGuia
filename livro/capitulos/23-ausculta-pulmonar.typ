@@ -114,8 +114,6 @@ Estes não estalam, *continuam*. Nascem quando o ar passa por um tubo estreito, 
 
 Para treinar o ouvido, cubra a orelha com a palma da mão e esfregue o dorso dela com os dedos da outra, fazendo força. É parecido.
 
-#ouca("aparelho-respiratorio/exame-do-torax/ausculta-pulmonar")[Os quatro sons normais, estertores finos e grossos, roncos, sibilos, estridor e atrito pleural. Ouça o murmúrio vesicular primeiro. Depois, cada som anormal ao lado dele.]
-
 === A voz através da parede
 
 No pulmão normal, “trinta e três” chega como um resmungo. Quando o filtro acaba, a voz fica mais nítida, em três graus:

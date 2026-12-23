@@ -179,8 +179,6 @@ Leia a última linha outra vez. *Dizer o que você não examinou faz parte do ex
 Cada serviço ensina a sua: da cabeça aos pés, por sistemas, por posição. *O que protege o paciente é ter uma e não mudar.* Quem muda a ordem todo dia esquece um pedaço diferente a cada dia.
 ]
 
-#noapp("Exame completo", "exame-completo")[Os 53 roteiros do guia em uma sequência só, da cabeça aos pés. Você marca item por item, e no fim ele mostra *o que ficou de fora*.]
-
 #passos(
   [Ele pode esperar?], [Não: primeiro o que mata. Sim: siga.],
   [Olhei antes de falar?], [Estado geral, com a prova.],

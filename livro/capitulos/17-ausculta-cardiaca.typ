@@ -134,8 +134,6 @@ De que lado vem o galope? A inspiração responde. O galope do ventrículo direi
 
 B3 tem ainda uma utilidade no acompanhamento: ela costuma sumir quando a congestão é tratada, e volta se a congestão volta.
 
-#ouca("aparelho-cardiovascular/exame-cardiaco/ausculta-cardiaca")[Bulhas normais, desdobramento fisiológico, galope por B3, galope por B4 e atrito pericárdico. Ouça com fone: os graves somem no alto-falante do celular.]
-
 === Bulhas fortes, fracas e que mudam
 
 A força de cada bulha se julga no lugar dela: B1 na ponta e no xifoide, B2 nos focos da base. Duas coisas mandam no volume: a força com que a porta bate e o que existe entre o coração e o seu ouvido.

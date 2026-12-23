@@ -169,8 +169,8 @@ def main():
         for i in range(1, k + 1):
             if f'"{slug}-{i}"' not in bruto:
                 probs.append(f'figura não usada: {slug}-{i}')
-        if any(b['tipo'] == 'som' for b in t['blocos']) and '#ouca(' not in bruto:
-            probs.append('tópico com áudio e sem o quadro Ouça')
+        if re.search(r'SemioGuia|aplicativo|\bapps?\b', bruto):
+            probs.append('o livro é material da Diagno: não cita o SemioGuia nem o aplicativo')
         if TRACO.search(bruto):
             probs.append('travessão ou meia-risca')
         if CITADAS.search(bruto):

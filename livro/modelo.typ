@@ -71,8 +71,9 @@
 /// Os mesmos números, entre parênteses, no fim de um item: texto~#cp(5, 28).
 #let cp(..ns) = [#sym.wj#box(text(size: .88em, fill: cinza)[(#cs(..ns))])]
 
-/// Trecho que ainda precisa de confirmação médica.
-#let conferir(corpo) = [#corpo#sym.wj#box(width: 1.6pt)#sym.wj#box(baseline: -2.5pt, inset: (x: 2.2pt, y: 1pt), radius: 2pt, fill: coral-cl, text(font: "Nunito", size: 5.6pt, weight: 800, fill: coral-esc)[a conferir])#metadata(corpo)<conferir>]
+/// Trecho que ainda precisa de confirmação médica. No livro não aparece nada: a marca só
+/// alimenta a lista do autor (`montar.py --lista`).
+#let conferir(corpo) = [#corpo#metadata(corpo)<conferir>]
 
 // ------------------------------------------------------------------ caixas
 /// Caixa pequena não se parte entre duas páginas; caixa grande pode.
@@ -154,17 +155,6 @@
 #let aviso(titulo, corpo) = caixa("Atenção", "shield-alert", petroleo, petroleo, petroleo-cl, inteira: true, titulo: titulo, corpo)
 #let dica(corpo) = caixa("Dica do Dino", "lightbulb", petroleo, petroleo, creme, inteira: true, corpo)
 #let must(corpo) = caixa("Must know", "star", amarelo, amarelo-esc, amarelo-cl, corpo)
-#let ouca(id, corpo) = context {
-  let url = "https://antomirsantos.github.io/SemioGuia/topico/" + id
-  let q = "gerado/qr/" + id.replace("/", "_") + ".svg"
-  block(width: 100%, above: 1.3em, below: 1.3em, breakable: false, stroke: .8pt + linha, radius: 5pt, inset: 9pt,
-    grid(columns: (1fr, 1.65cm), column-gutter: 10pt, align: horizon, {
-      set text(font: "Nunito", size: 9.2pt, hyphenate: false); set par(justify: false, leading: .58em)
-      icone("headphones", petroleo, tam: 10.5pt); h(4pt); rotulo("Ouça no SemioGuia", petroleo); linebreak(); v(1pt)
-      corpo; [ ]; link(url)[#text(fill: petroleo, weight: 800)[Abrir o tópico]]
-    }, link(url, image(q, width: 1.65cm))))
-}
-
 #let alem(titulo, corpo) = junto(limite: 7.4cm, quebra => block(
   width: 100%, above: 0pt, below: 0pt, breakable: quebra, inset: (left: 11pt, right: 11pt, top: 8pt, bottom: 9pt), radius: 5pt,
   stroke: (paint: rgb("#9DB4BA"), thickness: .9pt, dash: "dashed"),
@@ -180,7 +170,7 @@
   },
 ))
 
-/// Cartão de sinal: entra no índice de sinais com o nome exato do app.
+/// Cartão de sinal: entra no índice de sinais.
 #let sinal(nome, como, quer-dizer, pense) = block(
   width: 100%, above: 1.05em, below: 1.05em, breakable: false,
   stroke: .8pt + linha, radius: 5pt, clip: true,
@@ -243,15 +233,6 @@
       box(width: 8pt, height: 8pt, radius: 1.5pt, stroke: .9pt + petroleo), x.at(0), text(size: 8.2pt, fill: cinza)[cap. #cs(..x.at(1))]))
   }
 }))
-
-/// Convite para uma tela do app, com o código para abrir no celular.
-#let noapp(titulo, caminho, corpo) = block(width: 100%, above: 1.3em, below: 1.3em, breakable: false, stroke: .8pt + linha, radius: 5pt, inset: 9pt,
-  grid(columns: (1fr, 1.65cm), column-gutter: 10pt, align: horizon, {
-    let url = "https://antomirsantos.github.io/SemioGuia/" + caminho
-    set text(font: "Nunito", size: 9.2pt, hyphenate: false); set par(justify: false, leading: .58em)
-    icone("smartphone", petroleo, tam: 10.5pt); h(4pt); rotulo("No SemioGuia", petroleo); h(6pt); text(weight: 800, size: 10.3pt, fill: petroleo, titulo); linebreak(); v(1pt)
-    corpo; [ ]; link(url)[#text(fill: petroleo, weight: 800)[Abrir no app]]
-  }, link("https://antomirsantos.github.io/SemioGuia/" + caminho, image("gerado/qr/" + caminho + ".svg", width: 1.65cm))))
 
 /// Caso do plantão: cena, pergunta, e o raciocínio comentado em ordem.
 #let caso(titulo, cena, pergunta, raciocinio) = block(width: 100%, above: 1.5em, below: 1.5em, stroke: 1pt + petroleo, radius: 6pt, clip: true, {
@@ -410,7 +391,7 @@
 
 #let capa(volume: none, capitulos: none) = page(margin: 0pt, fill: petroleo, header: none, footer: none, background: none, {
   place(bottom + left, block(width: 100%, height: 7.4cm, fill: rgb("#0B3B48")))
-  place(top + left, dx: 1.9cm, dy: 1.9cm, text(font: "Nunito", weight: 800, size: 11pt, tracking: .04em, fill: rgb("#CFE0E3"))[SemioGuia · Diagno])
+  place(top + left, dx: 1.9cm, dy: 1.9cm, text(font: "Nunito", weight: 900, size: 19pt, fill: white)[Diagno])
   place(top + left, dx: 1.9cm, dy: 5.1cm, block(width: 13.2cm, {
     set par(leading: .28em, justify: false)
     text(font: "Nunito", weight: 900, size: 53pt, fill: white, hyphenate: false)[Guia de Semiologia]
@@ -487,21 +468,10 @@
         [#mk(q.pergunta)#label("q-" + id + "-a" + str(i))]))
     }
   }
-  let campo(w) = box(width: w, height: 8pt, stroke: (bottom: .7pt + cinza))
-  // perguntas abertas e a faixa de revisão andam juntas: a faixa nunca sobra sozinha numa página
-  block(above: 15pt, below: 0pt, width: 100%, breakable: false, {
   if t.abertas.len() > 0 {
-    block(above: 0pt, below: 0pt, sticky: true, { icone("message-circle", petroleo, tam: 10pt); h(4pt); rotulo("Explique com as suas palavras", petroleo) })
+    block(above: 15pt, below: 0pt, sticky: true, { icone("message-circle", petroleo, tam: 10pt); h(4pt); rotulo("Explique com as suas palavras", petroleo) })
     abertas
   }
-  block(above: 17pt, below: 0pt, width: 100%, breakable: false, fill: creme, radius: 5pt, inset: (x: 10pt, y: 8pt), {
-    set text(size: 8.6pt, fill: cinza)
-    grid(columns: (auto, 1fr, 1fr, 1fr, 1fr, auto), column-gutter: 9pt, align: bottom,
-      { icone("calendar-days", petroleo, tam: 10pt); h(3pt); text(weight: 900, fill: petroleo)[Revisei em] },
-      ..("1 dia", "3 dias", "7 dias", "21 dias").map(d => [#d #campo(1.05cm)]),
-      [acertos #campo(.6cm) de #t.questoes.len()])
-  })
-  })
 }
 
 #let gabarito() = {
@@ -592,9 +562,9 @@
       })
     }
     if i == 0 {
-      block(above: 1.35em, below: 0pt, width: 100%, breakable: false, {
-        block(above: 0pt, below: 0pt, sticky: true, { icone("pencil", petroleo, tam: 1.05em); h(4pt); text(weight: 900, fill: petroleo)[Pare e escreva três hipóteses.] })
-        for r in ("A mais comum:", "A que não pode esperar:", "Mais uma:") { block(above: 1.35em, below: 0pt, grid(columns: (auto, 1fr), column-gutter: 6pt, align: bottom, text(size: .94em, fill: cinza, weight: 700, r), line(length: 100%, stroke: .6pt + rgb("#B9C4C7")))) }
+      block(above: 1.25em, below: 0pt, width: 100%, breakable: false, stroke: (left: 2.5pt + amarelo), inset: (left: 9pt, y: 2pt), {
+        icone("pencil", petroleo, tam: 1.05em); h(4pt)
+        [#text(weight: 900, fill: petroleo)[Antes das opções, pense em três hipóteses:] a mais comum, a que não pode esperar e mais uma.]
       })
     }
     block(above: if i == 0 { 1.6em } else { 1.15em }, below: 0pt, width: 100%, breakable: false, fill: creme, radius: 6pt, inset: (x: 11pt, y: 9pt), {
@@ -612,15 +582,7 @@
       block(above: 0pt, below: .6em, { icone("bookmark", amarelo, tam: 1.05em); h(4pt); text(weight: 900, fill: amarelo)[O que fica] })
       mk(c.fim.ensino)
     })
-    block(above: 1.1em, below: 0pt, [#text(weight: 900, fill: petroleo)[Para rever:] #c.caps.map(n => ver(slug-de.at(str(n)))).join([, ], last: [ e ]).])
-    v(1fr)
-    block(above: 9pt, below: 0pt, width: 100%, fill: creme, radius: 5pt, inset: (x: 10pt, y: 7pt), {
-      set text(size: 8.6pt, fill: cinza)
-      let campo(w) = box(width: w, height: 8pt, stroke: (bottom: .7pt + cinza))
-      grid(columns: (auto, 1fr, 1fr, 1fr, 1fr, auto), column-gutter: 9pt, align: bottom,
-        { icone("calendar-days", petroleo, tam: 10pt); h(3pt); text(weight: 900, fill: petroleo)[Refiz em] },
-        ..("1 dia", "3 dias", "7 dias", "21 dias").map(d => [#d #campo(1.05cm)]), [caso em revisão médica])
-    })
+    block(above: 1.1em, below: 0pt, [#text(weight: 900, fill: petroleo)[Onde isto foi ensinado:] #c.caps.map(n => ver(slug-de.at(str(n)))).join([, ], last: [ e ]).])
   }
 }
 
@@ -656,18 +618,17 @@
     ..linha-de("erro")[Atrasa o cuidado, cria um risco ou fecha a porta do diagnóstico.])
 })
 
-/// Índice dos casos por queixa, com três círculos para marcar as decisões certas.
+/// Índice dos casos por queixa.
 /// `colunas`: quantos grupos em cada coluna, página por página.
 #let casos-indice(colunas: ((3, 4), (4, 3))) = {
-  set text(font: "Nunito", size: 8.9pt, hyphenate: false); set par(justify: false, leading: .46em)
-  let bola = box(baseline: 12%, circle(radius: 2.8pt, stroke: .7pt + cinza))
+  set text(font: "Nunito", size: 9.5pt, hyphenate: false); set par(justify: false, leading: .46em)
   let grupo(g) = {
     block(above: 11.5pt, below: 5pt, sticky: true, text(weight: 900, size: 10.4pt, fill: coral-esc, g.titulo))
     for (i, c) in g.casos.enumerate() {
       block(above: 5pt, below: 0pt, breakable: false, sticky: i == 0, context {
         let l = label("caso-" + c.id); let ha = query(l).len() > 0
-        let corpo = grid(columns: (15pt, 1fr, auto, 19pt), column-gutter: 3pt, align: (left, left, right + horizon, right),
-          text(weight: 900, fill: petroleo, str(c.n)), mk(c.titulo) + if c.urgente { sym.wj + box(width: 3pt) + sym.wj + icone("siren", coral-esc, tam: 7pt, base: 8%) }, range(c.etapas.len()).map(_ => bola).join(h(1.6pt)),
+        let corpo = grid(columns: (15pt, 1fr, 19pt), column-gutter: 3pt, align: (left, left, right),
+          text(weight: 900, fill: petroleo, str(c.n)), mk(c.titulo) + if c.urgente { sym.wj + box(width: 3pt) + sym.wj + icone("siren", coral-esc, tam: 7pt, base: 8%) },
           text(weight: 800, fill: petroleo, if ha { str(counter(page).at(l).first()) }))
         if ha { link(l, corpo) } else { corpo }
       })
@@ -685,7 +646,7 @@
 /// Que casos já dá para fazer depois de cada trecho do livro: vale o maior capítulo que o caso pede.
 #let casos-plano(marcos: (11, 19, 27, 37, 48, 57)) = {
   let cs = casos-todos.map(g => g.casos).join()
-  tabela("Que casos fazer em cada semana do plano de férias", (.8fr, 1.1fr, 3.4fr),
+  tabela("Que casos fazer em cada semana do plano de estudo", (.8fr, 1.1fr, 3.4fr),
     [Semana], [Capítulos], [Casos que já dá para fazer],
     ..marcos.enumerate().map(((i, m)) => {
       let de = if i == 0 { 1 } else { marcos.at(i - 1) + 1 }
@@ -757,7 +718,7 @@
 
 // ------------------------------------------------------------------- página
 #let livro(corpo) = {
-  set document(title: "Guia de Semiologia: da queixa ao diagnóstico", author: "SemioGuia · Diagno", keywords: ("semiologia", "exame físico", "anamnese"))
+  set document(title: "Guia de Semiologia: da queixa ao diagnóstico", author: "Diagno", keywords: ("semiologia", "exame físico", "anamnese"))
   set text(font: fonte-txt, size: 10.35pt, fill: tinta, lang: "pt", region: "BR", hyphenate: true, number-type: "lining")
   set par(justify: true, leading: .69em, spacing: 1.02em)
   set page(
