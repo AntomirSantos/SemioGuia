@@ -67,7 +67,7 @@ Primeiro, a leitura: *um olho de cada vez*. Com os dois abertos, o olho bom esco
 
 Por que os dois lados juntos? Porque há quem veja cada lado sozinho e *perca um deles* quando aparecem os dois. É a *extinção visual*, da lesão do lobo parietal. #idx("extinção visual")
 
-#figura("pares-cranianos-i-a-vi-1", largura: 100%, onde: "aqui")[Repare no olho do examinador: ele também está fechado. O que decide não é o tamanho da falha, e sim se ela *respeita a linha vertical* do meio.]
+#figura("pares-cranianos-i-a-vi-1", largura: 100%, onde: "aqui")[Repare no olho do examinador: ele também está fechado. Embaixo, cada número da via tem a sua falha. O que decide não é o tamanho dela, e sim se ela *respeita a linha vertical* do meio.]
 
 Agora, uma pergunta só: *a falha para na linha do meio ou passa por cima dela?*
 

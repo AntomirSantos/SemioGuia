@@ -91,6 +91,8 @@ cima da pintura.
 - `raios.py`, `cena.py` e `tronco.py`: leem os modelos e montam as camadas.
 - `pintura.py`, `luz.py` e `rende.py`: tinta, traço e luz de estúdio (Blender).
 - `pessoa.py`, `gente.py`, `maos.py`, `vestir.py` e `elenco.py`: pose, roupa, mãos e móveis.
+- `pe.py`, `coluna.py`, `arterias.py` e `pescoco.py`: levam ossos, vasos e músculos
+  para dentro da pessoa em pose, vistos pela pele.
 - `fios.py`, `cabelos.py`, `cabelo_mulher.py` e `cabelo_pinta.py`: cabelo em fios.
 - `f_*.py` e `g_*.py`: uma cena cada. `rotulos*.py` e `placa.py`: os rótulos.
 

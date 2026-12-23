@@ -208,6 +208,18 @@ O conteúdo foi escrito com as palavras do livro, a partir destas obras e docume
   )
 })
 
+=== Créditos das imagens
+
+As pranchas foram pintadas para este livro. O desenho parte de modelos anatômicos abertos, em medida real, que foram posicionados, recortados e coloridos. Os personagens são desenhos e não retratam pacientes.
+
+#block({
+  set text(size: 10pt)
+  list(spacing: .95em,
+    [Ossos, órgãos, vasos e músculos: _BodyParts3D_, © The Database Center for Life Science, licença Creative Commons Atribuição 4.0 Internacional (creativecommons.org/licenses/by/4.0), com adaptações.],
+    [Corpos: _Human Base Meshes_, Blender Studio, domínio público (CC0).],
+  )
+})
+
 #if sys.inputs.at("lista", default: "") == "1" { // só na lista do autor, fora do livro
   secao("Lista de conferência", id: "pendencias", pergunta: "Para o autor: trechos que ainda dependem de confirmação médica.")
   [As páginas são as do livro. Os trechos abaixo foram escritos ou generalizados fora do conteúdo já revisado. Confira cada um antes de publicar.]
