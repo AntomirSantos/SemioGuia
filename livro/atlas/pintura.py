@@ -191,4 +191,5 @@ def dir_borda(corte, M, suave):
 
 
 def caixa(M, folga=12):
+    if not M.any(): return slice(0, 40), slice(0, 40)          # nada desta peça aparece no quadro
     ys, xs = np.nonzero(M.any(1))[0], np.nonzero(M.any(0))[0]; return slice(max(ys[0] - folga, 0), ys[-1] + folga), slice(max(xs[0] - folga, 0), xs[-1] + folga)

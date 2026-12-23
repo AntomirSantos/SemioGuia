@@ -105,6 +105,19 @@ def atrito():
     S.salva('i93-atrito', reduz=660)
 
 
+def estridor():
+    """laringe aberta de frente: o inchaço dos dois lados deixa só uma fresta"""
+    S = Fatia(660, 660, 104., (0, 0), 7); X, Y = S.X, S.Y; c = np.exp(-((Y - 4) / 13.) ** 2); lar = 16.5 + 3 * P.sobe(Y, 22, 46) - 14.2 * c + .5 * np.sin(Y * .5); par = 22. + 3 * P.sobe(Y, 22, 46); um = np.ones_like(X); ze = np.zeros_like(X); ax = np.abs(X); c2 = (np.exp(-((Y - 4) / 17.) ** 2) * P.sobe(24 - ax, 0, 5))[..., None]
+    S.peca('medias', ax < 60, 0., 0, 1, linha=0); S.peca('musculo', (ax > par + 9) & (ax < par + 17), 1., 1.6, 4., linha=.8, direc=(ze, um)); S.peca('mucosa', ax < par + 2.6, 1.6, 1.2, 2., linha=.9, cor=lambda C, T: C * (1 - .72 * c2) + P.hexa('#D9675C') * (.55 + .45 * T[..., None] if np.ndim(T) == 2 else 1.) * .72 * c2)
+    for y, h, r in ((26, 15, 3.4), (-4, 7, 3.8), (-21, 3.6, 2.8), (-32, 3.6, 2.8), (-43, 3.6, 2.8)):
+        for s_ in (-1, 1): x = s_ * (22. + 3 * float(P.sobe(np.array(float(y)), 22, 46)) + 5.4); S.peca('cartil', S.tubo([(x + s_ * 1.2 * (h > 10), y + h - r), (x, y - h + r)], [r, r]) if h > r else S.elip((x, y), r, h), 2.4, 1.6, 1.6, linha=.9)
+    lum = ax < lar; S.peca('lum', lum, .2, -1.8, 7., linha=1.1)
+    S.pinta(some=(1 - P.sobe(np.hypot(X, Y), 45, 51)).astype(np.float32), hachura=.22, lapis=.12); g = np.random.default_rng(4)
+    for i in range(22): y = 4 + g.normal(0, 10); s_ = g.choice([-1, 1]); w = 22 - float(np.interp(y, Y[::-1, 0], lar[::-1, 0])); x = s_ * (22 - g.uniform(.25, .8) * w); S.hemacias(S.elip((x, y), 1.4, 1.1), 1.2, .7, 5 + i) if w > 5 else None
+    S.salva('i94-estridor', reduz=660)
+
+
 q = sys.argv[1]
+if q == 'estridor': estridor()
 if q in ('fino', 'grosso', 'sibilo', 'atrito'): globals()[q]()
 if q in ('normal', 'consol', 'derrame', 'pneumo'): hemi(q)

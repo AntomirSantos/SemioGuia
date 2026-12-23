@@ -178,9 +178,9 @@ OSSOS_L = {'femur': 'FJ3259', 'patela': 'FJ3275', 'tibia': 'FJ3282', 'fibula': '
 
 def ossos(p, l, nomes=('femur', 'patela', 'tibia', 'fibula'), fino=1.):
     """ossos do BodyParts3D levados para a perna do personagem (o lado direito é o espelho do esquerdo)"""
-    import cena; from arterias import OSSO, cadeia
-    s = 1 if l == 'L' else -1; A = [G(OSSO[k], float) * (s, 1, 1) for k in ('quadril', 'joelho', 'tornozelo', 'ponta')]; B = [p.junta(f'coxa.{l}'), p.junta(f'perna.{l}'), p.junta(f'pe.{l}'), p.junta(f'artelhos.{l}', True)]; r = []
-    for n in nomes: v, f = cena.malha(OSSOS_L[n]); v = v.astype(float) * (s, 1, 1) + (0, 0, 13. if n == 'patela' else 0.); r.append((n, cadeia(v, A, B), f if s > 0 else f[:, ::-1]))
+    import cena; from arterias import OSSO, cadeia, giro_perna
+    M = giro_perna(p, l); s = 1 if l == 'L' else -1; A = [G(OSSO[k], float) * (s, 1, 1) for k in ('quadril', 'joelho', 'tornozelo', 'ponta')]; B = [p.junta(f'coxa.{l}'), p.junta(f'perna.{l}'), p.junta(f'pe.{l}'), p.junta(f'artelhos.{l}', True)]; r = []
+    for n in nomes: v, f = cena.malha(OSSOS_L[n]); v = v.astype(float) * (s, 1, 1) + (0, 0, 13. if n == 'patela' else 0.); r.append((n, cadeia(v, A, B, M), f if s > 0 else f[:, ::-1]))
     return r
 
 

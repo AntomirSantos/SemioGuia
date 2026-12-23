@@ -19,8 +19,14 @@ def panos(p, nomes):
     return r
 
 
+def ergue(q, z0, rolo=9.):
+    """camiseta levantada: corta o pano na altura z0 e engrossa a beirada, como um rolinho de tecido"""
+    from gente import normais
+    nm, y, g, a, wi, wp = q; braco = np.abs(a[:, 0]) > 172; k = (a[:, 2] > z0 + 5 * np.sin(a[:, 0] / 23.)) | braco; g = g[k[g].all(1)]; u, g = np.unique(g, return_inverse=True); g = g.reshape(-1, 3); y, a, wi, wp = y[u].astype(np.float64), a[u], wi[u], wp[u]; d = a[:, 2] - z0; w = np.where(np.abs(a[:, 0]) > 172, 0, np.sqrt(np.clip(1 - ((d - 13) / 14.) ** 2, 0, 1))); y = y + normais(y, g) * (rolo * w)[:, None]; y = alisa_borda(y.astype(np.float32), g, 40); return nm, y, g, a, wi, wp
+
+
 def veste_pano(p, nomes, so=None, olhos=True):
-    c = Camada(); pv, f = p.pele(); tirar = np.zeros(len(pv), bool); pn = panos(p, nomes)
+    c = Camada(); pv, f = p.pele(); tirar = np.zeros(len(pv), bool); pn = panos(p, nomes); pn = [ergue(q, p.erguida) if getattr(p, 'erguida', None) and q[0] in ('camiseta', 'regata') else q for q in pn]
     for nm, y, g, a, wi, wp in pn:
         e = np.sort(np.vstack([g[:, [0, 1]], g[:, [1, 2]], g[:, [2, 0]]]), 1); u, n = np.unique(e, axis=0, return_counts=True); b = np.unique(u[n == 1]); T = cKDTree(a[b]); d, _ = T.query(a, k=1); d2, _ = cKDTree(a).query(p.a0, k=1); db, _ = T.query(p.a0, k=1); tirar |= (d2 < 7) & (db > np.where((p.a0[:, 2] > 1330) & (np.abs(p.a0[:, 0]) < 95), 36, np.where((nm == 'regata') & (p.a0[:, 2] > 1215), np.where(p.a0[:, 2] > 1290, 200, 30), 13)))      # na gola a folga deixa ver mais fundo
     fica = ~tirar

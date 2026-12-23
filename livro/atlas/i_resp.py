@@ -178,5 +178,18 @@ def s86(q):
     json.dump(lin, open(f'../pl/i86{q}-linha.json', 'w')); anota('i86' + q, torax=p.ponto('torax', G([0, -60, 1290])), abd=p.ponto('lombar', G([0, -60, 1040])))
 
 
+P.CORES['via_r'] = ['#FFB9A6', '#EF7C68', '#CC4638', '#8E2A24', '#571714']
+
+
+def s94(q):
+    """de perfil, com as vias aéreas do nariz aos brônquios. a: aperto na laringe; b: aperto nos brônquios finos"""
+    W, H = 900, 900; p = paciente(3); de_pe(p, .14); [membro(p, l, braco=G([s * .30, .80, -1.]), antebraco=G([s * .20, .45, -1.])) for l, s in (('L', 1), ('R', -1))]; S = cena_(W, H, (0, -6, 1432), 76, 3, 618); ele(S, p, ('calca',), oculos=False); S.pinta(luz=LZ_); M = via(p); lv = np.ones((S.H, S.W), bool); A = pe.livre_de(S, 0)[1]; li = (lv, A)
+    it = [(n_, 'pulm_t', leva_por(p, 'torax', v), f) for n_, v, f in pulmoes_(1)]; interno(S, p, it, .46, linha=.7, livre=li)
+    alto = G([(0, -151, 1541), (0, -140, 1550), (0, -118, 1558), (0, -92, 1560), (0, -74, 1549), (0, -66, 1522), (0, -62, 1492), (0, -62, 1466), (0, -62, 1450)]); interno(S, p, [('nariz', 'via', *tubo_var(leva_por(p, 'cabeca', alto), [5.5, 7.5, 10., 10.5, 9.5, 8., 7.6, 8., 9.], n=160, lados=28))], .92, livre=li, linha=.8)
+    fino = [k for k in BRO if k not in ('FJ2539', 'FJ2450', 'FJ2540')]; grossos = [k for k in BRO if k not in fino] + ['FJ2541']; mat = 'via_r' if q == 'b' else 'via'
+    interno(S, p, [(k, 'via', leva_por(p, 'torax', M(cena.malha(k)[0])), cena.malha(k)[1]) for k in grossos] + [(k, mat, leva_por(p, 'torax', M(cena.malha(k)[0])), cena.malha(k)[1]) for k in fino], .94, livre=li, linha=.7); lar = [(k, 'cartilagem' if q == 'b' else 'via_r', leva_por(p, 'torax', M(cena.malha(k)[0])), cena.malha(k)[1]) for k in ('FJ2808', 'FJ2440')]; interno(S, p, lar, .94, livre=li, linha=.9)
+    cena.moldura(S.F, lados='bed', amp=.03); S.salva('i94' + q, reduz=int(W * ESC)); L = np.vstack([l[2] for l in lar]).mean(0); anota('i94' + q, laringe=L, traq=leva_por(p, 'torax', M(G([[0, -96, 1340]])))[0], fino=leva_por(p, 'torax', M(G([[60, -70, 1205]])))[0], nariz=leva_por(p, 'cabeca', alto[2]))
+
+
 if __name__ == '__main__':
-    for n in sys.argv[1:]: globals()[n[:3]](n[-1]) if n[:3] in ('s87', 's85', 's86') else globals()[n]()
+    for n in sys.argv[1:]: globals()[n[:3]](n[-1]) if n[:3] in ('s87', 's85', 's86', 's94') else globals()[n]()
