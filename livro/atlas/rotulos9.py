@@ -94,8 +94,9 @@ def f53():
 
 
 def f54():
-    p = Placa(680, 680, 'fig-13-5'); g = p.prancha('i54', 0, 0, 680, (0, 0, 1, 1)); k = pts('i54')
-    p.chamada(668, 200, ('Pálpebras inchadas', 'e vermelhas'), g(k['cima']), 'end', COR, 17, 900, halo=True); p.chamada(12, 200, ('Do outro lado,', 'tudo normal'), g((-34, -130, 1586)), 'start', PET, 16, 900, halo=True); p.linhas(668, 470, ('De um lado só:', 'pense em Chagas aguda'), 15.4, NAN, 800, 'end', halo=True); p.salva()
+    p = Placa(680, 676, 'fig-13-5'); g = p.prancha('i54', 50, 0, 580, (0, 0, 1, .985)); k = pts('i54'); h = p.ult[3]; a = g(k['cima']); b = g((-34, -130, 1586))
+    p.cheio((a[0] + 62, a[1] - 14), 1, 13, COR); p.cheio((b[0] - 66, b[1] - 14), 2, 13, VERDE)
+    p.item(16, h + 36, 1, 'Pálpebras inchadas e vermelhas', ['De um lado só: pense em Chagas aguda'], COR, 15.6, 13.4); p.item(372, h + 36, 2, 'Do outro lado, tudo normal', ['Compare sempre os dois olhos'], VERDE, 15.6, 13.4); p.salva()
 
 
 def f55():
@@ -109,7 +110,7 @@ def f57():
 
 def f58():
     p = Placa(680, 470, 'fig-14-3'); w = 326; g, y = quadro(p, 'i58a', 0, 20, w, 'Garganta normal', ('Úvula no centro, os dois lados iguais.', 'O abaixador fica nos dois terços da frente'), (0, 0, 1, 1), VD_, 17, 13.6); L = lambda x, y, ls, q, an: p.chamada(x, y, ls, g(q), an, PET, 13, 900, halo=True)
-    L(4, 52, ('Palato mole',), (-6, 15), 'start'); L(322, 52, ('Úvula',), (.6, 3), 'end'); L(2, 300, ('Amígdala',), (-14.8, -1.8), 'start'); L(324, 78, ('Pilar anterior',), (18, 3), 'end'); L(324, 300, ('Pilar posterior',), (11, .5), 'end'); L(2, 342, ('Parede posterior', 'da faringe'), (-4, -5), 'start')
+    L(4, 52, ('Palato mole',), (-6, 15), 'start'); L(322, 52, ('Úvula',), (.6, 3), 'end'); L(2, 300, ('Amígdala',), (-14.8, -1.8), 'start'); L(324, 78, ('Pilar anterior',), (18, 3), 'end'); L(324, 300, ('Pilar posterior',), (11, .5), 'end'); L(2, 333, ('Parede posterior', 'da faringe'), (-4, -5), 'start')
     g, y = quadro(p, 'i58b', 354, 20, w, 'Garganta inflamada', ('Tudo vermelho, amígdalas grandes, com pus.', 'A úvula segue no centro'), (0, 0, 1, 1), COR, 17, 13.6); L(676, 52, ('Amígdala aumentada',), (12, 5), 'end'); L(358, 300, ('Placa de pus',), (-11.5, -4), 'start'); p.salva()
 
 
