@@ -68,14 +68,14 @@ def roupa(p, tipo, folga=6.):
     mao = np.zeros(len(v)); 
     for i, n in ib.items():
         if n.split('.')[0].rstrip('123') in ('antebraco', 'mao', 'polegar', 'indicador', 'medio', 'anelar', 'minimo'): mao += (p.wp * (p.wi == i)).sum(1)
-    fora = (.25 - mao) * 90; mi = np.minimum.reduce
+    bra = mao + sum((p.wp * (p.wi == i)).sum(1) for i, n in ib.items() if n.split('.')[0] == 'braco'); fora = (.25 - mao) * 90; mi = np.minimum.reduce
     if tipo == 'short': s = mi([z - 655, 1003 - z, fora, 300 - x]); solto = lambda q: folga + 9 * P.sobe(880 - q[:, 2] / k, 0, 200); n = 26
     elif tipo == 'calca': s = mi([z - 105, 1003 - z, fora, 300 - x]); solto = lambda q: folga + 10 * P.sobe(850 - q[:, 2] / k, 0, 500); n = 26
     else:
         om = p.cab[p.ix['braco.L']]; co = p.cau[p.ix['braco.L']]; L = np.linalg.norm(co - om); d = (co - om) / L; q = v.copy(); q[:, 0] = np.abs(q[:, 0]); r = (q - om) @ d / L; bz = 42 + (24 if tipo != 'top' else 50) * P.sobe(-y, -30, 45)
         gola = (np.sqrt((x / 71) ** 2 + ((z - 1440) / bz) ** 2) - 1) * 60; gola = np.where(z > 1440, np.minimum(gola, x - 71), gola)
         if tipo == 'pijama': gola = np.minimum(gola, (x - 4 - .60 * (z - 1332)) / 1.17 + 400 * P.sobe(y, -45, 15))
-        manga = .52 if tipo in ('camiseta', 'pijama') else -.02; baixo = {'camiseta': 905, 'top': 1085, 'pijama': 850}.get(tipo, 905); s = mi([z - baixo, 1472 - z, gola, np.where(x > 150, (manga - r) * L, 99), np.maximum(230 - x, z - 1050), fora]); solto = lambda q: folga + 7 * P.sobe(1080 - q[:, 2] / k, 0, 170); n = 22
+        manga = .52 if tipo in ('camiseta', 'pijama') else -.02; baixo = {'camiseta': 905, 'top': 1085, 'pijama': 850}.get(tipo, 905); s = mi([z - baixo, 1472 - z, gola, np.where((x > 150) & (bra > .40), (manga - r) * L, 99), np.maximum(230 - x, z - 1050), fora]); solto = lambda q: folga + 7 * P.sobe(1080 - q[:, 2] / k, 0, 170); n = 22
     y_, g, (a0, wi, wp) = corta(p.v0.astype(np.float64), f, s, p.a0, p.wi, p.wp); e = np.sort(np.vstack([g[:, [0, 1]], g[:, [1, 2]], g[:, [2, 0]]]), 1); u, c_ = np.unique(e, axis=0, return_counts=True); bd = np.unique(u[c_ == 1]); y_ = alisa_l(y_, g, n, prende=bd)
     if tipo in ('short', 'calca'):   # tecido solto na frente: sem marcar o corpo
         y2 = alisa_l(y_, g, 90, prende=bd); w = (P.sobe(105 - np.abs(y_[:, 0]) / k, 0, 45) * P.sobe(y_[:, 2] / k, 745, 800) * P.sobe(945 - y_[:, 2] / k, 0, 50) * P.sobe(-y_[:, 1] / k, -40, 10))[:, None]; y_ = y_ * (1 - w) + y2 * w; y_[:, 1] -= 5 * w[:, 0]

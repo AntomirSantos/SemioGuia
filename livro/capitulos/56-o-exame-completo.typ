@@ -19,7 +19,7 @@ Imagine seguir o livro ao pé da letra. O paciente deita para o coração e sent
 
 Por isso, a coreografia segue a posição do paciente. Tudo o que dá para fazer com ele sentado, de uma vez. Depois, tudo o que dá para fazer deitado. No fim, tudo de pé. #idx("exame físico completo, ordem do")
 
-#figura("o-exame-completo-1", largura: 100%, onde: top)[Oito posições, na ordem. Entre a 2 e a 3, *quem se move é você*. O boneco claro mostra onde você fica.]
+#figura("o-exame-completo-1", largura: 100%, onde: top)[Oito posições, na ordem. Entre a 2 e a 3, *quem se move é você*. O médico de azul mostra onde você fica.]
 
 Quatro regras valem em todas elas:
 

@@ -50,6 +50,11 @@ class Placa:
         if curva and len(pts) == 3: d = 'M%.1f %.1f Q%.1f %.1f %.1f %.1f' % (*pts[0], *pts[1], *pts[2])
         else: d = ' '.join(f'{"M" if i == 0 else "L"}{x:.1f} {y:.1f}' for i, (x, y) in enumerate(pts))
         self.b.append(f'<path d="{d}" fill="none" stroke="{cor}" stroke-width="{esp}" stroke-linecap="round" stroke-linejoin="round"' + (f' stroke-dasharray="{trac}"' if trac else '') + (f' stroke-opacity="{alfa}"' if alfa < 1 else '') + '/>'); return self
+    def bezier(self, a, c1, c2, b, cor=PET, esp=2., halo=True, trac=None):
+        """curva suave entre a e b, com contorno creme"""
+        d = 'M%.1f %.1f C%.1f %.1f %.1f %.1f %.1f %.1f' % (*a, *c1, *c2, *b)
+        if halo: self.b.append(f'<path d="{d}" fill="none" stroke="{CREME}" stroke-width="{esp + 2.6}" stroke-linecap="round" stroke-opacity=".85"/>')
+        self.b.append(f'<path d="{d}" fill="none" stroke="{cor}" stroke-width="{esp}" stroke-linecap="round"' + (f' stroke-dasharray="{trac}"' if trac else '') + '/>'); return self
     def seta(self, pts, cor=COR, esp=2.4, curva=False, duas=False, cab=None, trac=None):
         """seta com ponta cheia; o traço para antes da ponta"""
         pts = [np.array(p, float) for p in pts]; c = cab or esp * 3.4

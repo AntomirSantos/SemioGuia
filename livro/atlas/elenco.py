@@ -119,3 +119,77 @@ LZ_ = os.environ.get('LUZ', '1') == '1'; ESC = float(os.environ.get('ESC', 1.))
 
 
 def cena_(W, H, centro, az, el, larg, semente=7): r, u = olha(az, el); return Palco(int(W * ESC), int(H * ESC), centro, r, u, larg, semente)
+
+
+# ------------------------------------------------------------ mão do examinador
+def pousa(d, l, alvo, fora, dedos_para, antebraco, folga=16., flex=14, polegar=(14, 10, 8, 0), abre=2, ponta=False, braco=None):
+    """encosta a palma (ou as polpas dos dedos) do examinador em 'alvo'; 'fora' é a normal da pele do paciente; 'dedos_para' a direção dos dedos"""
+    n = G(fora, float); n /= np.linalg.norm(n); f = G(dedos_para, float); f = f - (f @ n) * n * (0 if ponta else 1); f /= np.linalg.norm(f); a = G(antebraco, float)
+    membro(d, l, braco=(0, .2, -1) if braco is None else braco, antebraco=a); mao(d, l, f, -n); dedos(d, l, flex, polegar, abre=abre); d.base = (d.base[0], np.zeros(3)); d.T = None
+    c = .5 * (d.junta(f'indicador3.{l}', True) + d.junta(f'medio3.{l}', True)) if ponta else .45 * d.junta(f'mao.{l}') + .55 * d.junta(f'medio1.{l}'); d.base = (d.base[0], G(alvo, float) + n * folga - c); d.T = None; return d
+
+
+def so_antebraco(S, d, l, desde=.55, **k):
+    """só o antebraço e a mão do médico, sem cabelo nem óculos"""
+    return S.pessoa(d, veste_personagem(d, ('pijama',), armacao=False, cabelo_=False, so=so_braco(l, desde)), **k)
+
+
+def aponta_dedo(p, l, nome, alvo, pip=4., dip=3.):
+    """acerta a junta da base do dedo para ele apontar na direção 'alvo' (o repouso da mão já é meio dobrado)"""
+    from pessoa import _palma, rot
+    a, n = _palma(p, l); t = G(alvo, float) / np.linalg.norm(alvo); os_ = [f'{nome}{i + 1}.{l}' for i in range(3)]; ex = []
+    for o in os_: e = p.eixo(o); x = np.cross(e, n); ex.append(x / np.linalg.norm(x))
+    p.R[os_[1]] = rot(ex[1], pip); p.R[os_[2]] = rot(ex[2], dip); m = (9, 0, 0)
+    for ab in range(-16, 17, 4):
+        for g in range(-80, 60, 4):
+            p.R[os_[0]] = rot(n, ab) @ rot(ex[0], g); p.T = None; d = p.junta(os_[2], True) - p.junta(os_[0]); e = 1 - d @ t / np.linalg.norm(d)
+            if e < m[0]: m = (e, g, ab)
+    p.R[os_[0]] = rot(n, m[2]) @ rot(ex[0], m[1]); p.T = None; return m
+
+
+# ------------------------------------------------------------ examinador de corpo inteiro
+def vira(frente):
+    """rotação do corpo para a pessoa em pé ou sentada olhar para 'frente' (no chão)"""
+    f = G(list(frente)[:2] + [0.], float); f /= np.linalg.norm(f); u = G([0, 0, 1.]); return np.stack([np.cross(u, f), -f, u], 1)
+
+
+def em_pe(p, xy, frente, lombar=0., torax=0., pescoco=0., cabeca=0., gira=0., abre=.05, z=0., passo=0.):
+    """de pé no chão, olhando para 'frente', com o tronco inclinado"""
+    R = vira(frente); corpo_em(p, R)
+    if lombar: p.dobra('lombar', ('x', lombar))
+    if torax: p.dobra('torax', ('x', torax))
+    if pescoco: p.dobra('pescoco', ('x', pescoco))
+    if cabeca or gira: p.dobra('cabeca', ('x', cabeca), ('z', gira))
+    for l, s in (('L', 1), ('R', -1)):
+        membro(p, l, coxa=R @ G([s * abre, -.02 - s * passo, -1]), perna=R @ G([s * abre * .5, .055 - s * passo * .4, -1]), pe=R @ G([s * .18, -1, -.42])); membro(p, l, braco=R @ G([s * .16, .06, -1]), antebraco=R @ G([s * .10, -.20, -1])); mao(p, l, R @ G([s * .03, -.12, -1]), R @ G([-s * .92, .30, 0])); dedos(p, l, {'indicador': (14, 20, 10), 'medio': (18, 26, 13), 'anelar': (22, 30, 15), 'minimo': (25, 32, 16)}, (10, 8, 8, 0))
+    chao(p, z); m = .5 * (p.junta('pe.L') + p.junta('pe.R')); p.base = (p.base[0], p.base[1] + G([xy[0] - m[0], xy[1] - m[1], 0])); p.T = None; return p
+
+
+def alcanca(p, l, punho, cotovelo=(0, 0, -1)):
+    """acha o cotovelo para o punho chegar em 'punho' (duas barras); 'cotovelo' diz para que lado ele aponta"""
+    s, e, w = p.junta(f'braco.{l}'), p.junta(f'antebraco.{l}'), p.junta(f'mao.{l}'); a, b = np.linalg.norm(e - s), np.linalg.norm(w - e); v = G(punho, float) - s; D0 = np.linalg.norm(v); D = np.clip(D0, abs(a - b) + 5, .996 * (a + b)); u = v / D0; x = (a * a - b * b + D * D) / (2 * D); h = np.sqrt(max(a * a - x * x, 0)); k = G(cotovelo, float); k = k - (k @ u) * u; k /= np.linalg.norm(k); E = s + u * x + k * h; membro(p, l, braco=E - s, antebraco=s + u * D - E); return D0 - D
+
+
+def toca(p, l, alvo, fora, dedos_para, cotovelo=(0, 0, -1), folga=16., flex=14, polegar=(14, 10, 8, 0), abre=2, ponta=False):
+    """sem sair do lugar, estende o braço e pousa a palma (ou as polpas) em 'alvo'. Devolve quanto faltou de braço (mm)"""
+    n = G(fora, float); n /= np.linalg.norm(n); f = G(dedos_para, float); f = f - (f @ n) * n * (0 if ponta else 1); f /= np.linalg.norm(f); P_ = G(alvo, float) + n * folga; w = P_ - f * 80; falta = 0
+    for _ in range(4):
+        falta = alcanca(p, l, w, cotovelo); mao(p, l, f, -n); dedos(p, l, flex, polegar, abre=abre); c = .5 * (p.junta(f'indicador3.{l}', True) + p.junta(f'medio3.{l}', True)) if ponta else .45 * p.junta(f'mao.{l}') + .55 * p.junta(f'medio1.{l}'); w = P_ - (c - p.junta(f'mao.{l}'))
+    return round(float(falta), 1)
+
+
+def esteto_ouvidos(d, alvo, n, barriga=(0, 0, -90)):
+    """estetoscópio em uso: peça na pele, tubo até as orelhas do médico"""
+    from instrumentos import peca_esteto, curva
+    n = G(n, float); n /= np.linalg.norm(n); oe, od = d.ponto('cabeca', G([80., -44, 1558])), d.ponto('cabeca', G([-80., -44, 1558])); fr = d.ponto('cabeca', G([0, -150., 1420])); y = d.ponto('torax2', G([0, -150., 1330])); a = G(alvo, float) + n * 11
+    m = .5 * (a + n * 60 + y) + G(barriga, float); return peca_esteto(alvo, n) + [('esteto', curva([a, a + n * 34, m, y, fr], 6.)), ('metal', curva([fr, .5 * (fr + oe) + (oe - od) * .16, oe], 4.2)), ('metal', curva([fr, .5 * (fr + od) + (od - oe) * .16, od], 4.2))]
+
+
+def sapatos(p, sola=26., folga=7.):
+    """sapato fechado: casca convexa do pé, um pouco maior, com sola"""
+    import trimesh
+    v, f = p.pele(); r = []
+    for l in 'LR':
+        w = sum((p.wp * (p.wi == p.ix[o])).sum(1) for o in (f'pe.{l}', f'artelhos.{l}')); q = v[(w > .5) & (p.a0[:, 2] < 92)]; c = q.mean(0); q = c + (q - c) * (1 + folga / 60.); q = np.vstack([q, q - G([0, 0, 1.]) * 4]); m = trimesh.convex.convex_hull(q); m = m.subdivide_to_size(16.); trimesh.smoothing.filter_laplacian(m, iterations=6); r.append(('sapato', (np.asarray(m.vertices, float), np.asarray(m.faces))))
+    return r
+P.CORES['sapato'] = ['#7C8790', '#525C66', '#363E47', '#23292F', '#121519']
