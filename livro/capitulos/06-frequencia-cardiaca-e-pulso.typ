@@ -27,7 +27,7 @@ Em um minuto, a artéria radial responde sete perguntas.
 
 === Como palpar
 
-#figura("frequencia-cardiaca-e-pulso-1")[Use as polpas do indicador e do médio. O polegar só apoia, no dorso do punho: ele tem pulso próprio e engana.]
+#figura("frequencia-cardiaca-e-pulso-1", largura: 100%)[Use as polpas do indicador e do médio. O polegar só apoia, no dorso do punho: ele tem pulso próprio e engana.]
 
 #fazer("Palpar o pulso radial")[
 + Mão do paciente com a palma para cima, apoiada.

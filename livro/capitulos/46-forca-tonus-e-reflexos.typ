@@ -84,7 +84,7 @@ O 4 é largo demais. O bíceps usa só *2%* da força para vencer a gravidade. Q
 
 Empurrar por dois segundos, quase todo mundo consegue. Sustentar é outra história. Tire a sua mão e ponha o *tempo* no lugar dela.
 
-#figura("forca-tonus-e-reflexos-1")[O tempo é que mede. O lado fraco desce antes do outro. No braço, repare na palma: ela *vira para dentro* enquanto cai.]
+#figura("forca-tonus-e-reflexos-1", largura: 100%)[O tempo é que mede. O lado fraco desce antes do outro. No braço, repare na palma: ela *vira para dentro* enquanto cai.]
 
 #sinal("Desvio em pronação (braços estendidos)",
   [Braços à frente, palmas para cima, olhos fechados. Um deles *desce e vira a palma para dentro*.],
@@ -146,7 +146,7 @@ Ele precisa estar *solto*. Quem está tenso resiste, e isso não é doença. Mov
 
 === Cinco pancadas
 
-#figura("forca-tonus-e-reflexos-2")[Cinco pontos, do braço ao pé. Eles estão em *alturas diferentes* da medula. Um reflexo apagado marca o andar da lesão. Os exaltados abaixo dele ficaram sem cavaleiro.]
+#figura("forca-tonus-e-reflexos-2", largura: 100%)[Cinco pontos, do braço ao pé. Eles estão em *alturas diferentes* da medula. Um reflexo apagado marca o andar da lesão. Os exaltados abaixo dele ficaram sem cavaleiro.]
 
 O martelo estica o músculo de repente, e ele responde. Por isso o segredo está em duas coisas: *músculo solto* e *um pouco esticado*. O golpe é curto, com o peso do martelo. Bata do lado direito e, em seguida, no mesmo ponto do esquerdo.
 

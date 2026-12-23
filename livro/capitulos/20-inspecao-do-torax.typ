@@ -53,7 +53,7 @@ Um achado sem endereço se perde. O mapa do tórax usa linhas verticais.
 
 #idx("linhas torácicas")
 
-#figura("inspecao-do-torax-1")[As linhas que dão endereço. Repare que o pulmão passa acima da clavícula e desce muito mais nas costas do que na frente.]
+#figura("inspecao-do-torax-1", largura: 100%)[As linhas que dão endereço. Repare que o pulmão passa acima da clavícula e desce muito mais nas costas do que na frente.]
 
 Onde o pulmão começa e termina? O ápice sobe cerca de *3 cm acima da clavícula*. A base, na expiração, fica na 6ª costela na frente, na 8ª ao lado e na altura da *10ª vértebra torácica* atrás. Na inspiração, ela desce pelo menos dois espaços.
 

@@ -42,7 +42,7 @@ O manguito é o pé. Os sons que surgem enquanto você solta são os *sons de Ko
 
 === Como medir do jeito certo
 
-#figura("pressao-arterial-1")[Três detalhes decidem o número: braço apoiado, manguito na altura do coração e estetoscópio na dobra do cotovelo, fora do manguito.]
+#figura("pressao-arterial-1", largura: 100%)[Três detalhes decidem o número: braço apoiado, manguito na altura do coração e estetoscópio na dobra do cotovelo, fora do manguito.]
 
 #fazer("Medir a pressão arterial")[
 + Repouso de 3 a 5 minutos, sentado, em lugar calmo. Bexiga vazia. Sem café, cigarro, álcool ou exercício na última hora.

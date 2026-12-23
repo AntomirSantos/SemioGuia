@@ -18,7 +18,7 @@ O pulso não é o sangue passando. É uma *onda de pressão* que corre pela pare
 
 === Onde encostar os dedos
 
-#figura("pulsos-arteriais-perifericos-1")[Os pontos, de cima para baixo. A figura mostra um lado por vez, mas o exame é sempre dos dois.]
+#figura("pulsos-arteriais-perifericos-1", largura: 100%)[Os pontos, de cima para baixo. A figura mostra um lado por vez, mas o exame é sempre dos dois.]
 
 #tabela("Os pulsos da rotina", (1fr, 1.9fr, 2fr),
   [Pulso], [Onde], [O truque],

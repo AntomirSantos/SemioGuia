@@ -36,7 +36,7 @@ Tudo aqui é *comparação*. Um frêmito só está diminuído em relação ao me
 + *Use sempre a mesma mão.* Direita, esquerda, desce, de novo. Do ápice até a base, nas costas, nos lados e na frente.
 ]
 
-#figura("palpacao-do-torax-1")[A escada das costas. O mesmo caminho serve para o frêmito, para a percussão e para a ausculta. Compare cada degrau com o do outro lado antes de descer.]
+#figura("palpacao-do-torax-1", largura: 100%)[A escada das costas. O mesmo caminho serve para o frêmito, para a percussão e para a ausculta. Compare cada degrau com o do outro lado antes de descer.]
 
 === A parede
 

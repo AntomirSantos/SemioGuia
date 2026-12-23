@@ -43,7 +43,7 @@ Em outros capítulos, o achado aumenta uma probabilidade. Na mão, ele muitas ve
   [O tendão que estica o dedo se soltou. A junta escapa pelo rasgo, *como um botão pela casa*.],
   [artrite reumatoide; trauma do dedo.])
 
-#figura("punho-e-mao-1")[Compare a junta do *meio*. No cisne, ela afunda para trás. Na botoeira, ela salta.]
+#figura("punho-e-mao-1", largura: 100%)[Compare a junta do *meio*. No cisne, ela afunda para trás. Na botoeira, ela salta.]
 
 #sinal("Nódulos de Heberden e de Bouchard",
   [Caroços *duros* que não doem. Na *ponta*, Heberden. No *meio*, Bouchard.],

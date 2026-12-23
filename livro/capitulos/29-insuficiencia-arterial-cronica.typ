@@ -44,7 +44,7 @@ Dor de repouso é sinal de extrema gravidade: *a perna corre risco de gangrena*.
 
 A figura mostra o truque do exame. Levantar a perna tira o pouco sangue que havia. Baixar a perna o devolve de uma vez.
 
-#figura("insuficiencia-arterial-cronica-1")[À esquerda, a perna erguida empalidece. À direita, pendurada, fica vermelho-escura. Compare sempre com a outra perna.]
+#figura("insuficiencia-arterial-cronica-1", largura: 100%)[À esquerda, a perna erguida empalidece. À direita, pendurada, fica vermelho-escura. Compare sempre com a outra perna.]
 
 #fazer("Examinar a perna com pouco sangue")[
 + *Deitado, as duas pernas descobertas*, numa sala nem fria nem quente.
@@ -98,7 +98,7 @@ A doença prefere três trechos. Junte *onde dói* com *que pulso falta*:
 
 === A ferida diz de onde veio
 
-#figura("insuficiencia-arterial-cronica-2")[Dois endereços. A ferida arterial procura a ponta e os pontos de apoio. A venosa mora acima do tornozelo, do lado de dentro.]
+#figura("insuficiencia-arterial-cronica-2", largura: 100%)[Dois endereços. A ferida arterial procura a ponta e os pontos de apoio. A venosa mora acima do tornozelo, do lado de dentro.]
 
 #tabela("Ferida arterial ou venosa?", (1fr, 1.7fr, 1.7fr),
   [Pergunte], [Arterial], [Venosa],

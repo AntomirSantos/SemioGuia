@@ -87,7 +87,7 @@ A última linha é a única que *afasta* com força. Ela diz que a dor é da par
 
 Trace uma linha do umbigo até a ponta do osso da bacia, à direita. O *ponto de McBurney* fica a um terço dela, do lado do osso. Dor máxima ali aumenta um pouco a probabilidade de apendicite (RV 3,4). #idx("ponto de McBurney", "apendicite aguda")
 
-#figura("abdome-agudo-e-sinais-peritoneais-1")[Os endereços dos sinais. Siga a seta do sinal de Rovsing: a mão aperta de um lado, e a dor responde do outro.]
+#figura("abdome-agudo-e-sinais-peritoneais-1", largura: 100%)[Os endereços dos sinais. Siga a seta do sinal de Rovsing: a mão aperta de um lado, e a dor responde do outro.]
 
 O apêndice encosta em lugares diferentes, e cada manobra o procura de um jeito:
 

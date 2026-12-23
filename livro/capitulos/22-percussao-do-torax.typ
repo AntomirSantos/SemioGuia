@@ -60,7 +60,7 @@ Como aprender a diferença? Treine em você. Percuta o lado direito do peito, na
 
 O tórax normal não soa igual em todo lugar. Quem não conhece o mapa chama anatomia de doença.
 
-#figura("percussao-do-torax-1")[As zonas normais da frente do tórax. Olhe o que muda da direita para a esquerda: de um lado o fígado cala, do outro o estômago ressoa.]
+#figura("percussao-do-torax-1", largura: 100%)[As zonas normais da frente do tórax. Olhe o que muda da direita para a esquerda: de um lado o fígado cala, do outro o estômago ressoa.]
 
 - *Acima das clavículas:* claro, até uns 3 cm. O pulmão sobe até ali.
 - *À direita, na frente:* claro até o 4º espaço. Depois fica submaciço, e o *fígado* aparece no 5º ou 6º espaço.

@@ -17,7 +17,7 @@ O mapa tem exceções. A doença às vezes pula um posto ou anda na contramão. 
 
 === O mapa das cadeias
 
-#figura("linfonodos-1")[As nove regiões que a sua mão alcança. Olhe duas em especial, a supraclavicular (5) e a epitrocleana (7): em gente saudável, raramente se palpa algo ali.]
+#figura("linfonodos-1", largura: 100%)[As nove regiões que a sua mão alcança. Olhe duas em especial, a supraclavicular (5) e a epitrocleana (7): em gente saudável, raramente se palpa algo ali.]
 
 #tabela("Achou aqui? Procure a causa ali", (1.35fr, 1.75fr, 2.1fr),
   [Cadeia], [Onde fica], [O que ela drena],

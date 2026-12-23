@@ -219,6 +219,10 @@ def _():
 
 import esquemas  # noqa: E402,F401
 import graficos  # noqa: E402,F401
+import mapas  # noqa: E402,F401
+import rostos  # noqa: E402,F401
+import membros  # noqa: E402,F401
+import posturas  # noqa: E402,F401
 
 if __name__ == '__main__':
     aqui = os.path.dirname(os.path.abspath(__file__))

@@ -141,7 +141,7 @@ Dois achados que passam batido. *Amígdala bem maior de um lado só* pode ser li
 
 Três toques de dois segundos separam as causas de dor.
 
-#figura("boca-nariz-e-ouvidos-1")[Puxe a orelha, aperte o trago e palpe o osso de trás. Repare que os dois primeiros testam o conduto, e o terceiro testa a mastoide.]
+#figura("boca-nariz-e-ouvidos-1", largura: 100%)[Puxe a orelha, aperte o trago e palpe o osso de trás. Repare que os dois primeiros testam o conduto, e o terceiro testa a mastoide.]
 
 #tabela("Dor de ouvido: o que dói quando você toca?", (1.7fr, 1.5fr, 1.7fr),
   [Gesto], [Dói], [Não dói],

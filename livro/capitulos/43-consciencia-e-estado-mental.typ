@@ -55,7 +55,7 @@ Por que a unha? Porque apertar acima do olho pode fazer a pessoa *fechar os olho
 
 O total vai de *3 a 15*. Não existe zero.
 
-#figura("consciencia-e-estado-mental-1")[As duas posturas, vistas de cima. Na *flexão anormal*, os antebraços se fecham sobre o tronco: é a decorticação. Na *extensão*, os quatro membros se esticam: é a descerebração.]
+#figura("consciencia-e-estado-mental-1", largura: 100%)[As duas posturas, vistas de cima. Na *flexão anormal*, os antebraços se fecham sobre o tronco: é a decorticação. Na *extensão*, os quatro membros se esticam: é a descerebração.]
 #idx("decorticação", "descerebração")
 
 === O total sozinho engana

@@ -53,7 +53,7 @@ Não decore nomes de grupo. Responda duas perguntas, *sente* e *mexe*, e leia a 
   [*Perdida*], [Nada], [Nada, acima do pé], [Azul fixo, pele de mármore, músculo travado],
 )
 
-#figura("isquemia-aguda-e-aneurismas-1")[À esquerda, a perna que ainda se salva: perdeu a sensibilidade além dos dedos, mas o tornozelo se move. À direita, a que não volta.]
+#figura("isquemia-aguda-e-aneurismas-1", largura: 100%)[À esquerda, a perna que ainda se salva: perdeu a sensibilidade além dos dedos, mas o tornozelo se move. À direita, a que não volta.]
 
 #alarme("Pálida, fria, sem pulso, de repente")[
 *O exame físico basta para o diagnóstico.* Chame o cirurgião vascular agora, com hora de início, nível do pulso, sensibilidade e movimento. Se a tomografia não está à mão, *não espere por ela*: a demora custa a perna. #conferir[Enquanto isso: analgesia forte, heparina se não houver contraindicação, perna na horizontal, protegida do frio, sem bolsa quente.]

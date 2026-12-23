@@ -71,7 +71,7 @@ Se a palidez é de um segmento só, pense em artéria obstruída. Por isso a com
 
 E onde olhar? A melanina cobre a cor do sangue. Em pessoas pardas e negras, procure nas palmas, nas plantas e nas mucosas. Em qualquer pessoa, porém, um lugar rende mais do que todos: a borda da pálpebra inferior.
 
-#figura("pele-mucosas-e-faneros-1")[Um olho, duas perguntas. A icterícia se procura na superfície do globo (1). A palidez, na borda da pálpebra virada para fora (2), comparada com a parte mais funda (3).]
+#figura("pele-mucosas-e-faneros-1", largura: 100%)[Um olho, duas perguntas. A icterícia se procura na superfície do globo (1). A palidez, na borda da pálpebra virada para fora (2), comparada com a parte mais funda (3).]
 
 #sinal("Palidez da rima conjuntival",
   [Puxe de leve a pálpebra inferior. No normal há *duas cores*: a borda, chamada rima, é vermelha; a parte perto do globo é mais pálida. Há palidez quando *esse contraste some*.],

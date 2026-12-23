@@ -24,7 +24,7 @@ E por isso o pé se examina *com o corpo em cima dele*. Deitado, o arco parece n
 )
 #idx("pé plano", "pé cavo", "hálux valgo", "joanete")
 
-#figura("tornozelo-pe-e-padroes-articulares-1")[Olhe o vão entre o arco e o chão. No pé plano ele quase some. No cavo, dobra. Nenhum dos dois aparece com o paciente deitado.]
+#figura("tornozelo-pe-e-padroes-articulares-1", largura: 100%)[Olhe o vão entre o arco e o chão. No pé plano ele quase some. No cavo, dobra. Nenhum dos dois aparece com o paciente deitado.]
 
 #fazer("Examinar tornozelo e pé")[
 + *De pé, por trás e pela frente:* arco, calcanhar, dedão.

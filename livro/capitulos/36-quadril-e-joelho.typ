@@ -97,7 +97,7 @@ Puxe um cinto de segurança com força. Ele trava *seco*. Um ligamento inteiro t
   [Presente, aumenta muito a probabilidade de ruptura (RV 13,6). *Ausente, engana:* com o joelho inchado e o músculo contraído, a gaveta emperra.],
   [ruptura do ligamento cruzado anterior.])
 
-#figura("quadril-e-joelho-1", onde: "aqui")[A força é a mesma. Só muda o ângulo. A 20°, nem o inchaço, nem o músculo, nem o menisco seguram a perna.]
+#figura("quadril-e-joelho-1", largura: 100%, onde: "aqui")[A força é a mesma. Só muda o ângulo. A 20°, nem o inchaço, nem o músculo, nem o menisco seguram a perna.]
 
 #sinal("Teste da gaveta posterior",
   [Joelho a 90°. Agora *empurre para trás*. A perna afunda.],

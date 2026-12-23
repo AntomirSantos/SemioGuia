@@ -61,7 +61,7 @@ Uma coluna desviada pode ser só postura. A *inclinação para a frente* decide.
 - *A curva some quando você calça a perna mais curta:* é *compensação*. Desconfie quando a bacia está desnivelada.
 - *Sobe uma corcova de um lado:* escoliose *estruturada*. As vértebras rodaram e empurram as costelas. A corcova é a *gibosidade*, sempre do lado convexo, o da barriga da curva.
 
-#figura("coluna-vertebral-1")[À esquerda, as curvas de perfil. À direita, o tronco inclinado: a coluna que roda levanta uma *corcova* de um lado só.]
+#figura("coluna-vertebral-1", largura: 100%)[À esquerda, as curvas de perfil. À direita, o tronco inclinado: a coluna que roda levanta uma *corcova* de um lado só.]
 
 Ela aparece mais em meninas, dos 11 anos até o fim do crescimento. *Quanto mais nova a criança e mais alta a curva, pior.*
 

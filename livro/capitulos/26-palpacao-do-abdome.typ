@@ -67,7 +67,7 @@ Uma pergunta que quase ninguém faz. Aperte o ponto dolorido até doer de forma 
 + *Siga a borda* até o epigástrio.
 ]
 
-#figura("palpacao-do-abdome-1")[O caminho da mão, de baixo para cima. Quem começa colado nas costelas pode já estar em cima de um fígado enorme, sem perceber.]
+#figura("palpacao-do-abdome-1", largura: 100%)[O caminho da mão, de baixo para cima. Quem começa colado nas costelas pode já estar em cima de um fígado enorme, sem perceber.]
 
 #sinal("Borda hepática palpável",
   [Na inspiração, uma borda desce e toca os seus dedos, abaixo das costelas, à direita.],

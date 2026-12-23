@@ -33,7 +33,7 @@ Com essa imagem, a diferença mais importante do capítulo fica fácil.
 
 === Como medir
 
-#figura("temperatura-e-frequencia-respiratoria-1")[Os quatro locais. No Brasil, o padrão é a axila. Sempre anote onde mediu: o mesmo paciente tem números diferentes em cada ponto.]
+#figura("temperatura-e-frequencia-respiratoria-1", largura: 100%)[Os quatro locais. No Brasil, o padrão é a axila. Sempre anote onde mediu: o mesmo paciente tem números diferentes em cada ponto.]
 
 #tabela("Cada local tem a sua faixa normal", (1.2fr, 1.2fr, 2.4fr),
   [Local], [Faixa normal], [Cuidado],
@@ -119,7 +119,7 @@ Um número para o plantão: *25 irpm ou mais, de forma persistente*, separa melh
 
 === O desenho da respiração
 
-#figura("temperatura-e-frequencia-respiratoria-3", largura: 100%)[Cada onda é uma incursão. Esses desenhos só aparecem para quem observa o minuto inteiro.]
+#figura("temperatura-e-frequencia-respiratoria-3", largura: 100%, onde: "aqui")[Cada onda é uma incursão. Esses desenhos só aparecem para quem observa o minuto inteiro.]
 
 #sinal("Respiração de Cheyne-Stokes",
   [As incursões *crescem até um máximo e depois diminuem*, podendo chegar a uma pausa. Então o ciclo recomeça.],

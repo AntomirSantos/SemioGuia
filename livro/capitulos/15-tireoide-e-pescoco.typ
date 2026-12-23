@@ -24,7 +24,7 @@ Achar a tireoide depende de achar os vizinhos. Treine em você mesmo, agora, com
 + *Cartilagem cricoide:* um anel mais estreito, que quase só o dedo percebe.
 + *Anéis da traqueia.* O *istmo* da tireoide, a ponte entre os dois lobos, fica *logo abaixo da cricoide*. #idx("cartilagem cricoide")
 
-#figura("tireoide-e-pescoco-1")[Ache a cricoide e você achou a tireoide. Repare também no perfil: a linha entre a cricoide e o osso do peito deve ser reta.]
+#figura("tireoide-e-pescoco-1", largura: 100%)[Ache a cricoide e você achou a tireoide. Repare também no perfil: a linha entre a cricoide e o osso do peito deve ser reta.]
 
 Cada lobo tem de 4 a 5 cm de altura. Mas o pescoço das pessoas varia muito, e isso engana nos dois sentidos:
 

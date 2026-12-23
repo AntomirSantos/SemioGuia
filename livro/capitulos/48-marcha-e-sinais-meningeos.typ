@@ -35,7 +35,7 @@ A maca é a garagem. Força, reflexos e sensibilidade podem estar normais em que
 
 Por que os lados vêm primeiro? Porque *dor, articulação presa e fraqueza* costumam estragar um lado só. *Rigidez, cerebelo e propriocepção* estragam os dois. Você já cortou a lista pela metade.
 
-#figura("marcha-e-sinais-meningeos-1")[Quatro marchas, quatro peças. Compare *os dois lados* em cada desenho. Só na primeira eles são diferentes.]
+#figura("marcha-e-sinais-meningeos-1", largura: 100%)[Quatro marchas, quatro peças. Compare *os dois lados* em cada desenho. Só na primeira eles são diferentes.]
 
 === Um lado manca
 
@@ -135,7 +135,7 @@ Dobrar o pescoço puxa a corda por cima. Esticar a perna puxa por baixo. *Os tr�
 + *Tire a roupa e procure manchas roxas.* Meça a temperatura.
 ]
 
-#figura("marcha-e-sinais-meningeos-2")[As duas manobras puxam a mesma corda, uma por cima e outra por baixo. Olhe os *joelhos*: em uma, dobram sozinhos. Na outra, não deixam esticar.]
+#figura("marcha-e-sinais-meningeos-2", largura: 100%)[As duas manobras puxam a mesma corda, uma por cima e outra por baixo. Olhe os *joelhos*: em uma, dobram sozinhos. Na outra, não deixam esticar.]
 
 #sinal("Rigidez de nuca",
   [O pescoço *resiste sozinho*. O queixo não toca o peito.],

@@ -30,7 +30,7 @@ Por isso, no abdome, a ordem muda: *olhar, ouvir, percutir e só então palpar*.
 
 Para falar rápido, divida a barriga em *quatro quadrantes*, com uma cruz no umbigo. Para raciocinar, use as *nove regiões*. Cada uma cobre poucos órgãos. #idx("regiões do abdome", "quadrantes do abdome")
 
-#figura("inspecao-e-ausculta-do-abdome-1")[As nove regiões. Lembre que a direita do paciente fica à sua esquerda. Repare que os hipocôndrios ficam *atrás das costelas*.]
+#figura("inspecao-e-ausculta-do-abdome-1", largura: 100%)[As nove regiões. Lembre que a direita do paciente fica à sua esquerda. Repare que os hipocôndrios ficam *atrás das costelas*.]
 
 #tabela("O que mora em cada região", (1fr, 1fr, 1fr),
   [Direita do paciente], [Meio], [Esquerda do paciente],

@@ -66,7 +66,7 @@ Dois detalhes mudam o resultado. *Comece leve:* quem aperta forte logo de iníci
 
 === A axila confirma, mas não afasta
 
-#figura("exame-das-mamas-1")[Quatro quadrantes, a aréola e a cauda. O dedo só termina *dentro* da axila.]
+#figura("exame-das-mamas-1", largura: 100%)[Quatro quadrantes, a aréola e a cauda. O dedo só termina *dentro* da axila.]
 
 Gânglio *solto e elástico* não é suspeito por si. *Duro, preso, colado ao vizinho* é sinal de alarme (#ver("linfonodos")).
 

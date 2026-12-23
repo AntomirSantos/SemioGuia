@@ -62,7 +62,7 @@ Você já está conversando. Aproveite para ouvir *como* a pessoa fala. O defeit
 
 *Fácies* é o conjunto dos traços e da expressão do rosto. Algumas doenças desenham o rosto de um jeito que se reconhece da porta. #idx("fácies")
 
-#figura("ectoscopia-1")[Quatro exemplos em esquema. O que identifica é a combinação dos traços, nunca um detalhe sozinho.]
+#figura("ectoscopia-1", largura: 100%)[Quatro exemplos em esquema. O que identifica é a combinação dos traços, nunca um detalhe sozinho.]
 
 Dois cuidados antes da lista. Primeiro: *a maioria das pessoas não tem fácies nenhuma*. Se nada lembra um padrão, escreva "fácies atípica". Não invente. Segundo: mudança lenta passa despercebida por quem convive. Peça uma *foto antiga de documento* e olhe pais e irmãos. Traço de família não é doença.
 

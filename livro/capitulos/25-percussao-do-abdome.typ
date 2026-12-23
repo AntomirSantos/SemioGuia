@@ -44,7 +44,7 @@ A pergunta é sempre a mesma: *este som está no lugar certo?* Um surdo onde dev
 
 O limite de cima do fígado se acha com a percussão, *sobre as costelas*. O claro do pulmão vira surdo no *5º ou 6º espaço*, à direita. A borda de baixo se acha com a mão (#ver("palpacao-do-abdome")). A distância entre as duas é a *hepatimetria*. #idx("hepatimetria", "limite superior do fígado")
 
-#figura("percussao-do-abdome-1")[Dois pontos, uma medida. O de cima vem da percussão, sobre o tórax. O de baixo vem da palpação.]
+#figura("percussao-do-abdome-1", largura: 100%)[Dois pontos, uma medida. O de cima vem da percussão, sobre o tórax. O de baixo vem da palpação.]
 
 - *Na linha hemiclavicular:* de 6 a 12 cm.
 - *Na linha do esterno:* de 4 a 8 cm.

@@ -24,7 +24,7 @@ Comparar os dois é o gesto mais útil desta parte do livro. Ele diz *onde* proc
   [*Borda do inchaço*], [Nítida, respeita a junta], [Se espalha e se perde],
 )
 
-#figura("principios-do-exame-osteoarticular-1")[Siga a borda do inchaço com o dedo. Se ela acompanha a junta, há líquido ou membrana inflamada dentro. Se passa da margem, o problema é ao redor.]
+#figura("principios-do-exame-osteoarticular-1", largura: 100%)[Siga a borda do inchaço com o dedo. Se ela acompanha a junta, há líquido ou membrana inflamada dentro. Se passa da margem, o problema é ao redor.]
 
 === Dói ou inflama?
 
