@@ -63,6 +63,8 @@ referencias:
   - "Porto, Semiologia Médica, 8ª ed., Parte 12, Seção 5, cap. 117 (Doenças dos Testículos), criptorquidia como a mais comum das anormalidades do desenvolvimento sexual; distribuição aproximada de 50% no anel inguinal externo ou na parte superior da bolsa, 20% no canal inguinal, 10% intra-abdominais e 20% verdadeiramente ectópicos; migração espontânea da maioria nos dois primeiros anos de vida; risco de câncer testicular quatro a sete vezes maior; distinção do testículo retrátil, reconduzível à bolsa"
   - "Semiologia Clínica, 1ª ed., cap. 17 (Exame das vias urinárias e sistema reprodutor masculino), inspeção do pênis com retração do prepúcio como passo indispensável; inspeção do meato entre o indicador e o polegar; palpação delicada dos testículos entre as pontas dos dedos das duas mãos; áreas endurecidas como suspeita de neoplasia; escroto agudo com torção, orquiepididimite, infarto e trauma como diferenciais; sinais de Brunzel, Angell e Ger, mancha azul da torção do apêndice testicular, sinal de Prehn presente apenas na orquiepididimite e reflexo cremastérico geralmente abolido na torção; exame das hérnias inguinais iniciado em posição ortostática, com observação em repouso e durante a manobra de Valsalva; cordão espermático avaliado de pé; transiluminação das massas císticas"
   - "Semiologia Clínica, 1ª ed., cap. 2 (Comunicação clínica), seção sobre o acolhimento, entre os cuidados ao receber qualquer paciente, perguntar se deseja a presença do acompanhante"
+  - "American Urological Association, diretriz Evaluation and Treatment of Cryptorchidism, encaminhamento ao especialista do lactente cujo testículo não desceu até os 6 meses de idade corrigida"
+  - "American Family Physician, outubro de 2023, Cryptorchidism, descida espontânea em geral completa até os 6 meses e improvável depois dessa idade"
 revisao: ok
 ---
 
@@ -423,7 +425,7 @@ texto: |
   - **Ectopia testicular**: o testículo migrou para **fora do trajeto**, inguinal superficial (a mais comum), perineal, crural, pubiana, peniana. Na localização femoral, confunde-se com hérnia ou linfonodo; a identidade se confirma pelas características do próprio testículo à palpação: ovoide, liso, elástico, ligeiramente doloroso.
   - **Testículo retrátil** (pseudocriptorquidia): sobe ao canal pela contração intermitente do cremaster, mas **pode ser reconduzido à bolsa** por manobras, o criptorquídico, não. É a distinção que evita cirurgia em criança normal.
 
-  Dois dados completam o raciocínio: a maioria dos testículos fora de posição **migra espontaneamente nos dois primeiros anos de vida**; e o que não desce carrega risco de **câncer testicular quatro a sete vezes maior**, a ponte com o alarme deste tópico, além do risco de infertilidade. À inspeção, a bolsa do lado vazio é hipotrófica, com pregas apagadas.
+  Dois dados completam o raciocínio: a maioria dos testículos fora de posição **desce sozinha nos primeiros seis meses de vida**, e o que continua fora da bolsa aos 6 meses (idade corrigida) é encaminhado ao especialista; e o que não desce carrega risco de **câncer testicular quatro a sete vezes maior**, a ponte com o alarme deste tópico, além do risco de infertilidade. À inspeção, a bolsa do lado vazio é hipotrófica, com pregas apagadas.
 
   **O que mora em outro tópico:** o exame da genitália na infância, o desenvolvimento puberal e os estágios de Tanner são ensinados no tópico Do recém-nascido ao adolescente, do sistema Semiologia da criança, o mesmo destino que o capítulo de mamas aponta.
 :::
@@ -545,7 +547,7 @@ perguntas:
       - "Ectopia testicular inguinal superficial, porque o testículo palpável fora da bolsa está, por definição, fora do trajeto de descida e essa é a apresentação mais comum das ectopias"
       - "Anorquia unilateral com estrutura inguinal de outra natureza simulando gônada"
     corretaIndex: 0
-    explicacao: "A distinção é palpatória: o testículo retrátil ou migratório ascende ao conduto inguinal pela contração intermitente do cremaster e pode ser reconduzido à bolsa por manobras; o criptorquídico, não. A criptorquidia é a parada no trajeto normal de descida (50% no anel externo ou parte alta da bolsa, 20% no canal, 10% intra-abdominais); a ectopia é a migração para fora do trajeto. A maioria dos testículos fora de posição migra espontaneamente nos dois primeiros anos, mas o que fica retido carrega risco de câncer quatro a sete vezes maior."
+    explicacao: "A distinção é palpatória: o testículo retrátil ou migratório ascende ao conduto inguinal pela contração intermitente do cremaster e pode ser reconduzido à bolsa por manobras; o criptorquídico, não. A criptorquidia é a parada no trajeto normal de descida (50% no anel externo ou parte alta da bolsa, 20% no canal, 10% intra-abdominais); a ectopia é a migração para fora do trajeto. A maioria dos testículos fora de posição desce sozinha nos primeiros seis meses; o que fica retido depois disso é encaminhado, e carrega risco de câncer quatro a sete vezes maior."
   - id: gu-genitalia-6
     enunciado: Idoso com hérnia inguinal conhecida procura a emergência porque, há seis horas, a tumoração parou de reduzir e dói intensamente. Há náuseas e cólicas. À palpação, o tumor herniário está duro, tenso e dolorido. O que esse quadro representa?
     alternativas:

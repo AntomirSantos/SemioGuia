@@ -15,8 +15,8 @@ A pergunta deste capítulo é uma só: *cedo demais, na hora ou tarde demais?* #
   [O que acontece], [Na hora], [Fora da hora],
   [*A moleira de trás fecha*], [2 meses], [Muito aberta: pense em tireoide],
   [*O Moro some*], [5 a 6 meses], [Fraco ao nascer: veja o conjunto],
+  [*O testículo está na bolsa*], [Até 6 meses], [Continua fora: encaminhe],
   [*A moleira da frente fecha*], [18 meses], [Cresce ou estufa: pressão alta],
-  [*O testículo está na bolsa*], [Até 2 anos], [Continua fora: encaminhe],
   [*Broto da mama*], [8 a 13 anos], [Antes ou depois: investigue],
   [*Testículo cresce*], [9 a 14 anos], [Antes ou depois: investigue],
   [*Primeira menstruação*], [9 a 16 anos], [Média de 12,2 anos],
@@ -89,7 +89,7 @@ Quem procura o coração do bebê no lugar do adulto *inventa coração grande*.
 
 === O testículo desce sozinho, até certa hora
 
-Um testículo fora da bolsa no bebê assusta. A grande maioria *desce sozinha nos dois primeiros anos*. Procure de novo em toda consulta, e anote. *Não desceu? Encaminhe.* #conferir[As diretrizes atuais de urologia não esperam os 2 anos: pedem a avaliação do cirurgião a partir dos 6 meses.]
+Um testículo fora da bolsa no bebê assusta. A maioria *desce sozinha nos primeiros 6 meses*. Procure de novo em toda consulta, e anote. *Chegou aos 6 meses e não desceu? Encaminhe ao especialista.* Depois dessa idade, descer sozinho é raro. No prematuro, conte os 6 meses a partir da data em que ele deveria ter nascido: é a *idade corrigida*.
 
 A técnica, e como saber se ele só sobe e desce, estão no #ver("genitalia-masculina-e-hernias"). #idx("criptorquidia, calendário da")
 

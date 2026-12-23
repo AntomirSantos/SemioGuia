@@ -209,6 +209,8 @@ O conteúdo foi escrito com as palavras do livro, a partir destas obras e docume
     [Diretriz Brasileira de Hipertensão Arterial, 2025 (SBC, SBH e SBN).],
     [Sociedade Brasileira de Pediatria. Documento Científico nº 206: Abordagem da Febre Aguda em Pediatria e Reflexões sobre a Febre nas Arboviroses, 2025.],
     [Ewing JA. Detecting alcoholism: the CAGE questionnaire. _JAMA_, 1984.],
+    [American Urological Association. _Evaluation and Treatment of Cryptorchidism_, diretriz.],
+    [_Cryptorchidism_. _American Family Physician_, outubro de 2023.],
     [HF_Lung_V1, base aberta de sons respiratórios (CC BY 4.0).],
     [CirCor DigiScope Phonocardiogram Dataset, PhysioNet, sons cardíacos (ODC-BY 1.0).],
   )

@@ -168,7 +168,7 @@ A idade típica é a puberdade, *dos 10 aos 15 anos*. Depois dos 35, é rara.
 - *Errou o caminho (ectopia).* Foi parar embaixo da pele da virilha, no períneo ou na coxa.
 - *Sobe e volta (retrátil).* O músculo o puxa, mas *a mão o traz de volta*. Reconhecer isso evita uma cirurgia sem motivo.
 
-A maioria dos que estão fora do lugar desce sozinha *até os 2 anos*. O que fica retido tem mais risco de câncer e de infertilidade.
+A maioria dos que estão fora do lugar desce sozinha *até os 6 meses*. Continua fora nessa idade? *Encaminhe.* O que fica retido tem mais risco de câncer e de infertilidade.
 ]
 #idx("criptorquidia", "testículo retrátil")
 
