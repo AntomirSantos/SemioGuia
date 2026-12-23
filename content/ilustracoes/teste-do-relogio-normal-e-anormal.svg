@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-    <text x="10" y="13">Teste do relógio — normal × anormal</text>
+    <text x="10" y="13">Teste do relógio: normal × anormal</text>
   </g>
   <g font-family="sans-serif" font-size="8" fill="currentColor" stroke="none" text-anchor="middle">
     <text x="80" y="32">normal</text>
@@ -45,7 +45,7 @@
   <g font-family="sans-serif" font-size="7" fill="currentColor" stroke="none" text-anchor="middle">
     <text x="80" y="176">números em ordem horária, junto à borda;</text>
     <text x="80" y="185">ponteiros marcando 8h20</text>
-    <text x="240" y="176">rotação anti-horária dos números —</text>
+    <text x="240" y="176">rotação anti-horária dos números,</text>
     <text x="240" y="185">um dos padrões anormais</text>
   </g>
   <g font-family="sans-serif" font-size="7" fill="currentColor" stroke="none">

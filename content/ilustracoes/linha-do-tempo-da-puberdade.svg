@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-    <text x="10" y="13">Linha do tempo da puberdade — idades em anos</text>
+    <text x="10" y="13">Linha do tempo da puberdade (idades em anos)</text>
   </g>
   <path d="M 36 168.0 L 308 168.0" stroke-width="1.4" />
   <path d="M 302 164.0 L 308 168.0 L 302 172.0" stroke-width="1.2" />
@@ -31,9 +31,9 @@
   <circle cx="195.25" cy="146.0" r="3" fill="currentColor" stroke="none" />
   <circle cx="247.25" cy="146.0" r="3" fill="currentColor" stroke="none" />
   <g font-family="sans-serif" font-size="7" fill="currentColor" stroke="none">
-    <text x="36" y="54.0">broto mamário · janela 8–13 (média 9,7)</text>
-    <text x="68.5" y="78.0">menarca · 9–16 (média 12,2)</text>
-    <text x="68.5" y="116.0">aumento testicular · janela 9–14 (média 10,9)</text>
+    <text x="36" y="54.0">broto mamário · janela 8 a 13 (média 9,7)</text>
+    <text x="68.5" y="78.0">menarca · 9 a 16 (média 12,2)</text>
+    <text x="68.5" y="116.0">aumento testicular · janela 9 a 14 (média 10,9)</text>
     <text x="162.75" y="140.0" text-anchor="middle">pelos pubianos</text>
     <text x="195.25" y="158.0" text-anchor="middle">axilares</text>
     <text x="247.25" y="140.0" text-anchor="middle">faciais</text>

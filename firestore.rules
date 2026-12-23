@@ -1,6 +1,6 @@
 rules_version = '2';
 
-// SemioGuia — regras de segurança do Firestore.
+// SemioGuia: regras de segurança do Firestore.
 //
 // Princípios (spec §4):
 //  - Negar por padrão: só existem `match` dentro de `users/{uid}/…`. O
@@ -21,7 +21,7 @@ rules_version = '2';
 // mudança neste arquivo, ANTES de publicar.
 //
 // Publicar: npx firebase-tools deploy --only firestore:rules (o AUTOR, na
-// máquina dele — nunca no CI).
+// máquina dele, nunca no CI).
 
 service cloud.firestore {
   match /databases/{database}/documents {
@@ -84,13 +84,13 @@ service cloud.firestore {
     }
 
     // ----------------------------------------------------------------
-    // users/{uid}/perfil/dados — { email: string, criadoEm: int }
+    // users/{uid}/perfil/dados: { email: string, criadoEm: int }
     // Documento ÚNICO e de id fixo (`dados`): o perfil não é uma lista.
     // ----------------------------------------------------------------
     match /users/{uid}/perfil/dados {
 
       // O e-mail é o único dado pessoal guardado: a autoridade é o token do
-      // Auth, nunca o cliente. Exige a claim `email` — o app só habilita
+      // Auth, nunca o cliente. Exige a claim `email`: o app só habilita
       // e-mail/senha e Google, ambos com e-mail. NÃO ative "Login anônimo"
       // no console: tokens sem a claim não gravam perfil (por desenho).
       function emailDaConta() {
@@ -114,7 +114,7 @@ service cloud.firestore {
     }
 
     // ----------------------------------------------------------------
-    // users/{uid}/estudados/{topicoId} — { valor: bool, atualizadoEm: int }
+    // users/{uid}/estudados/{topicoId}: { valor: bool, atualizadoEm: int }
     // O id do documento é a chave do tópico codificada pelo cliente
     // (ids de tópico contêm '/', que não pode aparecer em id de documento).
     // ----------------------------------------------------------------
@@ -126,7 +126,7 @@ service cloud.firestore {
     }
 
     // ----------------------------------------------------------------
-    // users/{uid}/favoritos/{topicoId} — idem estudados
+    // users/{uid}/favoritos/{topicoId}: idem estudados
     // ----------------------------------------------------------------
     match /users/{uid}/favoritos/{topicoId} {
       allow read: if dono(uid);
@@ -136,7 +136,7 @@ service cloud.firestore {
     }
 
     // ----------------------------------------------------------------
-    // users/{uid}/itensRevisao/{itemId} — espelho de ItemRevisao (SM-2)
+    // users/{uid}/itensRevisao/{itemId}: espelho de ItemRevisao (SM-2)
     // ----------------------------------------------------------------
     match /users/{uid}/itensRevisao/{itemId} {
 
@@ -179,7 +179,7 @@ service cloud.firestore {
     }
 
     // ----------------------------------------------------------------
-    // users/{uid}/respostas/{chave} — histórico IMUTÁVEL
+    // users/{uid}/respostas/{chave}: histórico IMUTÁVEL
     // (chave = perguntaId_respondidaEm, montada pelo cliente)
     // ----------------------------------------------------------------
     match /users/{uid}/respostas/{chave} {
@@ -201,7 +201,7 @@ service cloud.firestore {
     }
 
     // ----------------------------------------------------------------
-    // users/{uid}/conclusoesCasos/{chave} — histórico IMUTÁVEL
+    // users/{uid}/conclusoesCasos/{chave}: histórico IMUTÁVEL
     // (chave = casoId_concluidaEm)
     // ----------------------------------------------------------------
     match /users/{uid}/conclusoesCasos/{chave} {
@@ -224,7 +224,7 @@ service cloud.firestore {
     }
 
     // ----------------------------------------------------------------
-    // users/{uid}/prefs/{chave} — { valor: string <= 100, atualizadoEm: int }
+    // users/{uid}/prefs/{chave}: { valor: string <= 100, atualizadoEm: int }
     // ----------------------------------------------------------------
     match /users/{uid}/prefs/{chave} {
 

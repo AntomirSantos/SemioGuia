@@ -1,4 +1,4 @@
-// Verificação das regras do Firestore contra o EMULADOR — opcional e LOCAL.
+// Verificação das regras do Firestore contra o EMULADOR: opcional e LOCAL.
 // NÃO faz parte da suíte do CI (o emulador precisa de Java e de download de
 // binários). Rode isto sempre que mexer em `firestore.rules`, junto com a
 // auditoria da skill `firebase-security-rules-auditor`.
@@ -10,7 +10,7 @@
 // (o `emulators:exec` já exporta FIRESTORE_EMULATOR_HOST; sem ele, cai na
 // porta 8087 do `firebase.json` do guia ou em FIRESTORE_EMULATOR_PORT.)
 //
-// O passo do SM-2 importa `src/revisao/sm2.ts` direto — daí o
+// O passo do SM-2 importa `src/revisao/sm2.ts` direto, daí o
 // `--experimental-strip-types` (Node 22.18+ faz type stripping).
 //
 // Guia e registro da auditoria: docs/firebase-setup.md
@@ -100,7 +100,7 @@ await t('favoritos create', () => assertSucceeds(setDoc(p(dono, 'favoritos', 'x'
 await t('itensRevisao create', () => assertSucceeds(setDoc(p(dono, 'itensRevisao', 'pa-1'), ITEM)));
 await t('itensRevisao update', () =>
   assertSucceeds(setDoc(p(dono, 'itensRevisao', 'pa-1'), { ...ITEM, repeticoes: 1, intervaloDias: 1, facilidade: 2.6 })));
-await t('facilidade inteira (3) aceita — SDK serializa como int', () =>
+await t('facilidade inteira (3) aceita: SDK serializa como int', () =>
   assertSucceeds(setDoc(p(dono, 'itensRevisao', 'pa-2'), { ...ITEM, id: 'pa-2', facilidade: 3 })));
 await t('item de checklist com id codificado', () =>
   assertSucceeds(
@@ -132,7 +132,7 @@ await t('item de checklist com id codificado', () =>
     );
   }
   // LIMITE CONHECIDO (bug de app, não das regras): no passo 14 `somarDias()`
-  // estoura o ano de 4 dígitos e `proximaRevisao` sai como '+032994-12' —
+  // estoura o ano de 4 dígitos e `proximaRevisao` sai como '+032994-12',
   // dado corrompido, negado pela validação de data. O conserto é em
   // src/revisao/sm2.ts (teto de facilidade / clamp de intervalo), não aqui.
   const passo14 = avaliar(atual, 5, '2026-08-22', '2026-08-22T00:00:00.000Z');
@@ -170,7 +170,7 @@ await t('anônimo não escreve', () => assertFails(setDoc(doc(anon, 'users', UID
 await t('documento pai users/{uid} negado', () => assertFails(setDoc(doc(dono, 'users', UID), { x: 1 })));
 // collectionGroup varre TODAS as contas: como não há `match` que case com um
 // grupo de coleção (só caminhos completos sob users/{uid}), é negado por
-// construção — para o atacante E para o próprio dono.
+// construção, para o atacante E para o próprio dono.
 await t('collectionGroup(respostas) negado ao atacante', () =>
   assertFails(getDocs(collectionGroup(outro, 'respostas'))));
 await t('collectionGroup(estudados) negado ao atacante', () =>

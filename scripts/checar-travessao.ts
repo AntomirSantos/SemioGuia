@@ -6,15 +6,17 @@ import { readdirSync, readFileSync, statSync } from 'fs';
 import { join } from 'path';
 
 const PROIBIDOS = /[—–]/;
-const RAIZES = ['content', 'src', 'docs', 'scripts', 'assets/sons'];
-const ARQUIVOS_SOLTOS = ['README.md', 'CHANGELOG.md', 'AGENTS.md'];
-const EXTENSOES = new Set(['.md', '.ts', '.tsx', '.py', '.json']);
+const RAIZES = ['content', 'src', 'docs', 'scripts', 'assets/sons', 'livro'];
+const ARQUIVOS_SOLTOS = ['README.md', 'CHANGELOG.md', 'AGENTS.md', 'firestore.rules'];
+const EXTENSOES = new Set(['.md', '.ts', '.tsx', '.py', '.json', '.mjs', '.svg', '.typ', '.yaml', '.html']);
+// saídas e arquivos de terceiros do livro, que não vão para o repositório
+const PASTAS_FORA = new Set(['gerado', 'fontes', 'dino', '__pycache__']);
 
 function* arquivos(dir: string): Generator<string> {
   for (const nome of readdirSync(dir)) {
     const caminho = join(dir, nome);
     if (statSync(caminho).isDirectory()) {
-      yield* arquivos(caminho);
+      if (!PASTAS_FORA.has(nome)) yield* arquivos(caminho);
     } else if (EXTENSOES.has(caminho.slice(caminho.lastIndexOf('.')))) {
       yield caminho;
     }

@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-    <text x="10" y="13">Roteiro do exame psíquico — as funções sucessivas</text>
+    <text x="10" y="13">Roteiro do exame psíquico: as funções sucessivas</text>
   </g>
   <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none">
-    <text x="10" y="28">1º · funções de base — alteradas, indicam disfunção</text>
+    <text x="10" y="28">1º · funções de base: alteradas, indicam disfunção</text>
     <text x="10" y="38">neurológica ou comprometem o resto do exame</text>
   </g>
   <path d="M 10 42 L 82 42 L 82 66 L 10 66 Z" stroke-width="1.2" />
@@ -22,7 +22,7 @@
     <text x="10" y="86">Semiologia Clínica inclui a memória neste primeiro grupo</text>
   </g>
   <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none">
-    <text x="10" y="97">2º · funções elaboradas — caixas divididas como os tópicos do guia</text>
+    <text x="10" y="97">2º · funções elaboradas: caixas divididas como os tópicos do guia</text>
   </g>
   <path d="M 10 102 L 106 102 L 106 126 L 10 126 Z" stroke-width="1.2" />
   <path d="M 112 102 L 208 102 L 208 126 L 112 126 Z" stroke-width="1.2" />
@@ -45,7 +45,7 @@
   <path d="M 14 170 L 296 170" stroke-width="1.6" />
   <path d="M 290 166 L 296 170 L 290 174" stroke-width="1.4" />
   <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none">
-    <text x="14" y="183">a entrevista — o exame acontece enquanto ela corre,</text>
+    <text x="14" y="183">a entrevista: o exame acontece enquanto ela corre,</text>
     <text x="14" y="193">não como interrogatório à parte</text>
   </g>
 </svg>
