@@ -1,4 +1,4 @@
-# SemioGuia: roteiro das imagens do livro
+# Guia de Semiologia: roteiro das imagens
 
 214 ilustrações para gerar no ChatGPT, no estilo do Mini Guia de ECG. Cada prompt já está completo: estilo, cena e formato. Copie o bloco inteiro e cole.
 

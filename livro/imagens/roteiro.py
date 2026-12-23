@@ -4,9 +4,9 @@
   python3 livro/imagens/roteiro.py
 
 Saídas:
-  livro/SemioGuia-prompts-imagens.md   roteiro completo, com um prompt pronto por figura
-  livro/SemioGuia-imagens-parte-1.md   metade das figuras, para anexar inteira no ChatGPT
-  livro/SemioGuia-imagens-parte-2.md   a outra metade
+  livro/Diagno-prompts-imagens.md   roteiro completo, com um prompt pronto por figura
+  livro/Diagno-imagens-parte-1.md   metade das figuras, para anexar inteira no ChatGPT
+  livro/Diagno-imagens-parte-2.md   a outra metade
   livro/gerado/imagens/dados.json      os mesmos dados, para a página (livro/imagens/pagina.html)
 
 Cada prompt = bloco de estilo + cena da ficha + formato. O título da figura fica fora do
@@ -171,7 +171,7 @@ def titulo_capitulo(n, caps):
 
 def markdown(lista, caps):
     q = Counter(x['lote'] for x in lista)
-    L = ['# SemioGuia: roteiro das imagens do livro', '',
+    L = ['# Guia de Semiologia: roteiro das imagens', '',
          f'{len(lista)} ilustrações para gerar no ChatGPT, no estilo do Mini Guia de ECG. '
          'Cada prompt já está completo: estilo, cena e formato. Copie o bloco inteiro e cole.', '',
          '## Como usar', '',
@@ -214,7 +214,7 @@ def metade(lista, caps, k, ini, fim):
     """
     total, lote = len(lista), lista[ini - 1:fim]
     q = Counter(x['lote'] for x in lote)
-    L = [f'# SemioGuia: imagens do livro, parte {k} de 2 (imagens {ini} a {fim})', '',
+    L = [f'# Guia de Semiologia: imagens, parte {k} de 2 (imagens {ini} a {fim})', '',
          '## Como usar', '',
          f'1. Abra uma conversa nova no ChatGPT, anexe este arquivo e escreva: "Siga as instruções do arquivo e comece pela imagem {ini}."',
          '2. Confira cada imagem com as perguntas que vêm com ela. Se algo saiu errado, use uma das frases de correção.',
@@ -258,9 +258,9 @@ def principal():
     meio = (len(lista) + 1) // 2
     for k, ini, fim in ((1, 1, meio), (2, meio + 1, len(lista))):
         texto = metade(lista, caps, k, ini, fim)
-        (LIVRO / f'SemioGuia-imagens-parte-{k}.md').write_text(texto, encoding='utf-8')
+        (LIVRO / f'Diagno-imagens-parte-{k}.md').write_text(texto, encoding='utf-8')
         print(f'parte {k}: imagens {ini} a {fim}, de {rotulo(lista[ini - 1]["n"])} a {rotulo(lista[fim - 1]["n"])}, {len(texto) // 1000} mil caracteres')
-    (LIVRO / 'SemioGuia-prompts-imagens.md').write_text(markdown(lista, caps), encoding='utf-8')
+    (LIVRO / 'Diagno-prompts-imagens.md').write_text(markdown(lista, caps), encoding='utf-8')
     saida = LIVRO / 'gerado' / 'imagens'
     saida.mkdir(parents=True, exist_ok=True)
     regs = [{'id': nome_arquivo(x['n']), 'n': x['n'], 't': x['t'], 'parte': parte_de(x['n']),

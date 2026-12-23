@@ -250,4 +250,4 @@ Mulher de 71 anos vem para a consulta antes da cirurgia do joelho esquerdo. Dói
 + *Leve para a vida:* a mancha estava no teto. O cano, em outro cômodo.
 ]
 
-#treino("quadril-e-joelho")
+#treino("quadril-e-joelho", justo: true)

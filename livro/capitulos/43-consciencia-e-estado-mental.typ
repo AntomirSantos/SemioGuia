@@ -251,4 +251,4 @@ Homem de 50 anos, achado na calçada, com cheiro forte de álcool. Está há tr�
 + *No telefone:* “olhos 2, fala 2, movimento 5 com dor na unha, lado direito parado, pupila esquerda grande”.
 ]
 
-#treino("consciencia-e-estado-mental")
+#treino("consciencia-e-estado-mental", justo: true)

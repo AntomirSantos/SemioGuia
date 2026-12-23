@@ -52,7 +52,7 @@ Quando a de cima cai, o nome é *ptose*. Três músculos ajudam a entender. O *e
   [Dono], [Como é a queda], [O que a pupila conta],
   [*Terceiro par*], [Acentuada, pode tapar o olho. O globo fica desviado para fora e para baixo], [Pode estar *grande* e reagir mal],
   [*Síndrome de Horner*], [Discreta. O olho se move bem], [*Pequena*],
-  [*Miastenia gravis*], [Dos dois lados, pior no fim do dia], [#conferir[Normal]. Quem decide é a queda que muda com a hora],
+  [*Miastenia gravis*], [Dos dois lados, pior no fim do dia], [#conferir[Pupila normal]. Quem decide é a queda que muda com a hora],
 )
 
 #alarme("Pálpebra caída que apareceu agora")[

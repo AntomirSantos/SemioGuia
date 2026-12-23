@@ -1,19 +1,25 @@
 # O livro: Guia de Semiologia
 
-Livro didático em PDF escrito a partir do conteúdo revisado do SemioGuia, no
-jeito de escrever do Mini Guia de ECG da Diagno. Não é impressão do app: cada
-capítulo é reescrito. O conteúdo de `content/` é a única fonte de fatos.
+Livro didático em PDF, material da Diagno, no jeito de escrever do Mini Guia de
+ECG. Cada capítulo foi reescrito para o papel. Os fatos vêm só do conteúdo
+revisado em `content/`. Por decisão do autor, o livro **não cita o SemioGuia nem
+o aplicativo** e não tem agenda de revisão nem carimbo de "a conferir": o que
+ainda pede olho médico sai em uma lista separada.
 
 ## Como gerar
 
 ```bash
 npm run build:content
-pip install typst pyyaml segno
-python3 livro/montar.py              # SemioGuia-livro.pdf na raiz
+pip install typst pyyaml pypdf
+python3 livro/figuras/desenhar.py    # redesenha os gráficos e esquemas (SVG)
+python3 livro/montar.py              # Diagno-Guia-de-Semiologia.pdf na raiz
+python3 livro/montar.py --lista      # a lista de conferência, só para o autor
 python3 livro/montar.py --so 17 18   # rascunho de alguns capítulos
 python3 livro/montar.py --etapa 1    # um volume só com as partes daquela etapa
-python3 livro/conferir.py            # sinais, números, blocos, travessão, RV
+python3 livro/conferir.py            # sinais, números, casos, blocos, travessão, RV
 ```
+
+`--png` também solta as páginas em imagem, em `livro/gerado/`.
 
 Ficam fora do Git, porque não são do repositório público:
 
@@ -21,16 +27,21 @@ Ficam fora do Git, porque não são do repositório público:
   e `@expo-google-fonts/source-serif-4`, licença OFL), arquivos `.ttf`.
 - `livro/dino/`: poses oficiais do Dino (`dino-apontando.png`, `dino-lupa.png`,
   `dino-jaleco.png`, `dino-pensando.png`), recortadas dos stories da Diagno.
-- `livro/gerado/` e `SemioGuia-livro.pdf`: saídas.
+- `livro/gerado/` e `Diagno-*.pdf`: saídas.
 
 Os ícones de `livro/icones/` são do Lucide (licença ISC).
 
 ## Ordem
 
 Quatro etapas: Compreender (partes 1 e 2), Interpretar (3 a 6), Reconhecer
-alterações (7 a 12) e Aplicar clinicamente (13). Os 55 capítulos seguem a ordem
-dos tópicos no app; `capitulos/NN-slug.typ` e `treino/NN-slug.yaml` usam o mesmo
-número e o mesmo slug.
+alterações (7 a 12) e Aplicar clinicamente (13). Os capítulos 1 a 55 seguem a
+ordem dos tópicos de `content/`. O 56 é o exame completo, e o 57 vai da queixa ao
+exame, com 30 fichas. `capitulos/NN-slug.typ` e `treino/NN-slug.yaml` usam o
+mesmo número e o mesmo slug. `casos.typ` traz os 67 casos de `content/casos/`,
+divididos em "pense antes" e "o raciocínio".
+
+`abertura.typ` tem o sumário e o "Antes de começar". `livro.typ` junta tudo, com
+gabarito comentado, índice de sinais, índice remissivo e referências.
 
 ## Receita do capítulo
 
@@ -44,29 +55,45 @@ número e o mesmo slug.
 Regras: você, voz ativa, frases com menos de 20 palavras, parágrafos de até 3 ou
 4 frases, sigla explicada na primeira vez, número com unidade, sem travessão,
 sem obra citada no corpo, segurança no texto principal (`#alarme`), avançado em
-`#alem`. Todo sinal do app vira um `#sinal` com o nome idêntico. Número ou
-critério que não esteja no app entra em `#conferir[...]` e sai na lista final.
-O que foi escrito para o livro sem marca no texto vai em `a-conferir.yaml` e sai
-na mesma lista. `abertura.typ` tem o sumário e o "Antes de começar"; `livro.typ`
-junta tudo, com gabarito, índices, pendências e referências.
+`#alem`. Todo sinal de `content/` vira um `#sinal` com o nome idêntico. Número ou
+critério que não esteja lá entra em `#conferir[...]`: no livro sai só o texto, e
+na lista do autor sai o trecho com a página. O que foi escrito para o livro sem
+marca no texto vai em `a-conferir.yaml` e sai na mesma lista.
 
 A RV é lida sempre pela mesma escala: acima de 10 aumenta muito, 5 a 10 bastante,
 2 a 5 um pouco, 1 a 2 quase não muda (e o espelho abaixo de 1: 0,1, 0,2 e 0,5).
-No treino, cada alternativa errada ganha o motivo do erro.
+No treino, cada alternativa errada ganha o motivo do erro. Se as últimas perguntas
+caírem sozinhas em outra página, use `#treino("...", justo: true)`.
+
+## Gráficos e esquemas
+
+As 66 figuras do livro são desenhadas em código, em SVG, com as cores da marca.
+Cada uma é uma função com `@fig(nome, largura, altura)` em `figuras/`:
+
+- `tracos.py`: cores, texto, linhas, setas e formas básicas.
+- `corpo.py`: tronco, costas, cabeça, perfil, órgãos, membros, mãos e pés. Cada
+  peça é desenhada em volta de (0, 0) e posta no lugar com `poe`.
+- `graficos.py` e `esquemas.py`: curvas, linhas do tempo, réguas e esquemas.
+- `mapas.py`, `rostos.py`, `membros.py` e `posturas.py`: os mapas do corpo.
+- `desenhar.py`: junta os módulos e grava os `.svg`. Módulo novo entra ali.
+
+O lado direito do paciente fica à esquerda da página, como no exame. Se existe um
+SVG com o nome da figura em `figuras/`, ele vale no lugar do desenho de `content/`.
+O desenho repete a legenda e o texto do capítulo: mudou um, confira os outros.
 
 ## Imagens
 
-As ilustrações anatômicas são geradas pelo autor no ChatGPT, no estilo de atlas
+As ilustrações em aquarela são geradas pelo autor no ChatGPT, no estilo de atlas
 do Mini Guia de ECG. O roteiro sai das fichas em `imagens/fichas/*.yaml`:
 
 ```bash
-python3 livro/imagens/roteiro.py     # SemioGuia-prompts-imagens.md e dados da página
+python3 livro/imagens/roteiro.py     # Diagno-prompts-imagens.md e dados da página
 ```
 
-Saem também `SemioGuia-imagens-parte-1.md` e `-parte-2.md`, com 107 imagens cada:
-o estilo aparece uma vez, com as regras para o ChatGPT, e o arquivo inteiro cabe
-em uma conversa. O roteiro completo repete o estilo em cada prompt, para copiar
-um por um.
+Saem também `Diagno-imagens-parte-1.md` e `-parte-2.md`, com 107 imagens cada: o
+estilo aparece uma vez, com as regras para o ChatGPT, e o arquivo inteiro cabe em
+uma conversa. O roteiro completo repete o estilo em cada prompt, para copiar um
+por um.
 
 Cada ficha tem número, título, lote (1 essencial, 2 reforço, 3 abertura),
 formato, cena e perguntas de conferência. O gerador junta o bloco de estilo, a

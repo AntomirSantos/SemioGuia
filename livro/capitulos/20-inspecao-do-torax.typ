@@ -246,4 +246,4 @@ Mulher de 34 anos, febre e falta de ar há três dias. Conta que menstrua muito 
 + *O próximo passo do exame:* você já sabe o lado. Agora, palpe, percuta e ausculte com uma pergunta na cabeça.
 ]
 
-#treino("inspecao-do-torax")
+#treino("inspecao-do-torax", justo: true)

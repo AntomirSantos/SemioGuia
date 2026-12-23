@@ -1,4 +1,4 @@
-# SemioGuia: imagens do livro, parte 2 de 2 (imagens 108 a 214)
+# Guia de Semiologia: imagens, parte 2 de 2 (imagens 108 a 214)
 
 ## Como usar
 

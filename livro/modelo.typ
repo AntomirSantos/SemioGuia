@@ -443,33 +443,35 @@
 #let mk(s) = eval(s, mode: "markup")
 #let letras = ("A", "B", "C", "D", "E")
 
-#let treino(id) = {
+// `justo` aperta um pouco as linhas, para as últimas perguntas não caírem sozinhas em outra página
+#let treino(id, justo: false) = {
   let t = treinos.at(id)
+  let (corpo, entre, antes, alt) = if justo { (9.2pt, .49em, 8pt, 3.4pt) } else { (9.35pt, .57em, 11pt, 4.6pt) }
   block(width: 100%, above: 1.9em, below: 1em, sticky: true, stroke: (bottom: .8pt + linha), inset: (bottom: 6pt), grid(columns: (1fr, 1.5cm), align: (left + horizon, right + bottom), {
     block(above: 0pt, below: 3pt, { icone("pencil", petroleo, tam: 12pt); h(5pt); text(font: "Nunito", weight: 900, size: 14.5pt, fill: petroleo)[Hora do treino] })
     text(font: "Nunito", size: 8.9pt, fill: cinza)[Responda antes de olhar. O gabarito comentado fica no fim do livro: toque no número da questão para ir até ele.]
   }, image("dino/dino-" + t.pose + ".png", height: 1.5cm)))
-  set text(font: "Nunito", size: 9.35pt, fill: tinta, hyphenate: false); set par(justify: false, leading: .57em, spacing: .6em)
+  set text(font: "Nunito", size: corpo, fill: tinta, hyphenate: false); set par(justify: false, leading: entre, spacing: .6em)
   for (i, q) in t.questoes.enumerate() {
-    block(above: 11pt, below: 0pt, breakable: false, {
+    block(above: antes, below: 0pt, breakable: false, {
       grid(columns: (15pt, 1fr), column-gutter: 4pt,
         link(label("gab-" + q.id), text(weight: 900, fill: coral-esc, str(i + 1) + ".")),
         [#text(weight: 800, mk(q.enunciado))#label("q-" + q.id)])
       for (k, a) in q.alternativas.enumerate() {
-        block(above: 4.6pt, below: 0pt, inset: (left: 19pt), grid(columns: (13pt, 1fr), text(weight: 800, fill: petroleo, letras.at(k) + ")"), mk(a.texto)))
+        block(above: alt, below: 0pt, inset: (left: 19pt), grid(columns: (13pt, 1fr), text(weight: 800, fill: petroleo, letras.at(k) + ")"), mk(a.texto)))
       }
     })
   }
   let abertas = {
     for (i, q) in t.abertas.enumerate() {
       let n = t.questoes.len() + i + 1
-      block(above: 8pt, below: 0pt, breakable: false, grid(columns: (15pt, 1fr), column-gutter: 4pt,
+      block(above: if justo { 6pt } else { 8pt }, below: 0pt, breakable: false, grid(columns: (15pt, 1fr), column-gutter: 4pt,
         link(label("gab-" + id + "-a" + str(i)), text(weight: 900, fill: coral-esc, str(n) + ".")),
         [#mk(q.pergunta)#label("q-" + id + "-a" + str(i))]))
     }
   }
   if t.abertas.len() > 0 {
-    block(above: 15pt, below: 0pt, sticky: true, { icone("message-circle", petroleo, tam: 10pt); h(4pt); rotulo("Explique com as suas palavras", petroleo) })
+    block(above: if justo { 11pt } else { 15pt }, below: 0pt, sticky: true, { icone("message-circle", petroleo, tam: 10pt); h(4pt); rotulo("Explique com as suas palavras", petroleo) })
     abertas
   }
 }

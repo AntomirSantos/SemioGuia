@@ -293,4 +293,4 @@ Homem de 71 anos. Tropeça há dois meses e já caiu duas vezes. Também não co
 + *Conduta:* #conferir[ressonância da coluna cervical com prioridade e avaliação do neurocirurgião. Nenhuma manipulação do pescoço.]
 ]
 
-#treino("forca-tonus-e-reflexos")
+#treino("forca-tonus-e-reflexos", justo: true)
