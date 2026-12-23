@@ -16,7 +16,7 @@ class Palco:
 
     def objeto(s, nome, v, f, cor, suave=0, **k):
         """mesa, maca, cadeira, régua: cor é o nome de uma paleta"""
-        c = Camada(); [c.junta(n_, v_, f_, suave) for n_, v_, f_ in (v if isinstance(v, list) else [(nome, v, f)])]; s.cam.append(dict(p=None, cam=c.fecha(), cor=cor, k=k)); return s
+        c = Camada(); [c.junta(q[0], q[1], q[2], suave, *q[3:4]) for q in (v if isinstance(v, list) else [(nome, v, f)])]; s.cam.append(dict(p=None, cam=c.fecha(), cor=cor, k=k)); return s
 
     def pinta(s, luz=True, amostras=16, peso=.5, lado=None, foco=None, some=None, escala=.6, am_fio=18, lapis=.07, hachura=.13):
         vs = [Vista(*s.cfg, s.W, s.H) for _ in s.cam]; Zs = [np.where(np.isfinite(z), z, -1e9) for z in (v.raios(c['cam'])[0] for v, c in zip(vs, s.cam))]; topo = np.max(Zs, 0); lado = LZ.lado_da_luz(s.vi) if lado is None else lado; T = None
@@ -33,7 +33,8 @@ class Palco:
                 if mais is not None: import maos; k['corpele'] = maos.soma(k.get('corpele'), mais)
                 pinta(s.F, v, p, c['cam'], vis=vis, some=so, **k)
             else:
-                Z, N, I = cena.mapas(v, c['cam'], max(1, int(1.6 * s.e))); cor = c['cor']; cena.pinta(s.F, v, Z, N, I, c['cam'].nomes, cor if callable(cor) else (lambda n, cor=cor: cor), vis=vis, some=so, lapis=k.get('lapis', .10), hachura=k.get('hachura', .16), linha=k.get('linha', .75), quina=k.get('quina', .5), forca_oc=.5)
+                Z, N, I = cena.mapas(v, c['cam'], max(1, int(1.6 * s.e))); cor = c['cor']
+                if (I >= 0).any(): cena.pinta(s.F, v, Z, N, I, c['cam'].nomes, cor if callable(cor) else (lambda n, cor=cor: cor), vis=vis, some=so, lapis=k.get('lapis', .10), hachura=k.get('hachura', .16), linha=k.get('linha', .75), quina=k.get('quina', .5), forca_oc=.5, corfun=(lambda c, T, A=v.A, g=k['corfun']: g(c, T, A)) if 'corfun' in k else None)
         cena.TOM.clear(); ms = [(c['cam'].v[j], c['cam'].f[j] - o) for c in s.cam for j, o in enumerate(np.cumsum([0] + [len(x) for x in c['cam'].v])[:-1])]
         for i, (X, esp, pelo), cor in s.fios:
             im = CP.renderiza(s.vi, X, ms, esp, cor=cor, lado=lado, pelo=pelo, amostras=am_fio); s.vi.A = vs[i].A; so = s.cam[i]['k'].get('some', some); CP.poe(s.F, s.vi, im, some=so, sombra=.14, fios=X[:len(X) - pelo] if pelo < len(X) else None, cor=cor)
