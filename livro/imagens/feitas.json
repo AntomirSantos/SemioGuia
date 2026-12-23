@@ -1,0 +1,13 @@
+{
+ "12": "pressao-arterial-1", "17": "frequencia-cardiaca-e-pulso-1", "20": "temperatura-e-frequencia-respiratoria-1", "28": "antropometria-e-hidratacao-1",
+ "34": "pele-mucosas-e-faneros-1", "40": "linfonodos-1", "41": "linfonodos-1", "48": "cranio-e-face-1", "52": "olhos-1", "60": "boca-nariz-e-ouvidos-1",
+ "61": "tireoide-e-pescoco-1", "63": "tireoide-e-pescoco-1", "67": "inspecao-e-palpacao-do-precordio-1", "69": "ausculta-cardiaca-1",
+ "76": "pulso-venoso-jugular-e-turgencia-1", "81": "inspecao-do-torax-1", "91": "percussao-do-torax-1", "96": "inspecao-e-ausculta-do-abdome-1",
+ "100": "percussao-do-abdome-1", "104": "palpacao-do-abdome-1", "110": "abdome-agudo-e-sinais-peritoneais-1", "115": "pulsos-arteriais-perifericos-1",
+ "118": "insuficiencia-arterial-cronica-1", "119": "insuficiencia-arterial-cronica-2", "126": "doenca-venosa-cronica-e-trombose-1",
+ "130": "isquemia-aguda-e-aneurismas-1", "134": "principios-do-exame-osteoarticular-1", "136": "coluna-vertebral-1", "142": "ombro-e-cotovelo-1",
+ "147": "punho-e-mao-1", "154": "quadril-e-joelho-1", "158": "tornozelo-pe-e-padroes-articulares-1", "167": "genitalia-masculina-e-hernias-1",
+ "171": "toque-retal-1", "174": "consciencia-e-estado-mental-1", "176": "pares-cranianos-i-a-vi-1", "178": "pares-cranianos-i-a-vi-2",
+ "183": "pares-cranianos-vii-a-xii-1", "188": "forca-tonus-e-reflexos-2", "190": "forca-tonus-e-reflexos-1", "192": "sensibilidade-e-coordenacao-1",
+ "197": "marcha-e-sinais-meningeos-1", "199": "marcha-e-sinais-meningeos-2", "214": "o-exame-completo-1"
+}

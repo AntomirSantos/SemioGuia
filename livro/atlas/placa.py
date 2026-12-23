@@ -31,9 +31,21 @@ class Placa:
     def prancha(self, nome, x, y, w, corte=(0, 0, 1, 1), pasta='../pl', **k):
         """põe uma prancha pronta e devolve a função ponto 3D (mm) -> folha"""
         import json
-        f = self.imagem(f'{pasta}/{nome}.png', x, y, w, corte, **k); c = json.load(open(f'{pasta}/{nome}.json')); C, R, U = (np.array(c[q]) for q in 'cru')
-        def g(p): d = np.asarray(p, float) - C; return f((d @ R / c['mm'] / c['w'] + .5, -(d @ U) / c['mm'] / c['h'] + .5))
+        import os; f = self.imagem(f'{pasta}/{nome}.png', x, y, w, corte, **k)
+        if not os.path.exists(f'{pasta}/{nome}.json'): return f
+        c = json.load(open(f'{pasta}/{nome}.json')); C, R, U = (np.array(c[q]) for q in 'cru')
+        def g(p): p = np.asarray(p, float); d = (np.r_[p, 0.] if len(p) == 2 else p) - C; return f((d @ R / c['mm'] / c['w'] + .5, -(d @ U) / c['mm'] / c['h'] + .5))
         return g
+    def lente(self, nome, cx, cy, r, centro=(.5, .5), larg=1., alvo=None, ra=12., fio=True, cor=PET, esp=2.6, pasta='../pl', **k):
+        """recorte redondo ampliado: 'larg' é a fração da largura da imagem que cabe no diâmetro; alvo: ponto da folha que a lente amplia"""
+        import json, math
+        if alvo is not None:
+            ax, ay = alvo; d = math.hypot(cx - ax, cy - ay); t = math.atan2(cy - ay, cx - ax); b = math.acos(max(-1, min(1, (ra - r) / d)))
+            for sn in ((1, -1) if fio else ()):
+                u = t + sn * b; a = (ax + ra * math.cos(u), ay + ra * math.sin(u)); e = (cx + r * math.cos(u), cy + r * math.sin(u)); self.traco([a, e], CREME, 3.2, alfa=.8); self.traco([a, e], cor, 1.2)
+            self.b.append(f'<circle cx="{ax:.1f}" cy="{ay:.1f}" r="{ra}" fill="none" stroke="{CREME}" stroke-width="4" stroke-opacity=".85"/><circle cx="{ax:.1f}" cy="{ay:.1f}" r="{ra}" fill="none" stroke="{cor}" stroke-width="1.8"/>')
+        c = json.load(open(f'{pasta}/{nome}.json')); q = c['w'] / c['h']; n = len(self.b); g = self.prancha(nome, cx - r, cy - r, 2 * r, (centro[0] - larg / 2, centro[1] - larg / 2 * q, centro[0] + larg / 2, centro[1] + larg / 2 * q), pasta, **k); i = f'L{n}'
+        self.b[n] = f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r + 2.4:.1f}" fill="{CREME}"/><clipPath id="{i}"><circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r:.1f}"/></clipPath><g clip-path="url(#{i})">' + self.b[n] + f'</g><circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r:.1f}" fill="none" stroke="{cor}" stroke-width="{esp}"/>'; return g
     def texto(self, x, y, t, tam=12.6, cor=PET, peso=700, ancora='start', halo=False, livre=False):
         l = largura(t, tam, peso); t = mai(t); a = x if ancora == 'start' else x - l / 2 if ancora == 'middle' else x - l
         if not livre: self.cx.append((a, y - tam * .74, a + l, y + tam * .22, t))

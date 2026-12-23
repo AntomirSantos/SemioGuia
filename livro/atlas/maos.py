@@ -71,6 +71,23 @@ def detalhes(p, mm=.4, unha=1., forca=1.):
     return f
 
 
+def pontas(p, cor='#7F8DB8', forca=.7, alcance=26., so_unha=False, nome=None):
+    """tinge a ponta dos dedos (ou só as unhas): cianose, palidez, embolia. nome: só um dedo, ex. 'minimo'"""
+    Q = quadros(p); fem = p.sexo == 'female'; K = P.hexa(cor)
+    def f(c, T, A, sk):
+        g = np.zeros(sk.shape, np.float32)
+        for l in 'LR':
+            for d in DED:
+                if nome and d != nome: continue
+                q = Q[l][d][2]; a = A - q['h'].astype(np.float32); u, v, w = (a @ q[k].astype(np.float32) for k in ('e', 'N', 'W')); k_ = q['r'] / 6.6; m = sk & (np.abs(w) < 13.5 * k_) & (np.abs(v) < 17 * k_)
+                if not m.any(): continue
+                if so_unha: hl, hw = (6.6 if not fem else 7.0) * k_, (5.5 if not fem else 5.0) * k_; uc = q['fim'] - hl - 1.6 * k_ + (1.2 if fem else 0); e = np.abs(w / hw) ** 2.8 + np.abs((u - uc) / hl) ** np.where(u < uc, 2.6, 3.4); z = P.sobe(1.05 - e, 0, .15) * (v > .4) * P.sobe(uc + hl * .92 - u, 0, hl * .16)
+                else: z = P.sobe(u, q['fim'] - alcance, q['fim'] - alcance * .25)
+                g = np.maximum(g, z * m)
+        return (c * (1 - (forca * g)[..., None] * (1 - K))).astype(np.float32)
+    return f
+
+
 def soma(*fs):
     fs = [f for f in fs if f is not None]
     if not fs: return None

@@ -11,9 +11,9 @@ class Pessoa:
     def __init__(self, sexo='male', nivel=2):
         k=(sexo,nivel)
         if k not in _C:
-            d=np.load(os.path.join(AQ,'..','3d',f'rigs_{sexo}.npz')); _C[k]={q:d[q] for q in ('ossos','pai','cab','cau',f'v{nivel}',f'f{nivel}',f'i{nivel}',f'p{nivel}','olho_L','olho_R','olhof_L','olhof_R')}
+            d=np.load(os.path.join(AQ,'..','3d',f'rigs_{sexo}.npz')); _C[k]={q:d[q] for q in ('ossos','pai','cab','cau',f'v{nivel}',f'f{nivel}',f'i{nivel}',f'p{nivel}','olho_L','olho_R','olhof_L','olhof_R')}; _C[k].update({f'a{nivel}':d[f'a{nivel}']} if f'a{nivel}' in d.files else {})
         d=_C[k]; self.sexo,self.ossos=sexo,[str(x) for x in d['ossos']]; self.ix={n:i for i,n in enumerate(self.ossos)}; self.pai,self.cab,self.cau=d['pai'],d['cab'].astype(float),d['cau'].astype(float)
-        self.v0,self.f,self.wi,self.wp=d[f'v{nivel}'],d[f'f{nivel}'],d[f'i{nivel}'],d[f'p{nivel}']; self.a0=self.v0; self.olho0={l:(d['olho_'+l],d['olhof_'+l]) for l in 'LR'}; self.R={}; self.T=None; self.base=(np.eye(3),np.zeros(3)); self.k=self.v0[:,2].max()/1690
+        self.v0,self.f,self.wi,self.wp=d[f'v{nivel}'],d[f'f{nivel}'],d[f'i{nivel}'],d[f'p{nivel}']; self.a0=d.get(f'a{nivel}',self.v0); self.olho0={l:(d['olho_'+l],d['olhof_'+l]) for l in 'LR'}; self.R={}; self.T=None; self.base=(np.eye(3),np.zeros(3)); self.k=self.a0[:,2].max()/1690
     def dobra(self, osso, *giros):
         """giros: (eixo, graus) no espaço do corpo em repouso; vários se somam em ordem."""
         M=self.R.get(osso,np.eye(3))

@@ -55,7 +55,7 @@ class Tronco:
         cima = np.where(fr.any(0), fr.argmax(0), H); baixo = np.where(fr.any(0), H - 1 - fr[::-1].argmax(0), -1); j = ((ys >= cima) & (ys <= baixo)).astype(np.uint8); L = np.load(os.path.join(AQUI, 'pulmoes.npz')); lu = Camada().junta('E', L['ve'], L['fe'], 0).junta('D', L['vd'], L['fd'], 0).fecha(); _, _, Iu = self.vi.raios(lu); j |= ((Iu >= 0) & (self.zz > extra_cima)).astype(np.uint8)
         k = int(9 / self.mm) | 1; j = cv2.morphologyEx(j, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k, k))); return P.sobe(P.borra(j.astype(np.float32), 1.2 / self.mm) + (self.r1 - .5) * .08, *bordas).astype(np.float32)
     # ---- órgãos
-    def orgaos(self, itens, alfa=1., some=None, extra=None, ganho=1.05, lapis=.18, linha=.72, hachura=.28, quina=.55, lobos=True, deforma=None, corfun=None, base=.02, grupo=None, comp=24, devolve=False, vis=None):
+    def orgaos(self, itens, alfa=1., some=None, extra=None, ganho=1.05, lapis=.18, linha=.72, hachura=.28, quina=.55, lobos=True, deforma=None, corfun=None, base=.02, grupo=None, comp=24, devolve=False, vis=None, cisco=40):
         """itens: lista (peças, material). Junta tudo num só conjunto com profundidade correta. 'pulmao' usa os pulmões construídos."""
         c = Camada(); mt = {}
         for ks, m in itens:
@@ -77,7 +77,7 @@ class Tronco:
             if corfun is not None: cc = corfun(cc, T, tipo, c, I)
             return cc.astype(np.float32)
         gr = grupo or (lambda n: 1 if n in CORACAO else 2 if n in ARTS else 3 if n in ('FJ3645', 'FJ3482', 'FJ3583') else 4 if n in FIGADO else 10 + c.nomes.index(n)); sp = (.26 if extra is None else extra) * sombra_projetada(np.where(I >= 0, Z, np.nan), self.mm)
-        pinta(self.F, self.vi, Z, N, I, c.nomes, lambda n: mt[n], vis=vis, alfa=np.full((H, W), alfa, np.float32) if np.ndim(alfa) == 0 else alfa.astype(np.float32), some=some.astype(np.float32), hachura=hachura, linha=linha, quina=quina, extra=sp.astype(np.float32), corfun=cf, ganho=ganho, base=base, lapis=lapis, grupo=gr, comp=comp, cisco=40); self.Zo_, self.Io_ = Z, I
+        pinta(self.F, self.vi, Z, N, I, c.nomes, lambda n: mt[n], vis=vis, alfa=np.full((H, W), alfa, np.float32) if np.ndim(alfa) == 0 else alfa.astype(np.float32), some=some.astype(np.float32), hachura=hachura, linha=linha, quina=quina, extra=sp.astype(np.float32), corfun=cf, ganho=ganho, base=base, lapis=lapis, grupo=gr, comp=comp, cisco=cisco); self.Zo_, self.Io_ = Z, I
         return (Z, N, I, c.nomes) if devolve else None
     def coracao(self, some=None, deforma=None, alfa=1., vasos=True, extra=.28):
         def cf(cc, T, tipo, c, I):

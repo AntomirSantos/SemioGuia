@@ -350,9 +350,11 @@ def jaleco(p, h=8, quadros=24, peso=1., mang=None, guarda=True):
     V, a = liso(V, 2, 14), liso(a, 2, 14); mg = alisa_l(J['manga'].astype(float)[:, None], f, 4)[:, 0]; V, f, a, d, mg = subdivide(V, f, a, d, mg); V, a = liso(V, 5, 12), liso(a, 5, 12); V = V + normais(V, f) * (vincos_jaleco(a, mg) * P.sobe(np.minimum(d, 60), 0, 26))[:, None]; return V, f, normais(V, f), a, d
 
 
-def veste_medico(p, so=None, esteto=True, h=8, quadros=24, roupas=('pijama', 'calca'), manga=None, peso=1., grosso=1., barra=None, **k):
-    """camada pronta do médico: corpo, pijama, jaleco com gola, bolsos e botões, e o estetoscópio no pescoço (se pedido). barra: altura em que o jaleco some (atrás da maca)"""
-    c = veste_personagem(p, (), so=so, **k); V, F, N, a, d = jaleco(p, h, quadros, peso, manga); n = Camada(); A5 = lambda q: q + G([0, 0, 5000.])
+def veste_medico(p, so=None, esteto=True, h=8, quadros=24, roupas=('pijama', 'calca'), manga=None, peso=1., grosso=1., barra=None, corte=None, **k):
+    """corte: altura (no corpo em repouso) em que o jaleco termina quando ele está sentado; a calça aparece inteira. camada pronta do médico: corpo, pijama, jaleco com gola, bolsos e botões, e o estetoscópio no pescoço (se pedido). barra: altura em que o jaleco some (atrás da maca)"""
+    c = veste_personagem(p, (), so=so, **k); V, F, N, a, d = jaleco(p, h, quadros, peso, manga); n = Camada(); Vc, Fc, ac = V, F, a
+    if corte is not None: Vc, Fc, (ac,) = corta(V, F, a[:, 2] - corte, a); Vc = alisa_borda(Vc, Fc, 10).astype(float)
+    esconde = lambda q: _tapado(p, q) & (q[:, 2] > (0 if corte is None else corte + 45)); A5 = lambda q: q + G([0, 0, 5000.])
     for i, nm in enumerate(c.nomes):
         o = sum(len(x) for x in c.v[:i]); v_, f_, a_, b_ = c.v[i], c.f[i] - o, c.a[i], c.b[i]
         if nm == 'pele':
@@ -360,12 +362,12 @@ def veste_medico(p, so=None, esteto=True, h=8, quadros=24, roupas=('pijama', 'ca
         n.junta(nm, v_, f_, 0, a_, b_)
     if manga is None:
         for nm, arq in (('pijama', 'camisa_medico'), ('calca', 'calca_medico')):
-            if nm in roupas: q = np.load(os.path.join(FI, f'pano_{arq}.npz')); a_ = q['a'].astype(float); u, g = parte(q['v'], q['f'], ~_tapado(p, a_) & ((nm != 'calca') | (a_[:, 2] < 849))); n.junta(nm, p.leva(q['v'][u], q['wi'][u], q['wp'][u]), g, 0, q['a'][u])
-    n.junta('jaleco', V, F if barra is None else F[(V[F][:, :, 2] > barra).all(1)], 0, A5(a))
+            if nm in roupas: q = np.load(os.path.join(FI, f'pano_{arq}.npz')); a_ = q['a'].astype(float); u, g = parte(q['v'], q['f'], ~esconde(a_) & ((nm != 'calca') | (a_[:, 2] < (849 if corte is None else 1001)))); n.junta(nm, p.leva(q['v'][u], q['wi'][u], q['wp'][u]), g, 0, q['a'][u])
+    n.junta('jaleco', Vc, Fc if barra is None or corte is not None else F[(V[F][:, :, 2] > barra).all(1)], 0, A5(ac))
     if manga is None:
         rolo = lambda e0, e1, b: (lambda q: e0 + (e1 - e0) * np.exp(-((q - b) / 9.) ** 2)); extra = []
-        for nm, s, f_, li in [('lapela', _lapela(a, d), rolo(4., 7.5, 7), 8), ('gola', _gola(a, d), rolo(5., 10., 9), 8)] + [(f'bolso{i}', _bolso(a, d, b), rolo(2.4, 2.4, 0), 2) for i, b in enumerate(BOLSOS)]: y, g, a_ = remendo(V, F, N, a, d, s, f_, li); n.junta(nm, y, g, 0, A5(a_)); extra.append((nm, y, g, a_))
-        bt, nb = _sobre(V, N, a, [(-frente(z) - 14, -150, z) for z in BOTOES], .6)
+        for nm, s, f_, li in [('lapela', _lapela(a, d), rolo(4., 7.5, 7), 8), ('gola', _gola(a, d), rolo(5., 10., 9), 8)] + [(f'bolso{i}', _bolso(a, d, b), rolo(2.4, 2.4, 0), 2) for i, b in enumerate(BOLSOS) if corte is None or b[3] > corte + 20]: y, g, a_ = remendo(V, F, N, a, d, s, f_, li); n.junta(nm, y, g, 0, A5(a_)); extra.append((nm, y, g, a_))
+        bt, nb = _sobre(V, N, a, [(-frente(z) - 14, -150, z) for z in BOTOES if corte is None or z > corte + 20], .6)
         for i, (q, m) in enumerate(zip(bt, nb)): v_, f_ = torno([(8.2, 0), (8.6, 1.2), (8.0, 2.6), (6.2, 2.9), (5.4, 2.1), (1.5, 2.1)], q, m, 26); n.junta(f'botao{i}', v_, f_, 0)
         q, m = _sobre(V, N, a, [(142, -150, 1246), (142, -150, 1262), (142.5, -150, 1283)], [3., 3.6, 5.2]); e = q[2] - q[0]; e /= np.linalg.norm(e); v_, f_ = fio([q[0], q[1], q[2]], 4.1, 24, 14); n.junta('caneta0', v_, f_, 0); v_, f_ = torno([(4.1, 0), (3.4, 2.2), (1.2, 3.)], q[2], e); n.junta('caneta1', v_, f_, 0); v_, f_ = fio([q[2] + m[2] * 5.2 - e * 1., q[1] + m[1] * 5.6, q[0] + m[0] * 5.4 + e * 2.], 1.5, 24, 8); n.junta('metal_clipe', v_, f_, 0)
         if esteto:

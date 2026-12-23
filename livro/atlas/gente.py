@@ -25,6 +25,7 @@ def alisa_l(v, f, n, lam=.55, prende=None):
 class Rosto:
     """medidas do rosto em repouso, relativas ao meio dos olhos"""
     M = {'male': dict(olho=1574., ox=33., boca=1508.5, bl=30., sup=8.2, inf=10.5, sob=1595., topo=1690., linha=1646.), 'female': dict(olho=1534., ox=33., boca=1465.5, bl=25.5, sup=9.0, inf=11.5, sob=1555., topo=1639., linha=1604.)}
+    for _q in ('bebe', 'lactente', 'crianca'): M[_q] = dict(M['female'], bl=23.)
 
 
 def linha_cabelo(th, sexo):
@@ -164,7 +165,7 @@ def fiozinhos(F, D, fx, fy, mm, g, so, semente=71, passo=1.05, comp=(2.2, 4.4), 
     F.img = (F.img * (1 - so) + im * so).astype(np.float32) if np.ndim(so) == 0 else (F.img * (1 - so[..., None]) + im * so[..., None]).astype(np.float32)
 
 
-def pinta_pessoa(F, vi, p, cam, tom_pele='pele', pupila=.40, olhar=(0, 0), iris='iris', some=None, vis=None, corpele=None, extra=None, esclera=None, tecido='tecido', cor_cab='cabelo', cor_labio=.62, bochecha=.12, sobrancelha=1., lapis=.13, linha=.8, hachura=.27, quina=.5, comp=30, escalas=((3, 3), (9, 9), (28, 26)), forca_oc=.74, devolve=False, alfa=None, sombra=.34, mamilo=True, base=0., ganho=1., barba=None, crespo=0., tufo='mecha', grossa=1., degrade=0., grisalho=None, rugas=None, entradas=0., claro=None, cilios=0., dentro=False, rosto_suave=0., raio_iris=28.):
+def pinta_pessoa(F, vi, p, cam, tom_pele='pele', pupila=.40, olhar=(0, 0), iris='iris', some=None, vis=None, corpele=None, extra=None, esclera=None, tecido='tecido', cor_cab='cabelo', cor_labio=.62, bochecha=.12, sobrancelha=1., lapis=.13, linha=.8, hachura=.27, quina=.5, comp=30, escalas=((3, 3), (9, 9), (28, 26)), forca_oc=.74, devolve=False, alfa=None, sombra=.34, mamilo=True, base=0., ganho=1., barba=None, crespo=0., tufo='mecha', grossa=1., degrade=0., grisalho=None, rugas=None, entradas=0., claro=None, cilios=0., dentro=False, rosto_suave=0., raio_iris=28., mat_labio='labio'):
     e = F.w / 1300; Z, N, I = mapas(vi, cam, max(1, int(1.6 * e))); A = vi.A.copy(); M = I >= 0; H, W = M.shape; R = Rosto.M[p.sexo]; k = p.k; nm = {n: i for i, n in enumerate(cam.nomes)}; eh = lambda n: (I == nm[n]) if n in nm else np.zeros((H, W), bool)
     mec = np.isin(I, [i for i, n in enumerate(cam.nomes) if n.startswith(tufo)]); sk = eh('pele'); cb = eh('cabelo') | eh('coque') | mec; Bv = getattr(vi, 'B', None); Bv = None if Bv is None else Bv.copy(); ax, ay, az = A[..., 0], A[..., 1], A[..., 2]; rosto = sk & (az > R['boca'] - 60) & (ay < -40) & (np.abs(ax) < 80); mm = vi.mm
     # olhos: íris e pupila pelo ângulo a partir do olhar
@@ -186,7 +187,7 @@ def pinta_pessoa(F, vi, p, cam, tom_pele='pele', pupila=.40, olhar=(0, 0), iris=
         if cb.any(): w = np.where(eh('cabelo'), fios, 1.)[..., None]; c = c * w + P.paleta(np.clip(T + .05, 0, 1), tom_pele) * (1 - w)
         if dentro: w = (sk & (np.abs(ax) < R['bl'] + 3) & (np.abs(az - mz) < 17) & (ay > -149.2 + .012 * ax ** 2) & (ay < -60) & (az > R['boca'] - 24))[..., None] * .85; c = c * (1 - w) + P.hexa('#5A2320') * w
         if claro is not None and cb.any(): w = (claro(A) * cb * (.35 + .65 * P.ruido(H, W, 26 * e, 3, 47)))[..., None]; c = c * (1 - w) + P.paleta(np.clip(T + .04, 0, 1), 'cab_claro') * w
-        l = (labio * cor_labio)[..., None]; c = c * (1 - l) + P.paleta(np.clip(T, .28, 1), 'labio') * l; fe = (np.exp(-((az - mz) / .8) ** 2) * P.sobe(R['bl'] + .5 - np.abs(ax), 0, 4) * fr * .62)[..., None]; c = c * (1 - fe * G([.45, .68, .72], np.float32)); c = c * (1 - bochecha * boch[..., None] * G([.03, .55, .5], np.float32))
+        l = (labio * cor_labio)[..., None]; c = c * (1 - l) + P.paleta(np.clip(T, .28, 1), mat_labio) * l; fe = (np.exp(-((az - mz) / .8) ** 2) * P.sobe(R['bl'] + .5 - np.abs(ax), 0, 4) * fr * .62)[..., None]; c = c * (1 - fe * G([.45, .68, .72], np.float32)); c = c * (1 - bochecha * boch[..., None] * G([.03, .55, .5], np.float32))
         if Dbarba is not None: w = (Dbarba * .66)[..., None]; c = c * (1 - w) + (P.paleta(np.clip(T, 0, 1), cor_cab) * .72 + c * .28) * w
         if mamilo and p.sexo == 'male' and 'camiseta' not in nm and 'pijama' not in nm:
             r = np.sqrt((np.abs(ax) / k - 108) ** 2 + (az / k - 1262) ** 2); w = P.sobe(11.5 - r, 0, 2.5) * sk * (ay < 0) * .62; c = c * (1 - w[..., None] * G([.18, .38, .36], np.float32))

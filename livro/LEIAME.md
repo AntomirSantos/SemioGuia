@@ -18,6 +18,7 @@ python3 livro/montar.py --so 17 18   # rascunho de alguns capítulos
 python3 livro/montar.py --etapa 1    # um volume só com as partes daquela etapa
 python3 livro/conferir.py            # sinais, números, casos, blocos, travessão, RV
 python3 livro/album.py               # álbum numerado das figuras, para o autor comentar
+python3 livro/album214.py            # álbum das 214 imagens do roteiro: as prontas e o que falta
 ```
 
 `--png` também solta as páginas em imagem, em `livro/gerado/`.
@@ -95,7 +96,9 @@ cima da pintura.
 - `pe.py`, `coluna.py`, `arterias.py` e `pescoco.py`: levam ossos, vasos e músculos
   para dentro da pessoa em pose, vistos pela pele.
 - `fios.py`, `cabelos.py`, `cabelo_mulher.py` e `cabelo_pinta.py`: cabelo em fios.
-- `f_*.py` e `g_*.py`: uma cena cada. `rotulos*.py` e `placa.py`: os rótulos.
+- `f_*.py`, `g_*.py` e `i_*.py`: uma cena cada. `rotulos*.py` e `placa.py`: os rótulos.
+- `poses.py`, `objetos.py`, `ganglios.py`, `boca3d.py`, `dedo.py` e `ponta.py`: poses de exame, material, linfonodos,
+  boca aberta e pontas de dedo. `fatia.py`: cortes pintados, em mm. `cria.py` e `cria_rig.py`: corpos de criança.
 
 Os modelos não entram no repositório: BodyParts3D, © The Database Center for Life
 Science, licença CC Atribuição 4.0 (exige crédito no livro), e Human Base Meshes,

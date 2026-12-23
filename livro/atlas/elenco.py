@@ -92,19 +92,19 @@ def moveis(S, pecas, **k):
 
 
 # ------------------------------------------------------------ elenco vestido
-def ele(S, p, roupas=('calca',), oculos=True, so=None, **k): k.setdefault('tecido', lambda n: 'calca_ele' if n in ('calca', 'short') else 'camisa_ele' if n == 'camiseta' else None); return S.pessoa(p, veste_personagem(p, roupas, armacao=oculos, so=so), **k)
+def ele(S, p, roupas=('calca',), oculos=True, so=None, cabelo=None, **k): cabelo = (so is None or bool(so(p)[p.a0[:, 2] > p.cab[p.ix['cabeca']][2]].any())) if cabelo is None else cabelo; k.setdefault('tecido', lambda n: 'calca_ele' if n in ('calca', 'short') else 'camisa_ele' if n == 'camiseta' else None); return S.pessoa(p, veste_personagem(p, roupas, armacao=oculos and cabelo, so=so, cabelo_=cabelo), **k)
 
 
 def ela(S, p, roupas=('regata', 'legging'), cabelo='preso', so=None, **k):
     cam, _ = veste_pano(p, list(roupas), so=so); fs = fios_de(p, cabelo) if cabelo else None; k.setdefault('tecido', lambda n: n if n in P.CORES else None); return S.pessoa(p, cam, 'mulher', fs, **k)
 
 
-def dr(S, p, roupas=('pijama', 'calca'), so=None, esteto=True, h=8, quadros=24, grosso=1., manga=None, armacao=True, cabelo_=True, luva=None, peso=1., barra=None, **k):
+def dr(S, p, roupas=('pijama', 'calca'), so=None, esteto=True, h=8, quadros=24, grosso=1., manga=None, armacao=True, cabelo_=True, luva=None, peso=1., barra=None, corte=None, **k):
     """o médico: pijama azul, jaleco branco aberto e estetoscópio no pescoço (esteto=False quando ele está em uso). manga=(lado, desde): só o braço dele"""
     from jaleco import veste_medico, tecido_medico, costura
     f = costura(); mm = S.vi.mm; m0 = k.pop('mais', None); k.setdefault('tecido', tecido_medico)
     if luva: m0 = lambda C, T, A, sk: np.where(sk[..., None], P.paleta(np.clip(T, 0, 1), luva), C)
-    k['mais'] = lambda C, T, A, sk: f(C if m0 is None else m0(C, T, A, sk), T, A, sk, mm); return S.pessoa(p, veste_medico(p, so, esteto, h, quadros, roupas, manga, peso, grosso=grosso, barra=barra, armacao=armacao, cabelo_=cabelo_), **k)
+    k['mais'] = lambda C, T, A, sk: f(C if m0 is None else m0(C, T, A, sk), T, A, sk, mm); return S.pessoa(p, veste_medico(p, so, esteto, h, quadros, roupas, manga, peso, grosso=grosso, barra=barra, corte=corte, armacao=armacao, cabelo_=cabelo_), **k)
 
 
 def so_braco(l, desde=-.6):
