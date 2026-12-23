@@ -15,14 +15,14 @@ def fio(p, q, c, esp=3., cab=10):
 
 
 def pupilas():
-    w = 324; h = w * 960 / 900; X = 346; w2 = 680 - X; p = Placa(680, 392, 'pares-cranianos-i-a-vi-2'); p.titulo(0, 14, w, 'O caminho', PET, 'visto de cima'); g_ = p.prancha('visual', 0, 32, w, corte=(0, 0, 1, .985)); g = lambda x, y, z=1537: g_([x, y, z]); k = pts('visual')
+    w = 324; h = w * 960 / 900; X = 346; w2 = 680 - X; p = Placa(680, 392, 'pares-cranianos-i-a-vi-2'); p.titulo(0, 14, w, 'Via da pupila', PET, 'vista de cima'); g_ = p.prancha('visual', 0, 32, w, corte=(0, 0, 1, .985)); g = lambda x, y, z=1537: g_([x, y, z]); k = pts('visual')
     e = g(30, -166); p.livre(f'<path d="M{e[0] - 15:.1f} 32 L{e[0] + 15:.1f} 32 L{e[0] + 7:.1f} {e[1] + 2:.1f} L{e[0] - 7:.1f} {e[1] + 2:.1f} Z" fill="#FFD84D" fill-opacity=".62"/>'); p.texto(e[0] - 21, 50, 'luz', 15.4, AM, 900, 'end')
     fio(p, [g(28.5, -140), g(22, -130), g(14.5, -121), g(6.5, -110.5), g(1.5, -106)], AZUL, 3., 0); [fio(p, [g(1.5, -106), g(s * 9, -102.5), g(s * 18.5, -94), g(s * 22, -84), g(s * 18.5, -75.5), g(s * 12, -72.6)], AZUL, 3., 10) for s in (1, -1)]
     [fio(p, [g(s * 2.6, -87), g(s * 7.4, -98), g(s * 13.4, -108), g(s * 17, -118), g(s * 20.5, -128), g(s * 24, -137)], VERDE, 3., 10) for s in (1, -1)]
-    q = g(0, -131); p.linhas(q[0], q[1], ('II entra',), 16, AZUL, 900, 'middle'); q = g(56, -112); p.linhas(q[0], q[1], ('III sai,', 'para os', 'dois'), 15.4, VERDE, 900)
+    q = g(0, -131); p.linhas(q[0], q[1] - 9, ('nervo II', 'entra'), 14.6, AZUL, 900, 'middle'); q = g(56, -112); p.linhas(q[0], q[1], ('nervo III', 'sai, para', 'os dois'), 15.4, VERDE, 900)
     q = g(-35, -134); p.linhas(q[0], q[1], ('sem luz', 'neste olho,', 'e a pupila', 'fecha igual'), 13.6, NAN, 700); q = g(0, -66.); p.texto(q[0], q[1] + 17, 'mesencéfalo', 15.4, PET, 900, 'middle'); p.texto(q[0], q[1] + 33, 'soma e manda igual', 13.4, NAN, 700, 'middle')
     hi = w2 * 452 / 1360; y = 14
-    for n, t, c, l, xl in (('luz', 'Luz no olho bom', VERDE, 'as duas fecham', X + 208), ('troca', 'Troca: luz no doente', COR, 'as duas abrem', X + 126)):
+    for n, t, c, l, xl in (('luz', 'Luz no olho sadio', VERDE, 'as duas fecham', X + 208), ('troca', 'Troca: luz no olho doente', COR, 'as duas abrem', X + 126)):
         p.titulo(X, y, w2, t, c); p.imagem(PL + f'olhos-{n}.png', X, y + 28, w2, (0, 0, 1, 1)); p.texto(X + w2 * .739, y + 25, 'doente', 14, COR, 900, 'middle'); p.texto(xl, y + 28 + hi - 13, l, 16.4, c, 900, 'middle'); y += 206
     p.salva()
 
@@ -37,9 +37,9 @@ def jugular():
     p.livre(f'<circle cx="{a[0]:.1f}" cy="{a[1]:.1f}" r="5" fill="#FFC93C" stroke="{PET}" stroke-width="1.8"/>'); xl = a[0] + 17
     p.texto(xl, a[1] - 3.4, 'ângulo esternal', 13.2, PET, 900); p.texto(xl, cm(2)[1] - 6, 'topo: 2 cm', 13.2, AZUL, 900); p.texto(xl, cm(3)[1] - 15, 'limite: 3 cm', 13.2, COR, 900)
     for n, c, y in ((2, AZUL, cm(2)[1] - 10.5), (3, COR, cm(3)[1] - 19.5)): p.traco([(a[0] + 7, cm(n)[1]), (xl - 2, y)], c, 1.2)
-    p.linhas(a[0] + 4, cm(4.6)[1] - 36, ('na vertical,', '1 cm por risco'), 12.6, CINZA, 700, 'middle', 1.1); p.linhas(w - 2, 60, ('Mais de 3 cm:', 'pressão alta'), 17.4, COR, 900, 'end', 1.16)
+    p.linhas(a[0] + 4, cm(4.6)[1] - 36, ('na vertical,', '1 cm por risco'), 12.6, CINZA, 700, 'middle', 1.1); p.linhas(w - 2, 60, ('Mais de 3 cm:', 'pressão venosa alta'), 17.4, COR, 900, 'end', 1.16)
     # o que está por dentro
-    v = g(.5 * (G(k['topo']) + G(k['vcs'])) + G([0, 0, -2])); p.chamada(182, 306, ('jugular interna', 'direita'), v, 'start', AZUL, 13.4, 900, saida=(232, 292), halo=True); q = g(k['atrio']); p.linhas(q[0] + 36, q[1] + 24, ('átrio', 'direito'), 13.4, COR, 900, halo=True)
+    v = g(.5 * (G(k['topo']) + G(k['vcs'])) + G([0, 0, -2])); p.chamada(182, 306, ('veia jugular', 'interna direita'), v, 'start', AZUL, 13.4, 900, saida=(232, 292), halo=True); q = g(k['atrio']); p.linhas(q[0] + 36, q[1] + 24, ('átrio', 'direito'), 13.4, COR, 900, halo=True)
     m = g(k['mus']); p.chamada(20, 226, ('músculo', 'esternocleido', 'mastóideo'), m, 'start', NAN, 12.4, 800, halo=True) if False else None
     # curva: ondas a, c e v; descidas x linha e y
     f = lambda x, y: (X + (x - 362) * w2 / 302, 34 + (y - 52) * 1.10); c = [f(*q) for q in json.load(open(PL + 'jug-curva.json'))]; b1, b2 = f(426.93, 0)[0], f(531.12, 0)[0]; base = f(0, 292)[1]
@@ -54,13 +54,13 @@ def campo():
     """confrontação e o que cada falha diz sobre o lugar da lesão"""
     w = 680; p = Placa(680, 486, 'pares-cranianos-i-a-vi-1'); g = p.prancha('campo', 0, 0, w, corte=(0, 0, 1, .965)); k = pts('campo'); e, m = g(k['oe']), g(k['md']); mao = g(k['mao'])
     y = (e[1] + m[1]) / 2; [(p.traco([(a, y), (b, y)], CREME, 5.4), p.traco([(a, y), (b, y)], AZUL, 2.2, '6 5')) for a, b in ((e[0] + 12, mao[0] - 26), (mao[0] + 26, m[0] - 14))]
-    p.linhas(e[0] + 20, y + 19, ('olha para o seu olho,', 'e não para a mão'), 13.4, AZUL, 900); p.texto(mao[0] + 22, 24, 'quantos dedos?', 16.4, VERDE, 900)
-    p.chamada(2, 40, ('o paciente', 'tapa um olho'), (e[0] - 45, y - 16), 'start', PET, 13.2, 900, corl=PET); c = g(k['me']); p.chamada(m[0] - 18, 46, ('você fecha o olho', 'que fica em frente'), (c[0] + 1, c[1] - 1), 'end', COR, 13.6, 900, corl=COR)
-    ya = 272; p.seta([(g(k['oe'])[0] + 42, ya), (m[0] - 30, ya)], CINZA, 1.6, cab=7, duas=True); p.linhas((e[0] + m[0]) / 2 + 6, ya - 7, ('um braço de distância,',), 13.2, NAN, 800, 'middle'); p.texto((e[0] + m[0]) / 2 + 6, ya + 17, 'olhos na mesma altura', 13.2, NAN, 800, 'middle')
+    p.linhas(e[0] + 20, y + 19, ('olha para o seu olho,', 'e não para a mão'), 13.4, AZUL, 900); p.texto(mao[0] + 36, 24, 'quantos dedos?', 16.4, VERDE, 900)
+    p.chamada(2, 32, ('o paciente', 'tapa', 'um olho'), (e[0] - 45, y - 16), 'start', PET, 13.2, 900, corl=PET); c = g(k['me']); p.chamada(m[0] - 18, 46, ('você fecha o olho', 'que fica em frente'), (c[0] + 1, c[1] - 1), 'end', COR, 13.6, 900, corl=COR)
+    ya = 272; p.seta([(g(k['oe'])[0] + 42, ya), (m[0] - 30, ya)], CINZA, 1.6, cab=7, duas=True); p.linhas((e[0] + m[0]) / 2 + 6, ya - 7, ('um braço de distância,',), 13.2, NAN, 800, 'middle'); p.texto((e[0] + m[0]) / 2 + 6, ya + 17, '~olhos na mesma altura', 13.2, NAN, 800, 'middle')
     # a via da visão e as três falhas
     Y = 330; v = p.prancha('visual-campo', 0, Y + 2, 166); q = pts('visual-campo'); f = lambda x, y_: v([x, y_, 1537]); p.disco(f(23, -132), '1', 8.6, COR, 1); p.disco(f(0, -105), '2', 8.6, OCRE, 1); p.disco(f(19.8, -90), '3', 8.6, VERDE, 1); p.linhas(83, Y + 15, ('visto', 'de cima'), 11.4, CINZA, 700, 'middle')
     R = 27.5; xs = (186, 356, 526)
-    for x, n, co, t, ls in zip(xs, '123', (COR, OCRE, VERDE), ('Retina ou nervo', 'Quiasma: hipófise', 'Atrás do quiasma'), (('um olho só, e a falha', 'cruza a linha do meio'), ('as metades de fora,', 'nos dois olhos'), ('a mesma metade,', 'nos dois olhos'))):
+    for x, n, co, t, ls in zip(xs, '123', (COR, OCRE, VERDE), ('Retina ou nervo', 'Quiasma: hipófise', 'Atrás do quiasma'), (('Falha monocular: um', 'olho só, e ela cruza', 'a linha do meio'), ('Hemianopsia bitemporal:', 'as metades de fora,', 'nos dois olhos'), ('Hemianopsia homônima:', 'a mesma metade,', 'nos dois olhos'))):
         p.titulo(x, Y + 12, 154, f'{n}. {t}', co, tam=14.4); cy = Y + 55
         for i in (0, 1):
             cx = x + 40 + i * 72; p.livre(f'<circle cx="{cx}" cy="{cy}" r="{R}" fill="#FFFFFF"/>'); esc = '#3E4A50'

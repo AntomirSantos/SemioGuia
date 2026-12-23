@@ -37,7 +37,7 @@ O *índice de massa corporal (IMC)* é o peso em quilos dividido pela altura em 
 
 #tabela("IMC no adulto", (1.7fr, 1fr, 1.4fr),
   [Classe], [IMC (kg/m²)], [Risco de doença],
-  [*Baixo peso*], [menor que 18,5], [Normal],
+  [*Baixo peso*], [Menor que 18,5], [Normal],
   [*Normal* (eutrófico)], [18,5 a 24,9], [Normal],
   [*Sobrepeso*], [25,0 a 29,9], [Pouco elevado],
   [*Obesidade grau I*], [30,0 a 34,9], [Elevado],
@@ -58,7 +58,7 @@ A gordura perigosa não é a que se pinça. É a que fica por dentro, em volta d
 #tabela("Risco cardiovascular pela cintura", (1.6fr, 1.2fr, 1.2fr),
   [Risco], [Homens], [Mulheres],
   [*Aumentado*], [94 a 102 cm], [80 a 88 cm],
-  [*Muito aumentado*], [acima de 102 cm], [acima de 88 cm],
+  [*Muito aumentado*], [Acima de 102 cm], [Acima de 88 cm],
 )
 
 Existe um atalho que vale para homem, mulher, adulto e idoso: *a cintura deve medir menos que metade da altura*. É a relação cintura-estatura, com corte em 0,5. Ela prevê risco com mais sensibilidade que o IMC. #idx("relação cintura-estatura")
@@ -123,9 +123,9 @@ Turgor e elasticidade não são a mesma coisa. No *turgor*, você pinça pele e 
 
 #tabela("Quanto o paciente perdeu", (1.2fr, 1.4fr, 2.2fr),
   [Grau], [Perda de peso], [Em uma pessoa de 60 kg],
-  [*Leve*, 1º grau], [até 5%], [até 3 kg],
+  [*Leve*, 1º grau], [Até 5%], [Até 3 kg],
   [*Moderada*, 2º grau], [5% a 10%], [3 a 6 kg],
-  [*Grave*, 3º grau], [mais de 10%], [mais de 6 kg],
+  [*Grave*, 3º grau], [Mais de 10%], [Mais de 6 kg],
 )
 
 #alarme("Desidratação que não pode esperar")[

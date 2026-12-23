@@ -33,7 +33,7 @@ Achou um? A queixa espera. #conferir[Monitor, acesso venoso, oxigênio se faltar
 
 Dentro do corpo, vários fios entram na mesma altura da medula. O cérebro conhece bem o endereço da pele, e mal o dos órgãos. Na dúvida, *ele culpa o lugar que conhece*. É a dor referida (#ver("queixa-principal-e-hda")). #idx("dor referida")
 
-#figura("da-queixa-ao-exame-1", largura: 92%, onde: "aqui")[Em coral, o lugar que dói. Logo abaixo, o que você também precisa examinar. *O local que dói e parece normal* é a melhor pista de que a doença mora em outro lugar.]
+#figura("da-queixa-ao-exame-1", largura: 92%, onde: "aqui")[Em coral, o lugar que dói, com o nome técnico. Logo abaixo, o que você também precisa examinar. *O local que dói e parece normal* é a melhor pista de que a doença mora em outro lugar.]
 
 === Como usar as fichas
 

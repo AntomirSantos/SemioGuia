@@ -25,14 +25,14 @@ if qual == 'seios':
     c.fecha(); Z, N, I = cena.mapas(vi, c); m = I >= 0
     cena.pinta(F, vi, Z, N, I, c.nomes, lambda n: 'seio', alfa=np.full((H, W), .70, np.float32), hachura=.16, linha=.9, quina=.3); S.salva('face-seios', reduz=int(600 * ESC)); anota('face-seios', fro=G([-19, -127, 1546]), maxi=G([-36, -118, 1488]), froE=G([14, -120, 1562]), maxE=G([33, -112, 1503]))
 if qual == 'atm':
-    import pickle; GU = '../pl/_atm.pkl'; C = (0, -48, 1530)
-    p = mulher(3); de_pe(p, .14); S = cena_(600, 720, C, -90, 0, 236)
+    import pickle; GU = '../pl/_atm.pkl'; C = (0, -18, 1530)
+    p = mulher(3); de_pe(p, .14); S = cena_(760, 720, C, -90, 0, 299)
     if '-g' in sys.argv: S.F.img = pickle.load(open(GU, 'rb'))
     else:
         import orelha; ela(S, p, ('camiseta',), 'preso'); c = S.cam[0]; CO = (-47.5, 1503.); c['cam'], X_, F_ = orelha.encaixa(p, c['cam'], 'R', centro=CO, esc=.94); c['k']['mais'] = orelha.cor(CO, esc=.94); c['k']['couro_onde'] = lambda A: (P.sobe(np.sqrt(((A[..., 1] + 36) / 25.) ** 2 + ((A[..., 2] - 1506) / 36.) ** 2), 1.02, 1.5) * np.maximum(P.sobe(A[..., 1], -52, -36), P.sobe(A[..., 2], 1546, 1562))).astype(np.float32); S.pinta(luz=LZ_, amostras=16, some=fade(S, .905)); pickle.dump(S.F.img, open(GU, 'wb'))
     F, vi, H, W = S.F, S.vi, S.H, S.W; xx = (np.arange(W) + .5 - W / 2)[None] * vi.mm * np.ones((H, 1)); yy = C[1] - xx; zz = C[2] - (np.arange(H) + .5 - H / 2)[:, None] * vi.mm * np.ones((1, W))
-    leva = lambda v: (v * G([.93, .922, .983]) + G([0, 25.2, 27.6])).astype(np.float32); lum = P.borra(F.img.mean(2), 5 * S.e); pele = P.sobe(lum, .50, .66); ore = 1 - P.sobe(np.sqrt(((yy + 30) / 24.) ** 2 + ((zz - 1514) / 35.) ** 2), .92, 1.06); c = cena.Camada()
+    from corpo_mulher import rosto_novo; leva = lambda v: rosto_novo(v * G([.93, .922, .983]) + G([0, 25.2, 27.6])).astype(np.float32); lum = P.borra(F.img.mean(2), 5 * S.e); pele = P.sobe(lum, .50, .66); ore = 1 - P.sobe(np.sqrt(((yy + 30) / 24.) ** 2 + ((zz - 1514) / 35.) ** 2), .92, 1.06); c = cena.Camada()
     for k in ('FJ3289', 'FJ3386', 'FJ3392'): v, f = cena.malha(k); c.junta(k, leva(v), f, 5)
     c.fecha(); Z, N, I = cena.mapas(vi, c); longe = P.sobe(yy + 142, 0, 26); al = (.62 * pele * (1 - .97 * ore) * np.where(I == 0, 1, .62) * np.where(I == 1, P.sobe(zz, 1497, 1503), 1) * (.35 + .65 * longe)).astype(np.float32); al = P.borra(al, 2 * S.e); Zd = np.where(np.isfinite(Z) & (Z > -12), Z, np.nan); I = np.where(np.isfinite(Zd), I, -1)
     cena.pinta(F, vi, Zd, N, I, c.nomes, lambda n: 'osso', alfa=al, hachura=.22, linha=.95, quina=.5); q = np.sqrt((yy + 61) ** 2 + (zz - 1508) ** 2); g = (np.exp(-(q / 7.) ** 2) * .55)[..., None]; F.img = F.img * (1 - g * (1 - P.hexa('#F0705E')))
-    S.salva('face-atm', reduz=int(600 * ESC)); anota('face-atm', fora=G([-60, -61, 1508]), dentro=G([-66, -44, 1506]))
+    S.salva('face-atm', reduz=int(760 * ESC)); anota('face-atm', fora=G([-60, -61, 1508]), dentro=G([-66, -44, 1506]))

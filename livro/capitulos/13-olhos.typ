@@ -149,7 +149,7 @@ Pense em uma sala com duas janelas. Cada uma tem um *sensor* de luz e uma *corti
 
 O sensor é a retina com o nervo óptico. A central é o *mesencéfalo*, no alto do tronco do cérebro. O motor é o nervo que chega à íris, e a cortina é a própria íris. #idx("pupilas")
 
-#figura("olhos-1", largura: 100%)[A luz entra por um olho só, e as duas pupilas contraem. Siga o caminho: a informação chega a uma central, e a ordem sai igual para os dois lados.]
+#figura("olhos-1", largura: 100%)[A luz entra por um olho só, e as duas pupilas contraem (*miose*). No escuro, as duas dilatam (*midríase*). Siga o caminho: a informação chega a uma central, e a ordem sai igual para os dois lados.]
 
 Dessa montagem saem duas conclusões que você vai usar para sempre:
 

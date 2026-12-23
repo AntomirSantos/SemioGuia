@@ -7,7 +7,7 @@ from pessoa import _nat
 NV = int(os.environ.get('NV', 3)); W, H = 1040, 800; larg = 292.; CX = 24.
 p = mulher(NV); membro(p, 'L', braco=(.2, .6, -.3), antebraco=(1, 0, 0)); mao(p, 'L', (1, .02, .02), (0, -1, 0)); dedos(p, 'L', {'indicador': (-10, -12, -6), 'medio': (-6, -10, -6), 'anelar': (-2, -8, -4), 'minimo': (2, -6, -2)}, (4, 2, 2, 0), abre=5)
 w = p.junta('mao.L'); p.base = (p.base[0], p.base[1] - w); p.T = None
-S = Palco(int(W * ESC), int(H * ESC), (CX, 0., 28.), (1, 0, 0), (0, 0, 1), larg, 5); ela(S, p, (), cabelo=None, so=so_braco('L', 1.05))
+S = Palco(int(W * ESC), int(H * ESC), (CX, 0., 42.), (1, 0, 0), (0, 0, 1), larg, 5); ela(S, p, (), cabelo=None, so=so_braco('L', 1.05))
 # artéria, osso e tendão, levados para este antebraço
 A = [G(OSSO[k], float) for k in ('cotovelo', 'punho', 'dedo')]; B = [p.junta('antebraco.L'), p.junta('mao.L'), p.junta('medio3.L', True)]; leva_ = lambda v: cadeia(v.astype(float), A, B)
 OS = ['FJ3277', 'FJ3286', 'FJ3278', 'FJ3268', 'FJ3283', 'FJ3257', 'FJ3285', 'FJ3276', 'FJ3261', 'FJ3284', 'FJ3240', 'FJ3243', 'FJ3246', 'FJ3249', 'FJ3252']; ra = leva_(cena.malha('FJ2242')[0]); x0 = np.quantile(ra[:, 0], [0, .02, .5, .98, 1]); print('radial x', x0.round())
@@ -20,7 +20,7 @@ if '-m' not in sys.argv:
     for dd, x_ in (('indicador', .02), ('medio', -.10)): [_nat(d, f'{dd}{i}.R', q) for i, q in ((1, (x_, -.80 if dd == 'medio' else -.70, -.60 if dd == 'medio' else -.72)), (2, (x_ * .6, .20, -.98)), (3, (x_ * .3, .52, -.85)))]
     d.T = None; c = .5 * (d.junta('indicador3.R', True) + d.junta('medio3.R', True)); d.base = (d.base[0], d.base[1] + alvo + G([-4, -5, -10]) - c); d.T = None
     for _ in range(3): c1 = d.junta('polegar1.R'); q = G([-62., 57, -22]) - c1; q /= np.linalg.norm(q); [_nat(d, f'polegar{i}.R', q + G([0, o, 0])) for i, o in ((1, .10), (2, .02), (3, -.16))]; d.T = None
-    print('polegar', [d.junta(f'polegar{i}.R').round().tolist() for i in (1, 2, 3)], d.junta('polegar3.R', True).round()); so_antebraco(S, d, 'R', .9)
+    print('polegar', [d.junta(f'polegar{i}.R').round().tolist() for i in (1, 2, 3)], d.junta('polegar3.R', True).round()); so_antebraco(S, d, 'R', .9, peso=.12)
 S.pinta(luz=LZ_, amostras=16)
 u = Vista(*S.cfg, S.W, S.H); Zp, _, _ = u.raios(S.cam[0]['cam']); livre = np.isfinite(Zp) & (np.nan_to_num(Zp, nan=-1e9) > np.nan_to_num(S.Z, nan=-1e9) - .8); X = (np.arange(S.W) + .5 - S.W / 2)[None] * S.vi.mm + CX; meio = P.sobe(X, -118, -70) * (1 - P.sobe(X, 30, 78))
 def camada_(pecas, cor, alfa, linha=.8, hach=.15, m=None): c = cena.Camada(); [c.junta(n, v, f, 0) for n, v, f in pecas]; c.fecha(); Z, N, I = cena.mapas(S.vi, c); a = (alfa * P.borra(livre.astype(np.float32), 1.2) * (meio if m is None else m) * (I >= 0)).astype(np.float32); cena.pinta(S.F, S.vi, Z, N, I, c.nomes, lambda n: cor, alfa=a, hachura=hach, linha=linha)

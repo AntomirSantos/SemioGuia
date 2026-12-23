@@ -32,7 +32,7 @@ Comece ouvindo a testemunha: #idx("nódulo mamário")
 
 Um bom registro cabe em duas linhas: _“mama direita, quadrante superior externo, 10 horas, a 4 cm do mamilo: nódulo de 2 × 1,5 cm, elástico, liso, de borda nítida, móvel, indolor, pele normal”_.
 
-#figura("nodulo-mamario-e-descarga-papilar-1", largura: 100%)[Dois endereços para o mesmo nódulo. O *relógio* é a língua dos laudos. Cuidado: 9 horas é para fora na mama direita e para dentro na esquerda. O *quadrante* não engana.]
+#figura("nodulo-mamario-e-descarga-papilar-1", largura: 100%)[Dois endereços para o mesmo nódulo. O *relógio* é a língua dos laudos. Cuidado: 9 horas é o lado *externo* na mama direita e o *interno* na esquerda. O *quadrante* não engana.]
 
 === O que preocupa
 

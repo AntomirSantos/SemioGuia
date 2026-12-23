@@ -55,7 +55,7 @@ As duas posições mostram coisas diferentes. *Sentada,* a mama pende, e a luz t
 + *Comece pela mama sem queixa.* Ela é a régua.
 + *Palma aberta* na mama inteira. Depois, um quadrante por vez, com os dedos juntos.
 + *Termine com as pontas dos dedos,* como quem toca piano.
-+ *Siga até dentro da axila.* A mama tem uma cauda ali.
++ *Siga até dentro da axila.* A mama tem uma cauda ali, a *cauda de Spence*.
 + *Gânglios:* axila com o braço apoiado, e acima e abaixo da clavícula.
 + *Deitada, mãos sob a nuca.* Repita: primeiro leve, depois firme.
 + *Por último, o mamilo.* Pressão suave em volta da aréola, ponto por ponto. Sai algo? De que ducto?
@@ -66,7 +66,7 @@ Dois detalhes mudam o resultado. *Comece leve:* quem aperta forte logo de iníci
 
 === A axila confirma, mas não afasta
 
-#figura("exame-das-mamas-1", largura: 100%)[Quatro quadrantes, a aréola e a cauda. O dedo só termina *dentro* da axila.]
+#figura("exame-das-mamas-1", largura: 100%)[Quatro quadrantes, a aréola e a *cauda axilar*, a cauda de Spence. O dedo só termina *dentro* da axila.]
 
 Gânglio *solto e elástico* não é suspeito por si. *Duro, preso, colado ao vizinho* é sinal de alarme (#ver("linfonodos")).
 

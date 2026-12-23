@@ -390,7 +390,7 @@ def _():
         m += cir(X + a, Y + b, 18, BRANCO, None) + num(X + a, Y + b, n, CORALE if n == 6 else PET, BRANCO, 15, 18)
     m += txt(16, 364, 'mama direita, vista de frente', 14.6, CINZA, 700, 'start')
     o = quadro(0, 0, 412, 380, m)
-    n = [('superior externo', QC[0]), ('superior interno', QC[1]), ('inferior interno', QC[2]), ('inferior externo', QC[3]), ('aréola e mamilo', '#D9A48C'), ('cauda, até dentro da axila', '#E9A79A')]
+    n = [('superior externo', QC[0]), ('superior interno', QC[1]), ('inferior interno', QC[2]), ('inferior externo', QC[3]), ('aréola e papila (mamilo)', '#D9A48C'), ('cauda axilar (de Spence)', '#E9A79A')]
     for i, (t, f) in enumerate(n):
         y = i * 49
         o += ret(424, y, 256, 43, CORALC if i == 5 else CREME, None, r=9) + ret(424, y, 9, 43, f, None, r=4) + num(452, y + 21.5, i + 1, CORALE if i == 5 else PET, BRANCO, 13.5, 16) + txt(474, y + 27, t, 15.4, CORALE if i == 5 else PET, 900, 'start')
@@ -400,8 +400,8 @@ def _():
 @fig('nodulo-mamario-e-descarga-papilar-1', 680, 400)
 def _():
     o = ret(0, 0, 680, 316, CREME, None, r=12)
-    R = 92
-    for i, (X, t) in enumerate(((158, 'Mama direita'), (522, 'Mama esquerda'))):
+    R, X0 = 86, 166
+    for i, (X, t) in enumerate(((X0, 'Mama direita'), (680 - X0, 'Mama esquerda'))):
         Y = 164
         cs = QC if i == 0 else [QC[1], QC[0], QC[3], QC[2]]
         o += quartos(X, Y, R, cs) + cir(X, Y, R, 'none', PET, 2.6) + cir(X, Y, 19, '#D9A48C', PET, 2)
@@ -411,12 +411,12 @@ def _():
             o += lin(round(X + r1 * math.cos(a), 1), round(Y + r1 * math.sin(a), 1), round(X + R * math.cos(a), 1), round(Y + R * math.sin(a), 1), PET, 3 if h % 3 == 0 else 1.8)
         o += txt(X, Y - R - 10, '12', 16, PET, 900) + txt(X, Y + R + 21, '6', 16, PET, 900)
         o += txt(X - R - 14, Y + 6, '9 h', 18, CORALE, 900, 'end') + txt(X + R + 14, Y + 6, '3 h', 16, PET, 900, 'start')
-        ext, inte = ('fora', 'dentro') if i == 0 else ('dentro', 'fora')
-        o += txt(X - R - 14, Y + 27, ext, 15, CORALE, 800, 'end') + txt(X + R + 14, Y + 27, inte, 15, CINZA, 700, 'start')
+        ext, inte = ('externo', 'interno') if i == 0 else ('interno', 'externo')
+        o += txt(X - R - 14, Y + 27, ext, 14.4, CORALE, 800, 'end') + txt(X + R + 14, Y + 27, inte, 14.4, CINZA, 700, 'start')
         o += txt(X, 34, t, 18, PET, 900)
     a = math.radians(30 * 10 - 90)
-    nx, ny = 158 + 60 * math.cos(a), 164 + 60 * math.sin(a)
-    o += cir(round(nx, 1), round(ny, 1), 11, PET, BRANCO, 3) + lin(158, 164, round(nx + 9, 1), round(ny + 5, 1), PET, 2.4, '4 3')
+    nx, ny = X0 + 56 * math.cos(a), 164 + 56 * math.sin(a)
+    o += cir(round(nx, 1), round(ny, 1), 11, PET, BRANCO, 3) + lin(X0, 164, round(nx + 9, 1), round(ny + 5, 1), PET, 2.4, '4 3')
     o += txt(340, 304, 'as axilas ficam nas duas pontas do desenho; o esterno, no meio', 14.4, CINZA, 700) + lin(340, 74, 340, 250, CINZA, 3, '3 8') + txt(340, 62, 'esterno', 14.4, CINZA, 800)
     o += ret(0, 326, 334, 74, AMARC, None, r=10) + cir(28, 363, 9, PET, BRANCO, 3) + txt(50, 356, 'Relógio: 10 horas, mama direita', 16, PET, 900, 'start') + txt(50, 380, 'precisa do lado para fazer sentido', 14.6, CINZA, 700, 'start')
     o += ret(346, 326, 334, 74, CORALC, None, r=10) + cir(374, 363, 9, PET, BRANCO, 3) + txt(396, 356, 'Quadrante: superior externo', 16, PET, 900, 'start') + txt(396, 380, 'externo é sempre o lado da axila', 14.6, CINZA, 700, 'start')

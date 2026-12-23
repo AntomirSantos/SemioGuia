@@ -12,7 +12,7 @@ class Mm:
 
 
 def corte():
-    W, H = 720, 900; larg = 172.; S = Palco(W, H, (0, -44, 780), (0, 1, 0), (0, 0, 1), larg, 5); mm = larg / W; Yy = -44 + (np.arange(W) + .5 - W / 2)[None] * mm * np.ones((H, 1)); Zz = 780 - (np.arange(H) + .5 - H / 2)[:, None] * mm * np.ones((1, W))
+    W, H = 720, 900; larg = 172.; S = Palco(W, H, (0, -44, 780), (0, 1, 0), (0, 0, 1), larg, 5); W0 = W; W, H = S.W, S.H; mm = larg / W; Yy = -44 + (np.arange(W) + .5 - W / 2)[None] * mm * np.ones((H, 1)); Zz = 780 - (np.arange(H) + .5 - H / 2)[:, None] * mm * np.ones((1, W))
     px = lambda q: np.stack([(G(q, float)[:, 0] + 44) / mm + W / 2 - .5, -(G(q, float)[:, 1] - 780) / mm + H / 2 - .5], 1)
     def poli(pts, n=240):
         q = G(list(pts) + [pts[0]], float); t = np.r_[0, np.cumsum(np.linalg.norm(np.diff(q, axis=0), axis=1))]; c = CubicSpline(t, q, bc_type='periodic')(np.linspace(0, t[-1], n)); m = np.zeros((H, W), np.uint8); cv2.fillPoly(m, [np.round(px(c) * 16).astype(np.int32)], 255, cv2.LINE_AA, 4); return m > 127
@@ -44,8 +44,11 @@ def corte():
     # mão do médico, de luva
     if '-m' not in sys.argv:
         d = medico(NV); mao(membro(d, 'R', braco=(0, .3, -1), antebraco=(.05, -.30, 1)), 'R', (0, -.10, 1), (0, -1, -.10)); dedos(d, 'R', {'indicador': (0, 3, 3), 'medio': (74, 96, 46), 'anelar': (80, 98, 48), 'minimo': (84, 96, 46)}, (30, 24, 26, 0), abre=0); print(aponta_dedo(d, 'R', 'indicador', (0, eixo[0], eixo[1]), -12, -3)); pt = d.junta('indicador3.R', True); d.base = (np.eye(3), G([30., T_[0], T_[1]]) - pt); d.T = None
-        S.pessoa(d, veste_personagem(d, ('pijama',), armacao=False, cabelo_=False, so=so_braco('R', .9)), mais=lambda c, T, A, sk: P.paleta(np.clip(T, 0, 1), 'luva')); S.pinta(luz=LZ_, amostras=16); cena.moldura(S.F, lados='b', amp=.05)
-    S.salva('toque-corte', reduz=int(W * ESC)); anota('toque-corte', entrada=(0, 30, 747), prostata=(0, 30, 783), alcance=(0, 30, 847), pro=(0, -84, 783), anel=(0, *lugar(13, -19)), ponta=(0, *T_), costas=(0, 24, 830))
+        so_antebraco(S, d, 'R', .9, luva='luva'); S.pinta(luz=LZ_, amostras=16); cena.moldura(S.F, lados='b', amp=.05)
+    S.salva('toque-corte', reduz=int(W0 * ESC)); anota('toque-corte', entrada=(0, 30, 747), prostata=(0, 30, 783), alcance=(0, 30, 847), pro=(0, -84, 783), anel=(0, *lugar(13, -19)), ponta=(0, *T_), costas=(0, 24, 830))
+GIRA = float(os.environ.get('GIRA', -70))
+
+
 def posicao(q):
     W, H = 900, 520; p = paciente(NV)
     if q == 'lado':   # decúbito lateral esquerdo, visto de trás (o lado do examinador), cabeça à esquerda
@@ -53,7 +56,7 @@ def posicao(q):
         membro(p, 'L', coxa=(.62, .78, -.02), perna=(.80, -.60, .0), pe=(.95, .10, .06)); membro(p, 'R', coxa=(.30, .95, -.05), perna=(.72, -.62, -.18), pe=(.95, .20, -.12))
         membro(p, 'L', braco=(-.10, 1, -.06), antebraco=(-.95, .25, .10)); mao(p, 'L', (-1, .1, 0), (0, 0, 1)); membro(p, 'R', braco=(.45, .80, -.30), antebraco=(-.55, .80, -.18)); mao(p, 'R', (-.7, .7, -.1), (-.1, -.1, -1))
     else:             # genupeitoral, de lado, cabeça à esquerda
-        a = np.radians(43); s_ = G([-np.cos(a), 0, -np.sin(a)]); l_ = G([0, -1., 0]); corpo_em(p, np.stack([l_, -np.cross(l_, s_), s_], 1)); p.dobra('lombar', ('x', -14)); p.dobra('torax', ('x', 4)); p.dobra('pescoco', ('x', -38), ('z', 24)); p.dobra('cabeca', ('x', -20), ('z', 46))
+        a = np.radians(43); s_ = G([-np.cos(a), 0, -np.sin(a)]); l_ = G([0, -1., 0]); corpo_em(p, np.stack([l_, -np.cross(l_, s_), s_], 1)); p.dobra('lombar', ('x', -14)); p.dobra('torax', ('x', 4)); p.barra, p.dentro, p.lisa = 972., 4., 80; p.dobra('pescoco', ('x', -38), ('z', GIRA * .34)); p.dobra('cabeca', ('x', -20), ('z', GIRA * .66))
         for l, s in (('L', -1), ('R', 1)): membro(p, l, coxa=(-.02, s * .10, -1), perna=(1, s * .03, -.02), pe=(1, 0, -.12)); membro(p, l, braco=(-.72, s * .62, -.26), antebraco=(-.66, -s * .74, -.12)); mao(p, l, (-.70, -s * .70, 0), (0, 0, -1)); dedos(p, l, 4, (6, 6, 6, 0))
     apoia(p, 0, 0, 0); v, _ = p.pele(); x0, x1 = float(v[:, 0].min()), float(v[:, 0].max()); print(q, v.min(0).round(), v.max(0).round()); e = np.radians(12 if q == 'joelhos' else 20)
     S = Palco(W, H, (0, 0, float(v[:, 2].max()) / 2 - 20), (1, 0, 0), (0, np.sin(e), np.cos(e)), 1720, 5); ele(S, p, ('camiseta', 'short'), oculos=False); moveis(S, maca(x0 - 30, x1 + 30, -4, larg=700, gros=80))

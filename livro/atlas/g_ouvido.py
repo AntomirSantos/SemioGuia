@@ -5,7 +5,7 @@ GU = '../pl/_ouvido.pkl'; W, H = 900, 860; CO, ES = (-47.5, 1503.), .94; C = (0,
 xx = (np.arange(S.W) + .5 - S.W / 2)[None] * vi.mm * np.ones((S.H, 1)); yy = C[1] + xx; zz = C[2] - (np.arange(S.H) + .5 - S.H / 2)[:, None] * vi.mm * np.ones((1, S.W))
 if '-g' in sys.argv: F.img = pickle.load(open(GU, 'rb'))
 else:
-    ela(S, p, ('camiseta',), 'preso'); c = S.cam[0]; c['cam'], X, FA = orelha.encaixa(p, c['cam'], 'L', centro=CO, esc=ES); c['k']['mais'] = orelha.cor(CO, esc=ES)
+    p.sem_penugem = True; ela(S, p, ('camiseta',), 'preso'); c = S.cam[0]; c['cam'], X, FA = orelha.encaixa(p, c['cam'], 'L', centro=CO, esc=ES); c['k']['mais'] = orelha.cor(CO, esc=ES)
     def onde(A): y, z = A[..., 1], A[..., 2]; e = np.sqrt(((y + 36) / 25.) ** 2 + ((z - 1506) / 36.) ** 2); return (P.sobe(e, 1.02, 1.5) * np.maximum(P.sobe(y, -52, -36), P.sobe(z, 1546, 1562))).astype(np.float32)
     c['k']['couro_onde'] = onde; S.pinta(luz=LZ_, amostras=18, peso=.6); pickle.dump(F.img, open(GU, 'wb'))
 # osso temporal: a mastoide atrás da orelha

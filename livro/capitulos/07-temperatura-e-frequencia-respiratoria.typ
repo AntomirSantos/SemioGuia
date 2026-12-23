@@ -23,8 +23,8 @@ Com essa imagem, a diferença mais importante do capítulo fica fácil.
   [Situação], [Axila], [O que fazer com isso],
   [*Normal*], [35,5 a 37 °C], [Média entre 36 e 36,5 °C],
   [*Subfebril*], [37,3 a 37,7 °C], [Repetir e correlacionar. Lembre que a tarde sobe o valor],
-  [*Febre*], [*acima de 37,8 °C*], [De 37,8 a 38,5 °C é moderada. Acima de 38,5 °C, alta],
-  [*Hipotermia*], [abaixo de 35,5 °C], [Ou abaixo de 35 °C no reto. No paciente infectado, é sinal de gravidade],
+  [*Febre*], [*Acima de 37,8 °C*], [De 37,8 a 38,5 °C é moderada. Acima de 38,5 °C, alta],
+  [*Hipotermia*], [Abaixo de 35,5 °C], [Ou abaixo de 35 °C no reto. No paciente infectado, é sinal de gravidade],
 )
 
 *Na criança o corte é outro.* A Sociedade Brasileira de Pediatria baixou o limiar em 2025: *37,5 °C ou mais na axila* já é febre. De 37,3 a 37,5 °C é estado febril, uma zona limítrofe que pede observação. Use termômetro digital, na axila. E dê mais peso ao aspecto da criança do que aos décimos de grau. #idx("febre na criança")
@@ -40,7 +40,7 @@ Com essa imagem, a diferença mais importante do capítulo fica fácil.
   [*Axila*], [35,5 a 37 °C], [Precisa estar seca],
   [*Boca*], [36 a 37,4 °C], [Muda com comida, bebida, cigarro e respiração rápida],
   [*Reto*], [36 a 37,5 °C], [Cerca de 0,5 °C acima da axila. Termômetro próprio],
-  [*Ouvido e testa*], [próxima da retal], [Rápido, mas o que mais varia],
+  [*Ouvido e testa*], [Próxima da retal], [Rápido, mas o que mais varia],
 )
 
 #fazer("Temperatura na axila")[
@@ -119,7 +119,7 @@ Um número para o plantão: *25 irpm ou mais, de forma persistente*, separa melh
 
 === O desenho da respiração
 
-#figura("temperatura-e-frequencia-respiratoria-3", largura: 100%, onde: "aqui")[Cada onda é uma incursão. Esses desenhos só aparecem para quem observa o minuto inteiro.]
+#figura("temperatura-e-frequencia-respiratoria-3", largura: 100%, onde: "aqui")[Cada onda é uma incursão. O traço vermelho é a *apneia*, a parada da respiração. Esses desenhos só aparecem para quem observa o minuto inteiro.]
 
 #sinal("Respiração de Cheyne-Stokes",
   [As incursões *crescem até um máximo e depois diminuem*, podendo chegar a uma pausa. Então o ciclo recomeça.],

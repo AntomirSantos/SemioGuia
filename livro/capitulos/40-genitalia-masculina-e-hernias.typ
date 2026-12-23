@@ -101,7 +101,7 @@ Olhe também o testículo daquele lado. Nas varicoceles grandes, ele fica menor 
 
 === Hérnia: acima ou abaixo da linha
 
-Trace uma linha da ponta do osso da bacia até o púbis. É o *ligamento inguinal*. #idx("ligamento inguinal", "hérnia inguinal", "hérnia femoral")
+Trace uma linha da *espinha ilíaca anterossuperior*, a ponta do osso da bacia, até o púbis. É o *ligamento inguinal*. #idx("ligamento inguinal", "hérnia inguinal", "hérnia femoral")
 
 #tabela("Dois lugares, duas hérnias", (.9fr, 1.6fr, 1.6fr),
   [], [Inguinal], [Femoral],
@@ -110,7 +110,7 @@ Trace uma linha da ponta do osso da bacia até o púbis. É o *ligamento inguina
   [*Risco de prender*], [Existe], [*O maior de todos*],
 )
 
-#figura("genitalia-masculina-e-hernias-1", largura: 100%)[Região inguinal direita, vista de frente. A seta escura percorre o canal: hérnia *indireta*. A verde empurra a parede: *direta*. O dedo não separa bem as duas. O círculo amarelo, embaixo do ligamento, é a *femoral*.]
+#figura("genitalia-masculina-e-hernias-1", largura: 100%)[Região inguinal direita, vista de frente. A seta escura percorre o canal: hérnia *indireta*. A verde empurra a parede: *direta*. Entre as duas passam os *vasos epigástricos inferiores*, e o dedo não as separa bem. O círculo amarelo, embaixo do ligamento, é a *femoral*.]
 
 *Hérnia ou gânglio?* A hérnia cresce com a tosse e diminui ao deitar. O gânglio não muda (#ver("linfonodos")).
 

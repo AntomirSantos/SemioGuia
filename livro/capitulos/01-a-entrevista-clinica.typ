@@ -13,10 +13,10 @@ Nenhum aparelho do hospital rende tanto quanto essa conversa. Os estudos mudam d
 
 #tabela("De onde sai o diagnóstico", (2.1fr, 1fr, 1fr, 1fr),
   [O que foi estudado], [Só com a história], [O exame físico soma], [Os exames somam],
-  [Síntese da literatura clássica], [*80 a 85%*], [8 a 10%], [o restante],
+  [Síntese da literatura clássica], [*80 a 85%*], [8 a 10%], [O restante],
   [Estudo inglês clássico], [*82%*], [9%], [9%],
   [Ambulatório brasileiro de clínica médica], [*78,1%*], [11,9%], [10,0%],
-  [Estudo inglês mais rigoroso], [*56%*], [sobe para 73%], [o restante],
+  [Estudo inglês mais rigoroso], [*56%*], [Sobe para 73%], [O restante],
 )
 
 Mesmo no estudo mais modesto, mais da metade dos diagnósticos estava pronta antes de o médico encostar no paciente. A consequência é prática: quem conduz mal a entrevista perde a maior parte do que a consulta tinha a oferecer. Exame nenhum conserta isso depois.

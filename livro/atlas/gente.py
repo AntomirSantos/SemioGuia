@@ -63,19 +63,33 @@ def corta(v, f, s, *at):
     V = np.vstack([v, np.array(nv).reshape(-1, 3)]); F_ = np.vstack([F0, np.array(nf, int).reshape(-1, 3)]); u, g = np.unique(F_, return_inverse=True); A = [np.concatenate([x, np.array(y, x.dtype).reshape((-1,) + x.shape[1:])])[u] for x, y in zip(at, na)]; return V[u], g.reshape(-1, 3), A
 
 
-def roupa(p, tipo, folga=6.):
+BARRA = {'camiseta': 905, 'top': 1085, 'pijama': 850}
+
+
+def borda_lisa(v, f, vezes=16):
+    """alisa só a linha da borda do pano já na pose (barra e manga sem serrilhado)"""
+    v = v.astype(np.float64).copy(); e = np.sort(np.vstack([f[:, [0, 1]], f[:, [1, 2]], f[:, [2, 0]]]), 1); u, n = np.unique(e, axis=0, return_counts=True); b = u[n == 1]; viz = {}
+    for i, j in b: viz.setdefault(i, []).append(j); viz.setdefault(j, []).append(i)
+    I = np.array([i for i in viz if len(viz[i]) == 2], int)
+    if not len(I): return v.astype(np.float32)
+    V2 = np.array([viz[i] for i in I])
+    for _ in range(vezes): v[I] += .5 * (.5 * (v[V2[:, 0]] + v[V2[:, 1]]) - v[I])
+    return v.astype(np.float32)
+
+
+def roupa(p, tipo, folga=6., topo=1003.):
     v, f, k = p.a0.astype(np.float64), p.f, p.k; x, y, z = np.abs(v[:, 0]) / k, v[:, 1] / k, v[:, 2] / k; ib = {i: n for i, n in enumerate(p.ossos)}
     mao = np.zeros(len(v)); 
     for i, n in ib.items():
         if n.split('.')[0].rstrip('123') in ('antebraco', 'mao', 'polegar', 'indicador', 'medio', 'anelar', 'minimo'): mao += (p.wp * (p.wi == i)).sum(1)
     bra = mao + sum((p.wp * (p.wi == i)).sum(1) for i, n in ib.items() if n.split('.')[0] == 'braco'); fora = (.25 - mao) * 90; mi = np.minimum.reduce
-    if tipo == 'short': s = mi([z - 655, 1003 - z, fora, 300 - x]); solto = lambda q: folga + 9 * P.sobe(880 - q[:, 2] / k, 0, 200); n = 26
-    elif tipo == 'calca': s = mi([z - 105, 1003 - z, fora, 300 - x]); solto = lambda q: folga + 10 * P.sobe(850 - q[:, 2] / k, 0, 500); n = 26
+    if tipo == 'short': s = mi([z - 655, topo - z, fora, 300 - x]); solto = lambda q: folga + 9 * P.sobe(880 - q[:, 2] / k, 0, 200); n = 26
+    elif tipo == 'calca': s = mi([z - 105, topo - z, fora, 300 - x]); solto = lambda q: folga + 10 * P.sobe(850 - q[:, 2] / k, 0, 500); n = 26
     else:
         om = p.cab[p.ix['braco.L']]; co = p.cau[p.ix['braco.L']]; L = np.linalg.norm(co - om); d = (co - om) / L; q = v.copy(); q[:, 0] = np.abs(q[:, 0]); r = (q - om) @ d / L; bz = 42 + (24 if tipo != 'top' else 50) * P.sobe(-y, -30, 45)
         gola = (np.sqrt((x / 71) ** 2 + ((z - 1440) / bz) ** 2) - 1) * 60; gola = np.where(z > 1440, np.minimum(gola, x - 71), gola)
         if tipo == 'pijama': gola = np.minimum(gola, (x - 4 - .60 * (z - 1332)) / 1.17 + 400 * P.sobe(y, -45, 15))
-        manga = .52 if tipo in ('camiseta', 'pijama') else -.02; baixo = {'camiseta': 905, 'top': 1085, 'pijama': 850}.get(tipo, 905); s = mi([z - baixo, 1472 - z, gola, np.where((x > 150) & (bra > .40), (manga - r) * L, 99), np.maximum(230 - x, z - 1050), fora]); solto = lambda q: folga + 7 * P.sobe(1080 - q[:, 2] / k, 0, 170); n = 22
+        manga = .52 if tipo in ('camiseta', 'pijama') else -.02; baixo = getattr(p, 'barra', BARRA.get(tipo, 905)); s = mi([z - baixo, 1472 - z, gola, np.where((x > 150) & (bra > .40), (manga - r) * L, 99), np.maximum(230 - x, z - 1050), fora]); solto = lambda q: folga + 7 * P.sobe(1080 - q[:, 2] / k, 0, 170); n = 22
     y_, g, (a0, wi, wp) = corta(p.v0.astype(np.float64), f, s, p.a0, p.wi, p.wp); e = np.sort(np.vstack([g[:, [0, 1]], g[:, [1, 2]], g[:, [2, 0]]]), 1); u, c_ = np.unique(e, axis=0, return_counts=True); bd = np.unique(u[c_ == 1]); y_ = alisa_l(y_, g, n, prende=bd)
     if tipo in ('short', 'calca'):   # tecido solto na frente: sem marcar o corpo
         y2 = alisa_l(y_, g, 90, prende=bd); w = (P.sobe(105 - np.abs(y_[:, 0]) / k, 0, 45) * P.sobe(y_[:, 2] / k, 745, 800) * P.sobe(945 - y_[:, 2] / k, 0, 50) * P.sobe(-y_[:, 1] / k, -40, 10))[:, None]; y_ = y_ * (1 - w) + y2 * w; y_[:, 1] -= 5 * w[:, 0]
@@ -85,7 +99,8 @@ def roupa(p, tipo, folga=6.):
 def monta(p, roupas=('short',), cab='curto', so=None, alto=11., esconde=True, baixo=.45, sobe_testa=0., cachos=0., entradas=0.):
     """Camada pronta da pessoa em sua pose. so: função sobre os pesos/coordenadas para ficar só com um pedaço (mão, perna...)."""
     c = Camada(); pv, f = p.pele(); tirar = np.zeros(len(pv), bool); vest = []
-    for r in roupas: vest += roupa(p, r)
+    cima = min([getattr(p, 'barra', BARRA[r]) for r in roupas if r in BARRA and r != 'top'], default=None)   # com blusa solta por fora, o cós fica escondido debaixo dela
+    for r in roupas: vest += roupa(p, r, topo=1003. if cima is None or r not in ('short', 'calca') else cima + 20.)
     if cab: vest += cabelo(p, None if cab == 'curto' else cab, alto, baixo, sobe_testa, cachos, entradas)
     # a pele por baixo da roupa sai, para não furar o tecido
     if esconde:
@@ -93,7 +108,7 @@ def monta(p, roupas=('short',), cab='curto', so=None, alto=11., esconde=True, ba
         for nm, y, g, a, wi, wp in vest:
             if nm in ('cabelo', 'coque'): continue
             borda = np.zeros(len(y), int); 
-            e = np.sort(np.vstack([g[:, [0, 1]], g[:, [1, 2]], g[:, [2, 0]]]), 1); u, n = np.unique(e, axis=0, return_counts=True); b = np.unique(u[n == 1]); d, _ = cKDTree(a[b]).query(a, k=1); dent = a[d > 14]; dd, _ = cKDTree(dent).query(p.a0, k=1); tirar |= dd < .5
+            e = np.sort(np.vstack([g[:, [0, 1]], g[:, [1, 2]], g[:, [2, 0]]]), 1); u, n = np.unique(e, axis=0, return_counts=True); b = np.unique(u[n == 1]); d, _ = cKDTree(a[b]).query(a, k=1); dent = a[d > getattr(p, 'dentro', 14.)]; dd, _ = cKDTree(dent).query(p.a0, k=1); tirar |= dd < .5
     fica = ~tirar; fica0 = None if so is None else so(p)
     if so is not None: fica &= fica0
     u, g = parte(pv, f, fica); c.junta('pele', pv[u], g, 0, p.a0[u], getattr(p, 'vfoto', p.v0)[u])  # rumo da pele: coordenadas já moldadas
@@ -105,7 +120,7 @@ def monta(p, roupas=('short',), cab='curto', so=None, alto=11., esconde=True, ba
             m = fica0[cKDTree(p.a0).query(a, k=1)[1]]
             if not m.any(): continue
             u, g2 = parte(y, g, m); y, g, a, wi, wp = y[u], g2, a[u], wi[u], wp[u]
-        c.junta(nm, p.leva(y, wi, wp), g, 0, a)
+        w = p.leva(y, wi, wp); c.junta(nm, borda_lisa(w, g, getattr(p, 'lisa', 16)) if nm in ('short', 'calca', 'camiseta', 'top', 'pijama') else w, g, 0, a)
     return c.fecha()
 
 
@@ -113,6 +128,40 @@ def campo(A, M, tx, tz, ex=0, ez=2):
     """direção na tela que corresponde ao vetor (tx,tz) do corpo em repouso"""
     a, b = A[..., ex], A[..., ez]; k = 1.2; a, b = P.borra_m(a, M, k), P.borra_m(b, M, k); ax, ay, bx, by = cv2.Sobel(a, cv2.CV_32F, 1, 0, ksize=3), cv2.Sobel(a, cv2.CV_32F, 0, 1, ksize=3), cv2.Sobel(b, cv2.CV_32F, 1, 0, ksize=3), cv2.Sobel(b, cv2.CV_32F, 0, 1, ksize=3)
     det = ax * by - ay * bx; det = np.where(np.abs(det) < 1e-6, 1e-6, det); dx = (by * tx - ay * tz) / det; dy = (-bx * tx + ax * tz) / det; n = np.sqrt(dx ** 2 + dy ** 2) + 1e-9; return (dx / n).astype(np.float32), (dy / n).astype(np.float32)
+
+
+PANO_CAI = float(os.environ.get('PANO_CAI', .7))
+FIO_A_FIO = .62      # mm por pixel: abaixo disso, desenha cada fio
+
+
+def _traca(img, X, Y, cor, alfa, esp, luz):
+    """desenha as polilinhas (X, Y em pixels, uma por linha) numa camada só e assenta sobre a imagem"""
+    H, W = img.shape[:2]
+    if not len(X): return img
+    m = np.zeros((H, W), np.uint8); q = np.round(np.stack([X, Y], -1) * 16).astype(np.int32); cv2.polylines(m, list(q), False, 255, max(1, int(round(esp))), cv2.LINE_AA, 4); w = (m.astype(np.float32) / 255 * alfa * min(1., max(esp, .45)))[..., None]; return img * (1 - w) + np.clip(P.hexa(cor) * luz, 0, 1) * w
+
+
+def cachinhos(F, cb, fios, N, mm, g, so, semente=83, passo=1.55, raio=(1.1, 2.5), cores=('#1E1714', '#6E5F55', '#DCD6CE')):
+    """cabelo curto e crespo, fio a fio: arcos pequenos deitados na forma da cabeça; g diz quanto de fio branco em cada ponto"""
+    H, W = cb.shape; r_ = np.random.default_rng(semente); ys, xs = np.nonzero(cb)
+    if len(ys) < 50: return
+    d = passo / mm; Y, X = np.mgrid[ys.min():ys.max():d, xs.min():xs.max():d]; Y = (Y + r_.uniform(-.7, .7, Y.shape) * d).ravel(); X = (X + r_.uniform(-.7, .7, X.shape) * d).ravel(); i, j = np.clip(Y, 0, H - 1).astype(int), np.clip(X, 0, W - 1).astype(int); k = cb[i, j] & (r_.random(len(i)) < P.sobe(fios[i, j], .15, .8)); X, Y, i, j = X[k], Y[k], i[k], j[k]; n = len(X)
+    a0, va = r_.uniform(0, 2 * np.pi, n), r_.uniform(1.7, 4.4, n) * r_.choice([-1, 1], n); an = a0[:, None] + va[:, None] * np.linspace(0, 1, 10)[None]; rr = (r_.uniform(*raio, n) / mm)[:, None]; a, b = rr * np.cos(an), rr * np.sin(an) * r_.uniform(.6, 1., n)[:, None]; a -= a.mean(1, keepdims=True); b -= b.mean(1, keepdims=True); nn = N[i, j]; q = np.hypot(nn[:, 0], nn[:, 1]) + 1e-6; e1 = np.stack([nn[:, 0] / q, -nn[:, 1] / q], 1); f = np.clip(np.abs(nn[:, 2]), .3, 1)[:, None]
+    PX, PY = X[:, None] + a * f * e1[:, :1] - b * e1[:, 1:], Y[:, None] + a * f * e1[:, 1:] + b * e1[:, :1]; br = r_.random(n) < np.clip(g[i, j] * 1.05 - .06, .04, .85); cl = np.where(br, 2, (r_.random(n) < .46).astype(int)); vez = r_.integers(0, 5, n); m = (cb * fios).astype(np.float32); L = P.borra(F.img.mean(-1) * m, 3.5 / mm) / (P.borra(m, 3.5 / mm) + 1e-3); L = np.clip(.80 + .9 * (L - np.median(L[cb])), .55, 1.08)[..., None]; im = F.img.copy(); e = .46 / mm
+    for v in range(5):
+        for c, al in ((0, .62), (1, .50), (2, .86)): s = (vez == v) & (cl == c); im = _traca(im, PX[s], PY[s], cores[c], al, e, L)
+    w = (P.borra(cb.astype(np.float32), .5) * P.sobe(fios, .1, .6) * so)[..., None]; F.img = (F.img * (1 - w) + im * w).astype(np.float32)
+
+
+def fiozinhos(F, D, fx, fy, mm, g, so, semente=71, passo=1.05, comp=(2.2, 4.4), cores=('#1F1613', '#4A3830', '#DED7CE')):
+    """barba curta, fio a fio, na direção (fx, fy) com um pouco de desordem"""
+    H, W = D.shape; r_ = np.random.default_rng(semente); ys, xs = np.nonzero(D > .05)
+    if len(ys) < 50: return
+    d = passo / mm; Y, X = np.mgrid[ys.min():ys.max():d, xs.min():xs.max():d]; Y = (Y + r_.uniform(-.7, .7, Y.shape) * d).ravel(); X = (X + r_.uniform(-.7, .7, X.shape) * d).ravel(); i, j = np.clip(Y, 0, H - 1).astype(int), np.clip(X, 0, W - 1).astype(int); k = r_.random(len(i)) < P.sobe(D[i, j], .08, .95) * .96; X, Y, i, j = X[k], Y[k], i[k], j[k]; n = len(X); an = np.arctan2(fy[i, j], fx[i, j]) + r_.normal(0, .24, n); cu = r_.normal(0, .5, n); u = np.linspace(0, 1, 6)[None]; c = (r_.uniform(*comp, n) / mm)[:, None]; th = an[:, None] + cu[:, None] * u
+    PX, PY = X[:, None] + np.cumsum(np.cos(th), 1) * c / 6 - c * .5 * np.cos(an)[:, None], Y[:, None] + np.cumsum(np.sin(th), 1) * c / 6 - c * .5 * np.sin(an)[:, None]; br = r_.random(n) < np.clip(g[i, j] * 1.0 - .04, .03, .8); cl = np.where(br, 2, (r_.random(n) < .30).astype(int)); vez = r_.integers(0, 4, n); im = F.img.copy(); e = .36 / mm; um = np.ones((H, W, 1), np.float32)
+    for v in range(4):
+        for c_, al in ((0, .80), (1, .60), (2, .80)): s = (vez == v) & (cl == c_); im = _traca(im, PX[s], PY[s], cores[c_], al, e, um)
+    F.img = (F.img * (1 - so) + im * so).astype(np.float32) if np.ndim(so) == 0 else (F.img * (1 - so[..., None]) + im * so[..., None]).astype(np.float32)
 
 
 def pinta_pessoa(F, vi, p, cam, tom_pele='pele', pupila=.40, olhar=(0, 0), iris='iris', some=None, vis=None, corpele=None, extra=None, esclera=None, tecido='tecido', cor_cab='cabelo', cor_labio=.62, bochecha=.12, sobrancelha=1., lapis=.13, linha=.8, hachura=.27, quina=.5, comp=30, escalas=((3, 3), (9, 9), (28, 26)), forca_oc=.74, devolve=False, alfa=None, sombra=.34, mamilo=True, base=0., ganho=1., barba=None, crespo=0., tufo='mecha', grossa=1., degrade=0., grisalho=None, rugas=None, entradas=0., claro=None, cilios=0., dentro=False, rosto_suave=0., raio_iris=28.):
@@ -148,6 +197,8 @@ def pinta_pessoa(F, vi, p, cam, tom_pele='pele', pupila=.40, olhar=(0, 0), iris=
         return c.astype(np.float32)
     # direção do lápis: pele e pano seguem a forma, cabelo segue o penteado
     dx, dy = P.direcao(N, M, 8 * e, padrao=(.17, .985), peso=.03)
+    pn = M & ~sk & ~cb & ~olho      # roupa: o traço cai com o pano, sem dar voltas em cada saliência
+    if pn.any(): qx, qy = P.direcao(N, M, 26 * e, padrao=(.10, .995), peso=PANO_CAI); dx, dy = np.where(pn, qx, dx).astype(np.float32), np.where(pn, qy, dy).astype(np.float32)
     if cb.any():
         A_, b_ = p._fk(); hc = G([0, 5., R['topo'] - 85]); cr = G([14., 62., R['topo'] - 4]) if 'coque' not in nm else G([0, 118., R['topo'] - 50]); d = A - cr; n = A - hc; n /= np.linalg.norm(n, axis=-1, keepdims=True) + 1e-6; t = d - (d * n).sum(-1, keepdims=True) * n; t = t @ Rh.T; hx, hy = t @ vi.r, -(t @ vi.u); q_ = np.sqrt(hx ** 2 + hy ** 2) + 1e-6; dx, dy = np.where(cb, hx / q_, dx).astype(np.float32), np.where(cb, hy / q_, dy).astype(np.float32)
         if crespo:
@@ -172,15 +223,19 @@ def pinta_pessoa(F, vi, p, cam, tom_pele='pele', pupila=.40, olhar=(0, 0), iris=
         m = eh('olho' + l) & (ang < r_ir)
         if m.sum() > 30:
             ys, xs = np.nonzero(m); r = np.sqrt(m.sum() / np.pi); cv2.circle(F.img, (int(xs.mean() - r * .30), int(ys.mean() - r * .38)), max(1, int(r * .20)), (1., 1., 1.), -1, cv2.LINE_AA)
-    if Dbarba is not None and Dbarba.max() > .1:
+    if grisalho is not None: print('mm por pixel no médico', round(float(mm), 3))
+    perto = mm < FIO_A_FIO and grisalho is not None      # de perto, cabelo e barba do médico são fios de verdade
+    if Dbarba is not None and Dbarba.max() > .1 and perto: fx, fy = campo(A, M, .55 * np.clip(ax / 15, -1, 1), np.full_like(ax, -1.)); fiozinhos(F, Dbarba, fx, fy, mm, grisalho(A), so)
+    elif Dbarba is not None and Dbarba.max() > .1:
         qs = P.caixa(Dbarba > .02, 20); s = np.sign(ax); fx, fy = campo(A[qs], M[qs], (.55 * np.clip(ax / 15, -1, 1))[qs], np.full_like(ax, -1.)[qs]); d = np.zeros((H, W), np.float32); D = Dbarba[qs]
         for q_, (cp, se) in enumerate(((3.4, 78), (2.4, 79), (2.4, 80))): S = P.risca(fx, fy, cp / mm * .5, se, .62 if mm < .35 else .42); d[qs] = np.maximum(d[qs], P.sobe(S, .30 - .55 * D, 1.5 - .5 * D) * P.sobe(D, .04, .5))
         F.img = F.img * (1 - (d * .80 * so)[..., None] * (1 - P.hexa('#241A15')))
     if grisalho is not None and (cb.any() or Dbarba is not None):
         g_ = grisalho(A)
-        if cb.any():
+        if cb.any() and perto and crespo: cachinhos(F, cb & ~mec, fios, N, mm, g_, so)
+        elif cb.any():
             qs = P.caixa(cb, 14); S = P.risca(dx[qs], dy[qs], (26 if not crespo else 12) * e, 57, .9 * e); w = np.zeros((H, W), np.float32); w[qs] = P.sobe(S, 1.15 - 1.75 * g_[qs], 2.0 - 1.35 * g_[qs]) * .80; w *= cb * fios * so; F.img = F.img * (1 - w[..., None]) + P.hexa('#D9D2C9') * (F.img * .30 + .72) * w[..., None]
-        if Dbarba is not None and Dbarba.max() > .1:
+        if Dbarba is not None and Dbarba.max() > .1 and not perto:
             qs = P.caixa(Dbarba > .02, 20); fx, fy = campo(A[qs], M[qs], (.55 * np.clip(ax / 15, -1, 1))[qs], np.full_like(ax, -1.)[qs]); S = P.risca(fx, fy, 3.4 / mm * .5, 83, .62 if mm < .35 else .42); w = np.zeros((H, W), np.float32); w[qs] = P.sobe(S, 1.05 - 1.55 * g_[qs], 1.9 - 1.25 * g_[qs]) * .85; w *= P.sobe(Dbarba, .2, .8) * so; F.img = F.img * (1 - w[..., None]) + P.hexa('#DDD6CD') * (F.img * .30 + .72) * w[..., None]
     if rugas is not None and rosto.any():
         w = P.torto(rugas(A, rosto, mm).astype(np.float32), .5 * e, 40, 93) * so; F.img = F.img * (1 - w[..., None] * (1 - P.hexa('#8C5638')))

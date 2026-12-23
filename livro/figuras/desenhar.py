@@ -17,20 +17,20 @@ def _():
     def faixa(y, a, b, nome):
         s = ret(X(6.6), y, X(a) - X(6.6) - 2, 38, CORALC, None, r=7) + ret(X(b) + 2, y, X(17.3) - X(b) - 2, 38, CORALC, None, r=7)
         s += ret(X(a), y, X(b) - X(a), 38, VERDE, None, r=7)
-        s += txt((X(6.6) + X(a)) / 2, y + 25, 'cedo', 16, CORALE, 800) + txt((X(b) + X(17.3)) / 2, y + 25, 'tarde', 16, CORALE, 800)
+        s += txt((X(6.6) + X(a)) / 2, y + 25, 'precoce', 16, CORALE, 800) + txt((X(b) + X(17.3)) / 2, y + 25, 'atraso', 16, CORALE, 800)
         return s + txt(X(a) + 12, y + 25, nome, 16.5, BRANCO, 800, 'start')
 
     def media(x, y, s, a='middle', dx=0):
         return cir(X(x), y, 7.5, AMAR, PET, 2.5) + txt(X(x) + dx, y + 25, s, 14.5, PET, 700, a)
 
-    o += txt(X(6.6), 40, 'Menina', 21, PET, 900, 'start') + faixa(52, 8, 13, 'broto da mama')
+    o += txt(X(6.6), 40, 'Menina', 21, PET, 900, 'start') + faixa(52, 8, 13, 'telarca: broto da mama')
     o += media(9.7, 103, 'média 9,7')
-    o += lin(X(9), 168, X(16), 168, PET2, 6) + txt(X(16), 157, 'primeira menstruação: 9 a 16', 15, PET, 700, 'end')
+    o += lin(X(9), 168, X(16), 168, PET2, 6) + txt(X(16), 157, 'menarca (primeira menstruação): 9 a 16', 15, PET, 700, 'end')
     o += media(12.2, 168, 'média 12,2')
-    o += txt(X(6.6), 226, 'Menino', 21, PET, 900, 'start') + faixa(238, 9, 14, 'testículo cresce')
+    o += txt(X(6.6), 226, 'Menino', 21, PET, 900, 'start') + faixa(238, 9, 14, 'aumento do testículo')
     o += media(10.9, 289, 'média 10,9')
     o += lin(X(11.9), 340, X(14.5), 340, PET2, 3, '2 7')
-    o += media(11.9, 340, 'pelos no púbis', 'end', 12) + media(12.9, 340, 'na axila', 'middle', 4) + media(14.5, 340, 'no rosto', 'middle', 4)
+    o += media(11.9, 340, 'pelos pubianos', 'end', 12) + media(12.9, 340, 'axilares', 'middle', 4) + media(14.5, 340, 'faciais', 'middle', 4)
     return o
 
 

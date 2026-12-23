@@ -1,12 +1,20 @@
 """Prancha final: a pintura (imagem) com rótulos em vetor, no mesmo formato .svg que o livro já usa. Confere sozinha se algum texto encosta em outro ou sai da folha."""
-import base64, cv2, glob, os, numpy as np
+import base64, cv2, glob, os, re, numpy as np
 from PIL import ImageFont
 PET, NAN, CINZA, COR, CREME, VERDE, AZUL, OCRE = '#0F4C5C', '#5C3C2A', '#4A5A60', '#B93526', '#FFFBF7', '#1C7A4A', '#2F62B5', '#8A5F00'
 FONTES = '/home/user/SemioGuia/livro/fontes'; _f = {}
 
 
+def mai(t):
+    """todo rótulo começa com maiúscula; '~' no começo marca linha que continua a de cima; nome de onda (a, c, v, x′, y) fica como é"""
+    if t.startswith('~'): return t[1:]
+    m = re.match(r'(\d+\. )?(\S+)', t)
+    if not m or len(t.strip()) <= 2 or m.group(2) in ('mmHg', 'mm', 'cm'): return t
+    i = m.start(2); return t[:i] + t[i].upper() + t[i + 1:]
+
+
 def largura(t, tam, peso):
-    k = (round(peso, -2),)
+    t = mai(t); k = (round(peso, -2),)
     if k not in _f: _f[k] = ImageFont.truetype([x for x in glob.glob(FONTES + '/Nunito_%d*.ttf' % k[0]) if 'Italic' not in x][0], 100)
     return _f[k].getlength(t) * tam / 100
 
@@ -15,7 +23,7 @@ class Placa:
     def __init__(self, w, h, nome=''): self.w, self.h, self.b, self.cx, self.nome, self.kb = w, h, [], [], nome, 0
     def imagem(self, img, x, y, w, corte=(0, 0, 1, 1), q=87, px=None):
         """img: caminho ou matriz BGR; corte em frações (x0, y0, x1, y1). Devolve a função que leva frações da imagem inteira para a folha."""
-        im = cv2.imread(img) if isinstance(img, str) else img; H, W = im.shape[:2]; x0, y0, x1, y1 = corte; r = im[int(y0 * H):int(round(y1 * H)), int(x0 * W):int(round(x1 * W))]; alvo = px or int(w * 2.35)
+        im = cv2.imread(img) if isinstance(img, str) else img; H, W = im.shape[:2]; x0, y0, x1, y1 = corte; r = im[int(y0 * H):int(round(y1 * H)), int(x0 * W):int(round(x1 * W))]; alvo = px or int(w * 2.9)
         if r.shape[1] > alvo: r = cv2.resize(r, (alvo, int(round(r.shape[0] * alvo / r.shape[1]))), interpolation=cv2.INTER_AREA)
         h = w * r.shape[0] / r.shape[1]; j = cv2.imencode('.jpg', r, [cv2.IMWRITE_JPEG_QUALITY, q])[1]; d = base64.b64encode(j.tobytes()).decode(); self.kb += len(j) // 1024
         self.b.append(f'<image x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" href="data:image/jpeg;base64,{d}" xlink:href="data:image/jpeg;base64,{d}" preserveAspectRatio="none"/>'); self.ult = (x, y, w, h)
@@ -27,12 +35,12 @@ class Placa:
         def g(p): d = np.asarray(p, float) - C; return f((d @ R / c['mm'] / c['w'] + .5, -(d @ U) / c['mm'] / c['h'] + .5))
         return g
     def texto(self, x, y, t, tam=12.6, cor=PET, peso=700, ancora='start', halo=False, livre=False):
-        l = largura(t, tam, peso); a = x if ancora == 'start' else x - l / 2 if ancora == 'middle' else x - l
+        l = largura(t, tam, peso); t = mai(t); a = x if ancora == 'start' else x - l / 2 if ancora == 'middle' else x - l
         if not livre: self.cx.append((a, y - tam * .74, a + l, y + tam * .22, t))
         if halo: self.b.append(f'<text x="{x:.1f}" y="{y:.1f}" font-family="Nunito" font-size="{tam}" font-weight="{peso}" fill="{CREME}" fill-opacity=".92" text-anchor="{ancora}" stroke="{CREME}" stroke-opacity=".88" stroke-width="{tam * .34:.1f}" stroke-linejoin="round">{t}</text>')
         self.b.append(f'<text x="{x:.1f}" y="{y:.1f}" font-family="Nunito" font-size="{tam}" font-weight="{peso}" fill="{cor}" text-anchor="{ancora}">{t}</text>'); return self
     def linhas(self, x, y, ls, tam=12.4, cor=CINZA, peso=600, ancora='start', passo=1.18, halo=False):
-        for i, l in enumerate(ls): self.texto(x, y + i * tam * passo, l, tam, cor, peso, ancora, halo)
+        for i, l in enumerate(ls): self.texto(x, y + i * tam * passo, l if i == 0 else '~' + l, tam, cor, peso, ancora, halo)
         return y + len(ls) * tam * passo
     def disco(self, p, n, r=9.6, cor=PET, alfa=.86):
         x, y = p; self.b.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="#FFFFFF" fill-opacity="{alfa}" stroke="{cor}" stroke-width="{r * .16:.2f}"/>')

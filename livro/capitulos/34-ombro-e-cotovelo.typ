@@ -60,7 +60,7 @@ Duas coisas que as costas mostram. A espinha da escápula *mais saltada* de um l
   [É a altura em que a porta mais espreme a corda. É o melhor achado isolado para *tendinite*: aumenta um pouco a probabilidade (RV 2,9). Escreva os dois ângulos.],
   [tendinite do manguito; bursite; ruptura, se houver fraqueza.])
 
-#figura("ombro-e-cotovelo-1", largura: 100%)[O que vale é a dor que *começa e passa*. Dor que começa e só piora até o alto conta outra história.]
+#figura("ombro-e-cotovelo-1", largura: 100%)[O que vale é a dor que *começa e passa*: é o *arco doloroso*. Dor que começa e só piora até o alto conta outra história.]
 
 === Espremer a corda de propósito
 

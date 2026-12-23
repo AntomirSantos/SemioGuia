@@ -42,12 +42,12 @@ O manguito é o pé. Os sons que surgem enquanto você solta são os *sons de Ko
 
 === Como medir do jeito certo
 
-#figura("pressao-arterial-1", largura: 100%)[Três detalhes decidem o número: braço apoiado, manguito na altura do coração e estetoscópio na dobra do cotovelo, fora do manguito.]
+#figura("pressao-arterial-1", largura: 100%)[Três detalhes decidem o número: braço apoiado, manguito na altura do coração e estetoscópio na *fossa cubital*, a dobra do cotovelo, fora do manguito.]
 
 #fazer("Medir a pressão arterial")[
 + Repouso de 3 a 5 minutos, sentado, em lugar calmo. Bexiga vazia. Sem café, cigarro, álcool ou exercício na última hora.
 + Braço nu. Nunca por cima da roupa, nem com a manga enrolada apertando.
-+ Braço apoiado, palma para cima, com a dobra do cotovelo na altura do coração (4º espaço intercostal).
++ Braço apoiado, palma para cima, com a dobra do cotovelo (fossa cubital) na altura do coração (4º espaço intercostal).
 + Meça a circunferência do braço, no meio entre o ombro e o cotovelo, e escolha o manguito por ela.
 + Coloque o manguito 2 a 3 cm acima da dobra do cotovelo, sem folga, com o centro da bolsa sobre a artéria braquial.
 + *Palpe antes de ouvir:* sinta o pulso radial, insufle até ele sumir, solte devagar e anote onde ele volta.
@@ -88,7 +88,7 @@ O dedo não cai nessa armadilha. Durante o hiato, o som some, mas *o pulso conti
 
 #tabela("Pressão no consultório, a partir dos 18 anos", (1.6fr, 1.1fr, 0.6fr, 1.1fr),
   [Classe], [Sistólica (mmHg)], [], [Diastólica (mmHg)],
-  [*Normal*], [menor que 120], [e], [menor que 80],
+  [*Normal*], [Menor que 120], [e], [Menor que 80],
   [*Pré-hipertensão*], [120 a 139], [e/ou], [80 a 89],
   [*Hipertensão estágio 1*], [140 a 159], [e/ou], [90 a 99],
   [*Hipertensão estágio 2*], [160 a 179], [e/ou], [100 a 109],

@@ -44,7 +44,7 @@ def rugas(linhas, esp=.8, cor='#9C5C42', forca=.62, luz=.16):
 
 def traco3d(S, pts, esp=1.1, forca=.9, cor=None, ponta=.35):
     """linha a nanquim que segue pontos no espaço (já na pose)"""
-    q = S.vi.pixel(G(pts)); k = 4; L = np.zeros((S.H * k, S.W * k), np.uint8) if S.H * S.W < 2.2e6 else None; n = len(q)
+    q = S.vi.pixel(G(pts)); k = 4 if S.H * S.W < 2.2e6 else 2; L = np.zeros((S.H * k, S.W * k), np.uint8); n = len(q)
     for i in range(n - 1): t = i / (n - 1); g = np.sin(np.pi * np.clip(.06 + .88 * t, 0, 1)) ** .5 * (1 - ponta) + ponta; cv2.line(L, tuple(np.round(q[i] * k * 16).astype(int).tolist()), tuple(np.round(q[i + 1] * k * 16).astype(int).tolist()), 255, max(1, int(round(esp * g * k / S.vi.mm * .5))), cv2.LINE_AA, 4)
     S.F.caneta(cv2.resize(L, (S.W, S.H), interpolation=cv2.INTER_AREA).astype(np.float32) / 255, forca, **({} if cor is None else dict(cor=P.hexa(cor))))
 

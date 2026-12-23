@@ -88,7 +88,7 @@ Para comparar sinais, este livro usa a *razão de verossimilhança (RV)*. Ela di
   [*Conjuntiva, sem comparar as duas cores*], [4,7], [Aumenta um pouco],
   [*Face*, só em pele clara], [3,8], [Aumenta um pouco],
   [*Língua*], [3,7], [Aumenta um pouco],
-  [*Leito da unha*], [sem valor], [Não ajuda],
+  [*Leito da unha*], [Sem valor], [Não ajuda],
 )
 
 Agora o limite, e ele é importante. *Nenhum sinal físico afasta anemia com segurança.* Olho corado tranquiliza pouco. E a palidez diz que existe anemia, mas não diz qual. Na suspeita, peça o hemograma.

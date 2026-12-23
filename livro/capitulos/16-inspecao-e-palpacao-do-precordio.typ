@@ -41,7 +41,7 @@ Olhar e palpar não são etapas separadas. O olho vê de raspão, e a mão confi
 
 Na maioria dos adultos, o ictus bate no *5º espaço intercostal esquerdo, na linha hemiclavicular*. É a linha que desce do meio da clavícula, a meio caminho entre as duas pontas dela. #idx("linha hemiclavicular")
 
-#figura("inspecao-e-palpacao-do-precordio-1", largura: 100%)[Compare os dois corações. Quando o ventrículo esquerdo dilata, a ponta desce e sai da linha hemiclavicular.]
+#figura("inspecao-e-palpacao-do-precordio-1", largura: 100%)[Compare os dois corações. Quando o ventrículo esquerdo dilata, a ponta desce, e o *ictus* sai da linha hemiclavicular.]
 
 O tipo de corpo muda um pouco o ponto esperado.
 

@@ -97,14 +97,14 @@ A técnica, e como saber se ele só sobe e desce, estão no #ver("genitalia-masc
 
 A puberdade é uma sequência. Leva de 2 a 5 anos, e *cada sinal espera o anterior*. As meninas saem de *1 a 2 anos* na frente. #idx("puberdade", "telarca", "menarca")
 
-#figura("do-recem-nascido-ao-adolescente-1", largura: 100%)[A barra verde é a *janela* em que o primeiro sinal pode aparecer. Fora dela, investigue. Os pontos amarelos são médias, e não prazos.]
+#figura("do-recem-nascido-ao-adolescente-1", largura: 100%)[A barra verde é a *janela* do primeiro sinal: *telarca*, o broto da mama, na menina; aumento do testículo no menino. Fora dela, investigue. Os pontos amarelos são médias, e não prazos.]
 
 #tabela("A ordem de chegada", (1.15fr, 1.8fr, 1.8fr),
   [], [Menina], [Menino],
   [*Primeiro sinal*], [*Broto da mama:* 8 a 13 anos (média 9,7)], [*Testículo cresce:* 9 a 14 anos (média 10,9)],
   [*Depois*], [Pelos, e o estirão], [Pelos no púbis (11,9), depois o pênis],
   [*Estirão, no auge*], [Estágio 3: 8 a 10 cm por ano], [Estágio 4: 10 a 12 cm por ano],
-  [*Marco final*], [Menstruação, 2 anos depois do broto (média 12,2)], [Pelos na axila (12,9) e no rosto],
+  [*Marco final*], [*Menarca*, a primeira menstruação, 2 anos depois do broto (média 12,2)], [Pelos na axila (12,9) e no rosto],
 )
 
 As médias ajudam a conversar com a família. *Quem decide é a janela.* Sobre os pelos do rosto, as fontes nem concordam: 12,9 anos em uma, 14,5 em outra.

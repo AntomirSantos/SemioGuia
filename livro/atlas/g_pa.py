@@ -18,7 +18,7 @@ moveis(S, [('tubo_pa', curva([b0, b0 + G([38, -22, -52]), (390, -300, mesa + 12)
 nf = G([.12, -.30, .95]); nf /= np.linalg.norm(nf); moveis(S, peca_esteto(fossa - nf * 2.5, nf))
 if '-m' not in sys.argv:
     rr, uu = olha(50, 0); rr = G(rr); oh = G([np.sin(np.radians(50)), -np.cos(np.radians(50)), 0]); ei = -(rr * .74 + oh * .66); d = medico(NV); membro(d, 'L', braco=(.1, .1, -1), antebraco=ei + G([0, 0, .24])); mao(d, 'L', ei + G([0, 0, .16]), (0, 0, -1)); dedos(d, 'L', {'indicador': (20, 12, 4), 'medio': (22, 14, 4), 'anelar': (26, 26, 12), 'minimo': (28, 32, 14)}, (8, 6, 6, 0), abre=2)
-    ponta = .5 * (d.junta('indicador3.L', True) + d.junta('medio3.L', True)); d.base = (d.base[0], d.base[1] + fossa + nf * 26 - ponta); d.T = None; print('pulso medico', d.junta('mao.L').round(), 'cot', d.junta('antebraco.L').round()); S.pessoa(d, veste_personagem(d, ('pijama',), armacao=False, cabelo_=False, so=so_braco('L', .55)))
+    ponta = .5 * (d.junta('indicador3.L', True) + d.junta('medio3.L', True)); d.base = (d.base[0], d.base[1] + fossa + nf * 26 - ponta); d.T = None; print('pulso medico', d.junta('mao.L').round(), 'cot', d.junta('antebraco.L').round()); so_antebraco(S, d, 'L', .55)
     moveis(S, [('esteto', curva([fossa + nf * 11 + G([-6, -9, 0]), fossa + G([-6, -44, 13]), fossa + G([52, -112, 6]), fossa + G([150, -170, -30]), fossa + G([300, -130, -70]), fossa + G([420, 60, -80]), fossa + G([560, 330, -60])], 5.4))])
 S.pinta(luz=LZ_, amostras=16); marca_manometro(S, gm, nm, (-.6, .5, .3))
 # coração em transparência, na altura do manguito

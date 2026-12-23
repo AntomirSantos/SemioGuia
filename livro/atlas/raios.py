@@ -88,6 +88,7 @@ class Vista:
         u, v = r['u'][ok], r['v'][ok]; F = cam.F[tt]
         n = N[F[:, 0]] * (1 - u - v)[:, None] + N[F[:, 1]] * u[:, None] + N[F[:, 2]] * v[:, None]
         n /= np.maximum(np.linalg.norm(n, axis=1, keepdims=True), 1e-9)
+        n[n[:, 2] < -.25] *= -1     # avesso de pano aberto: a normal vira para quem olha
         n[n[:, 2] < 0] *= -1
         at = np.zeros((len(org), 3), np.float32); at[ok] = cam.A[F[:, 0]] * (1 - u - v)[:, None] + cam.A[F[:, 1]] * u[:, None] + cam.A[F[:, 2]] * v[:, None]; self.A = at.reshape(self.h, self.w, 3)
         if np.any(cam.B): bt = np.zeros((len(org), 3), np.float32); bt[ok] = cam.B[F[:, 0]] * (1 - u - v)[:, None] + cam.B[F[:, 1]] * u[:, None] + cam.B[F[:, 2]] * v[:, None]; self.B = bt.reshape(self.h, self.w, 3)

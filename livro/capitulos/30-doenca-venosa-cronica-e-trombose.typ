@@ -89,7 +89,7 @@ Antes dos sinais, dois números que mudam a sua cabeça:
 - De cada *quatro ou cinco* pessoas examinadas por essa suspeita, *uma* tem trombose. As outras têm alguma coisa, e você precisa achar o quê.
 - *Metade* dos que têm trombose não sente nada. Acamado ou operado que ficou com febrícula, pulso e respiração rápidos merece a pergunta.
 
-#figura("doenca-venosa-cronica-e-trombose-1", largura: 100%)[A fita passa *10 cm abaixo* do osso saltado da frente do joelho, nos dois lados. Anote os dois números, e não a diferença.]
+#figura("doenca-venosa-cronica-e-trombose-1", largura: 100%)[A fita passa *10 cm abaixo* da *tuberosidade da tíbia*, o osso saltado na frente do joelho. Meça nos dois lados. Anote os dois números, e não a diferença.]
 
 *Meça.* Diferença acima de *1,5 cm* já é anormal. A partir de *2 cm*, aumenta um pouco a probabilidade de trombose (RV 2,1). Nenhum outro achado isolado chega lá.
 

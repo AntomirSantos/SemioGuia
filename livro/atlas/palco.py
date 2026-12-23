@@ -4,9 +4,12 @@ from pelos import pelos
 AT = os.path.dirname(os.path.abspath(__file__)); FI = os.path.join(AT, '..', 'rostos'); PL = os.path.join(AT, '..', 'pl')
 
 
+FINO = float(os.environ.get('FINO', 2))      # pinta maior e reduz no fim: contorno sem serrilha, cabelo e barba fio a fio
+
+
 class Palco:
-    def __init__(s, W, H, centro, direita, cima, larg, semente=7):
-        s.W, s.H, s.cfg = W, H, (centro, direita, cima, larg); s.vi = Vista(centro, direita, cima, larg, W, H); s.F = P.Folha(W, H, semente); s.cam, s.fios, s.t0 = [], [], time.time(); s.e = W / 1300
+    def __init__(s, W, H, centro, direita, cima, larg, semente=7, fino=None):
+        s.k = FINO if fino is None else fino; W, H = int(round(W * s.k)), int(round(H * s.k)); s.W, s.H, s.cfg = W, H, (centro, direita, cima, larg); s.vi = Vista(centro, direita, cima, larg, W, H); s.F = P.Folha(W, H, semente); s.cam, s.fios, s.t0 = [], [], time.time(); s.e = W / 1300
 
     def pessoa(s, p, cam, cor_fio=None, fios=None, **k):
         """fios: (X, esp, pelo) já na pose. k vai para a pintura (some, corpele, tecido...)"""
@@ -27,7 +30,8 @@ class Palco:
             if T is not None: cena.TOM.update(T=T, peso=k.pop('peso', peso))
             if c['p'] is not None:
                 p = c['p']; k.setdefault('lapis', lapis); k.setdefault('hachura', hachura); k.setdefault('sombra', 0. if luz else .2)
-                if p.tipo == 'mulher': k.setdefault('corpele', CM.couro(v))
+                if p.tipo == 'mulher': v.frente = float(-(p._fk()[0][p.ix['cabeca']].T @ v.o)[1])      # 1 = rosto de frente para quem olha
+                if p.tipo == 'mulher': k.setdefault('corpele', (CM.couro_preso if getattr(p, 'cabelo', '') == 'preso' else CM.couro)(v))
                 mais, onde = k.pop('mais', None), k.pop('couro_onde', None)
                 if onde is not None and k.get('corpele') is not None: k['corpele'] = (lambda g: lambda c, T, A, sk: (lambda w: c * (1 - w) + g(c, T, A, sk) * w)(onde(A)[..., None]))(k['corpele'])
                 if mais is not None: import maos; k['corpele'] = maos.soma(k.get('corpele'), mais)
@@ -37,11 +41,11 @@ class Palco:
                 if (I >= 0).any(): cena.pinta(s.F, v, Z, N, I, c['cam'].nomes, cor if callable(cor) else (lambda n, cor=cor: cor), vis=vis, some=so, lapis=k.get('lapis', .10), hachura=k.get('hachura', .16), linha=k.get('linha', .75), quina=k.get('quina', .5), forca_oc=.5, corfun=(lambda c, T, A=v.A, g=k['corfun']: g(c, T, A)) if 'corfun' in k else None)
         cena.TOM.clear(); ms = [(c['cam'].v[j], c['cam'].f[j] - o) for c in s.cam for j, o in enumerate(np.cumsum([0] + [len(x) for x in c['cam'].v])[:-1])]
         for i, (X, esp, pelo), cor in s.fios:
-            im = CP.renderiza(s.vi, X, ms, esp, cor=cor, lado=lado, pelo=pelo, amostras=am_fio); s.vi.A = vs[i].A; so = s.cam[i]['k'].get('some', some); CP.poe(s.F, s.vi, im, some=so, sombra=.14, fios=X[:len(X) - pelo] if pelo < len(X) else None, cor=cor)
+            im = CP.renderiza(s.vi, X, ms, esp, cor=cor, lado=lado, pelo=pelo, amostras=am_fio); s.vi.A = vs[i].A; so = s.cam[i]['k'].get('some', some); so = so if getattr(s.cam[i]['p'], 'cabelo', '') != 'preso' else (1. if so is None else so) * CM.fora_da_orelha(vs[i]); CP.poe(s.F, s.vi, im, some=so, sombra=.14, tinta=.34 if getattr(s.cam[i]['p'], 'cabelo', '') == 'preso' else .62, raiz=CM.raiz_presa(vs[i], s.cam[i]['cam']) if getattr(s.cam[i]['p'], 'cabelo', '') == 'preso' else None, fios=X[:len(X) - pelo] if pelo < len(X) else None, cor=cor)
         return s
 
     def _luz(s, amostras, lado, foco, escala):
-        nomes, vv, ff = [], [], []; w, h = int(s.W * escala), int(s.H * escala); bpy, sc = cy._limpa(); v2 = Vista(*s.cfg, w, h); cy.camera(bpy, sc, v2, w, h); ce = s.vi.c if foco is None else np.asarray(foco, float); k = max(1., s.vi.mm * s.W / 900.); LZ.estudio(bpy, sc, s.vi, ce, lado=lado, forca=k ** 2, longe=k)
+        nomes, vv, ff = [], [], []; escala = escala / max(1., s.k); w, h = int(s.W * escala), int(s.H * escala); bpy, sc = cy._limpa(); v2 = Vista(*s.cfg, w, h); cy.camera(bpy, sc, v2, w, h); ce = s.vi.c if foco is None else np.asarray(foco, float); k = max(1., s.vi.mm * s.W / 900.); LZ.estudio(bpy, sc, s.vi, ce, lado=lado, forca=k ** 2, longe=k)
         pele = LZ._mat(bpy, 'pele', (.80, .80, .80), .35, .5, .35); pano = LZ._mat(bpy, 'pano', (.80, .80, .80), 0, .85, .1); olho = LZ._mat(bpy, 'olho', (.86, .86, .86), 0, .15, .5)
         for q, c in enumerate(s.cam):
             o = 0
@@ -60,4 +64,4 @@ def leva_osso(p, X, osso='cabeca'):
 
 def fios_de(p, qual='solto', osso='cabeca'):
     """cabelo guardado + sobrancelhas e cílios, na pose"""
-    q = np.load(os.path.join(FI, f'fios_{qual}.npz')); X, esp = q['X'], q['esp']; Xp, ep = pelos(p, tipo=p.tipo); return np.concatenate([leva_osso(p, X, osso), leva_osso(p, Xp)]), np.concatenate([esp, ep]), len(Xp)
+    p.cabelo = qual; q = np.load(os.path.join(FI, f'fios_{qual}.npz')); X, esp = q['X'], q['esp']; k_ = int(q['soltos']) if 'soltos' in q.files and getattr(p, 'sem_penugem', False) else 0; X, esp = X[:len(X) - k_], esp[:len(X) - k_]; Xp, ep = pelos(p, tipo='perfil' if getattr(p, 'perfil', 0) else p.tipo, n=620 if getattr(p, 'perfil', 0) else 460); return np.concatenate([leva_osso(p, X, osso), leva_osso(p, Xp)]), np.concatenate([esp, ep]), len(Xp)

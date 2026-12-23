@@ -110,7 +110,7 @@ Falta um passo: *palpe a parótida*. O nervo facial passa por dentro dela, e um 
 
 Os ossos do rosto têm cavidades cheias de ar, os *seios paranasais*. São quatro grupos, e a mão alcança dois: os *frontais* e os *maxilares*. Os etmoidais e os esfenoidais ficam fora do alcance. Em um seio normal, nem a compressão nem a percussão doem. #idx("seios da face")
 
-#figura("cranio-e-face-1", largura: 100%)[Os quatro pontos que só a mão alcança. À esquerda, os seios. À direita, a articulação da mandíbula, sempre palpada duas vezes: de boca fechada e de boca aberta.]
+#figura("cranio-e-face-1", largura: 100%)[Os quatro pontos que só a mão alcança. À esquerda, os *seios paranasais*. À direita, a *articulação temporomandibular (ATM)*, a da mandíbula. Palpe essa sempre duas vezes: de boca fechada e de boca aberta.]
 
 *Dor ali levanta a suspeita, mas não fecha sinusite.* O diagnóstico é clínico e pede também tosse, expectoração ou secreção que escorre por trás do nariz (o *gotejamento pós-nasal*). Febre ou um resfriado antes do quadro reforçam a ideia. Outras dores de cabeça também doem na face, mas não costumam piorar com a compressão. #idx("sinusite")
 

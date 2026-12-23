@@ -7,10 +7,11 @@ from tracos import *  # noqa: F403
 def tira(y, h, nome, dica, x=0, w=196, cor=PET, f=CREME):
     """Etiqueta à esquerda de uma linha de comparação: nome e uma dica curta."""
     ls = dica if isinstance(dica, (list, tuple)) else [dica]
-    alto = 20 + 17 * len(ls)
-    y0 = y + (h - alto) / 2 + 15
+    justo = h < 60 and len(ls) > 1  # caixa baixa com duas linhas de dica: tudo um ponto menor
+    alto = 18 + 15.6 * len(ls) if justo else 20 + 17 * len(ls)
+    y0 = y + (h - alto) / 2 + (13.6 if justo else 15)
     return (ret(x, y, w, h, f, None, r=8) + ret(x, y, 6, h, cor, None, r=3)
-            + txt(x + 18, round(y0, 1), nome, 17, PET, 900, 'start') + txt(x + 18, round(y0 + 19, 1), ls, 14.3, CINZA, 600, 'start'))
+            + txt(x + 18, round(y0, 1), nome, 16 if justo else 17, PET, 900, 'start') + txt(x + 18, round(y0 + (16.4 if justo else 19), 1), ls, 13 if justo else 14.3, CINZA, 600, 'start'))
 
 
 # ------------------------------------------------------- 1: as cinco etapas
@@ -24,7 +25,7 @@ def _():
         rec = f'L{x + 15} 56' if i else ''
         o += cam(f'M{x} 8 H{x + 116} L{x + 131} 56 L{x + 116} 104 H{x} {rec} Z', AMAR if i == 3 else c, 3, c)
         m = x + (66 if i else 60)
-        o += num(m, 32, i + 1, PET, BRANCO, 14, 17) + txt(m, 70, a, 18, PET, 900) + txt(m, 90, b, 13.8, CINZA, 700)
+        o += num(m, 32, i + 1, PET, BRANCO, 14, 17) + txt(m, 70, a, 18, PET, 900) + txt(m, 90, '~' + b, 13.8, CINZA, 700)
     o += cam('M142 124 L400 148 L400 176 L142 200 Z', VERDE, 2, '#E8F8EF')
     o += txt(154, 168, 'perguntas abertas', 17, '#17724A', 900, 'start') + txt(390, 167, 'dirigidas', 14.5, '#17724A', 800, 'end')
     o += cam('M470 126 L482 110 L494 126 Z', None, 0, AMARC) + ret(418, 125, 258, 72, AMARC, None, r=10)
@@ -37,9 +38,9 @@ def _():
 @fig('queixa-principal-e-hda-1', 680, 372)
 def _():
     o = ''
-    for x, w, t, d in ((0, 238, 'Como é', ['onde, que tipo, quão forte,', 'quanto dura, quantas vezes']),
-                       (250, 214, 'O que muda', ['posição, esforço, repouso,', 'alimento, remédio']),
-                       (476, 204, 'O que vem junto', ['os outros sintomas', 'do mesmo período'])):
+    for x, w, t, d in ((0, 238, 'Como é', ['Localização, intensidade,', 'caráter, duração, frequência']),
+                       (250, 214, 'O que muda', ['Melhora e piora: posição,', 'esforço, alimento, remédio']),
+                       (476, 204, 'O que vem junto', ['Sintomas associados,', 'do mesmo período'])):
         o += ret(x, 0, w, 84, CREME, None, r=10) + txt(x + 16, 28, t, 17.5, PET, 900, 'start') + txt(x + 16, 51, d, 14.2, CINZA, 600, 'start')
     # a curva
     f = lambda x: 262 - 92 * (1 / (1 + math.exp(-(x - 170) / 26))) + 40 * math.exp(-((x - 330) / 48) ** 2) - 34 * (1 / (1 + math.exp(-(x - 440) / 24))) + 7 * math.sin(x / 13) * (x > 120)
@@ -51,8 +52,8 @@ def _():
     for x, c in ((92, PET), (338, PET), (616, CORALE)):
         y = f(x)
         o += lin(x, y, x, 272, c, 2.2, '4 5') + cir(x, y, 8, c, BRANCO, 2.5)
-    for x, w, t, d, c, cf in ((0, 196, 'Início', ['quando? de repente', 'ou aos poucos?'], PET, PETCC), (230, 216, 'Evolução', ['o que mudou, e com', 'que tratamento?'], PET, PETCC),
-                              (476, 204, 'Hoje', ['como está agora?', 'é o mais esquecido'], BRANCO, CORALE)):
+    for x, w, t, d, c, cf in ((0, 196, 'Início', ['Quando? Súbito,', 'ou aos poucos?'], PET, PETCC), (230, 216, 'Evolução', ['o que mudou, e com', 'que tratamento?'], PET, PETCC),
+                              (476, 204, 'Hoje', ['Como está agora?', 'É o mais esquecido'], BRANCO, CORALE)):
         o += ret(x, 290, w, 80, cf, None, r=10)
         o += txt(x + 16, 317, t, 17.5, c, 900, 'start') + txt(x + 16, 339, d, 14.2, BRANCO if c == BRANCO else CINZA, 700 if c == BRANCO else 600, 'start')
     return o
@@ -100,7 +101,7 @@ def _():
     for k in range(4):
         o += txt((lim[k] + lim[k + 1]) / 2, 332, fases[k][1], 16.5, PET, 900)
     o += txt((X0 + xs) / 2, 332, 'silêncio', 15, CINZA, 700) + txt((xd + X1) / 2, 332, 'V: silêncio', 15, CINZA, 700)
-    for x, t, d in ((xs, '1º som: a máxima', 'middle'), (xd, 'o som sumiu: a mínima', 'middle')):
+    for x, t, d in ((xs, '1º som: sistólica', 'middle'), (xd, 'Fim do som: diastólica', 'middle')):
         o += lin(x, Y(120 if x == xs else 80), x, 344, CORALE, 2.2, '3 5') + cir(x, Y(120 if x == xs else 80), 8, AMAR, PET, 2.5)
         w = 176 if x == xs else 206
         o += cam(f'M{x - 9:.1f} 353 L{x:.1f} 343 L{x + 9:.1f} 353 Z', None, 0, CORALE) + ret(round(min(x - w / 2, 676 - w), 1), 352, w, 34, CORALE, None, r=9)
@@ -152,7 +153,7 @@ def _():
             o += ''.join(cir(x + 9, b + 5, 2.6, CORAL, None) for x, _a in bat)
         else:
             for k in (0, 1):
-                o += ret(xs[3 * k] + 62, y + 2, 96, H - 12, AZULC, None, r=6) + txt(xs[3 * k] + 110, y + 15, 'inspira', 12.5, AZUL, 800)
+                o += ret(xs[3 * k] + 62, y + 2, 96, H - 12, AZULC, None, r=6) + txt(xs[3 * k] + 110, y + 15, 'inspiração', 12.5, AZUL, 800)
             o += desenha([(x, (30, 13, 12)[k % 3]) for k, x in enumerate(xs)])
     return o
 
@@ -212,7 +213,7 @@ def _():
         p = amostra(f, A - 4, 674, 900)
         o += area(p, b, VERDEC if c == VERDE else PETCC) + linha(p, c, 3)
         if n == 'Cheyne-Stokes':
-            o += txt(A + 219, b - 8, 'pausa', 13.5, CORALE, 800) + lin(A + 188, b, A + 250, b, CORAL, 4.5)
+            o += txt(A + 219, b - 8, 'apneia', 13.5, CORALE, 800) + lin(A + 188, b, A + 250, b, CORAL, 4.5)
         if n == 'Biot':
             o += lin(A + 88, b, A + 122, b, CORAL, 4.5) + lin(A + 184, b, A + 226, b, CORAL, 4.5) + lin(A + 318, b, A + 346, b, CORAL, 4.5)
     return o

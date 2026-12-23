@@ -4,6 +4,7 @@ Cada figura é uma função em `desenhar.py` que devolve o miolo do SVG.
 Rodar `python3 livro/figuras/desenhar.py` refaz todos os arquivos `.svg`.
 """
 import math
+import re
 
 PET, PET2, PETC, PETCC = '#0F4C5C', '#3E7584', '#BFD6DB', '#E3EFF1'
 CREME, AREIA, OSSO = '#F6F1E7', '#E7DCC6', '#EADBC0'
@@ -32,9 +33,20 @@ def svg(w, h, miolo):
             f'fill="none" stroke-linecap="round" stroke-linejoin="round">\n{miolo}\n</svg>\n')
 
 
+def mai(t):
+    """Todo rótulo começa com maiúscula. Um `~` na frente marca a linha que continua a de cima; letras soltas (a, b, x′) ficam como são."""
+    if t.startswith('~'):
+        return t[1:]
+    m = re.match(r'(\d+\. )?(\S+)', t)
+    if not m or len(t.strip()) <= 2 or m.group(2) in ('mmHg', 'mm', 'cm'):
+        return t
+    i = m.start(2)
+    return t[:i] + t[i].upper() + t[i + 1:]
+
+
 def txt(x, y, s, t=17, cor=PET, peso=600, a='middle', it=False):
-    """Texto; `s` pode ser lista (uma linha por item)."""
-    linhas = s if isinstance(s, (list, tuple)) else [s]
+    """Texto; `s` pode ser lista (uma linha por item: da segunda em diante, a linha continua a de cima)."""
+    linhas = [mai(s[0]), *(l.removeprefix('~') for l in s[1:])] if isinstance(s, (list, tuple)) else [mai(s)]
     est = ' font-style="italic"' if it else ''
     return ''.join(
         f'<text x="{x}" y="{y + i * t * 1.22:.1f}" font-family="Nunito" font-size="{t}" font-weight="{peso}" '

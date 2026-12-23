@@ -22,7 +22,7 @@ def panos(p, nomes):
 def veste_pano(p, nomes, so=None, olhos=True):
     c = Camada(); pv, f = p.pele(); tirar = np.zeros(len(pv), bool); pn = panos(p, nomes)
     for nm, y, g, a, wi, wp in pn:
-        e = np.sort(np.vstack([g[:, [0, 1]], g[:, [1, 2]], g[:, [2, 0]]]), 1); u, n = np.unique(e, axis=0, return_counts=True); b = np.unique(u[n == 1]); T = cKDTree(a[b]); d, _ = T.query(a, k=1); d2, _ = cKDTree(a).query(p.a0, k=1); db, _ = T.query(p.a0, k=1); tirar |= (d2 < 7) & (db > 13)
+        e = np.sort(np.vstack([g[:, [0, 1]], g[:, [1, 2]], g[:, [2, 0]]]), 1); u, n = np.unique(e, axis=0, return_counts=True); b = np.unique(u[n == 1]); T = cKDTree(a[b]); d, _ = T.query(a, k=1); d2, _ = cKDTree(a).query(p.a0, k=1); db, _ = T.query(p.a0, k=1); tirar |= (d2 < 7) & (db > np.where((p.a0[:, 2] > 1330) & (np.abs(p.a0[:, 0]) < 95), 36, np.where((nm == 'regata') & (p.a0[:, 2] > 1215), np.where(p.a0[:, 2] > 1290, 200, 30), 13)))      # na gola a folga deixa ver mais fundo
     fica = ~tirar
     if so is not None: fica &= so(p)
     u, g = parte(pv, f, fica); c.junta('pele', pv[u], g, 0, p.a0[u], getattr(p, 'vfoto', p.v0)[u])

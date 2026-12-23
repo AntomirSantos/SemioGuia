@@ -7,13 +7,13 @@
 
 === Lugar marcado
 
-No cinema, a cadeira tem número. Nas juntas dos dedos também. São três fileiras: a da *ponta*, a do *meio* e a da *base*, que são os nós dos dedos. *Cada doença compra sempre o mesmo lugar.* #idx("interfalangianas", "metacarpofalangianas")
+No cinema, a cadeira tem número. Nas juntas dos dedos também. São três fileiras. Na *ponta* ficam as *interfalangianas distais (IFD)*. No *meio*, as *interfalangianas proximais (IFP)*. Na *base*, que são os nós dos dedos, as *metacarpofalangianas (MCF)*. *Cada doença compra sempre o mesmo lugar.* #idx("interfalangianas", "metacarpofalangianas")
 
 #tabela("Quem senta em cada fileira", (1.35fr, 1.35fr, 1.35fr),
   [], [Artrite reumatoide], [Osteoartrite],
-  [*Ponta*], [*Vazia*], [*Ocupada*],
-  [*Meio*], [Ocupada], [Ocupada],
-  [*Base* (nós dos dedos)], [*Ocupada*], [*Vazia*],
+  [*Ponta* (IFD)], [*Vazia*], [*Ocupada*],
+  [*Meio* (IFP)], [Ocupada], [Ocupada],
+  [*Base* (MCF, os nós)], [*Ocupada*], [*Vazia*],
   [*Fora dos dedos*], [Punhos], [Base do polegar],
   [*Ao toque*], [Macio, de *borracha*], [Duro, de *osso*],
   [*Dos dois lados?*], [Sim, por igual], [Mais no lado que trabalha],
@@ -43,7 +43,7 @@ Em outros capítulos, o achado aumenta uma probabilidade. Na mão, ele muitas ve
   [O tendão que estica o dedo se soltou. A junta escapa pelo rasgo, *como um botão pela casa*.],
   [artrite reumatoide; trauma do dedo.])
 
-#figura("punho-e-mao-1", largura: 100%)[Compare a junta do *meio*. No cisne, ela afunda para trás. Na botoeira, ela salta.]
+#figura("punho-e-mao-1", largura: 100%)[Compare a junta do *meio*, a IFP. No cisne, ela afunda para trás. Na botoeira, ela salta.]
 
 #sinal("Nódulos de Heberden e de Bouchard",
   [Caroços *duros* que não doem. Na *ponta*, Heberden. No *meio*, Bouchard.],

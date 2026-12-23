@@ -111,7 +111,7 @@ Dor de cabeça que *mudou de jeito* pede fundo de olho antes da receita. E não 
 
 No #ver("olhos") você conheceu as duas cortinas e o controle remoto. Cada olho tem um sensor. A central soma a luz e manda *o mesmo comando* para as duas pupilas. Por isso, *sensor fraco não deixa as pupilas diferentes*. Como achar o sensor ruim, então? Comparando um com o outro.
 
-#figura("pares-cranianos-i-a-vi-2", largura: 100%)[A luz entra pelo segundo nervo. A ordem sai pelo terceiro, igual para os dois lados. O defeito da *entrada* só aparece quando você troca a luz de olho.]
+#figura("pares-cranianos-i-a-vi-2", largura: 100%)[A luz entra pelo nervo II, o *óptico*. A ordem sai pelo III, o *oculomotor*, igual para os dois lados. O defeito da *entrada* só aparece quando você troca a luz de olho.]
 
 Ilumine um olho e conte: *um, dois, troca. Um, dois, troca.* No olho bom, as duas pupilas fecham. Quando a luz passa para o doente, *as duas abrem*. A central pensa que a sala escureceu. #idx("manobra da luz alternante")
 

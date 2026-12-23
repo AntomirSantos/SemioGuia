@@ -44,7 +44,7 @@ def _dist2(poli, a, b):
     return np.where(den, -d, d)
 
 
-def esculpe(cabeca, centro, gira=14., esc=1., passo=.45, caixa=(-21, 43, -38, 47, -19, 22), puxa=(0, 0, 0)):
+def esculpe(cabeca, centro, gira=14., esc=1., passo=.45, caixa=(-23, 43, -46, 54, -34, 22), puxa=(0, 0, 0)):
     """cabeca(y, z) -> x da pele sem orelha. centro: (y, z) da entrada do conduto. Devolve vértices e faces do lado esquerdo (x positivo)."""
     a = np.arange(caixa[0], caixa[1], passo, np.float32); b = np.arange(caixa[2], caixa[3], passo, np.float32); w = np.arange(caixa[4], caixa[5], passo, np.float32); aa, bb = np.meshgrid(a, b, indexing='ij'); co, se = np.cos(np.radians(gira)), np.sin(np.radians(gira))
     y = centro[0] + esc * (aa * co + bb * se); z = centro[1] + esc * (bb * co - aa * se); x0 = float(cabeca(G([centro[0]]), G([centro[1]]))[0]); hc = ((cabeca(y.ravel(), z.ravel()) - x0) / esc).reshape(aa.shape).astype(np.float32)
@@ -65,14 +65,14 @@ def encaixa(p, cam, lado='L', centro=None, gira=14., esc=1., passo=.45, raio=1.0
     a, b = loc(v0[:, 1], v0[:, 2]); perto = (v0[:, 0] > 35) & (np.abs(a) < 60) & (np.abs(b) < 70); e = np.sqrt(((a - 10.0) / 22.) ** 2 + ((b - 4.) / 34.) ** 2); an = perto & (e > 1.04) & (e < 1.50); idx = np.nonzero(an)[0]
     if len(idx) > 900: idx = idx[np.random.default_rng(3).permutation(len(idx))[:900]]
     rb = RBFInterpolator(v0[idx][:, 1:], v0[idx][:, 0], kernel='thin_plate_spline', smoothing=.6, neighbors=None); cab = lambda y, z: rb(np.stack([y, z], 1)); V, F, x0, _, d2 = esculpe(cab, centro, gira, esc, passo)
-    y = cy + esc * (V[:, 0] * co + V[:, 1] * se); z = cz + esc * (V[:, 1] * co - V[:, 0] * se); X = np.stack([s * (x0 + esc * V[:, 2]), y, z], 1); ee = np.sqrt(((V[:, 0] - 10.0) / 22.) ** 2 + ((V[:, 1] - 4.) / 34.) ** 2); F = F[(ee[F] < 1.26).all(1)]
+    y = cy + esc * (V[:, 0] * co + V[:, 1] * se); z = cz + esc * (V[:, 1] * co - V[:, 0] * se); X = np.stack([s * (x0 + esc * V[:, 2]), y, z], 1); ee = np.sqrt(((V[:, 0] - 10.0) / 22.) ** 2 + ((V[:, 1] - 4.) / 34.) ** 2); F = F[(ee[F] < 1.44).all(1)]
     if s < 0: F = F[:, ::-1]
     N = normais(X, F); fora = (N[np.unique(F)][:, 0] * s).mean(); F = F if fora > 0 else F[:, ::-1]
     A, t = p._fk(); i = p.ix['cabeca']; Xp = X @ A[i].T + t[i]; novo = Camada()
     for j, nm in enumerate(cam.nomes):
         k0 = sum(len(q) for q in cam.v[:j]); vj, fj, aj, bj = cam.v[j], cam.f[j] - k0, cam.a[j], cam.b[j]
         if nm == 'pele':
-            q0 = (vj - t[i]) @ A[i]; aa, bb = loc(q0[:, 1], q0[:, 2]); fica = ~((q0[:, 0] * s > 35) & (np.sqrt(((aa - 10.0) / 22.) ** 2 + ((bb - 4.) / 34.) ** 2) < 1.10)); fk = fj[fica[fj].any(1)]; n = len(vj); vj, fj, aj, bj = np.vstack([vj, Xp]), np.vstack([fk, F + n]), np.vstack([aj, X]), np.vstack([bj, np.zeros((len(X), 3), np.float32)])
+            q0 = (vj - t[i]) @ A[i]; aa, bb = loc(q0[:, 1], q0[:, 2]); fica = ~((q0[:, 0] * s > 35) & (np.sqrt(((aa - 10.0) / 22.) ** 2 + ((bb - 4.) / 34.) ** 2) < 1.28)); fk = fj[fica[fj].any(1)]; n = len(vj); vj, fj, aj, bj = np.vstack([vj, Xp]), np.vstack([fk, F + n]), np.vstack([aj, X]), np.vstack([bj, np.zeros((len(X), 3), np.float32)])
         novo.junta(nm, vj, fj, 0, aj, bj)
     novo.fecha(); return novo, X, F
 

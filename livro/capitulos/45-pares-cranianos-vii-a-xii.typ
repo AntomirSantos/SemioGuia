@@ -42,7 +42,7 @@ A ordem da garganta importa. Quem acabou de ter ânsia não aceita o cotonete de
 
 No #ver("cranio-e-face") você aprendeu a regra da testa. Testa que enruga, com boca torta: a doença está *no cérebro*. Testa lisa: está *no nervo*. Aqui entram o exame completo e um critério de desempate. #idx("nervo facial", "paralisia facial")
 
-#figura("pares-cranianos-vii-a-xii-1", largura: 100%)[As duas pessoas tentam fechar os olhos com força. Olhe *de cima para baixo*: testa, olho, boca. O andar de cima é que decide.]
+#figura("pares-cranianos-vii-a-xii-1", largura: 100%)[As duas pessoas tentam fechar os olhos com força. Olhe *de cima para baixo*: testa, olho, boca. O andar de cima é que decide entre *periférica* e *central*.]
 
 Escreva *andar por andar*, e se a falha é completa ou parcial. “Paralisia facial” sozinho não diz nada a quem lê.
 

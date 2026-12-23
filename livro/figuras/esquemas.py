@@ -36,8 +36,8 @@ def _():
         if nomes[k]:
             n1, n2, c = nomes[k]
             m = (a + b) / 2
-            o += txt(m, y + 27, n1, 13.6 if b - a < 72 else 14.6, c, 700) + txt(m, y + 46, n2, 14 if b - a < 72 else 16, c, 900)
-    o += txt(340, y + 27, 'Quase não', 14.6, PET, 700) + txt(340, y + 46, 'muda', 16, PET, 900)
+            o += txt(m, y + 27, n1, 13.6 if b - a < 72 else 14.6, c, 700) + txt(m, y + 46, '~' + n2, 14 if b - a < 72 else 16, c, 900)
+    o += txt(340, y + 27, 'Quase não', 14.6, PET, 700) + txt(340, y + 46, '~muda', 16, PET, 900)
     for v in marcas[1:-1]:
         o += (lin(X(v), y - 6, X(v), y + h + 8, PET, 2.4) if v != 1 else lin(X(v), y - 6, X(v), y + 5, PET, 2.4) + lin(X(v), y + h - 5, X(v), y + h + 8, PET, 2.4)) + txt(X(v), y - 14, str(v).replace('.', ','), 17, PET, 900)
     o += seta(300, 158, 60, 158, AZUL, 4, 14) + seta(380, 158, 620, 158, CORALE, 4, 14)
@@ -67,15 +67,15 @@ def _():
 
     o += alguem(110, 40, 'h', 1, 1, 'morte súbita', '49 anos', -26) + alguem(232, 40, 'm', 0, 0, 'saudável', '88 anos', 26)
     o += alguem(424, 40, 'h', 0, 1, 'acidente', '60 anos', -26) + alguem(546, 40, 'm', 0, 1, 'AVC', '84 anos', 26)
-    o += alguem(171, 156, 'h', 1, 1, 'infarto', '52 anos', -52) + alguem(485, 156, 'm', 0, 0, 'pressão alta', '74 anos', 58)
+    o += alguem(171, 156, 'h', 1, 1, 'infarto', '52 anos', -52) + alguem(485, 156, 'm', 0, 0, 'hipertensão', '74 anos', 58)
     o += alguem(212, 283, 'm', 0, 0, 'saudável', '50 anos') + alguem(444, 283, 'h', 0, 0, 'colesterol alto', '43 anos')
     o += alguem(328, 283, 'h', 0, 0, 'seu paciente', '46 anos') + ret(328 - R, 283 - R, 2 * R, 2 * R, AMAR, PET, 3, r=3)
     o += seta(276, 318, 301, 300, PET, 4, 13)
     # as duas perguntas
-    o += ret(530, 232, 150, 104, PET, None, r=11) + txt(605, 257, 'Quem já morreu:', 15, BRANCO, 700) + txt(605, 283, 'de quê?', 18.5, AMAR, 900) + txt(605, 309, 'com que idade?', 18.5, AMAR, 900)
+    o += ret(530, 232, 150, 104, PET, None, r=11) + txt(605, 257, 'Quem já morreu:', 15, BRANCO, 700) + txt(605, 283, 'de quê?', 17, AMAR, 900) + txt(605, 309, 'com que idade?', 17, AMAR, 900)
     # legenda
     o += ret(4, 232, 150, 104, CREME, None, r=11)
-    for k, (t, d) in enumerate((('h', 'homem'), ('m', 'mulher'), ('x', 'já morreu'), ('c', 'coração'))):
+    for k, (t, d) in enumerate((('h', 'homem'), ('m', 'mulher'), ('x', 'falecido'), ('c', 'cardiopatia'))):
         y = 252 + 23 * k
         if t == 'm':
             o += cir(25, y, 8, BRANCO, PET, 2.2)
@@ -98,7 +98,7 @@ def _():
         o += ret(round(X(a) + 1, 1), y, round(X(b) - X(a) - 2, 1), h, c, None, r=6)
     for v in (.5, .8, .9, 1.3):
         o += lin(X(v), y - 5, X(v), y + h + 5, PET, 2.4) + txt(X(v), y - 13, str(v).replace('.', ','), 17, PET, 900)
-    o += txt(X(.25), y + 30, 'perna ameaçada', 16.5, BRANCO, 900) + txt(X(.65), y + 30, 'claudica', 16.5, PET, 900) + txt(X(1.1), y + 30, 'sem sinal de doença', 15, BRANCO, 900) + txt(X(1.45), y + 30, 'artéria dura', 15.5, PET, 900)
+    o += txt(X(.25), y + 30, 'isquemia ameaçadora', 16.5, BRANCO, 900) + txt(X(.65), y + 30, 'claudicação', 16.5, PET, 900) + txt(X(1.1), y + 30, 'sem sinal de doença', 14.4, BRANCO, 900) + txt(X(1.45), y + 20, ['não', 'compressível'], 14, PET, 900)
     # exemplo
     o += cam(f'M{X(.6) - 11} 88 L{X(.6) + 11} 88 L{X(.6)} 116 Z', None, 0, CORALE) + ret(X(.6) - 76, 62, 152, 28, CORALE, None, r=8) + txt(X(.6), 82, '84 ÷ 140 = 0,6', 16.5, BRANCO, 900)
     # chaves
@@ -223,7 +223,7 @@ def _():
         o += ret(x, 10, w, 46, BRANCO, None, r=23) + num(x + 25, 33, n, PET, BRANCO, 15, 18)
         o += txt(x + 48, 30, a, 16.5, PET, 900, 'start') + txt(x + 48, 47, b, 14.6, CORALE, 800, 'start')
     # os atores
-    nomes = [('memória', ''), ('percepção', ''), ('pensamento', ''), ('humor', 'e afeto'), ('juízo', 'e crítica'), ('vontade', 'e movimento')]
+    nomes = [('memória', ''), ('percepção', ''), ('pensamento', ''), ('humor', '~e afeto'), ('juízo', '~e crítica'), ('vontade', '~e movimento')]
     for k, (a, b) in enumerate(nomes):
         x = (124, 236, 332, 414, 486, 560)[k]
         o += ator(x, 332, CORAL if k == 1 else (PET, PET, PET, PET2, PET, PET2)[k], (0, 26, -6, 10, 0, 18)[k])
@@ -242,7 +242,7 @@ def _():
     o += ret(262, 146, 408, 50, AMARC, None, r=12) + txt(466, 177, '2. Ela sabe que aquilo não é real?', 19, PET, 900)
     o += seta(346, 198, 346, 222, PET, 4, 12) + txt(362, 217, 'não', 17, CORALE, 900, 'start') + seta(574, 198, 574, 222, PET, 4, 12) + txt(590, 217, 'sim', 17, VE, 900, 'start')
     W = 212
-    for x, y, h, t, d, c, f, r in ((0, 204, 168, 'Ilusão', ['o objeto existe,', 'e foi deformado'], VE, '#E8F8EF', 'comum em gente sadia'), (240, 226, 146, 'Alucinação', ['nada ali, e ela', 'vive como real'], CORALE, CORALC, 'pesa muito'), (468, 226, 146, 'Alucinose', ['nada ali, e ela', 'estranha o que vê'], AZUL, AZULC, 'procure causa no corpo')):
+    for x, y, h, t, d, c, f, r in ((0, 204, 168, 'Ilusão', ['o objeto existe,', 'e foi deformado'], VE, '#E8F8EF', 'comum em gente sadia'), (240, 226, 146, 'Alucinação', ['nada ali, e ela', 'vive como real'], CORALE, CORALC, 'pesa muito'), (468, 226, 146, 'Alucinose', ['nada ali, e ela', 'estranha o que vê'], AZUL, AZULC, 'procure causa orgânica')):
         o += ret(x, y, W, h, f, None, r=12) + txt(x + W / 2, y + 30, t, 20, c, 900) + txt(x + W / 2, y + 54, d, 15, PET, 700)
         o += ret(x + 10, y + h - 42, W - 20, 32, c, None, r=8) + txt(x + W / 2, y + h - 21, r, 15, BRANCO, 800)
     # o casaco na cadeira
@@ -288,7 +288,7 @@ def _():
         o += area(p, base, f) + linha(p, c, 4.5) + lin(a, base, b - 6, base, PET, 3) + ponta(b + 4, base, 0, PET, 12)
         o += txt(x + W / 2, base + 26, tempo, 17.5, PET, 900)
         o += ret(x + 12, 258, W - 24, 40, ct, None, r=9) + txt(x + W / 2, 284, falha, 16.5, BRANCO, 900)
-    o += txt(116, 60, 'sobe de repente, e oscila', 14, CINZA, 700) + txt(W + 13 + W / 2, 60, 'muitas vezes após uma perda', 14, CINZA, 700) + txt(2 * (W + 13) + W / 2, 60, 'devagar, sem voltar', 14, CINZA, 700)
+    o += txt(116, 60, 'agudo, com curso flutuante', 14, CINZA, 700) + txt(W + 13 + W / 2, 60, 'muitas vezes após uma perda', 14, CINZA, 700) + txt(2 * (W + 13) + W / 2, 60, 'lenta e progressiva', 14, CINZA, 700)
     return o
 
 
@@ -296,7 +296,7 @@ def _():
 @fig('abordagem-e-anamnese-da-crianca-1', 680, 330)
 def _():
     o, W = '', 212
-    dados = [('Ainda calma', ['coração e frequências', 'barriga e moleira', 'pressão'], VE, '#E8F8EF'), ('Começou a chorar', ['pulmão: o choro obriga', 'a respirar fundo;', 'escute nas pausas'], '#7A5600', AMARC), ('Por último', ['ouvido e garganta,', 'e o que incomoda,', 'avisando antes'], CORALE, CORALC)]
+    dados = [('Ainda calma', ['Coração e frequências', 'Abdome e fontanela', 'Pressão arterial'], VE, '#E8F8EF'), ('Começou a chorar', ['pulmão: o choro obriga', 'a respirar fundo;', 'escute nas pausas'], '#7A5600', AMARC), ('Por último', ['ouvido e garganta,', 'e o que incomoda,', 'avisando antes'], CORALE, CORALC)]
     for k, (t, d, c, f) in enumerate(dados):
         x = k * (W + 22)
         o += cam(f'M{x + 10} 0 H{x + W - 8} Q{x + W} 0 {x + W} 10 V148 L{x + W + 17} 165 L{x + W} 182 V320 Q{x + W} 330 {x + W - 8} 330 H{x + 10} Q{x} 330 {x} 320 V10 Q{x} 0 {x + 10} 0 Z', None, 0, f) if k < 2 else ret(x, 0, W, 330, f, None, r=10)
@@ -328,10 +328,10 @@ def _():
     for i in range(0, 11, 2):
         o += lin(X(i), 356, X(i), 350, PET, 2.4) + txt(X(i), 376, str(i), 15, CINZA, 700)
     o += lin(62, 356, 548, 356, PET, 3) + lin(62, 356, 62, 20, PET, 3) + txt(300, 394, 'idade, em anos', 14.5, CINZA, 700)
-    o += txt(50, 30, ['altura'], 15, CINZA, 700, 'end')
+    o += txt(72, 24, 'estatura', 15, CINZA, 700, 'start')
     o += linha(cima, VERDE, 2.6) + linha(baixo, VERDE, 2.6) + linha(q(0), VERDE, 3.4, tr='9 7')
-    for z, s in ((2, 'mais 2'), (0, 'média'), (-2, 'menos 2')):
-        o += txt(X(10) + 9, Y(10, z) + 5 - (3 if z == -2 else 0), s, 15.5, VE, 800, 'start')
+    for z, s in ((2, 'escore Z: mais 2'), (0, 'escore Z: 0 (média)'), (-2, 'escore Z: menos 2')):
+        o += txt(X(10) + 9, Y(10, z) + 5 - (3 if z == -2 else 0), s, 14.2, VE, 800, 'start')
     za = lambda t: 1.35 - 2.5 / (1 + math.exp(-(t - 6.3) * 1.55))
     pa, pb = q(za, .3, 9.6), q(-2.75, .3, 9.6)
     o += linha(pa, CORAL, 5.5) + linha(pb, AZUL, 5.5)

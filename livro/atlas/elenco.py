@@ -99,7 +99,12 @@ def ela(S, p, roupas=('regata', 'legging'), cabelo='preso', so=None, **k):
     cam, _ = veste_pano(p, list(roupas), so=so); fs = fios_de(p, cabelo) if cabelo else None; k.setdefault('tecido', lambda n: n if n in P.CORES else None); return S.pessoa(p, cam, 'mulher', fs, **k)
 
 
-def dr(S, p, roupas=('pijama', 'calca'), so=None, **k): return S.pessoa(p, veste_personagem(p, roupas, so=so), **k)
+def dr(S, p, roupas=('pijama', 'calca'), so=None, esteto=True, h=8, quadros=24, grosso=1., manga=None, armacao=True, cabelo_=True, luva=None, peso=1., barra=None, **k):
+    """o médico: pijama azul, jaleco branco aberto e estetoscópio no pescoço (esteto=False quando ele está em uso). manga=(lado, desde): só o braço dele"""
+    from jaleco import veste_medico, tecido_medico, costura
+    f = costura(); mm = S.vi.mm; m0 = k.pop('mais', None); k.setdefault('tecido', tecido_medico)
+    if luva: m0 = lambda C, T, A, sk: np.where(sk[..., None], P.paleta(np.clip(T, 0, 1), luva), C)
+    k['mais'] = lambda C, T, A, sk: f(C if m0 is None else m0(C, T, A, sk), T, A, sk, mm); return S.pessoa(p, veste_medico(p, so, esteto, h, quadros, roupas, manga, peso, grosso=grosso, barra=barra, armacao=armacao, cabelo_=cabelo_), **k)
 
 
 def so_braco(l, desde=-.6):
@@ -130,8 +135,8 @@ def pousa(d, l, alvo, fora, dedos_para, antebraco, folga=16., flex=14, polegar=(
 
 
 def so_antebraco(S, d, l, desde=.55, **k):
-    """só o antebraço e a mão do médico, sem cabelo nem óculos"""
-    return S.pessoa(d, veste_personagem(d, ('pijama',), armacao=False, cabelo_=False, so=so_braco(l, desde)), **k)
+    """só o antebraço e a mão do médico: a manga branca do jaleco diz de quem é a mão"""
+    return dr(S, d, (), so_braco(l, desde), esteto=False, manga=(l, desde), armacao=False, cabelo_=False, **k)
 
 
 def aponta_dedo(p, l, nome, alvo, pip=4., dip=3.):
@@ -178,11 +183,11 @@ def toca(p, l, alvo, fora, dedos_para, cotovelo=(0, 0, -1), folga=16., flex=14, 
     return round(float(falta), 1)
 
 
-def esteto_ouvidos(d, alvo, n, barriga=(0, 0, -90)):
+def esteto_ouvidos(d, alvo, n, barriga=(0, 0, -90), grosso=1.):
     """estetoscópio em uso: peça na pele, tubo até as orelhas do médico"""
     from instrumentos import peca_esteto, curva
     n = G(n, float); n /= np.linalg.norm(n); oe, od = d.ponto('cabeca', G([80., -44, 1558])), d.ponto('cabeca', G([-80., -44, 1558])); fr = d.ponto('cabeca', G([0, -150., 1420])); y = d.ponto('torax2', G([0, -150., 1330])); a = G(alvo, float) + n * 11
-    m = .5 * (a + n * 60 + y) + G(barriga, float); return peca_esteto(alvo, n) + [('esteto', curva([a, a + n * 34, m, y, fr], 6.)), ('metal', curva([fr, .5 * (fr + oe) + (oe - od) * .16, oe], 4.2)), ('metal', curva([fr, .5 * (fr + od) + (od - oe) * .16, od], 4.2))]
+    m = .5 * (a + n * 60 + y) + G(barriga, float); return peca_esteto(alvo, n) + [('esteto', curva([a, a + n * 34, m, y, fr], 6. * grosso)), ('metal', curva([fr, .5 * (fr + oe) + (oe - od) * .16, oe], 4.2 * grosso)), ('metal', curva([fr, .5 * (fr + od) + (od - oe) * .16, od], 4.2 * grosso))]
 
 
 def sapatos(p, sola=26., folga=7.):
