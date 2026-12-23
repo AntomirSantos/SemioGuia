@@ -383,7 +383,7 @@
 #let sumario() = context {
   set text(font: "Nunito", size: 10pt); set par(justify: false)
   let itens = query(selector(<secao>).or(<parte>).or(<cap>))
-  let denso = itens.len() > 36 and itens.len() < 50 // volume que quase cabe em uma página
+  let denso = itens.len() > 36 // o volume 3 em uma página, o livro inteiro em duas
   let linha-de(num, tit, loc, cor) = block(above: if denso { 3.6pt } else { 5.4pt }, below: 0pt, link(loc, grid(columns: (21pt, 1fr, auto), column-gutter: 3pt,
     text(weight: 900, fill: cor, num), { text(weight: 600, tit); h(5pt); box(width: 1fr, repeat(gap: 3pt, text(fill: linha)[.])) },
     h(5pt) + text(weight: 800, fill: petroleo, str(counter(page).at(loc).first())))))
