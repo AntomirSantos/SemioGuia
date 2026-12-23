@@ -1,0 +1,64 @@
+# Questões próprias do livro: o capítulo parte da queixa e usa os gestos dos outros 55.
+pose: apontando
+questoes:
+  - id: livro-57-1
+    enunciado: "Por que as doenças graves vêm primeiro no exame dirigido, se quase sempre são as menos prováveis?"
+    correta: C
+    alternativas:
+      A: ["Porque são mais fáceis de reconhecer", "Muitas são difíceis no começo. O infarto do diabético pode parecer azia."]
+      B: ["Porque o paciente costuma ter mais de uma doença", "Isso pode acontecer, mas não é o motivo da ordem."]
+      C: ["Porque errar nelas custa mais caro, e o gesto que as procura é curto", ""]
+      D: ["Porque o exame completo sempre começa por elas", "O exame completo segue a posição do paciente. Quem começa pelo grave é o exame dirigido."]
+    explicacao: "A ordem junta duas coisas: a chance da doença e o tamanho do estrago. Olhar a jugular ou apertar uma mancha leva segundos. Se der errado, o que se perde não volta."
+  - id: livro-57-2
+    enunciado: "Homem de 70 anos, hipertenso, dor forte e súbita nas costas, com enjoo. Está pálido. A coluna não dói ao apertar. Qual gesto vem primeiro?"
+    correta: A
+    alternativas:
+      A: ["Medir a pressão e apoiar a mão na barriga, à procura de uma massa que pulsa", ""]
+      B: ["Levantar a perna esticada", "Esse teste procura uma raiz de nervo apertada. Aqui a palidez e o começo súbito apontam para outro lugar."]
+      C: ["Pedir que ande na ponta dos pés", "Ele está pálido e com dor súbita. Fazê-lo andar agora é um risco, e a resposta não muda a pressa."]
+      D: ["Percutir as costas e tratar como cólica do rim", "A cólica do rim é possível, mas é a troca clássica. Aneurisma rompido imita cólica no idoso."]
+    explicacao: "O lugar que dói está normal, e os sinais vitais não combinam com dor muscular. Dor súbita nas costas, palidez e idade alta pedem a aorta antes da coluna e do rim."
+  - id: livro-57-3
+    enunciado: "Mulher de 29 anos com pressão baixa, pulso rápido e mãos frias. A jugular está vazia com ela deitada. Qual grupo de causas sobe na lista?"
+    correta: B
+    alternativas:
+      A: ["Tamponamento e pneumotórax", "Os dois costumam encher a jugular, porque o sangue não consegue entrar no coração."]
+      B: ["Hemorragia e outras perdas de volume", ""]
+      C: ["Embolia do pulmão", "A embolia grande sobrecarrega o lado direito e tende a encher a jugular."]
+      D: ["Infarto com o coração fraco", "Quando a bomba falha, o sangue se acumula atrás dela. A jugular costuma estar cheia."]
+    explicacao: "A jugular divide o choque em dois. Vazia, falta sangue ou os vasos se abriram. Mãos frias falam a favor da perda. Aos 29 anos, a próxima pergunta é a data da última menstruação, e o próximo exame é o teste de gravidez."
+  - id: livro-57-4
+    enunciado: "Menino de 13 anos, dor na parte baixa da barriga há três horas, com vômitos. A barriga é mole e quase não dói ao apertar. O que falta examinar?"
+    correta: D
+    alternativas:
+      A: ["O reto", "O toque raramente ajuda aqui, e constrange. Há um lugar mais provável e mais urgente."]
+      B: ["Os reflexos das pernas", "Nada na história aponta para os nervos."]
+      C: ["Nada: barriga mole afasta doença cirúrgica", "Dor maior do que o exame é justamente a pista de que você está no lugar errado."]
+      D: ["A bolsa e as virilhas", ""]
+    explicacao: "O testículo que torceu pode doer na barriga, e muitos meninos têm vergonha de contar. São poucas horas para salvá-lo. Em toda dor de barriga, a bolsa e as virilhas fazem parte do exame."
+  - id: livro-57-5
+    enunciado: "Homem de 45 anos, tontura que roda sem parar desde a manhã. No impulso da cabeça, os olhos ficam firmes no seu nariz, dos dois lados. Como você lê isso?"
+    correta: C
+    alternativas:
+      A: ["Impulso normal: é o labirinto, pode ir para casa", "É a armadilha deste teste. Com vertigem contínua, o impulso normal é o achado que preocupa."]
+      B: ["O teste não serve para vertigem", "Serve, e muito, mas só quando a vertigem é contínua, como a dele."]
+      C: ["Impulso normal com vertigem contínua: AVC até prova em contrário", ""]
+      D: ["É tontura de ansiedade", "Sem outra pista, esse rótulo só atrasa o diagnóstico."]
+    explicacao: "O impulso testa o nervo do labirinto. Se ele está doente, o olho escapa e volta. Se o olho fica firme, o labirinto funciona, e a vertigem vem de dentro do crânio. Neste teste, “normal” é má notícia."
+  - id: livro-57-6
+    enunciado: "Mulher de 52 anos volta pela terceira vez em um mês com “gastrite”. O antiácido alivia por pouco tempo. Qual é o melhor começo?"
+    correta: B
+    alternativas:
+      A: ["Trocar o remédio por um mais forte", "É seguir na mesma hipótese pela terceira vez. O que falhou pode ter sido o diagnóstico."]
+      B: ["Recomeçar do zero: “conte de novo, desde o primeiro dia”, e perguntar se piora ao subir ladeira", ""]
+      C: ["Pedir a endoscopia e aguardar o resultado", "Ela pode ser útil depois. Antes, é preciso saber se a dor é mesmo do estômago."]
+      D: ["Explicar que gastrite demora a passar", "Pode ser verdade, mas fecha a porta para a pergunta mais importante."]
+    explicacao: "Terceira volta pela mesma queixa é sinal de que você pode estar no lugar errado. Desconforto na boca do estômago que vem com o esforço é do coração até prova em contrário."
+abertas:
+  - p: "Diga as três perguntas que valem para qualquer queixa, e o que cada uma protege."
+    r: "Parece grave? Protege de tratar a papelada enquanto o paciente piora. O que não pode esperar? Protege de parar no diagnóstico mais comum. O que muda a conduta? Protege do exame longo que não decide nada."
+  - p: "Um paciente sente dor no joelho, e o joelho está perfeito. Explique o que acontece e o que você faz."
+    r: "O quadril e o joelho dividem fios que chegam à mesma altura da medula. O cérebro culpa o lugar que conhece melhor. Eu giro o quadril, dos dois lados, antes de pedir a radiografia do joelho."
+  - p: "Escolha uma ficha deste capítulo e feche o livro. O que não pode esperar? Que três perguntas e que três gestos você faria?"
+    r: "Abra a ficha e compare. Não é preciso acertar as palavras. O que importa é não esquecer nada da faixa vermelha. Esqueceu? Marque a ficha e repita amanhã, em 3, em 7 e em 21 dias."

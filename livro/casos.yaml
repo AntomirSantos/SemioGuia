@@ -1,0 +1,43 @@
+# Ordem dos 67 casos no livro, agrupados pela queixa. O número do caso sai daqui.
+- id: peito
+  titulo: Dor no peito
+  casos: [peso-no-peito-que-ela-chamou-de-azia, dor-que-mudou-de-lugar, pressao-que-sumia-na-inspiracao, pulmao-que-sumiu-do-lado-direito]
+- id: ar
+  titulo: Falta de ar e tosse
+  casos: [noite-sentado-na-cadeira, falta-de-ar-que-o-torax-nao-explicava, sibilo-que-parou-de-tocar, dispneia-e-base-muda, falta-de-ar-que-cresceu-devagar, tosse-de-oito-semanas]
+- id: pressao
+  titulo: Pressão, pulso e desmaio
+  casos: [crise-hipertensiva, sincope-pulso-irregular, coracao-disparado-e-pescoco-quente, sopro-que-ninguem-tinha-ouvido, pressao-que-nao-subia-com-nada, placas-que-subiram-em-dez-minutos]
+- id: barriga
+  titulo: Barriga e sangramento
+  casos: [dor-que-caminhou, barriga-de-tabua, barriga-que-parou, dor-desproporcional-ao-exame, dor-que-atravessou-para-as-costas, febre-ictericia-e-calafrio, vomito-que-veio-preto]
+- id: pelve
+  titulo: Urina, sexo e gravidez
+  casos: [atraso-que-ninguem-perguntou, dor-no-alto-da-barriga-na-gestacao, dor-que-acordou-o-menino, jato-que-ficou-fraco]
+- id: febre
+  titulo: Febre
+  casos: [febre-e-nuca-dura, dor-que-nao-cabia-na-mancha, idoso-que-nao-teve-febre, febre-arrastada-e-sopro-novo]
+- id: cabeca
+  titulo: Cabeça e nervos
+  casos: [braco-que-caiu-as-sete-da-manha, pior-dor-de-cabeca-da-vida, convulsao-que-nao-parava, lavoura-pupila-e-saliva, tontura-que-vinha-em-crises, tremor-que-aparecia-parado]
+- id: memoria
+  titulo: Confusão e memória
+  casos: [quieta-demais-no-leito-8, memoria-que-a-familia-notou]
+- id: cansaco
+  titulo: Cansaço, peso e caroços
+  casos: [cansaco-que-a-palidez-explicava, quilos-que-sumiram-sem-explicacao, caroco-no-pescoco, carocinho-que-ela-achou-no-banho]
+- id: olhos
+  titulo: Olho e garganta
+  casos: [olho-vermelho-que-doia, olho-que-nao-se-mexia-direito, voz-que-nao-voltou]
+- id: pernas
+  titulo: Pernas e pés
+  casos: [perna-que-esfriou, perna-engessada-que-doia-demais, panturrilha-que-inchou-na-viagem, dor-que-obriga-a-parar-na-esquina, ferida-no-pe-que-nao-doia]
+- id: juntas
+  titulo: Juntas e costas
+  casos: [dor-nas-costas-que-molhou-a-cama, ombro-que-nao-deixa-tocar, joelho-do-sabado, maos-que-amanhecem-duras, braco-que-nao-alcanca-o-varal]
+- id: crianca
+  titulo: Criança
+  casos: [bebe-que-parou-de-mamar, crianca-que-babava-sentada, febre-na-crianca, adolescente-que-respirava-fundo, bebe-que-nao-ganha-peso]
+- id: conversa
+  titulo: A conversa difícil
+  casos: [consulta-dos-dezoito-segundos, queixa-que-veio-na-porta, lista-de-nove-queixas, filha-que-respondia-por-ele, duas-cervejas-que-eram-oito, pergunta-que-faltava-fazer]

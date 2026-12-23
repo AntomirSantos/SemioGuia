@@ -196,6 +196,37 @@ def _():
     return o
 
 
+# ---------------------------------------- 57: a queixa que mora longe da doença
+@fig('da-queixa-ao-exame-1', 680, 546)
+def _():
+    o, corpo = '', '#D5E6E9'
+    # corpo, de frente
+    o += membro([(306, 176), (282, 250), (270, 318)], corpo, 24) + membro([(374, 176), (398, 250), (410, 318)], corpo, 24)
+    o += membro([(322, 340), (318, 430), (314, 520)], corpo, 32) + membro([(358, 340), (362, 430), (366, 520)], corpo, 32)
+    o += cam('M300 158 Q340 142 380 158 L376 250 Q372 300 378 344 L302 344 Q308 300 304 250 Z', corpo, 14, corpo)
+    o += ret(327, 104, 26, 46, corpo, None, r=8) + eli(340, 72, 33, 40, corpo, None)
+    # onde dói (coral) e onde mora (petróleo)
+    pontos = [(309, 78), (384, 172), (340, 232), (301, 268), (340, 316), (362, 432), (315, 478)]
+    fichas = [(0, 34, 'Ouvido normal que dói', ['Dentes, mandíbula', 'e garganta']),
+              (450, 100, 'Ombro que se move bem', ['Coração', 'e barriga']),
+              (450, 214, 'Boca do estômago', ['Coração: faça', 'o eletrocardiograma']),
+              (0, 178, 'Costas', ['Rim, pâncreas', 'e aorta']),
+              (0, 306, 'Barriga do menino', ['Testículo: examine', 'a bolsa também']),
+              (450, 380, 'Joelho que parece bom', ['Quadril: gire', 'antes de pedir exame']),
+              (0, 434, 'Panturrilha ao andar', ['Artéria da perna', 'ou coluna'])]
+    for k, ((px, py), (x, y, t, d)) in enumerate(zip(pontos, fichas), 1):
+        esq = x < 200
+        cx = x + 230 if esq else x
+        o += lin(px + (-9 if esq else 9), py, cx, y + 45, CORAL, 1.8)
+        o += ret(x, y, 230, 90, CREME, None, r=10)
+        o += cir(x + 20, y + 21, 11, CORALE, None) + txt(x + 20, y + 26.5, str(k), 15, BRANCO, 900)
+        o += txt(x + 38, y + 27, t, 15, CORALE, 900, 'start')
+        o += txt(x + 38, y + 50, d, 15, PET, 700, 'start')
+    for k, (px, py) in enumerate(pontos, 1):
+        o += cir(px, py, 11, CORALE, BRANCO, 2) + txt(px, py + 5.5, str(k), 14.5, BRANCO, 900)
+    return o
+
+
 if __name__ == '__main__':
     aqui = os.path.dirname(os.path.abspath(__file__))
     quais = sys.argv[1:] or list(FIG)

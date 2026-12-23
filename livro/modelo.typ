@@ -68,6 +68,9 @@
   }).join(text(fill: cinza)[, ])
 }
 
+/// Os mesmos números, entre parênteses, no fim de um item: #cp(5, 28).
+#let cp(..ns) = [#h(2pt)#box(text(size: .88em, fill: cinza)[(#cs(..ns))])]
+
 /// Trecho que ainda precisa de confirmação médica.
 #let conferir(corpo) = [#corpo#h(1pt)#box(baseline: -2.5pt, inset: (x: 2.2pt, y: 1pt), radius: 2pt, fill: coral-cl, text(font: "Nunito", size: 5.6pt, weight: 800, fill: coral-esc)[a conferir])#metadata(corpo)<conferir>]
 
@@ -509,6 +512,155 @@
   }
 }
 
+// ---------------------------------------------------------- casos clínicos
+#let casos-todos = json("gerado/casos.json")
+#let caso-de = casos-todos.map(g => g.casos.map(c => (c.id, c.n))).flatten().chunks(2).fold((:), (m, p) => { m.insert(p.at(0), p.at(1)); m })
+
+/// Números de casos, com link: #casos-n("dor-que-caminhou", "barriga-que-parou").
+#let casos-n(..ids) = context {
+  let xs = ids.pos().map(i => (caso-de.at(i), i)).sorted(key: x => x.at(0))
+  xs.map(x => {
+    let l = label("caso-" + x.at(1)); let t = text(weight: 900, str(x.at(0)))
+    if query(l).len() > 0 { link(l, t) } else { t }
+  }).join([, ])
+}
+
+#let notas = (
+  otima: ("check", verde-esc, "melhor escolha"),
+  aceitavel: ("circle-help", amarelo-esc, "dá para defender"),
+  erro: ("x", coral-esc, "erro"),
+)
+
+#let bolinha(n, cor: petroleo) = box(width: 1.75em, height: 1.75em, baseline: .5em, radius: 50%, fill: cor, align(center + horizon, text(fill: white, weight: 900, size: .92em, str(n))))
+#let ordinal = ("primeira", "segunda", "terceira", "quarta", "quinta")
+
+/// Página `i` de um caso, com o corpo de letra `t`. Cada página termina em uma pergunta;
+/// a resposta abre a página seguinte.
+#let caso-pagina(c, g, i, t) = {
+  set text(font: "Nunito", size: t, fill: tinta, hyphenate: false); set par(justify: false, leading: .6em, spacing: .8em)
+  let ne = c.etapas.len()
+  let conta(x) = text(font: fonte-txt, size: 1.03em, mk(x))
+  if i == 0 {
+    block(above: 0pt, below: 0pt, width: 100%, fill: petroleo, radius: 7pt, inset: (x: 13pt, y: 11pt), grid(columns: (auto, 1fr), column-gutter: 13pt, align: horizon, {
+      set text(fill: white); set par(leading: .25em)
+      align(center, { text(size: 7pt, weight: 800, tracking: .1em)[CASO]; linebreak(); text(size: 27pt, weight: 900, str(c.n)) })
+    }, {
+      set text(fill: white); set par(leading: .4em)
+      text(size: 8.2pt, weight: 800, tracking: .06em, fill: amarelo, upper(g.titulo + " · " + if c.urgente { "urgência" } else { "ambulatório" })); linebreak()
+      text(size: 17pt, weight: 900, mk(c.titulo))
+    }))
+    block(above: 1.3em, below: 0pt, conta(c.contexto))
+  } else {
+    let e = c.etapas.at(i - 1)
+    block(above: 0pt, below: 0pt, width: 100%, sticky: true, grid(columns: (auto, 1fr), column-gutter: 6pt, align: horizon, bolinha(i, cor: verde-esc), text(size: 1.32em, weight: 900, fill: petroleo)[Confira a #ordinal.at(i - 1) decisão]))
+    for (k, o) in e.opcoes.enumerate() {
+      let (ico, cor, nome) = notas.at(o.nota); let boa = o.nota == "otima"
+      block(above: .85em, below: 0pt, breakable: false, width: 100%, radius: 4pt, inset: (x: 9pt, y: if boa { 7pt } else { 1pt }), fill: if boa { verde-cl } else { none }, {
+        block(above: 0pt, below: 0pt, { icone(ico, cor, tam: 1em, base: 14%); h(3pt); text(weight: 900, fill: cor)[#letras.at(k)) #nome.] ; [ ]; text(weight: 700, fill: petroleo, mk(o.texto)) })
+        block(above: .5em, below: 0pt, mk(o.porque))
+      })
+    }
+  }
+  if i < ne {
+    let e = c.etapas.at(i)
+    if i > 0 { block(above: 1.5em, below: 0pt, sticky: true, text(weight: 900, size: 1.12em, fill: coral-esc)[A história continua]) }
+    for x in e.textos { block(above: .85em, below: 0pt, conta(x)) }
+    if e.dados.len() > 0 {
+      block(above: 1em, below: 0pt, width: 100%, fill: white, stroke: .8pt + linha, radius: 5pt, inset: (x: 10pt, y: 7pt), {
+        set text(size: .94em)
+        grid(columns: (1fr, 1fr), column-gutter: 12pt, row-gutter: .58em, ..e.dados.map(d => grid(columns: (8pt, 1fr), text(fill: coral-esc, weight: 900)[•], mk(d))))
+      })
+    }
+    block(above: 1.15em, below: 0pt, width: 100%, breakable: false, fill: creme, radius: 6pt, inset: (x: 11pt, y: 9pt), {
+      grid(columns: (auto, 1fr), column-gutter: 7pt, align: (left + top, left + horizon), bolinha(i + 1), text(weight: 900, fill: petroleo, size: 1.06em, mk(e.pergunta)))
+      for (k, o) in e.opcoes.enumerate() {
+        block(above: .75em, below: 0pt, grid(columns: (1.7em, 1fr), text(weight: 900, fill: coral-esc, letras.at(k) + ")"), mk(o.texto)))
+      }
+    })
+    v(1fr)
+    block(above: 8pt, below: 0pt, width: 100%, align(right, text(size: 8.6pt, weight: 700, fill: cinza)[Decida e diga por quê. A resposta está na próxima página. #icone("arrow-right", cinza, tam: 8pt, base: 10%)]))
+  } else {
+    block(above: 1.5em, below: 0pt, { text(weight: 900, size: 1.12em, fill: coral-esc)[Como terminou]; for x in c.fim.antes { block(above: .7em, below: 0pt, conta(x)) }; block(above: .7em, below: 0pt, conta(c.fim.texto)) })
+    block(above: 1.2em, below: 0pt, width: 100%, breakable: false, fill: petroleo, radius: 6pt, inset: (x: 12pt, y: 10pt), {
+      set text(fill: white); show strong: set text(fill: white)
+      block(above: 0pt, below: .6em, { icone("bookmark", amarelo, tam: 1.05em); h(4pt); text(weight: 900, fill: amarelo)[O que fica] })
+      mk(c.fim.ensino)
+    })
+    block(above: 1.1em, below: 0pt, [#text(weight: 900, fill: petroleo)[Para rever:] #c.caps.map(n => ver(slug-de.at(str(n)))).join([, ], last: [ e ]).])
+    v(1fr)
+    block(above: 9pt, below: 0pt, width: 100%, fill: creme, radius: 5pt, inset: (x: 10pt, y: 7pt), {
+      set text(size: 8.6pt, fill: cinza)
+      let campo(w) = box(width: w, height: 8pt, stroke: (bottom: .7pt + cinza))
+      grid(columns: (auto, 1fr, 1fr, 1fr, 1fr, auto), column-gutter: 9pt, align: bottom,
+        { icone("calendar-days", petroleo, tam: 10pt); h(3pt); text(weight: 900, fill: petroleo)[Refiz em] },
+        ..("1 dia", "3 dias", "7 dias", "21 dias").map(d => [#d #campo(1.05cm)]), [caso em revisão médica])
+    })
+  }
+}
+
+/// Um caso: uma página por decisão e mais uma para o fim, todas com a mesma letra,
+/// a maior que faz cada página caber.
+#let caso-clinico(c, g, tamanhos: (10.2pt, 10pt, 9.8pt, 9.6pt, 9.4pt, 9.2pt, 9pt, 8.8pt, 8.6pt, 8.4pt)) = context {
+  let (w, h) = (17cm - 3.8cm, 24cm - 3.95cm)
+  let ks = range(c.etapas.len() + 1)
+  let t = tamanhos.find(t => ks.all(i => measure(block(width: w, caso-pagina(c, g, i, t))).height <= h))
+  let t = if t == none { tamanhos.last() } else { t }
+  for i in ks {
+    if i > 0 { pagebreak() }
+    [#metadata((id: c.id, pagina: i, corpo: t.pt()))<caso-pagina>]
+    caso-pagina(c, g, i, t)
+  }
+}
+
+#let casos-clinicos() = for g in casos-todos {
+  for c in g.casos {
+    pagebreak(weak: true)
+    [#metadata((n: c.n, grupo: g.titulo, titulo: c.titulo))<caso>#metadata(c.id)#label("caso-" + c.id)]
+    caso-clinico(c, g)
+  }
+}
+
+/// Índice dos casos por queixa, com três círculos para marcar as decisões certas.
+#let casos-indice() = {
+  set text(font: "Nunito", size: 8.9pt, hyphenate: false); set par(justify: false, leading: .46em)
+  let bola = box(baseline: 12%, circle(radius: 2.7pt, stroke: .7pt + cinza))
+  columns(2, gutter: 15pt, for g in casos-todos {
+    block(above: 12pt, below: 5pt, sticky: true, text(weight: 900, size: 10.4pt, fill: coral-esc, g.titulo))
+    for (i, c) in g.casos.enumerate() {
+      block(above: 5.2pt, below: 0pt, breakable: false, sticky: i == 0, context {
+        let l = label("caso-" + c.id); let ha = query(l).len() > 0
+        let corpo = grid(columns: (15pt, 1fr, auto, 19pt), column-gutter: 3pt, align: (left, left, right + horizon, right),
+          text(weight: 900, fill: petroleo, str(c.n)), mk(c.titulo) + if c.urgente { h(3pt) + icone("siren", coral-esc, tam: 7pt, base: 8%) }, range(c.etapas.len()).map(_ => bola).join(h(1.6pt)),
+          text(weight: 800, fill: petroleo, if ha { str(counter(page).at(l).first()) }))
+        if ha { link(l, corpo) } else { corpo }
+      })
+    }
+  })
+}
+
+/// Ficha de uma queixa: o que não pode esperar, o que perguntar, o que examinar e o que muda a conduta.
+#let mapa(titulo, id, perigo: [], pergunte: [], examine: [], muda: [], casos: ()) = block(width: 100%, above: 1.15em, below: 1.15em, breakable: false, radius: 6pt, clip: true, stroke: 1pt + petroleo, fill: white, {
+  set text(font: "Nunito", size: 8.75pt, fill: tinta, hyphenate: false); set par(justify: false, leading: .52em, spacing: .6em)
+  set list(indent: 0pt, body-indent: 4.5pt, spacing: .56em)
+  [#metadata((titulo: titulo, id: id))<mapa>#metadata(id)#label("mapa-" + id)]
+  block(width: 100%, above: 0pt, below: 0pt, fill: petroleo, inset: (x: 10pt, y: 6.5pt), grid(columns: (1fr, auto), align: horizon,
+    text(weight: 900, size: 12pt, fill: white, titulo),
+    if casos.len() > 0 { text(size: 8.2pt, weight: 700, fill: rgb("#CFE0E3"))[#if casos.len() == 1 [caso] else [casos] #text(fill: amarelo, casos-n(..casos))] }))
+  block(width: 100%, above: 0pt, below: 0pt, fill: coral-cl, inset: (x: 10pt, y: 6pt), { icone("siren", coral-esc, tam: 9pt); h(3.5pt); text(weight: 900, fill: coral-esc)[Não pode esperar: ]; text(weight: 700, perigo) })
+  grid(columns: (1fr, 1.12fr), inset: (x: 10pt, top: 7pt, bottom: 8pt), stroke: (x, y) => if x == 1 { (left: .7pt + linha) },
+    { block(above: 0pt, below: 5pt, { icone("message-circle", petroleo, tam: 9pt); h(3.5pt); text(weight: 900, fill: petroleo)[Pergunte] }); pergunte },
+    { block(above: 0pt, below: 5pt, { icone("hand", petroleo, tam: 9pt); h(3.5pt); text(weight: 900, fill: petroleo)[Examine] }); examine })
+  block(width: 100%, above: 0pt, below: 0pt, fill: verde-cl, inset: (x: 10pt, top: 6.5pt, bottom: 7.5pt), { block(above: 0pt, below: 4.5pt, { icone("arrow-right", verde-esc, tam: 9pt); h(3.5pt); text(weight: 900, fill: verde-esc)[Muda a conduta] }); muda })
+})
+
+/// Lista das fichas de queixa, com a página.
+#let mapas-indice() = context {
+  set text(font: "Nunito", size: 9.3pt, hyphenate: false); set par(justify: false)
+  columns(2, gutter: 16pt, for m in query(<mapa>) {
+    block(above: 5pt, below: 0pt, link(m.location(), grid(columns: (1fr, auto), column-gutter: 4pt, { text(weight: 600, m.value.titulo); h(4pt); box(width: 1fr, repeat(gap: 3pt, text(fill: linha)[.])) }, text(weight: 800, fill: petroleo, str(counter(page).at(m.location()).first())))))
+  })
+}
+
 // ------------------------------------------------------------------ índices
 #let chave(s) = {
   let r = lower(s)
@@ -559,9 +711,14 @@
       let ant = cs.filter(c => c.location().page() < pg)
       if ant.len() == 0 { return }
       let fins = query(<fim-capitulos>); if fins.len() > 0 and fins.first().location().page() <= pg { return }
+      if query(<secao>).any(c => c.location().page() == pg) { return }
       let c = ant.last().value
+      let k = query(<caso>).filter(c => c.location().page() <= pg)
+      let antes-dos-casos = query(<secao>).any(c => c.value.id == "casos" and c.location().page() < pg)
       set text(font: "Nunito", size: 7.9pt, fill: cinza)
-      grid(columns: (1fr, auto), text(weight: 700, partes.at(c.parte).titulo), text(weight: 800, fill: petroleo)[#c.n · #c.titulo])
+      if k.len() > 0 { grid(columns: (1fr, auto), text(weight: 700)[Casos clínicos], text(weight: 800, fill: petroleo)[Caso #k.last().value.n · #k.last().value.grupo]) }
+      else if antes-dos-casos { grid(columns: (1fr, auto), text(weight: 700, partes.at(c.parte).titulo), text(weight: 800, fill: petroleo)[Casos clínicos]) }
+      else { grid(columns: (1fr, auto), text(weight: 700, partes.at(c.parte).titulo), text(weight: 800, fill: petroleo)[#c.n · #c.titulo]) }
       v(-6pt); line(length: 100%, stroke: .5pt + linha)
     },
     footer: context { set text(font: "Nunito", size: 8.6pt, weight: 800, fill: petroleo); align(center, counter(page).display("1")) },
