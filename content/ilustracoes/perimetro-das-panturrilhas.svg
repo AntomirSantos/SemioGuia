@@ -40,7 +40,7 @@
   <path d="M 111 122 L 118 122" stroke-width="1" />
   <path d="M 152 122 L 186 122" stroke-width="1" />
   <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none">
-    <text x="10" y="184">Diferença de 1,5 cm já é anormal (McGee); a partir de 2 cm, RV 2,1 para trombose.</text>
+    <text x="10" y="184">Diferença de 1,5 cm já é anormal; a partir de 2 cm, RV 2,1 para trombose.</text>
     <text x="10" y="195">O escore de Wells pontua diferença acima de 3 cm medida 10 cm abaixo da tuberosidade.</text>
   </g>
 </svg>

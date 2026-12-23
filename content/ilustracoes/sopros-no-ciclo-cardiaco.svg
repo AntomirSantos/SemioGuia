@@ -15,7 +15,7 @@
     <path d="M 150 32 L 150 46" stroke-width="2" />
     <path d="M 282 32 L 282 46" stroke-width="2" />
   </g>
-  <path d="M 62 46 L 100 33 L 140 46" stroke-width="2" />
+  <path id="anima-1" d="M 62 46 L 100 33 L 140 46" stroke-width="2" />
   <!-- faixa 2: sistólico de regurgitação -->
   <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
     <text x="6" y="66">sistólico de regurgitação</text>
@@ -26,7 +26,7 @@
     <path d="M 150 68 L 150 82" stroke-width="2" />
     <path d="M 282 68 L 282 82" stroke-width="2" />
   </g>
-  <path d="M 48 82 L 48 70 L 152 70 L 152 82" stroke-width="2" />
+  <path id="anima-2" d="M 48 82 L 48 70 L 152 70 L 152 82" stroke-width="2" />
   <!-- faixa 3: diastólico aspirativo -->
   <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
     <text x="6" y="102">diastólico aspirativo</text>
@@ -37,7 +37,7 @@
     <path d="M 150 104 L 150 118" stroke-width="2" />
     <path d="M 282 104 L 282 118" stroke-width="2" />
   </g>
-  <path d="M 150 105 L 216 118" stroke-width="2" />
+  <path id="anima-3" d="M 150 105 L 216 118" stroke-width="2" />
   <!-- faixa 4: ruflar diastólico com reforço pré-sistólico -->
   <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
     <text x="6" y="138">ruflar com reforço pré-sistólico</text>
@@ -48,7 +48,7 @@
     <path d="M 150 140 L 150 154" stroke-width="2" />
     <path d="M 282 140 L 282 154" stroke-width="2" />
   </g>
-  <path d="M 176 148 L 244 148 L 278 141 L 282 154" stroke-width="2" />
+  <path id="anima-4" d="M 176 148 L 244 148 L 278 141 L 282 154" stroke-width="2" />
   <!-- faixa 5: contínuo -->
   <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
     <text x="6" y="174">contínuo (em maquinaria)</text>
@@ -59,5 +59,5 @@
     <path d="M 150 176 L 150 190" stroke-width="2" />
     <path d="M 282 176 L 282 190" stroke-width="2" />
   </g>
-  <path d="M 48 190 L 150 177 L 282 188" stroke-width="2" />
+  <path id="anima-5" d="M 48 190 L 150 177 L 282 188" stroke-width="2" />
 </svg>

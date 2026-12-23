@@ -41,7 +41,7 @@
   <!-- legenda -->
   <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none">
     <text x="12" y="174">1 bicipital · 2 tricipital · 3 estilorradial · 4 patelar · 5 aquileu</text>
-    <text x="12" y="186">Níveis medulares (McGee): 1 e 3 C5-C6 · 2 C7-C8 · 4 L2-L4 · 5 S1</text>
-    <text x="12" y="197">Porto registra o aquileu em L5-S1 e o tricipital em C6-C7-C8</text>
+    <text x="12" y="186">Níveis medulares: 1 e 3 C5-C6 · 2 C7-C8 · 4 L2-L4 · 5 S1</text>
+    <text x="12" y="197">O aquileu também se descreve em L5-S1, e o tricipital em C6-C7-C8</text>
   </g>
 </svg>

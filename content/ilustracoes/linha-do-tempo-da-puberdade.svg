@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 208" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-    <text x="10" y="13">Linha do tempo da puberdade (idades em anos)</text>
+    <text x="10" y="13">Linha do tempo da puberdade: idades em anos</text>
   </g>
   <path d="M 36 168.0 L 308 168.0" stroke-width="1.4" />
   <path d="M 302 164.0 L 308 168.0 L 302 172.0" stroke-width="1.2" />
@@ -39,7 +39,7 @@
     <text x="247.25" y="140.0" text-anchor="middle">faciais</text>
   </g>
   <g font-family="sans-serif" font-size="7" fill="currentColor" stroke="none">
-    <text x="10" y="188.5">barra · janela normal de início (antes: puberdade precoce; depois: atrasada)</text>
-    <text x="10" y="197.5">círculo · idade média do evento, pelo cap. 180 da Semiologia Médica</text>
+    <text x="10" y="195">barra · janela normal de início (antes: puberdade precoce; depois: atrasada)</text>
+    <text x="10" y="204">círculo · idade média do evento, pela referência principal</text>
   </g>
 </svg>
