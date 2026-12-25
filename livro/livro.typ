@@ -216,7 +216,7 @@ As pranchas foram pintadas para este livro. O desenho parte de modelos anatômic
   set text(size: 10pt)
   list(spacing: .95em,
     [Ossos, órgãos, vasos e músculos: _BodyParts3D_, © The Database Center for Life Science, licença Creative Commons Atribuição 4.0 Internacional (creativecommons.org/licenses/by/4.0), com adaptações.],
-    [Corpos: _Human Base Meshes_, Blender Studio, domínio público (CC0).],
+    [Corpos de adulto: _Human Base Meshes_, Blender Studio, domínio público (CC0). Corpos de bebê e de criança: _MakeHuman_, domínio público (CC0).],
   )
 })
 

@@ -33,6 +33,8 @@ E, para cada som estranho, *quatro coordenadas*: *onde* está, *quando* aparece 
 + *Dê pausas.* Respirar fundo muitas vezes dá tontura, sobretudo em quem já tem falta de ar.
 ]
 
+#figura("fig-23-1", largura: 100%)[O receptor está logo abaixo da ponta da escápula. Repare quanto pulmão ainda falta até a *10ª vértebra torácica*.]
+
 === Cada som no seu lugar
 
 #tabela("Os sons normais", (1.2fr, 1.85fr, 1.85fr),
@@ -99,6 +101,8 @@ Estes não estalam, *continuam*. Nascem quando o ar passa por um tubo estreito, 
   [A laringe ou a traqueia está estreita. Parece sibilo, e o que os separa é o *lugar* e a *fase*.],
   [corpo estranho; inchaço da laringe; tumor; estreitamento da traqueia.])
 
+#figura("fig-23-3", largura: 100%)[Dois apertos, dois endereços. No estridor, é um só, no alto: ouça o *pescoço*, na inspiração. Nos sibilos, são muitos, embaixo: ouça o *tórax*, na expiração.]
+
 #alarme("Um som alto e um silêncio")[
 *Estridor em repouso* é via aérea alta em risco. #conferir[Chame quem saiba abrir uma via aérea antes de qualquer outra coisa.]
 
@@ -111,6 +115,8 @@ Estes não estalam, *continuam*. Nascem quando o ar passa por um tubo estreito, 
   [Rangido grave e irregular, mais forte na inspiração, como couro novo. *Apertar o receptor* o deixa mais forte, e a mão às vezes o sente.],
   [As duas folhas da pleura estão inflamadas e se esfregam. Some quando o líquido se acumula e as separa. *Não diz qual é a doença.*],
   [pleurite de qualquer causa; tuberculose; pneumonia; doenças do colágeno; tumores.])
+
+#figura("fig-23-2", largura: 100%)[Os ruídos vistos onde nascem. *Estala* o que se descola ou borbulha. *Canta* o ar que passa em tubo estreito. *Range* a pleura inflamada.]
 
 Para treinar o ouvido, cubra a orelha com a palma da mão e esfregue o dorso dela com os dedos da outra, fazendo força. É parecido.
 

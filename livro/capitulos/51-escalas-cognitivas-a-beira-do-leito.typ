@@ -62,6 +62,8 @@ Com a areia seca, este é o melhor começo. Ele junta duas tarefas pequenas: lem
 + *Dê a nota:* 1 ponto por palavra, 2 pontos se o relógio está certo. Vai de 0 a 5.
 ]
 
+#figura("fig-51-1", largura: 100%)[Ela parou no meio, e dá vontade de ajudar. *Repita a mesma frase*, e nada além disso. Repare nas mãos do examinador: elas ficam longe do papel.]
+
 #tabela("Mini-Cog: demência?", (2fr, .6fr, 1.6fr),
   [Nota], [RV], [Em português],
   [*0 a 2*], [4,5], [Aumenta um pouco],

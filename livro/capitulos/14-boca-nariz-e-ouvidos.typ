@@ -84,6 +84,8 @@ Feridas extensas na mucosa, muito vermelhas e com sangramento, sugerem *síndrom
 Toda úlcera que não cicatriza nesse prazo precisa ser investigada para câncer, com biópsia. *Não doer não tranquiliza.*
 ]
 
+#figura("fig-14-4", largura: 100%)[A borda da língua só se mostra inteira quando você a *puxa para o lado*. Repita do outro lado e vá até o terço de trás.]
+
 As manchas também têm uma lógica. A primeira pergunta é: *sai quando você raspa com o abaixador?*
 
 #tabela("Manchas na boca", (1.5fr, 1.4fr, 2fr),
@@ -101,6 +103,8 @@ As manchas também têm uma lógica. A primeira pergunta é: *sai quando você r
 === A garganta: até onde vai a placa?
 
 Com a língua baixa, olhe os *pilares* (as duas colunas de cada lado), as *amígdalas* entre eles, a *úvula* (a campainha) e a parede de trás. Compare o tamanho dos dois lados. #idx("orofaringe", "amigdalite")
+
+#figura("fig-14-3", largura: 100%)[Decore primeiro a da esquerda. Nas duas, a úvula está no centro. O que mudou foi a *amígdala*: cresceu, ficou vermelha e tem pus.]
 
 #tabela("Placa na garganta", (1.6fr, 1.7fr, 1.5fr),
   [Como é a placa], [Até onde vai], [Pense em],
@@ -184,6 +188,8 @@ A porta da frente é mais larga. Em quem ouve bem, *o ar ganha do osso*. Agora i
 - *A porta da frente emperrou.* Cera, otite ou otosclerose. O som entra melhor pelos fundos: *o osso ganha do ar*. É a perda *condutiva*.
 - *O problema está dentro da sala.* A cóclea ou o nervo falham. O som chega fraco pelas duas portas, mas a da frente continua ganhando. É a perda *neurossensorial*. #idx("perda condutiva", "perda neurossensorial")
 
+#figura("fig-14-1", largura: 100%)[A sala com duas portas, por dentro. Do pavilhão até os ossinhos, é a *porta da frente*. A cóclea e o nervo já são o lado de dentro.]
+
 O diapasão testa as duas portas. Use o de *512 Hz* e bata em uma superfície *macia*. Batido em lugar duro, ele produz sons extras que confundem.
 
 #sinal("Teste de Rinne alterado (via óssea maior que a aérea)",
@@ -195,6 +201,8 @@ O diapasão testa as duas portas. Use o de *512 Hz* e bata em uma superfície *m
   [Encoste o cabo no meio da testa ou do alto da cabeça e pergunte de que lado ele ouve mais. Lateralizado é ouvir *de um lado só*.],
   [Em perda de um lado já conhecida: vai para o ouvido *ruim* na condutiva e para o *bom* na neurossensorial.],
   [perda condutiva do lado para onde o som foi, ou neurossensorial do lado oposto.])
+
+#figura("fig-14-2", largura: 100%)[Os lugares do diapasão. O Rinne tem dois tempos, *no mesmo ouvido*: primeiro o osso, depois o ar. O Weber tem um só, no meio da testa.]
 
 O Weber é o mais famoso e o que menos ajuda. Ir para o ouvido bom aumenta só um pouco a probabilidade de perda neurossensorial (RV 2,7). E até *40%* das pessoas que ouvem bem também lateralizam. Por isso, *só interprete o Weber em quem você já sabe que ouve mal*.
 
@@ -276,4 +284,4 @@ Mulher de 80 anos, emagrecendo há três meses. Os exames de sangue vieram norma
 + *E a audição:* olhe se há cera antes de encaminhar. É a causa que você resolve no mesmo dia.
 ]
 
-#treino("boca-nariz-e-ouvidos")
+#treino("boca-nariz-e-ouvidos", justo: true)

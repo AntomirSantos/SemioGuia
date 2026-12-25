@@ -13,6 +13,8 @@ O ombro é isso. Os tendões do *manguito rotador* passam entre dois ossos que s
 
 O manguito tem quatro músculos: *supraespinal*, *infraespinal*, *subescapular* e *redondo menor*. O trabalho deles é um só: segurar a cabeça do úmero no encaixe.
 
+#figura("fig-34-1", largura: 100%, onde: "aqui")[Os quatro, em duas vistas. *Três atrás*, que se prendem juntos no úmero. *Um na frente*, o subescapular, escondido entre a escápula e as costelas.]
+
 A doença costuma andar nesta ordem. O osso raspa o tendão (*impacto*). O tendão inflama (*tendinite*), e a bolsa vizinha também (*bursite*). No fim, ele se rompe (*ruptura*). Guarde a diferença, porque ela é o capítulo inteiro: #idx("síndrome do impacto", "bursite subacromial")
 
 - *Corda esfiapada dói, mas puxa.* É a tendinite.
@@ -60,7 +62,7 @@ Duas coisas que as costas mostram. A espinha da escápula *mais saltada* de um l
   [É a altura em que a porta mais espreme a corda. É o melhor achado isolado para *tendinite*: aumenta um pouco a probabilidade (RV 2,9). Escreva os dois ângulos.],
   [tendinite do manguito; bursite; ruptura, se houver fraqueza.])
 
-#figura("ombro-e-cotovelo-1", largura: 100%)[O que vale é a dor que *começa e passa*: é o *arco doloroso*. Dor que começa e só piora até o alto conta outra história.]
+#figura("ombro-e-cotovelo-1", largura: 100%, onde: "aqui")[O que vale é a dor que *começa e passa*: é o *arco doloroso*. Dor que começa e só piora até o alto conta outra história.]
 
 === Espremer a corda de propósito
 
@@ -74,6 +76,8 @@ Duas coisas que as costas mostram. A espinha da escápula *mais saltada* de um l
   [Espreme o tendão contra um ligamento do teto. Serve igual ao Neer, para a mesma pergunta.],
   [tendinite; bursite; ruptura; quase toda dor de ombro.])
 
+#figura("fig-34-3", largura: 100%)[Duas maneiras de espremer a corda. No Neer, o braço *sobe*. No Hawkins, ele já está à frente e *gira*. Nos dois, depressa.]
+
 O valor das duas manobras está em *não doer*. Se nenhuma dói, a probabilidade de tendinite diminui bastante (RV 0,1). Se doem, quase nada muda (RV 1,6 e 1,7), porque qualquer ombro ruim reclama ali.
 
 === A corda ainda puxa?
@@ -82,6 +86,8 @@ O valor das duas manobras está em *não doer*. Se nenhuma dói, a probabilidade
   [Braços à frente e um pouco abertos, a 90°, *polegares para baixo*, como quem esvazia uma lata. Empurre para baixo. Ele não segura, ou dói.],
   [Testa o *supraespinal*, o músculo que mais se rompe. Fraqueza aumenta um pouco a probabilidade de ruptura (RV 2,0). Se dói muito com o polegar para baixo, faça com ele para cima: vale o mesmo.],
   [ruptura do supraespinal; tendinite, se dói e segura.])
+
+#figura("fig-34-4", largura: 100%)[Um teste para cada músculo do manguito. No *Jobe*, olhe os polegares: eles apontam para o chão. O Patte e o Gerber voltam no fim do capítulo.]
 
 *O infraespinal* pesa ainda mais. Cotovelos colados no corpo, dobrados a 90°. Peça que *gire as mãos para fora*, contra as suas. Ceder de um lado aumenta um pouco a probabilidade de ruptura (RV 2,6).
 
@@ -127,6 +133,8 @@ O tendão longo do bíceps passa colado ao manguito. Quando a corda de cima se g
   [Mesma ideia, com menos força: presente, quase não muda a probabilidade (RV 1,9).],
   [tendinite do bíceps; doença avançada do manguito.])
 
+#figura("fig-34-5", largura: 100%)[Quatro testes, e uma pergunta em cada: *onde dói?* Na frente do ombro, é o bíceps. Na ponta, a acromioclavicular. No braço caído, o que conta é a queda.]
+
 Uma *bola* na parte da frente do braço é o tendão longo do bíceps que se soltou. #idx("ruptura do bíceps")
 
 === Quando o ombro não é o ombro
@@ -154,6 +162,8 @@ O ombro esconde. O cotovelo mostra, porque a junta fica logo abaixo da pele. Pro
   [Cotovelo a 90°, palma para baixo. Ele *levanta o punho*, e você segura. Dói no osso *de fora* do cotovelo.],
   [Dói onde o músculo puxa o osso. É o *cotovelo do tenista*, que também é do dentista e do pedreiro. O ponto dói à palpação.],
   [epicondilite lateral.])
+
+#figura("fig-34-6", largura: 100%)[O músculo que levanta o punho nasce no osso *de fora* do cotovelo. Por isso a sua mão segura lá embaixo, e a dor aparece lá em cima.]
 
 O espelho existe, e é bem mais raro. *Dobrar* o punho contra a sua mão dói no osso *de dentro*: é o *cotovelo do golfista*. #idx("epicondilite medial", "epicondilite lateral")
 

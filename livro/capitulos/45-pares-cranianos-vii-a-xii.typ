@@ -93,6 +93,8 @@ A maioria é benigna. De *3% a 4%* são AVC. Alguns chegam com fala enrolada, vi
   [O reflexo que segura o olhar depende do labirinto. *Escapou e voltou: o labirinto falhou.* Ficou no alvo: ele funciona.],
   [olho que escapa, labirinto; *olho firme em quem está com muita vertigem, AVC*.])
 
+#figura("fig-45-4", largura: 100%)[Não olhe a cabeça, olhe os *olhos*. No quadro do meio, eles ficaram no seu nariz. No último, foram embora com a cabeça.]
+
 Leia de novo a última linha. Neste teste, *o resultado normal é o que assusta*. Se o mundo gira e o labirinto está bom, o problema está mais acima.
 
 #tabela("Três olhares para a vertigem que não para", (1.35fr, 1.5fr, 1.6fr),
@@ -150,6 +152,8 @@ O décimo primeiro move dois músculos. O *trapézio* levanta o ombro. O *estern
 
 Então, para testar o músculo *direito*, peça que ele vire o rosto para a *esquerda*, contra a sua mão. Ombro caído depois de uma cirurgia no pescoço é este nervo.
 
+#figura("fig-45-3", largura: 100%)[Os dois músculos do décimo primeiro. No segundo teste, olhe o pescoço: ele vira o rosto para um lado, e a corda que salta é a *do outro*.]
+
 === XII: a língua
 
 Olhe *antes* de pedir. Dentro da boca, em repouso, a língua murcha de um lado? Ela treme como um saco de minhocas? São *atrofia e fasciculações*. Depois, peça para pôr para fora. #idx("nervo hipoglosso")
@@ -158,6 +162,8 @@ Olhe *antes* de pedir. Dentro da boca, em repouso, a língua murcha de um lado? 
   [A ponta vai para o *lado fraco*. É armário: o lado bom empurra sozinho.],
   [Falta força de um lado. Com atrofia ou fasciculações, a falha é do *núcleo ou do nervo*, e nunca do hemisfério.],
   [AVC, câncer que chegou à base do crânio, cirurgia ou trauma no pescoço.])
+
+#figura("fig-45-2", largura: 100%)[A corda e o armário, na mesma boca. A úvula é *puxada* para o lado bom. A língua é *empurrada* para o lado fraco.]
 
 E onde está a lesão? Compare a língua com o braço.
 

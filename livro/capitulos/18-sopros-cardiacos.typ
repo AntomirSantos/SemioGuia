@@ -22,6 +22,8 @@ E há um terceiro jeito. A porta é normal, mas o vento está forte demais. Febr
 
 Guarde uma consequência, porque ela volta mais adiante: *a fresta pequena assobia alto, e o portão escancarado quase não faz som*.
 
+#figura("fig-18-1", largura: 100%)[Duas portas, dois defeitos em cada uma. Siga a *mancha vermelha*, que é o jato. Na estenose, ele vai no sentido certo, espremido. Na insuficiência, ele volta.]
+
 === Sete perguntas para descrever um sopro
 
 Um sopro só está descrito quando você responde a sete perguntas.
@@ -85,6 +87,8 @@ O foco em que o sopro é mais alto *não diz* de onde ele vem. Muita gente com e
 - *Para a axila e o dorso:* insuficiência mitral. O átrio esquerdo fica acima e atrás do ventrículo.
 - *Entre a escápula e a coluna, à esquerda:* canal arterial.
 
+#figura("fig-18-2", largura: 100%, onde: "aqui")[O som segue o sangue. Veja para onde vai a *mancha vermelha* em cada lesão. É para lá que você leva o estetoscópio em seguida.]
+
 === Quanto: a escala de 1 a 6
 
 #tabela("Graduação de Levine", (.6fr, 3.6fr),
@@ -128,6 +132,8 @@ As *manobras* mudam a quantidade de sangue ou a resistência, e você ouve o que
   [*Soltar todo o ar*], [Sentado, inclinado para a frente], [*Aparece melhor:* lesões aórticas],
   [*Virar para a esquerda*], [Ausculte a ponta com a campânula], [*Aparece melhor:* ruflar mitral],
 )
+
+#figura("fig-18-3", largura: 100%)[Repare que o receptor *não sai do lugar* durante a manobra. O que muda é a quantidade de sangue que chega ao coração, ou a resistência que ele encontra.]
 
 === As quatro lesões que você mais vai ouvir
 

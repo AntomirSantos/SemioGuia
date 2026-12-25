@@ -46,6 +46,8 @@ Um bom registro cabe em duas linhas: _“mama direita, quadrante superior extern
   [*Pele*], [Normal], [Covinha, casca de laranja, ferida],
 )
 
+#figura("fig-39-1", largura: 100%)[A tabela, vista por dentro. O primeiro nódulo *corre* debaixo do dedo. O segundo está preso em cima e embaixo, e puxa a pele com ele.]
+
 Leia a tabela com dois cuidados:
 
 - *A coluna da esquerda não é alta.* Um câncer com menos de *meio centímetro* é igual a um nódulo benigno para o dedo.
@@ -86,6 +88,8 @@ Quatro perguntas montam o perfil. *De um lado ou dos dois? Por um furo ou por v�
   [*Patológico*], [*Um lado, um furo, sozinho, sempre.* Com sangue, ou claro como água de rocha], [*Papiloma ou câncer*],
 )
 #idx("descarga papilar", "galactorreia", "água de rocha", "papiloma intraductal")
+
+#figura("fig-39-2", largura: 100%)[Conte os *furos*. Um só, com sangue, aponta para um ducto doente. Vários, com líquido verde, falam de ductos dilatados.]
 
 O líquido *claro como água* parece o mais inocente dos três, e é alarme. Para achar o ducto, aperte de leve em volta da aréola, hora por hora. *O ponto que faz sair aponta o culpado.* Mandar o líquido para citologia não resolve: ela erra demais.
 

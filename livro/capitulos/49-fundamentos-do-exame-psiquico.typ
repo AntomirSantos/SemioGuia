@@ -74,6 +74,8 @@ São perguntas que você faz *a si mesmo*, em silêncio.
   [*A mão*], [Fria, molhada, trêmula, sem força?],
 )
 
+#figura("fig-49-1", largura: 100%)[Cubra os nomes e olhe só a *cadeira*, o *olhar* e as *mãos*. Quanto você já sabe, antes da primeira pergunta?]
+
 Duas caricaturas treinam o olho. O *deprimido* chega devagar, descuidado, e evita os seus olhos. O paciente em *mania* chega depressa, fala alto, gesticula e veste cores fortes. #idx("mania", "depressão")
 
 *Falta uma pessoa nessa lista: você.* Pena, raiva, medo e sono durante a consulta são *dados*. Percebidos, eles informam. Ignorados, eles decidem no seu lugar. Sentir raiva é humano. Agir por ela é erro. #idx("contratransferência")

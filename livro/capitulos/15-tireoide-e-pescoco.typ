@@ -51,6 +51,8 @@ Daí uma frase para levar: *nem toda tireoide que parece grande é grande, e nem
 
 Pela frente ou por trás? Tanto faz. Os estudos não mostram vantagem de um jeito sobre o outro. Escolha o mais confortável e seja *firme*, sem ser bruto. #idx("palpação da tireoide")
 
+#figura("fig-15-2", largura: 100%)[Aqui, por trás. Repare na lente: os dedos acham o *istmo*, logo abaixo da cricoide, e só depois procuram cada lobo.]
+
 E não se frustre: na maioria dos exames, *não achar a tireoide é o esperado*. A glândula normal, em regra, não se vê nem se palpa. A exceção são as pessoas magras, de pescoço fino. Quando se palpa, ela é lisa, elástica, móvel e não dói.
 
 === Quem é este caroço?
@@ -182,6 +184,8 @@ O bócio grande pode descer por trás do esterno e apertar a traqueia, o esôfag
   [Peça que ele *levante os braços até encostarem na cabeça* e espere. O rosto fica vermelho e cheio, e as veias do pescoço saltam. Em 1 a 2 minutos, pode ficar azulado.],
   [O movimento puxa a entrada do tórax para cima, para dentro do bócio. Ele vira a rolha, e ela, o gargalo da garrafa.],
   [bócio que desce para o tórax. A frequência real do sinal é desconhecida: a presença ajuda, a ausência não afasta.])
+
+#figura("fig-15-4", largura: 100%)[O mesmo homem, um ou dois minutos depois. Compare a *cor do rosto* e as *veias*. Com os braços para cima, o bócio virou rolha na entrada do tórax.]
 
 #alem("O nódulo que você não palpou")[
 A palpação encontra nódulos em cerca de 5% das mulheres e 1% dos homens. O ultrassom e as autópsias encontram em até *50%*. A mão perde metade dos nódulos menores que 2 cm e mais de 90% dos menores que 1 cm. E quando você sente *um*, metade das vezes há *vários*.

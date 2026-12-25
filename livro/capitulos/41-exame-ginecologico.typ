@@ -27,6 +27,8 @@ Há uma laranja dentro de uma sacola de pano, e você quer saber o tamanho dela.
 
 A laranja é o útero. Por isso o toque se chama *bimanual*. Quem usa uma mão só examina metade. #idx("toque bimanual")
 
+#figura("fig-41-1", largura: 100%)[A pelve cortada ao meio, vista de lado. Ache a laranja: o *útero* se deita sobre a bexiga. O fundo de saco de Douglas é o recuo entre ele e o reto.]
+
 Só que a laranja vem *por último*. O exame é um funil: cada etapa diz onde a próxima deve olhar.
 
 #fazer("Exame ginecológico")[
@@ -98,6 +100,8 @@ Um dedo primeiro, porque dói menos e ela relaxa. Depois dois, até o fundo. Ele
   [*Fundo de trás*], [Livre, sem dor], [Abaulado e dolorido: pus, sangue ou líquido],
 )
 #idx("mioma", "anexos", "fundo de saco de Douglas")
+
+#figura("fig-41-2", largura: 100%)[Agora de frente, com o útero aberto. O dedo chega primeiro ao *colo*. As trompas são finas demais para sentir, e por isso uma trompa palpável já é achado.]
 
 *E se a mão de cima não encontra nada?* A laranja rolou para trás. O útero está *retrovertido*: o corpo dele deitou sobre o reto e enche o fundo de trás. Não falta útero, nem há tumor. É só a posição. #idx("útero retrovertido")
 

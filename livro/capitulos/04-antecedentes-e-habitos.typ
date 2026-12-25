@@ -71,6 +71,8 @@ Procure o vínculo de causa e efeito: qual foi a reação, quanto tempo depois d
 
 E pergunte se ele está tomando de fato. A diferença entre o prescrito e o tomado é um dado clínico. Antes de aumentar a dose de um remédio que não funciona, confirme se ele saiu da caixa.
 
+#figura("fig-04-1", largura: 100%)[Peça a sacola, e não a lista. Repare em duas coisas: as *cartelas pela metade*, que contam se ele toma mesmo, e o que quase ninguém chama de remédio, como colírio, bombinha e chá.]
+
 === O que veio da família
 
 Comece pelos pais e irmãos. Depois abra para cônjuge, filhos, avós, tios e primos. Para quem já morreu, faça duas perguntas: *de quê, e com que idade?* As duas respostas valem mais que uma lista de doenças.

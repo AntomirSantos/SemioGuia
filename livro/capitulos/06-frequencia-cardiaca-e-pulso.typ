@@ -11,6 +11,8 @@ Alguém segura a ponta de uma corda esticada e dá um puxão. A onda corre pela 
 
 Se o puxão é forte, a onda é ampla. Se é fraco, ela chega pequena. Se é fraco demais, *não chega*. Guarde essa última frase: ela explica um dos achados mais importantes do capítulo.
 
+#figura("fig-06-3", largura: 100%)[A corda da analogia. O que corre até o punho não é o sangue que acabou de sair: é uma *onda na parede* da artéria.]
+
 === O que perguntar ao pulso
 
 Em um minuto, a artéria radial responde sete perguntas.
@@ -64,6 +66,8 @@ Por isso *frequência cardíaca não é frequência de pulso*. A diferença entr
   [No mesmo minuto, você conta *mais batimentos no coração do que pulsações na radial*.],
   [Algumas contrações foram ineficazes. Quanto maior a diferença, maior a chance de fibrilação atrial, sobretudo com o coração acelerado.],
   [fibrilação atrial; extrassístoles frequentes.])
+
+#figura("fig-06-2", largura: 100%)[As duas contagens no mesmo minuto. Uma mão ouve o coração, a outra sente o punho. A *diferença* entre os dois números é o déficit.]
 
 Um pulso rápido, totalmente irregular, com ondas de força diferente a cada batida, é *fibrilação atrial até prova em contrário*. Se ainda houver déficit, a suspeita fica mais forte. #idx("fibrilação atrial, ao pulso")
 
@@ -169,4 +173,4 @@ A técnica anotou FC 78 pelo oxímetro. Você palpa a mesma radial e estranha: a
 + *Por que importa:* fibrilação atrial aumenta o risco de trombo e de acidente vascular cerebral. O número 78, sozinho, teria encerrado o assunto.
 ]
 
-#treino("frequencia-cardiaca-e-pulso")
+#treino("frequencia-cardiaca-e-pulso", justo: true)

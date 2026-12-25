@@ -85,6 +85,8 @@ O segundo teste é o dedo. Tente pinçar a pele *acima* do caroço. Se os dedos 
   [*Hematocele*], [Sim], [Não], [Fica], [É sangue. Quase sempre houve pancada],
 )
 
+#figura("fig-40-2", largura: 100%)[Compare com o primeiro, que é o normal. A água fica *em volta* do testículo, as veias ficam *acima*, e o tumor cresce *dentro*. A torção tem uma seção só para ela, logo adiante.]
+
 *Cuidado com a água que acende.* Ela pode esconder um tumor atrás. Se você não consegue palpar o testículo, o ultrassom mostra o que há ali.
 
 === Varicocele: só existe de pé

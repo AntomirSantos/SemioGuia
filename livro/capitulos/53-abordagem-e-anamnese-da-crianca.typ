@@ -183,6 +183,8 @@ Muita consulta de adolescente vem de uma briga, com nome de “nervosismo” ou 
 
 #dica[Examine no colo enquanto der. Aqueça o estetoscópio na mão e escute primeiro a mãe, ou o ursinho. Trinta segundos de teatro poupam dez minutos de choro.]
 
+#figura("fig-53-1", largura: 100%)[Olhe a *altura dos olhos*: o médico está sentado, e o bebê não saiu do colo. Calmo, ele deixa ouvir o coração. O que incomoda fica para o fim.]
+
 #must[
 - *A mãe faz parte do exame.*
 - *Interpretação não é sintoma.* Volte ao fato.

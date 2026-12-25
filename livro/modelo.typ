@@ -40,6 +40,7 @@
   "13": (titulo: "Aplicar clinicamente", cor: petroleo),
 )
 
+#let papel-da-prancha = rgb("#FFFBF7")
 #let cap-n = counter("cap")
 #let parte-st = state("parte", "0")
 
@@ -331,15 +332,17 @@
   let dados = partes.at(str(n))
   [#metadata((n: n, titulo: dados.titulo))<parte>]
   page(margin: 0pt, header: none, footer: none, background: none, {
-    block(width: 100%, height: 39%, fill: dados.cor, inset: (x: 1.9cm, bottom: 1.1cm), align(bottom, {
+    // a prancha da parte, solta no papel, e a faixa com o título logo abaixo
+    block(width: 100%, height: 8.7cm, above: 0pt, below: 0pt, fill: papel-da-prancha, align(center + horizon, image("gerado/fig/abertura-" + (if n < 10 { "0" } else { "" }) + str(n) + ".svg", height: 8.5cm)))
+    block(width: 100%, height: 4.75cm, above: 0pt, below: 0pt, fill: dados.cor, inset: (x: 1.9cm), align(horizon, {
       set text(font: "Nunito", fill: white, hyphenate: false); set par(justify: false)
       let e = etapa-de(n)
       text(size: 9pt, weight: 700, tracking: .1em, fill: white.transparentize(18%), upper("Etapa " + str(e.at(0)) + " · " + e.at(1))); linebreak(); v(-2pt)
       text(size: 11pt, weight: 800, tracking: .12em)[PARTE #n]
       v(-6pt)
-      show heading: it => text(size: 31pt, weight: 900, it.body)
+      show heading: it => text(size: if dados.titulo.len() > 25 { 25.5pt } else { 29pt }, weight: 900, it.body) // o título cabe sempre em uma linha
       heading(level: 1, dados.titulo)
-      v(-2pt); text(size: 13pt, weight: 600, frase)
+      v(-3pt); text(size: 12.4pt, weight: 600, frase)
     }))
     block(inset: (x: 1.9cm, top: .7cm), {
       set text(font: "Nunito", size: 10.3pt); set par(justify: false, leading: .66em, spacing: .9em)
@@ -392,22 +395,24 @@
 #let explica(ico, cor, nome, corpo) = block(above: 7pt, below: 0pt, breakable: false, grid(columns: (17pt, 3.5cm, 1fr), column-gutter: 6pt,
   icone(ico, cor, tam: 11pt), text(font: "Nunito", weight: 900, size: 9.6pt, fill: cor, nome), { set text(font: "Nunito", size: 9.6pt, hyphenate: false); set par(justify: false, leading: .56em); corpo }))
 
-#let capa(volume: none, capitulos: none) = page(margin: 0pt, fill: petroleo, header: none, footer: none, background: none, {
-  place(bottom + left, block(width: 100%, height: 7.4cm, fill: rgb("#0B3B48")))
-  place(top + left, dx: 1.9cm, dy: 1.9cm, text(font: "Nunito", weight: 900, size: 19pt, fill: white)[Diagno])
-  place(top + left, dx: 1.9cm, dy: 5.1cm, block(width: 13.2cm, {
-    set par(leading: .28em, justify: false)
-    text(font: "Nunito", weight: 900, size: 53pt, fill: white, hyphenate: false)[Guia de Semiologia]
-    v(9pt)
-    text(font: "Nunito", weight: 700, size: 17pt, fill: amarelo)[Da queixa ao diagnóstico.]
+#let capa(volume: none, capitulos: none) = page(margin: 0pt, fill: papel-da-prancha, header: none, footer: none, background: none, {
+  // a prancha da capa tem o terço de cima vazio, para o título
+  place(top + center, dy: 1.3cm, image("gerado/fig/capa.svg", width: 14.4cm)) // cabe inteira, com os instrumentos no pé
+  place(top + left, block(width: 100%, height: 8.35cm, fill: petroleo))
+  place(top + left, dx: 1.7cm, dy: 1.35cm, text(font: "Nunito", weight: 900, size: 17pt, fill: white)[Diagno])
+  place(top + left, dx: 1.7cm, dy: 2.95cm, block(width: 14cm, {
+    set par(leading: .26em, justify: false)
+    text(font: "Nunito", weight: 900, size: 45pt, fill: white, hyphenate: false)[Guia de Semiologia]
+    v(6pt)
+    text(font: "Nunito", weight: 700, size: 15.5pt, fill: amarelo)[Da queixa ao diagnóstico.]
   }))
   if volume != none {
-    place(bottom + left, dx: 1.9cm, dy: -1.9cm, block(width: 7cm, {
+    place(top + right, dx: -1.7cm, dy: 1.35cm, block(width: 8cm, align(right, {
       set par(leading: .5em, justify: false); set text(font: "Nunito", fill: white, hyphenate: false)
-      text(weight: 900, size: 15pt, volume); linebreak(); v(1pt); text(weight: 600, size: 11pt, fill: rgb("#CFE0E3"), capitulos)
-    }))
+      text(weight: 900, size: 12pt, volume); linebreak(); text(weight: 600, size: 10pt, fill: rgb("#CFE0E3"), capitulos)
+    })))
   }
-  place(bottom + right, dx: -1.4cm, dy: -1.5cm, image("dino/dino-jaleco.png", height: 8.6cm))
+  place(top + right, dx: -1.1cm, dy: 3.7cm, image("dino/dino-jaleco.png", height: 5.6cm))
 })
 
 /// Lista do que ainda depende de confirmação: marcas do texto e a lista à parte.

@@ -80,6 +80,8 @@ A dor é o sintoma mais comum e o mais mal descrito. Para ela, o esquema se abre
 + *O que acompanha.* Náusea, suor, palidez, vômito.
 ]
 
+#figura("fig-02-1", largura: 100%)[Três dores na mesma perna. A *localizada* mora onde dói. A *irradiada* desce pelo trajeto de um nervo. A *referida* engana: o joelho dói, e a doença está no quadril.]
+
 O item 7 esconde uma regra preciosa: *a dor costuma piorar quando o órgão dela trabalha*. A articulação dói ao mexer. A vesícula dói depois da gordura. O intestino mal irrigado dói depois de comer.
 
 A exceção clássica é a úlcera do duodeno. A dor passa quando ele come, porque o alimento neutraliza o ácido. É o ritmo *dói, come, passa*. #idx("dói-come-passa")
@@ -120,6 +122,8 @@ A saída é escrever *duas cronologias*.
 
 - *A linha de base:* como o sintoma era no dia a dia, com que frequência, o que aliviava.
 - *O que mudou, e quando:* "o que está diferente das outras vezes?". Essa é a data que importa.
+
+#figura("fig-02-2", largura: 100%)[A piora escrita em degraus: subia sem parar, agora para no meio, hoje dorme recostada. Repare que nenhum adjetivo foi preciso. O que mudou foi o que ela *consegue fazer*.]
 
 #alarme("Mudança de padrão é evento, não ruído")[
 - *Queimação antiga no epigástrio* que vira dor súbita e intensa e, em poucas horas, se espalha pelo abdome: pense em *úlcera perfurada*.

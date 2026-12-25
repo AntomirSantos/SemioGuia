@@ -38,6 +38,8 @@ O *teste de Patrick* completa (#ver("coluna-vertebral")). Dor na frente, *do mes
   [Os glúteos da perna *que está no chão* não seguram a bacia. *O lado doente é o que sustenta o peso.* Um joelho muito arqueado também faz a bacia cair, sem fraqueza.],
   [fraqueza dos glúteos médio e mínimo; doença do quadril; cirurgia de prótese; tendão do glúteo roto.])
 
+#figura("fig-36-5", largura: 100%)[Siga a *linha tracejada* da bacia. No normal, o lado do pé erguido sobe. No positivo, ele cai, e quem falhou foi o glúteo da perna que ficou no chão.]
+
 #pegadinha[A nádega esquerda caiu, e a mão escreve “fraqueza à esquerda”. *É à direita.* Quem falhou foi a perna que estava trabalhando.]
 
 === Dor do lado do quadril
@@ -72,6 +74,8 @@ Nem sempre é a bolsa. Pode ser o *tendão do glúteo*, gasto ou rompido. É a m
   [A patela está boiando em líquido. Só aparece quando há *muito*. Derrame pequeno escapa, e examinadores discordam bastante sobre ele.],
   [artrite; trauma; sangue na junta.])
 
+#figura("fig-36-3", largura: 100%, onde: "aqui")[O joelho cortado de lado. A patela *boia no líquido*: o dedo a leva até o osso, e ela sobe quando você solta.]
+
 #tabela("O ponto que dói tem dono", (1.5fr, 2fr),
   [Dói e incha], [Pense em],
   [*Sobre a patela*], [Bursite de quem trabalha ajoelhado],
@@ -86,6 +90,8 @@ Nem sempre é a bolsa. Pode ser o *tendão do glúteo*, gasto ou rompido. É a m
 Puxe um cinto de segurança com força. Ele trava *seco*. Um ligamento inteiro termina assim: a perna anda pouco e *para de uma vez*. O ligamento rompido não trava. A perna continua vindo, *mole*. #idx("ligamentos do joelho")
 
 *Não é a distância que decide. É como o movimento termina.* E compare sempre com o outro joelho, porque há gente frouxa dos dois lados.
+
+#figura("fig-36-1", largura: 100%)[O joelho dobrado, com a patela virada para baixo. Ache os quatro cintos: os dois *cruzados*, no meio, e os dois *colaterais*, nos lados. As meias-luas entre os ossos são os *meniscos*.]
 
 #sinal("Teste de Lachman positivo",
   [Joelho quase esticado, a *20°*. Uma mão segura a coxa. A outra puxa a perna *para a frente*. Ela vem e *não trava*.],
@@ -204,6 +210,8 @@ Os três a seguir são úteis para organizar o exame, mas as fontes deste livro 
   [Sentado, pernas soltas a 90°. *Gire o pé* para fora e para dentro. Dói na linha da junta.],
   [Mesma lógica do McMurray: para fora, menisco de dentro; para dentro, o de fora.],
   [lesão do menisco.])
+
+#figura("fig-36-4", largura: 100%)[Três jeitos de prender e girar o menisco: de costas, de bruços e sentado. O giro segue a mesma regra nos três: o pé aponta *para o lado oposto* ao do menisco testado.]
 
 #alem("Conte seis no joelho gasto")[
 Mais de 50 anos, rigidez curta, joelho que range, osso que dói na borda, osso alargado, joelho frio. *Três ou mais:* a osteoartrite fica um pouco mais provável (RV 3,1). *Menos de três:* a probabilidade diminui bastante (RV 0,1). A conta serve melhor para afastar. Para confirmar, prefira o osso alargado.

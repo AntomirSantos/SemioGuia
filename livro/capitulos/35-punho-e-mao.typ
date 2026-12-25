@@ -50,6 +50,8 @@ Em outros capítulos, o achado aumenta uma probabilidade. Na mão, ele muitas ve
   [É osso que cresceu. Aparecem devagar, mais em mulheres, e correm na família. De vez em quando inflamam, e aí doem.],
   [osteoartrite das mãos.])
 
+#figura("fig-35-2", largura: 100%)[Duas mãos, dois endereços. Na osteoartrite, procure na *ponta e no meio* dos dedos, e o que você sente é osso. Na artrite reumatoide, procure nos *nós* e no punho, e o que você sente é inchaço.]
+
 #tabela("O nome certo do que você vê", (1.75fr, 1.75fr),
   [Você vê], [Significa],
   [Sumiram as *pregas* sobre as juntas do dedo], [Junta do dedo inflamada],
@@ -93,12 +95,16 @@ No prontuário, “deformidades nas mãos” não diz nada. Escreva *que fileira
   [Estica dois tendões do polegar dentro da bainha inflamada. *Sem inclinar o punho, o teste não vale.*],
   [tenossinovite de De Quervain.])
 
+#figura("fig-35-5", largura: 100%)[O polegar fica preso dentro da mão. Quem estica os dois tendões é a *inclinação do punho*. Siga a seta: para o lado do mínimo.]
+
 Dor do lado do polegar tem dois donos. Na *base do polegar*, é artrose (*rizoartrose*). Um pouco acima, *sobre o osso do punho*, é De Quervain. #idx("rizoartrose", "De Quervain")
 
 #sinal("Contratura de Dupuytren",
   [Um cordão duro na *palma* puxa o *anular*, depois o mínimo. O dedo não estica mais. *Não dói.*],
   [A junta é inocente. Quem engrossou foi a camada fibrosa da palma. Corre na família.],
   [herança; diabetes; tabaco; álcool; epilepsia.])
+
+#figura("fig-35-6", largura: 100%)[Os dois prendem um dedo, por motivos opostos. No Dupuytren, um *cordão* na palma não deixa esticar. No gatilho, um *caroço* do tendão esbarra no anel.]
 
 #alarme("Gesso, queda e dedos que não esticam")[
 Músculo sem sangue vira cicatriz, e punho e dedos ficam dobrados para sempre. É a *contratura de Volkmann*. Pode seguir uma lesão do cotovelo ou um *gesso apertado*. #conferir[Dor que cresce ou dedos dormentes dentro do gesso: abra agora. Dor na tabaqueira anatômica depois de uma queda: trate como fratura do escafoide, mesmo com a radiografia normal.]
@@ -110,6 +116,8 @@ Músculo sem sangue vira cicatriz, e punho e dedos ficam dobrados para sempre. �
 No punho há um corredor estreito, o *túnel do carpo*. Por ele passam os tendões que dobram os dedos e um nervo, o *mediano*. Se falta espaço, quem reclama é o nervo. #idx("síndrome do túnel do carpo", "nervo mediano")
 
 O mediano cuida de *polegar, indicador, médio e metade do anular*. O mínimo é de outro nervo, o ulnar. Por isso a pergunta que decide é uma só: *esses dedos estão dentro da queixa?* Mande o paciente desenhar na própria mão onde formiga.
+
+#figura("fig-35-3", largura: 100%)[O corredor em corte: osso de um lado, ligamento do outro. Repare quantos *tendões* dividem o espaço com um nervo só. À direita, a área de que ele cuida, sem o mínimo.]
 
 #sinal("Hipoalgesia no território do mediano",
   [Toque com uma ponta descartável o *indicador* e o *mínimo* da mesma mão. O indicador *sente menos dor*.],
@@ -125,6 +133,8 @@ O mediano cuida de *polegar, indicador, médio e metade do anular*. O mínimo é
   [Punhos dobrados ao máximo, dorso contra dorso, por *60 segundos*. Formiga nos dedos do mediano.],
   [Também quase não muda a probabilidade, presente (RV 1,3) ou ausente (RV 0,7).],
   [túnel do carpo; polineuropatia; nervo ulnar; raiz do pescoço.])
+
+#figura("fig-35-4", largura: 100%)[O Phalen *aperta* o nervo por um minuto. O Tinel *bate* em cima dele. Conheça os dois pelo nome, e não decida por eles.]
 
 #tabela("O que pesa no túnel do carpo", (1.55fr, 1.55fr, 1.55fr),
   [Achado], [Presente], [Ausente],

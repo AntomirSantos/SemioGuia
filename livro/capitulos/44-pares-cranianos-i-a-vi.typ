@@ -83,6 +83,8 @@ Atrás do quiasma, o retrato é sempre o mesmo: *os dois olhos falham, a leitura
 
 O nome vem do *campo que sumiu*. Na hemianopsia homônima direita, os dois olhos perderam o lado direito. A lesão está à esquerda.
 
+#figura("fig-44-2", largura: 100%)[Siga uma cor de cada vez. No quiasma, metade das fibras *cruza*. Por isso a lesão ali apaga os dois lados de fora, e a lesão atrás dele apaga o mesmo lado nos dois olhos.]
+
 === O fundo do olho: uma biópsia sem corte
 
 Ali você vê nervo e vaso vivos, sem cortar nada. A técnica do aparelho pede treino próprio, e este livro não a ensina. O que você precisa saber é *o que procurar e quando pedir*. #idx("fundo de olho")
@@ -102,6 +104,8 @@ Ali você vê nervo e vaso vivos, sem cortar nada. A técnica do aparelho pede t
   [A borda da papila fica *borrada*. As veias incham e param de pulsar. Depois, vêm os sangramentos.],
   [A pressão dentro do crânio está alta. Às vezes, é inflamação do próprio nervo.],
   [massa, hemorragia, hidrocefalia, trombose das veias do cérebro.])
+
+#figura("fig-44-6", largura: 100%)[Contorne com os olhos a *borda* do disco claro. À esquerda, dá para seguir a volta inteira. À direita, ela se perde, as veias entortam e há sangue em volta.]
 
 #alarme("Papila borrada não espera")[
 Dor de cabeça que *mudou de jeito* pede fundo de olho antes da receita. E não se tranquilize por três motivos: o edema *pode faltar* no começo, quase sempre é *dos dois lados*, e a pessoa pode *enxergar bem*. #conferir[Papila borrada: imagem do cérebro hoje, antes de qualquer punção lombar.]
@@ -165,7 +169,11 @@ Seis músculos, três nervos. A conta é desigual, e isso ajuda.
 )
 #idx("paralisia do terceiro par", "paralisia do sexto par", "paralisia do quarto par")
 
+#figura("fig-44-5", largura: 100%)[Dois músculos têm *nervo próprio*: o reto lateral, do sexto, e o oblíquo superior, do quarto. Tudo o mais que você vê aqui é do terceiro.]
+
 O terceiro caído é um quadro dramático. Levante a pálpebra com o dedo para ver onde o olho está. Ele foi para fora porque só o sexto e o quarto ficaram puxando.
+
+#figura("fig-44-4", largura: 100%)[Duas pálpebras caídas, duas histórias. Compare a *pupila*: pequena no Horner, grande neste terceiro par. E só erguendo a pálpebra você descobre para onde o olho foi.]
 
 O sexto é o mais atingido, e engana. *Na pressão alta do crânio, ele pode falhar sem que a doença esteja nele.*
 
@@ -197,6 +205,8 @@ E qual músculo falhou? *Pergunte em que direção piora.* Doze suspeitos viram 
 === V: o rosto que sente e morde
 
 O trigêmeo tem três ramos: *testa, bochecha e queixo*. Compare os lados com algodão. O ângulo da mandíbula e a orelha pertencem ao pescoço. Quem não sente “o rosto inteiro, até o pescoço” não tem um problema só do trigêmeo. #idx("nervo trigêmeo")
+
+#figura("fig-44-7", largura: 100%)[Três faixas, três ramos. Toque os *mesmos pontos* dos dois lados. Repare no ângulo da mandíbula: ele fica de fora, porque é do pescoço.]
 
 Na força, peça que trinque os dentes e palpe. Depois, que abra a boca. *O queixo desvia para o lado fraco.*
 

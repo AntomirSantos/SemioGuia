@@ -54,7 +54,11 @@ O "chão duro" muda com a região: o músculo esternocleidomastóideo no pescoç
 + *Pele em volta:* estrias vermelhas finas indicam *linfangite*, inflamação do vaso linfático.
 ]
 
+#figura("fig-11-3", largura: 100%)[Atrás do paciente, com o pescoço levemente fletido, o músculo relaxa, e os dedos afundam. As duas mãos trabalham juntas para você *comparar os lados*.]
+
 Pescoço, axila e virilha são regiões que quase ninguém gosta de ter tocadas. Peça licença antes de cada uma. Se a pessoa já sabe que investiga um câncer, ela espera a sua expressão mudar. Diga o que vai fazer e, no fim, diga o que encontrou.
+
+#figura("fig-11-4", largura: 100%)[Uma mão segura o braço, a outra sobe em garra até o ápice da axila. Se ele sustenta o próprio braço, o músculo endurece e esconde tudo.]
 
 === Como é um linfonodo normal
 
@@ -72,6 +76,8 @@ Em crianças, o tecido de defesa é naturalmente maior. Pequenos linfonodos no p
   [*Coalescência*], [Separados], [Grudados em uma massa: doença com tempo de evolução],
   [*Pele por cima*], [Normal], [Quente e vermelha: inflamação. Fístula: tuberculose ou micose profunda],
 )
+
+#figura("fig-11-6", largura: 100%)[O mesmo gesto, duas respostas. À esquerda, o linfonodo *desliza*. À direita, ele está grudado no que há embaixo e não sai do lugar.]
 
 *E o tamanho normal?* As referências não combinam. Umas dizem até 1 cm. Outras aceitam de 0,5 a 2,5 cm, e na virilha é comum achar de 0,5 a 2 cm.
 
@@ -129,6 +135,8 @@ Os linfonodos supraclaviculares ficam na base do pescoço, junto ao ponto em que
   [Pode ser metástase de um tumor que a mão não alcança. À *esquerda*, inclui abdome e pelve, que chegam pelo ducto torácico. À *direita*, tórax, braço e pescoço.],
   [câncer de abdome, pelve ou tórax; linfoma; imitadores locais, como cisto do ombro e costela cervical.])
 
+#figura("fig-11-5", largura: 100%)[Siga o *ducto torácico*, o tubo amarelo. Ele sobe do abdome e da pelve e deságua à esquerda. Por isso um problema lá de baixo pode aparecer primeiro ali.]
+
 Leve este achado a sério nos dois lados. Entre os tumores de baixo do diafragma que chegam ali, um quarto aparece à *direita*. E cerca de metade das pessoas com câncer nessa biópsia não sabia do diagnóstico.
 
 #alarme("Linfonodo supraclavicular não é para observar")[
@@ -156,6 +164,8 @@ Se os vasos linfáticos entopem ou faltam, o líquido se acumula no membro. É o
   [Inchaço *duro, frio, que não melhora com a perna para cima*. Os dedos ficam quadrados, e o dorso do pé ganha uma corcova. *Sinal de Stemmer:* você não consegue pinçar a pele do segundo dedo do pé.],
   [O problema é da linfa. O inchaço das veias é diferente: mole, pior no fim do dia, melhor com repouso. No lipedema, o pé é poupado.],
   [obstrução ou falta de vasos linfáticos no membro.])
+
+#figura("fig-11-7", largura: 100%)[Tente pinçar a pele do *segundo dedo do pé*. Se ela sobe em prega, o sinal é negativo. Se não se deixa pinçar, é positivo, e fala a favor de linfedema.]
 
 A técnica do cacifo e a comparação completa dos edemas estão no #ver("pulso-venoso-jugular-e-turgencia").
 

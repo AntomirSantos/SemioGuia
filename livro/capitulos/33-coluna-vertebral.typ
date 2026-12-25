@@ -11,6 +11,8 @@ Uma persiana tem lâminas empilhadas e cordões que descem por elas. Quando uma 
 
 A coluna é essa persiana. As lâminas são as *vértebras*, com um *disco* macio entre elas. Os cordões são as *raízes nervosas*, que saem por janelas estreitas, os *forames*. Por isso um disco das costas dói no pé. #idx("raiz nervosa", "hérnia de disco")
 
+#figura("fig-33-3", largura: 100%)[A persiana em corte. O miolo do disco escapou *para trás e para o lado*, bem onde a raiz passa. Do outro lado, a raiz segue livre. É por isso que a dor costuma descer por uma perna só.]
+
 Mas nem toda dor nas costas nasce na persiana. *A primeira tarefa é achar a dor que só passa por ali.* #idx("dor referida na coluna")
 
 #tabela("A dor que finge ser coluna", (1fr, 1.2fr, 1.9fr),
@@ -85,6 +87,8 @@ Há três jeitos de provocar uma raiz doente. *Esticar* o nervo pela perna. *Aum
   [Tira a dúvida do músculo. Dobrar o pé estica o nervo, mas não o músculo de trás da coxa. *Voltou, é raiz.*],
   [compressão da raiz ou do ciático.])
 
+#figura("fig-33-2", largura: 100%)[Os dois, em sequência. Primeiro, repare na *altura* em que dói: antes de 60°. Depois, com a perna um pouco mais baixa, só o pé se mexe. Se a dor volta, não era músculo.]
+
 #sinal("Sinal das pontas",
   [Peça alguns passos na *ponta dos pés* e outros nos *calcanhares*. Um deles falha.],
   [Falhou na *ponta*: *S1*, que empurra o pé para baixo. Falhou no *calcanhar*: *L4 e L5*, que levantam o pé. Testa a força sem martelo e sem escala.],
@@ -94,6 +98,8 @@ Há três jeitos de provocar uma raiz doente. *Esticar* o nervo pela perna. *Aum
   [Sentado, incline a cabeça para o lado e *aperte o topo* para baixo. A dor corre para o *braço*.],
   [Você fechou a janela por onde a raiz sai. Puxar a cabeça para cima faz o contrário, e alivia: é o teste de distração. #conferir[Não faça depois de trauma.]],
   [raiz do pescoço comprimida.])
+
+#figura("fig-33-4", largura: 100%)[Olhe a lente: com a cabeça inclinada e apertada, a *janela se fecha* sobre a raiz. A dor que vale é a que corre para o braço, e não a do pescoço.]
 
 === Que cordão prendeu?
 
@@ -148,6 +154,8 @@ Entre a coluna e a bacia ficam as *sacroilíacas*. Elas inflamam nas espondiloar
   [Deitado, ele faz um *quatro* com a perna: tornozelo sobre o outro joelho. Segure a bacia do lado oposto e empurre o joelho dobrado para a mesa.],
   [O lugar da dor responde. *Atrás e do lado oposto* ao joelho: *sacroilíaca*. *Na frente e do mesmo lado*: *quadril*.],
   [sacroileíte; doença do quadril.])
+
+#figura("fig-33-5", largura: 100%)[O quatro, visto de cima. Uma mão empurra o joelho, e a outra *prende a bacia*. Se ela escapa, gira junto e rouba o movimento.]
 
 #procurar(titulo: "A coluna em uma volta")[
 - Tronco torto, bacia desnivelada.

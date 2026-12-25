@@ -95,6 +95,8 @@ Por isso a investigação no idoso segue uma ordem.
   [Quanto mede a panturrilha?], [Corte de 33 cm no homem e 34 cm na mulher. De 31 a 34 cm é alerta. Abaixo de 31 cm, continue a investigação.],
 )
 
+#figura("fig-09-4", largura: 100%)[A fita passa na parte *mais larga* da perna esquerda, com o joelho em ângulo reto. Ela encosta na pele, sem apertar.]
+
 Sem dinamômetro nem corredor marcado, faça duas perguntas. "O senhor se sente mais fraco do que há um ano?" e "acha que anda mais devagar do que há doze meses?".
 
 === Hidratação: o saque rápido
@@ -114,10 +116,14 @@ O corpo, então, tira água de onde é menos urgente: da pele, das mucosas, dos 
 - *Comportamento:* sede, irritação ou, pior, abatimento.
 ]
 
+#figura("fig-09-3", largura: 100%)[O mesmo rosto, antes e depois. Compare três pontos: os *olhos* encovados, os *lábios* rachados e a *língua* seca e áspera.]
+
 #sinal("Turgor cutâneo diminuído (prega lenta)",
   [Você pinça uma prega que *inclua a gordura sob a pele*. Ela parece murcha e se desfaz devagar. Em um estudo, o corte foi de 3 segundos ou mais.],
   [Falta água no tecido. *Pesquise na coxa, no esterno ou abaixo da clavícula.* O antebraço, onde quase todo mundo pinça, é um dos piores lugares.],
   [desidratação; no idoso, também o simples envelhecimento da pele.])
+
+#figura("fig-09-2", largura: 100%)[Pinçar, soltar e contar. A prega que *continua de pé* por 3 segundos ou mais fala a favor de falta de água. Repare no lugar: abaixo da clavícula, e não no antebraço.]
 
 Turgor e elasticidade não são a mesma coisa. No *turgor*, você pinça pele e gordura, e avalia a água. Na *elasticidade*, você pinça só a pele e puxa, e avalia as fibras. #idx("turgor da pele", "elasticidade da pele")
 

@@ -56,9 +56,13 @@ Quatro palavras, antes de começar. *Hipoestesia* é sentir menos. *Anestesia* �
 
 As duas sobem pela parte de trás da medula, os *cordões posteriores*, e costumam cair juntas. Nem sempre. #idx("sensibilidade vibratória", "propriocepção")
 
+#figura("fig-47-2", largura: 100%)[A medula em fatia. Vibração e posição sobem por *trás*, em azul. Dor e temperatura sobem pelo *outro caminho*, em amarelo. Por isso uma sensação pode sumir e a outra ficar.]
+
 *Vibração.* O diapasão do ouvido é o de 512 Hz (#ver("boca-nariz-e-ouvidos")). Aqui é o de *128 Hz*. O motivo é o mesmo que o desqualifica para o ouvido: até quem não ouve sente a vibração dele. *Conte os segundos.* Aos 40 anos, o normal é sentir por pelo menos *11 segundos* no tornozelo e *15 segundos* no punho. Desconte 2 segundos a cada dez anos a mais.
 
 *Posição.* Segure o dedão *pelos lados*. Se você aperta em cima e embaixo, a pressão conta a resposta, e ele acerta sem sentir. Perceber que mexeu é fácil. Dizer para onde é mais difícil: *errar a direção em até 10% das vezes é normal*.
+
+#figura("fig-47-5", largura: 100%)[Os dois testes, no mesmo dedo. No primeiro, a *base* do diapasão encosta no osso. No segundo, confira onde estão os seus dedos: *dos lados*, e não em cima e embaixo.]
 
 Falta uma prova, e ela é do córtex. Ponha uma *chave* na mão dele, de olhos fechados. O normal é dizer o nome em até 5 segundos. Se o tato está bom e ele não reconhece, é *astereognosia*: a lesão está no lobo parietal do outro lado. #idx("astereognosia")
 
@@ -126,6 +130,8 @@ Então há duas maneiras de perder a pontaria, a *ataxia*. O cerebelo falhou, ou
   [O cerebelo não mede o movimento. *A lesão está do mesmo lado* da mão que erra.],
   [AVC, tumor, álcool, remédios. Se só piora de olhos fechados, é a propriocepção.])
 
+#figura("fig-47-3", largura: 100%)[Compare os dois *caminhos*. O primeiro é uma linha. O segundo começa quase reto e balança mais quanto mais perto chega do nariz.]
+
 Na perna, a prova é *calcanhar no joelho*. Na dúvida, peça que o calcanhar deslize pela canela até o pé. Ele vai sair do trilho. #idx("prova calcanhar-joelho", "tremor de intenção")
 
 #sinal("Disdiadococinesia",
@@ -143,6 +149,8 @@ Ficar de pé usa três informações: *os olhos, o labirinto e a posição dos p
   [Descalço, *pés juntos*. De olhos abertos, ele fica firme. Fecha os olhos e *não completa 60 segundos*.],
   [Ele *dependia da visão*. Faltava a informação dos pés ou a do labirinto.],
   [polineuropatia, doença dos cordões posteriores, labirinto. *Não é o sinal do cerebelo.*])
+
+#figura("fig-47-4", largura: 100%)[Só uma coisa mudou de um desenho para o outro: os *olhos*. Os pés continuam juntos. E repare nas mãos do examinador, prontas para segurar.]
 
 #tabela("Como ele cai?", (1.35fr, 1.55fr, 1.4fr),
   [De olhos fechados], [Quando e para onde], [Lugar],

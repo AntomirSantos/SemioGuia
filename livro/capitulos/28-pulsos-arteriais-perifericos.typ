@@ -33,6 +33,8 @@ O pulso não é o sangue passando. É uma *onda de pressão* que corre pela pare
   [*Pedioso*], [Dorso do pé], [Muda de lugar. Varra o dorso inteiro],
 )
 
+#figura("fig-28-2", largura: 100%)[Os quatro pulsos da perna, de cima para baixo. Procure primeiro o *osso vizinho* de cada um: é ele que leva o seu dedo até a artéria.]
+
 #fazer("Examinar os pulsos")[
 + *Aqueça as mãos.* Paciente deitado, braços e pernas descobertos.
 + *Use três dedos:* indicador, médio e anular. *Nunca o polegar*, que tem pulso próprio.
@@ -148,6 +150,8 @@ Nenhuma delas tem desempenho medido nas fontes deste livro. Valem pelo raciocín
   [Aperte a artéria *radial*. O paciente fecha a mão com força e ela empalidece. Ele abre a mão, e você continua apertando. A cor *demora a voltar* e volta em manchas.],
   [Com a radial fechada pelo seu dedo, quem enche a mão é a *ulnar*. Se a cor não volta logo, a ulnar está estreita ou fechada. Para testar a radial, repita apertando a ulnar.],
   [artéria ulnar estreita ou fechada; ou a radial, no teste invertido.])
+
+#figura("fig-28-3", largura: 100%)[O seu dedo fechou a radial, e a mão vive só da *ulnar*. Compare as duas palmas da direita: em uma, a cor volta por inteiro; na outra, demora e volta em manchas.]
 
 #passos(
   [Usei os dedos certos?], [Três dedos. O polegar engana.],

@@ -101,6 +101,8 @@ A *semiologia* ensina a procurar, descrever e interpretar sinais e sintomas. O r
 
 A percussão parece mágica, mas você já fez isso: é bater na parede para descobrir onde ela é oca. O ar soa, o líquido e o sólido abafam. #idx("percussão")
 
+#figura("fig-00-1", largura: 100%)[As quatro técnicas, na ordem da tabela. No detalhe da percussão, repare: só *um* dedo encosta na pele, e só um bate.]
+
 A ordem é a da tabela, com uma exceção. *No abdome, a ausculta vem antes da mão*, porque palpar acorda o intestino e muda o que você ouviria.
 
 #fazer("Antes de encostar no paciente")[
@@ -114,6 +116,8 @@ A ordem é a da tabela, com uma exceção. *No abdome, a ausculta vem antes da m
 ]
 
 *No bolso e na maleta:* estetoscópio, aparelho de pressão com mais de um tamanho de manguito, termômetro, relógio que marque segundos, lanterna, fita métrica, abaixador de língua, martelo de reflexos, diapasão de 128 Hz, algodão e uma lâmina de vidro.
+
+#figura("fig-00-2", largura: 100%)[O material, peça por peça. Cada um volta no capítulo em que é usado. Faltam aqui os dois mais esquecidos: o relógio que marque segundos e a lâmina de vidro.]
 
 *Um aviso sobre as figuras.* O lado é sempre o do paciente. Como ele está de frente para você, *o lado esquerdo dele fica à direita da página*.
 

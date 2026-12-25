@@ -71,6 +71,8 @@ O teste certo é outro. Paciente de *barriga para baixo*, com os pés para fora 
   [O músculo puxou, e a corda não chegou ao calcanhar. É o melhor dos três: aumenta muito a probabilidade de ruptura (RV 13,5). Se o pé desce, ela diminui muito (RV 0,05).],
   [ruptura do tendão calcâneo.])
 
+#figura("fig-37-2", largura: 100%)[A mão aperta o músculo, e o *pé* dá a resposta. Com o tendão inteiro, ele desce sozinho. Com o tendão roto, o puxão se perde no caminho.]
+
 #sinal("Teste de flexão do joelho (Matles)",
   [Na mesma posição, ele *dobra os joelhos* a 90°. O pé bom fica um pouco apontado, como o de uma bailarina. O doente *cai* para a posição reta.],
   [Basta olhar, e por isso serve no tornozelo que dói demais. Aumenta bastante a probabilidade (RV 6,2). Ausente, ela diminui bastante (RV 0,1).],
@@ -90,6 +92,8 @@ De cada cem tornozelos torcidos, *8 a 14* têm fratura importante. A *regra de O
   [Dói apertar a *borda de trás ou a ponta* de um maléolo, nos últimos *6 cm*], [Dói apertar o *navicular* ou a *base do quinto metatarso*],
   [Não deu *quatro passos*, nem na hora, nem agora], [Não deu *quatro passos*, nem na hora, nem agora],
 )
+
+#figura("fig-37-3", largura: 100%)[Os lugares para apertar: os *6 cm finais* da fíbula e da tíbia, o navicular e a base do quinto metatarso. A dor em outro ponto não entra na regra.]
 
 - *Nada disso:* a probabilidade de fratura diminui bastante (RV 0,1), nos dois casos. Pode dispensar.
 - *Algum presente:* peça. Mas a regra positiva não confirma: quase não muda no tornozelo (RV 1,5) e aumenta um pouco no pé (RV 2,1).
@@ -116,6 +120,8 @@ Você já examinou todas as juntas desta parte do livro. Agora junte as peças. 
   [*Espondiloartrites*], [Coluna, sacroilíacas e pernas. Sem simetria], [Dói onde o *tendão se prende* ao osso], [Acorda à noite e melhora ao mexer],
 )
 #idx("osteoartrite", "artrite reumatoide", "espondiloartrites", "entesite")
+
+#figura("fig-37-4", largura: 100%)[A mesma junta por dentro. Na osteoartrite, a *cartilagem* gastou, e o osso cresceu na borda. Na artrite reumatoide, quem cresceu foi a *sinóvia*. Por isso o dedo sente osso em uma e borracha na outra.]
 
 *Leia por colunas.* Onde? O que o dedo sente? Que relógio? Cada resposta apaga uma linha. O nome é o que sobra, e não o que você procurou. Nas espondiloartrites, olhe ainda *olho, pele, unha, intestino e urina*.
 

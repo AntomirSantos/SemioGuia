@@ -38,6 +38,8 @@ Volte à mangueira. Pise nela até fechar: não passa água, silêncio. Vá solt
 
 O manguito é o pé. Os sons que surgem enquanto você solta são os *sons de Korotkoff*. Só dois momentos decidem os números. #idx("sons de Korotkoff")
 
+#figura("fig-05-2", largura: 100%)[O pé na mangueira, visto por dentro do braço. O som não é do coração: é do *sangue que passa apertado*. Com a artéria fechada ou toda aberta, há silêncio.]
+
 #figura("pressao-arterial-2", largura: 100%, onde: "aqui")[As cinco fases. A máxima é o primeiro som (fase I). A mínima é o silêncio (fase V). As fases do meio só confirmam que você está no caminho.]
 
 === Como medir do jeito certo
@@ -76,6 +78,8 @@ O manguito certo tem uma bolsa com *largura de cerca de 40%* da circunferência 
 
 #pegadinha[Manguito estreito em braço grosso *superestima* a pressão. Você transforma uma pessoa normal em hipertensa. O erro contrário, manguito grande demais, subestima, mas bem menos.]
 
+#figura("fig-05-3", largura: 100%)[Olhe a proporção entre a faixa e o braço. O manguito estreito não aperta bem a artéria. Você precisa de mais pressão para fechá-la, e o número sai alto.]
+
 === Por que palpar antes de auscultar
 
 Em algumas pessoas, o som aparece, some no meio do caminho e volta mais embaixo. Esse intervalo mudo é o *hiato auscultatório*. Ele pode chegar a 30 ou 40 mmHg e existe em até 20% dos idosos hipertensos. #idx("hiato auscultatório")
@@ -83,6 +87,8 @@ Em algumas pessoas, o som aparece, some no meio do caminho e volta mais embaixo.
 Quem insufla só "até parar de ouvir" pode parar dentro do silêncio. Registra uma máxima falsamente baixa e manda para casa um hipertenso com pressão "normal".
 
 O dedo não cai nessa armadilha. Durante o hiato, o som some, mas *o pulso continua batendo*. Palpar primeiro custa dez segundos.
+
+#figura("fig-05-4", largura: 100%)[Primeiro os dedos, depois o estetoscópio. O pulso some quando o manguito fecha a artéria e volta quando o sangue passa. Anote esse número. Depois, insufle *20 a 30 mmHg acima dele*.]
 
 === Como classificar o número
 
@@ -125,6 +131,8 @@ No idoso, meça deitado, sentado e em pé. Ao levantar, o sangue desce para as p
   [Depois de *3 minutos em pé*, a sistólica cai *mais de 20 mmHg* ou a diastólica cai *mais de 10 mmHg* em relação à medida deitada.],
   [A pressão sentada pode estar perfeita, e a pessoa mesmo assim cair ao se levantar. É uma causa tratável de queda.],
   [perda de volume; efeito de anti-hipertensivos; falha da regulação automática (disautonomia) no idoso.])
+
+#figura("fig-05-5", largura: 100%)[Ao levantar, o sangue desce. Repare nas *veias das pernas*: o que fica parado ali falta no coração, e a pressão cai.]
 
 #sinal("Sinal de Osler",
   [Com o manguito insuflado acima da sistólica, a artéria radial continua palpável, como um cordão.],
@@ -184,4 +192,4 @@ Mulher de 81 anos, duas quedas no último mês, sempre pouco depois de levantar 
 + *Por que importa:* a causa é tratável, e a próxima queda pode ser a da fratura.
 ]
 
-#treino("pressao-arterial")
+#treino("pressao-arterial", justo: true)

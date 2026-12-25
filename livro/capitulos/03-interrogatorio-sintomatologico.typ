@@ -49,6 +49,8 @@ O aviso do primeiro passo resolve metade do incômodo. Sem ele, quem veio por do
 
 Você pode organizar por segmentos do corpo ou por sistemas. As duas listas cobrem a mesma área. *Escolha uma e não mude.* A segurança vem da repetição da ordem.
 
+#figura("fig-03-1", largura: 100%)[Os dois jeitos de organizar, na mesma figura: de cima para baixo, os segmentos; nos nomes, os sistemas. Escolha um e repita sempre na mesma ordem.]
+
 #tabela("O que perguntar em cada bloco", (1.05fr, 3.2fr),
   [Bloco], [Sintomas de triagem],
   [*Gerais*], [Febre, cansaço (astenia), mudança de peso, suor, calafrios, cãibras],

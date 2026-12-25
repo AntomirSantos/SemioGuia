@@ -73,6 +73,8 @@ O espaço de Traube, sobre o fundo do estômago, é o tambor da base do tórax e
   [Algo entrou ali. O primeiro suspeito é o *baço*, que cresce nessa direção e pode ocupar o espaço *antes* de a mão o alcançar. Estômago cheio e excesso de peso dão falso alarme.],
   [baço aumentado; derrame pleural à esquerda; coração ou lobo esquerdo do fígado aumentados; refeição recente.])
 
+#figura("fig-25-4", largura: 100%)[O tambor da base esquerda é a bolha de ar do estômago. O *baço* que cresce vem para a frente e a cobre.]
+
 Todo baço grande muda a percussão, mas nem todo baço grande se deixa palpar.
 
 === A caça ao líquido
@@ -92,10 +94,14 @@ Todo baço grande muda a percussão, mas nem todo baço grande se deixa palpar.
   [O líquido está *livre* e obedece à gravidade. Se o surdo não sai do lugar, pense em *cisto de ovário* ou em líquido preso em lojas.],
   [cirrose com hipertensão na veia porta; albumina baixa; câncer espalhado no peritônio.])
 
+#figura("fig-25-2", largura: 100%)[A mesma barriga em duas posições, cortada e vista dos pés. Repare no *nível do líquido*: ele fica sempre na horizontal, e as alças com gás boiam em cima.]
+
 #sinal("Sinal do piparote",
   [Mão espalmada num flanco, um peteleco no outro. *A borda da mão de outra pessoa* aperta a linha do meio. Você sente a onda chegar.],
   [Há *muito* líquido, em geral a partir de 3 litros. Entre as manobras de percussão, é a que melhor confirma. Sem a mão no meio, a onda viaja pela gordura e engana.],
   [ascite volumosa e livre.])
+
+#figura("fig-25-3", largura: 100%)[São *três mãos*. Uma dá o peteleco, outra espera a onda. A do auxiliar, no meio, segura a gordura, para que ela não leve a onda no lugar do líquido.]
 
 #pegadinha[Percutir assim que o paciente vira. O líquido ainda está descendo, o flanco de cima continua surdo, e você escreve “macicez não móvel”. Espere alguns segundos antes de bater.]
 

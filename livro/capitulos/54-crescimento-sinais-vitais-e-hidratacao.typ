@@ -39,6 +39,8 @@ O trajeto só existe se cada ponto for confiável. Uma medida errada faz o trem 
 ]
 #idx("comprimento e estatura", "perímetro cefálico")
 
+#figura("fig-54-1", largura: 100%)[Conte as *quatro mãos*: duas firmam a cabeça na base fixa, e duas esticam os joelhos e levam o cursor aos pés. À direita, siga a fita, logo acima das sobrancelhas.]
+
 O *perímetro cefálico* mostra a velocidade em que o cérebro cresce. No bebê que nasceu a termo, *menos de 33 cm* é *microcefalia*. Depois disso, quem manda é a curva. #idx("microcefalia", "macrocefalia")
 
 === O que a curva responde
@@ -142,6 +144,8 @@ Vômito, diarreia, febre e respiração rápida tiram água depressa de quem tem
 )
 #idx("desidratação na criança")
 
+#figura("fig-54-2", largura: 100%)[O mesmo bebê, com e sem água. Compare de cima para baixo: *moleira*, *olhos* e *boca*.]
+
 #alarme("Ela não chora mais")[
 Criança desidratada que *parou de chorar e ficou quieta* não melhorou. *Piorou.* Reponha volume agora e procure a causa ao mesmo tempo. #conferir[Se não consegue beber, a hidratação é pela veia ou pelo osso, em bolus, com reavaliação a cada um.]
 ]
@@ -158,6 +162,8 @@ E a febre? Na criança, *37,5 °C ou mais na axila* já conta (#ver("temperatura
 - Fralda seca há muitas horas.
 - Respiração que você consegue ver de longe.
 ]
+
+#figura("fig-54-3", largura: 100%)[A moleira é um vão entre os ossos, que ainda não se soldaram. Palpe com o bebê *sentado e calmo*. Funda, falta água. Cheia demais, a pressão está alta lá dentro.]
 
 #alem("Quando investigar a baixa estatura")[
 São três situações: abaixo do *percentil 3*; bem abaixo do que a *família* promete; ou *velocidade baixa*, mesmo com altura ainda normal.

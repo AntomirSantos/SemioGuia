@@ -13,6 +13,8 @@ A artéria estreitada é essa avenida. Em repouso, a perna precisa de pouco sang
 
 Essa é a *insuficiência arterial crônica*: artérias que se estreitam devagar, quase sempre por placas de gordura. Como a obra avança aos poucos, os motoristas descobrem ruas paralelas. É a *circulação colateral*, e ela explica por que *metade dos portadores não sente nada*. #idx("insuficiência arterial crônica", "doença arterial periférica")
 
+#figura("fig-29-3", largura: 100%)[A avenida por dentro. Com a placa, falta sangue só no esforço. Quando o coágulo fecha o que restava, a perna passa a viver das *ruas paralelas*.]
+
 O diagnóstico se faz pela *história*. O exame diz *onde* está a obra e *quanto* ela ameaça a perna.
 
 === A dor que obriga a parar
@@ -121,6 +123,8 @@ E uma regra de alarme: ferida *acima da metade da perna* raramente é venosa. Pr
   [O tecido morreu por falta de sangue. A seca evolui devagar. *A úmida está infectada e pode matar.* Um calo, uma micose entre os dedos ou um sapato apertado bastam para começar.],
   [doença arterial avançada; oclusão aguda; diabetes; tromboangiite.])
 
+#figura("fig-29-5", largura: 100%)[Procure a *fronteira*. Na seca, ela é nítida, e a pele murchou. Na úmida, a vermelhidão passa dela e sobe pelo pé.]
+
 #alarme("Gangrena úmida")[
 Mau cheiro, pus e vermelhidão que sobe: *emergência hoje*. #conferir[Hospital, antibiótico na veia, cirurgião. Procure sinais de sepse: pressão baixa, confusão, respiração rápida.]
 ]
@@ -134,6 +138,8 @@ Mau cheiro, pus e vermelhidão que sobe: *emergência hoje*. #conferir[Hospital,
   [Branco é o vaso fechado. Azul é o sangue parado. Vermelho é o sangue que volta. Predomina nas mãos e em mulheres. O seu trabalho é perguntar: *há outra doença por trás?*],
   [doença de Raynaud, sem causa; doenças do tecido conjuntivo; compressão de vasos no pescoço; metais pesados e ergotamina.])
 
+#figura("fig-29-4", largura: 100%)[A cor conta o que o vaso está fazendo: *fechou, parou, voltou*. Nem toda crise mostra as três cores.]
+
 #sinal("Acrocianose",
   [Mãos ou pés azulados, frios e suados, *o tempo todo*. Não passa dos punhos nem dos tornozelos.],
   [Não há crise nem sequência de cores. E *todos os pulsos são normais*. Costuma ser benigna.],
@@ -143,6 +149,8 @@ Mau cheiro, pus e vermelhidão que sobe: *emergência hoje*. #conferir[Hospital,
   [Uma *rede* vermelha ou azulada, com centros pálidos. A pele parece mármore.],
   [Se só aparece no frio e some no calor, costuma ser inocente. *Se não some*, procure outra doença.],
   [reação ao frio; doenças autoimunes; excesso de glóbulos vermelhos; intoxicações.])
+
+#figura("fig-29-6", largura: 100%)[Duas cores que não vêm de artéria entupida. No livedo, a pele vira uma *rede*. Na acrocianose, a cor é cheia e para *no punho*.]
 
 === O número que confirma
 

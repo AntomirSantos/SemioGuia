@@ -19,6 +19,8 @@ O tempo tem número. Uma isquemia grave deixa lesão sem volta depois de *4 a 6 
 
 O fluxo parou por um coágulo que veio de longe (*embolia*), por um que se formou ali (*trombose*), por trauma ou por dissecção da aorta. #idx("embolia arterial", "trombose arterial")
 
+#figura("fig-31-2", largura: 100%)[O mesmo entupimento, duas histórias. Olhe a *parede*: lisa na embolia, em que o coágulo caiu ali de repente; cheia de placas na trombose, em que o caminho já era ruim.]
+
 Repare na ordem das queixas. Muitas vezes, *o formigamento e a dormência vêm antes da dor*. É o nervo avisando. Só depois chega a dor forte, que aperta e não deixa a pessoa quieta.
 
 #fazer("Examinar a perna que apagou")[
@@ -82,6 +84,8 @@ Agora o oposto em ritmo. O *aneurisma* cresce calado por anos. É um trecho da a
   [*Um dedo do pé* fica azul e dolorido, de repente. *Os pulsos do pé podem estar normais.* Atrás do joelho, uma massa larga que pulsa.],
   [Dentro do aneurisma se formam coágulos. Um pedaço se solta e entope a artéria de um dedo. O próximo pedaço pode fechar a perna inteira. *Dedo azul de repente manda procurar rio acima*: joelho e aorta.],
   [aneurisma da poplítea ou da aorta; placas que soltam fragmentos.])
+
+#figura("fig-31-3", largura: 100%)[Comece pelo dedo azul e suba. O defeito está na *artéria larga*, atrás do joelho, que solta pedaços de coágulo rio abaixo.]
 
 O pulso do joelho é o mais difícil do corpo. Quando ele *se entrega*, cheio e largo, não comemore a circulação. Desconfie do vaso.
 

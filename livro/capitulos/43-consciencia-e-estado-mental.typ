@@ -41,6 +41,8 @@ A *escala de coma de Glasgow* troca a palavra por três medidas: *olhos*, *fala*
 + *Repita* em horário marcado. O que vale é a tendência.
 ]
 
+#figura("fig-43-2", largura: 100%)[Quatro degraus, do mais leve ao mais forte. *Pare no primeiro* que funcionar: é ele que você escreve no prontuário.]
+
 Por que a unha? Porque apertar acima do olho pode fazer a pessoa *fechar os olhos*. E é justamente a abertura que você quer medir.
 
 #tabela("A escala de Glasgow", (.7fr, 1.1fr, 1.25fr, 1.9fr),

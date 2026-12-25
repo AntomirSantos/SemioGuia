@@ -41,6 +41,8 @@ De *10% a 20%* dos idosos internados têm delirium. Depois da cirurgia de fratur
 
 São dois rostos. Um grita, arranca o soro e todos veem. O outro *dorme, não chama e não reclama*. É o mais perdido dos dois, porque agradece quem trabalha. #idx("delirium hipoativo")
 
+#figura("fig-52-1", largura: 100%)[O primeiro chama a atenção de todos. Na segunda, olhe a *bandeja intocada*: ninguém reclamou, nem ela.]
+
 #alarme("O paciente quietinho")[
 *Teste a atenção de todo idoso sonolento*, e não só do agitado. O delirium quieto causa queda, engasgo, ferida de pele, desnutrição e morte. E *tem volta*, quando você acha a causa.
 ]

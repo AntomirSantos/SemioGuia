@@ -108,6 +108,8 @@ Delicadeza aqui é técnica. Um puxão faz o músculo se defender, e a defesa *i
 - *Estalo de tendão.* Escorregou sobre o osso. Não é doença.
 - *Osso que crepita.* Sugere *fratura*. Pare de mexer.
 
+#figura("fig-32-2", largura: 100%)[Use o *dorso* da mão. Comece longe da junta, passe por ela e termine na outra. O que conta é a diferença entre as duas.]
+
 === O que a forma conta
 
 - *Valgo:* a ponta do membro aponta *para fora*. Os joelhos se tocam. #idx("valgo e varo")

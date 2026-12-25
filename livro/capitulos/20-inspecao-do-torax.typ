@@ -74,6 +74,8 @@ No adulto, o tórax é mais largo do que fundo. As deformidades contam o passado
   [*Cifoescoliótico*], [Curva para trás *e* para o lado], [Leve é comum e sem importância. Acentuado limita a respiração],
 )
 
+#figura("fig-20-2", largura: 100%)[Olhe o *corte* ao lado de cada tórax, como se você o visse de cima. O normal é mais largo do que fundo. O tonel é quase redondo.]
+
 #idx("tórax em tonel", "pectus excavatum", "pectus carinatum")
 
 O tórax em tonel tem mais fama do que mérito. A impressão de tonel quase não muda a probabilidade de doença obstrutiva (RV 1,5). Às vezes, é ilusão: o abdome é que está magro demais.
@@ -91,6 +93,8 @@ E olhe a barriga com o paciente deitado. Quando o diafragma falha, ele vira um p
   [Os dois lados do diafragma estão fracos. Costuma vir com falta de ar intensa ao deitar. No tetraplégico acontece o inverso: o tórax afunda, e a barriga vai *para fora*.],
   [doença neuromuscular; fraqueza bilateral do diafragma.])
 
+#figura("fig-20-6", largura: 100%)[A linha tracejada é o contorno antes de inspirar. No normal, tórax e barriga passam dela juntos. No paradoxal, a *barriga vai ao contrário*.]
+
 === O esforço é a gravidade
 
 Se você só puder guardar uma frase deste capítulo, guarde esta: *forma é moldura, esforço é gravidade*. Um tórax de desenho perfeito, com o pescoço saltando a cada inspiração, preocupa muito mais que um tórax em tonel tranquilo.
@@ -99,6 +103,8 @@ Se você só puder guardar uma frase deste capítulo, guarde esta: *forma é mol
   [A pele *afunda na inspiração*: entre as costelas, acima das clavículas, na fúrcula ou no epigástrio. Em magros, uma tiragem leve nas laterais é normal.],
   [O ar não consegue entrar naquele pedaço. A pressão ali dentro cai demais, e a parede é sugada. *Onde afunda é onde o ar não chega.*],
   [corpo estranho; tampão de muco; tumor; laringite; asma; enfisema; atelectasia.])
+
+#figura("fig-20-3", largura: 100%)[Na lente, três lugares para conferir: a fúrcula, acima das clavículas e entre as costelas. Agora olhe o homem inteiro: os *braços apoiados* contam o mesmo esforço.]
 
 O tamanho da tiragem conta a altura do entupimento.
 
@@ -129,6 +135,8 @@ Falta a sanfona que já está toda aberta. O ar preso achata o diafragma. Quando
   [O diafragma está achatado pelo ar preso. É específico e pouco sensível: presente, aumenta um pouco a probabilidade de doença obstrutiva (RV 4,2). Ausente, quase nada afasta.],
   [doença pulmonar obstrutiva com muito ar preso, como o enfisema avançado.])
 
+#figura("fig-20-5", largura: 100%)[Basta olhar os *polegares*. No normal, a inspiração os afasta. No Hoover, ela os aproxima.]
+
 === A cor
 
 *Cianose* é a cor azul da pele e das mucosas. Ela vem da hemoglobina *sem oxigênio* que circula nos vasos finos. #idx("cianose central", "cianose periférica")
@@ -146,6 +154,8 @@ Olhe sempre a *língua*. É ela que separa uma da outra.
   [A ponta dos dedos engorda, sem dor, dos dois lados. Teste com o *sinal de Schamroth*: encoste as unhas de dois dedos iguais, dorso com dorso. Entre elas deve sobrar uma janela em *losango*. No baqueteamento, a janela some.],
   [Janela ausente: aumenta bastante a probabilidade de baqueteamento (RV 8). Janela presente: diminui bastante (RV 0,2). Confirmado, *peça radiografia de tórax*. Em uma série de 350 pacientes, 80% tinham doença respiratória.],
   [câncer de pulmão; bronquiectasias; abscesso; empiema; fibrose; fibrose cística; endocardite; cirrose; forma hereditária, sem doença.])
+
+#figura("fig-20-4", largura: 100%)[Dois testes para a mesma dúvida. De perfil, procure o *degrau* entre a pele e a unha. Com as unhas encostadas, procure o *losango* de luz.]
 
 === Achados de um lado só
 

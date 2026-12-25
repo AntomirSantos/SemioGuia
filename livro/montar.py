@@ -7,18 +7,24 @@ Uso:
   python3 livro/montar.py --png ...       além do PDF, exporta as páginas em PNG
   python3 livro/montar.py --lista         só a lista de conferência do autor, com as páginas do livro
 
-Requer: pip install typst pyyaml pypdf. As fontes (Nunito, Source Serif 4), os
+Requer: pip install typst pyyaml pypdf numpy pillow pikepdf. As fontes (Nunito, Source Serif 4), os
 ícones e as poses oficiais do Dino ficam fora do Git; ver livro/LEIAME.md.
 """
-import glob, json, os, re, shutil, sys
+import base64, glob, io, json, os, re, shutil, sys
+from concurrent.futures import ProcessPoolExecutor
 
+import numpy as np
 import typst
 import yaml
+from PIL import Image
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(AQUI)
 GER = os.path.join(AQUI, 'gerado')
 NOME = 'Diagno-Guia-de-Semiologia'
+NITIDEZ = float(os.environ.get('NITIDEZ', 1.9))  # pontos da pintura por unidade do desenho; 0 = pintura original, sem reduzir
+PAPEL = np.array([255, 251, 247])
+QUALIDADE = int(os.environ.get('QUALIDADE', 80))
 C = json.load(open(os.path.join(RAIZ, 'assets/generated/content.json'), encoding='utf-8'))
 PROPRIOS = ['o-exame-completo', 'da-queixa-ao-exame']  # capítulos 56 e 57, escritos só para o livro
 
@@ -85,10 +91,52 @@ def exportar_figuras():
             nome = f'{slug}-{k}'
             open(os.path.join(GER, 'fig', nome + '.svg'), 'w', encoding='utf-8').write(colorir(nome, b['svg']))
             nomes.add(nome)
-    for f in glob.glob(os.path.join(AQUI, 'figuras/*.svg')):  # as do livro, já coloridas, tomam o lugar das do app
-        shutil.copyfile(f, os.path.join(GER, 'fig', os.path.basename(f)))
-        nomes.add(os.path.basename(f)[:-4])
+    fs = glob.glob(os.path.join(AQUI, 'figuras/*.svg'))  # as do livro, já coloridas, tomam o lugar das do app
+    with ProcessPoolExecutor(4) as ex:
+        list(ex.map(poe_figura, fs, chunksize=8))
+    nomes |= {os.path.basename(f)[:-4] for f in fs}
     return len(nomes)
+
+
+def poe_figura(orig):
+    """Copia a figura. As pinturas vão com a nitidez do papel (cerca de 250 pontos por polegada), para o PDF abrir bem no celular."""
+    dest = os.path.join(GER, 'fig', os.path.basename(orig))
+    if NITIDEZ <= 0:
+        return shutil.copyfile(orig, dest)
+    marca = f'<!-- 2 {NITIDEZ} {QUALIDADE} {os.path.getmtime(orig):.0f} -->'
+    if os.path.exists(dest):
+        with open(dest, 'rb') as g:
+            g.seek(max(0, os.path.getsize(dest) - 80))
+            if marca.encode() in g.read():
+                return dest
+
+    def troca(m):
+        im = Image.open(io.BytesIO(base64.b64decode(m.group(3))))
+        w = min(im.width, round(float(m.group(1)) * NITIDEZ))
+        im = im.convert('RGB').resize((w, max(1, round(im.height * w / im.width))), Image.LANCZOS)
+        a = np.asarray(im).astype(np.int16)  # o papel da pintura vira o papel da página, sem retângulo em volta
+        k = np.clip((8 - np.abs(a - PAPEL).max(-1, keepdims=True)) / 5, 0, 1)
+        im = Image.fromarray(np.round(a + (PAPEL - a) * k).astype(np.uint8))
+        b = io.BytesIO()
+        im.save(b, 'JPEG', quality=QUALIDADE, optimize=True, progressive=False)
+        return f'width="{m.group(1)}" height="{m.group(2)}" href="data:image/jpeg;base64,{base64.b64encode(b.getvalue()).decode()}"'
+
+    s = open(orig, encoding='utf-8').read()
+    s = re.sub(r'xlink:href="data:image/[^"]*"\s*', '', s)
+    s = re.sub(r'width="([\d.]+)" height="([\d.]+)" href="data:image/\w+;base64,([^"]+)"', troca, s)
+    open(dest, 'w', encoding='utf-8').write(s + marca)
+    return dest
+
+
+def enxugar(pdf):
+    """Guarda os objetos do PDF comprimidos: o arquivo encolhe sem perder nada (texto, links e etiquetas de leitura ficam)."""
+    try:
+        import pikepdf
+    except ImportError:
+        return
+    with pikepdf.open(pdf) as d:
+        d.save(pdf + '.tmp', object_stream_mode=pikepdf.ObjectStreamMode.generate, compress_streams=True)
+    os.replace(pdf + '.tmp', pdf)
 
 
 # ---------------------------------------------------------- hora do treino
@@ -145,6 +193,7 @@ def compilar(entrada, saida, png=False, partes=None, lista=False):
     fontes = [os.path.join(AQUI, 'fontes')]
     entradas = {**({'partes': partes} if partes else {}), **({'lista': '1'} if lista else {})}
     typst.compile(entrada, output=saida, root=AQUI, font_paths=fontes, ignore_system_fonts=True, sys_inputs=entradas)
+    enxugar(saida)
     if png:
         pasta = os.path.join(GER, os.path.basename(saida)[:-4] + '-png')
         os.makedirs(pasta, exist_ok=True)

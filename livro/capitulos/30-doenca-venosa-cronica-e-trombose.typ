@@ -9,6 +9,8 @@
 
 O sangue da perna tem um problema que o do braço não tem: precisa *subir*. Pense numa escada com catracas que só giram para cima. A cada passo, a panturrilha empurra o sangue um lance. As catracas são as *válvulas*, e não deixam ninguém voltar. #idx("válvulas venosas", "bomba da panturrilha")
 
+#figura("fig-30-1", largura: 100%)[A escada e as suas catracas. Siga a *seta do sangue*: ele sobe quando o músculo aperta, espera quando o músculo solta e cai quando as catracas não se encontram.]
+
 A escada falha de dois jeitos, e a diferença muda a sua noite:
 
 - *Catraca quebrada.* O sangue sobe e desce. O térreo lota. É a *doença venosa crônica*: lenta, comum, visível.
@@ -48,6 +50,8 @@ O sangue parado aumenta a pressão no tornozelo. Os vasos vazam. A pele paga a c
 
 Use o nome certo. *Doença venosa crônica* é qualquer degrau. *Insuficiência venosa crônica* começa no inchaço, na mancha ou na ferida. Ter varizes não basta. #idx("doença venosa crônica", "insuficiência venosa crônica", "varizes")
 
+#figura("fig-30-2", largura: 100%)[Cinco dos degraus, em ordem. A linha que muda o nome fica entre a *segunda e a terceira* perna: do inchaço em diante, já é insuficiência venosa crônica.]
+
 #sinal("Coroa flebectásica",
   [Um leque de vasinhos azuis e vermelhos no *tornozelo*, do lado de dentro.],
   [É o endereço que importa. Aquela pele é *a mesma que vai abrir ferida*. Achou a coroa, procure os degraus seguintes.],
@@ -83,6 +87,8 @@ Dois vizinhos confundem. O *linfedema* é firme, quase não muda no dia e *deixa
 === Quando a escada fecha
 
 Agora a perna que inchou *anteontem*. A *trombose venosa profunda* é sangue coagulado dentro de uma veia funda. O inchaço começa *abaixo* do ponto fechado. #idx("trombose venosa profunda")
+
+#figura("fig-30-4", largura: 100%)[O coágulo por dentro da veia. Repare na *ponta solta*, que balança no sangue: é ela que pode se desprender.]
 
 Antes dos sinais, dois números que mudam a sua cabeça:
 
@@ -137,6 +143,8 @@ Todas perguntam a mesma coisa, apertando ou esticando a panturrilha: dói? Nenhu
   [O músculo está empastado, duro de líquido. Bandeira que não tremula.],
   [trombose com inchaço do músculo.])
 
+#figura("fig-30-5", largura: 100%)[As quatro manobras, para você reconhecer pelo nome. Olhe o que cada uma faz com a panturrilha: *estica, balança ou aperta*. A de Denecke-Payr vai ao pé.]
+
 #pegadinha[“Homans negativo, trombose improvável.” É o erro que este capítulo quer apagar. Sem trombose, o sinal às vezes aparece. Com trombose, muitas vezes falta. *Nunca use a ausência dele para liberar alguém.*]
 
 === A veia da pele que endureceu
@@ -149,6 +157,8 @@ Um *cordão duro, vermelho e dolorido* sob a pele é *tromboflebite superficial*
   [Perna inchada *desde a raiz da coxa*. *Alba:* branca e quente. *Cerulea:* azul, fria, com bolhas.],
   [A escada fechou na virilha ou na bacia. Na cerulea, fecharam *também as saídas de emergência*, as veias da pele. O sangue entra e não sai, e *a perna pode morrer*.],
   [trombose da veia ilíaca ou femoral.])
+
+#figura("fig-30-6", largura: 100%)[As duas pernas esquerdas incharam desde a raiz da coxa. A cor separa a pressa: *azul e fria* não pode esperar.]
 
 #alarme("Perna azul, fria e enorme")[
 A phlegmasia cerulea ameaça a perna e a vida. #conferir[Cirurgião vascular agora, perna elevada, anticoagulação e reposição de volume enquanto ele chega.]

@@ -68,6 +68,8 @@ O quadro da *perfuração* se conta de uma vez só: *dor em punhalada*, de repen
   [O peritônio inflamado foi puxado de repente. Vale em qualquer ponto da barriga. Tem mais fama do que força: aumenta um pouco a probabilidade de peritonite (RV 2,0), e a ausência diminui um pouco (RV 0,4).],
   [apendicite; víscera furada; colecistite; diverticulite; outras peritonites.])
 
+#figura("fig-27-1", largura: 100%)[O que dói é a *volta*. Enquanto a mão afunda, o peritônio desce junto, devagar. Quando ela sai de uma vez, ele é puxado de repente.]
+
 #pegadinha[Fazer a descompressão brusca nos quatro quadrantes, por rotina. Ela dói mais do que informa. A tosse e a percussão leve perguntam a mesma coisa, com menos sofrimento. Guarde-a para o fim, e só se a resposta ainda puder mudar a conduta.]
 
 #tabela("Quanto pesa cada sinal de peritonite", (1.35fr, 1.6fr, 1.55fr),
@@ -106,6 +108,8 @@ O apêndice encosta em lugares diferentes, e cada manobra o procura de um jeito:
   [Mesma lógica, com o apêndice dentro da pelve. Nos estudos, não ajudou a decidir.],
   [apendicite pélvica.])
 
+#figura("fig-27-3", largura: 100%)[Nos dois testes, você estica um *músculo vizinho* do apêndice. Para o psoas, a perna vai para trás. Para o obturador, a coxa gira para dentro.]
+
 Dor que começou no meio da barriga e *migrou* para a direita, perda de apetite, enjoo e febre baixa completam o quadro.
 
 === Procurando a vesícula
@@ -115,12 +119,16 @@ Dor que começou no meio da barriga e *migrou* para a direita, perda de apetite,
   [O fígado desceu e empurrou a vesícula inflamada contra o seu dedo. É o melhor sinal daquele canto da barriga: aumenta um pouco a probabilidade de colecistite (RV 3,2). A ausência quase não afasta (RV 0,6).],
   [colecistite aguda; cálculos na vesícula; abscesso do fígado.])
 
+#figura("fig-27-4", largura: 100%)[O polegar fica parado. Quem vem até ele, na inspiração, é a vesícula. O sinal está no *fôlego*: ela para de inspirar no meio.]
+
 === Procurando o rim
 
 #sinal("Sinal de Giordano",
   [Paciente sentado. Bata com a lateral da mão no ângulo entre a última costela e a coluna. *Comece leve* e compare os lados. A dor é forte de um lado só.],
   [O rim está inflamado ou esticado. É muito sensível e pouco específico: músculo contraído também dói.],
   [infecção do rim; cálculo; músculo lombar.])
+
+#figura("fig-27-5", largura: 100%)[O alvo é pequeno: o ângulo entre a *última costela* e a coluna. O rim está logo atrás dele.]
 
 === Quem engana
 

@@ -13,6 +13,8 @@ Quando os ventrículos se contraem, a pressão dentro deles sobe e fecha as duas
 
 Quando os ventrículos relaxam, a pressão cai e o sangue tenta voltar. As duas portas de saída, a aórtica e a pulmonar, fecham e impedem. Essa é a *segunda bulha (B2)*. #idx("B2 (segunda bulha)") Ela marca o começo da *diástole*, a fase em que o coração enche.
 
+#figura("fig-17-3", largura: 100%)[A casa com quatro portas. Em cada bulha, batem *duas portas quase juntas*: as de entrada em B1, as de saída em B2.]
+
 Daí sai a lógica de todo o exame. O que você ouve entre B1 e B2 aconteceu com o coração ejetando. O que você ouve entre B2 e a próxima B1 aconteceu com ele enchendo. Quem troca as bulhas troca o diagnóstico.
 
 === Como separar B1 de B2
@@ -57,6 +59,8 @@ Aqui a força da mão muda o resultado. Se você aperta a campânula, a pele emb
 
 Esse defeito vira teste: *som que some quando você aperta a campânula é som grave*. É assim que se confirma uma B3.
 
+#figura("fig-17-4", largura: 100%)[A mesma pele, duas forças. No diafragma, aperte até ela afundar. Na campânula, *só encoste*: se a pele estica, os graves somem.]
+
 === Três posições, sempre
 
 Cada posição aproxima da parede uma parte diferente do coração. Quem examina só o paciente deitado de costas perde metade dos achados.
@@ -77,6 +81,8 @@ Cada posição aproxima da parede uma parte diferente do coração. Quem examina
 + Sente o paciente, incline-o para a frente e peça: "solte todo o ar e segure". Ausculte a base.
 + Termine no pescoço, na axila esquerda e no dorso, para saber até onde o som vai.
 ]
+
+#figura("fig-17-2", largura: 100%)[As três posições, na ordem em que você vai usar. O que muda é a *parte do coração* que encosta na parede: de lado, a ponta; sentado, a base.]
 
 #pegadinha[Apertar a campânula "para ouvir melhor". Você apaga justamente o que foi procurar: B3, B4 e o ruflar.]
 

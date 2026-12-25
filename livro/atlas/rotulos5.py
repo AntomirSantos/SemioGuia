@@ -7,12 +7,12 @@ def guia(p, a, b, cor=PET, esp=1.3): p.traco([a, b], CREME, 3.8, alfa=.9); p.tra
 
 
 def pulso():
-    p = Placa(680, 348, 'frequencia-cardiaca-e-pulso-1'); w = 440; g = p.prancha('pulso', 0, 0, w); k = pts('pulso')
-    a = g(k['artesq']); guia(p, (a[0], a[1] - 2), (24, 252), COR); p.linhas(4, 267, ('artéria', 'radial'), 14.4, COR, 900)
-    q = g(k['dedo']); guia(p, (q[0] - 6, q[1] - 12), (30, q[1] - 50), VERDE); p.cheio((30, q[1] - 50), 1, 11, VERDE)
-    q = g(k['pol']); guia(p, (q[0] + 1, q[1] + 2), (q[0] + 22, q[1] + 92), COR); p.cheio((q[0] + 24, q[1] + 98), 2, 11, COR)
-    q = g(k['sulco']); guia(p, q, (q[0] + 44, q[1] + 100), OCRE); p.cheio((q[0] + 46, q[1] + 106), 3, 11, OCRE)
-    X = 462; p.item(X, 74, 1, 'Quem sente', ('as polpas do indicador e do', 'médio, deitadas na artéria'), VERDE, 15.6, 13.2); p.item(X, 150, 2, 'Quem só apoia', ('o polegar, atrás do punho:', 'ele tem pulso próprio', 'e engana'), COR, 15.6, 13.2); p.item(X, 242, 3, 'Onde procurar', ('no sulco entre o tendão', 'do flexor radial do carpo', 'e o rádio'), OCRE, 15.6, 13.2); p.salva()
+    p = Placa(680, 452, 'frequencia-cardiaca-e-pulso-1'); w = 440; g = p.prancha('i17', 0, 0, w); k = pts('i17'); X = 456
+    q = g(k['ind']); guia(p, (q[0] + 4, q[1] + 6), (398, 296), VERDE); p.cheio((406, 300), 1, 11, VERDE)
+    import json; po = json.load(open(PL + 'i17-pol.json')); q = g(tuple(po)); guia(p, (q[0] - 24, q[1] - 3), (178, 138), COR); p.cheio((172, 130), 2, 11, COR)
+    q = g(k['sulco']); guia(p, (q[0] + 1, q[1]), (398, 238), OCRE); p.cheio((406, 238), 3, 11, OCRE)
+    a = g(k['artesq']); p.chamada(12, 404, ('Artéria', 'radial'), (a[0], a[1]), 'start', COR, 15, 900, halo=True); t = g(k['tendao']); p.chamada(330, 416, ('Tendão do flexor', 'radial do carpo'), (t[0], t[1]), 'middle', PET, 15, 900, halo=True)
+    p.item(X, 70, 1, 'Quem sente', ('As polpas do indicador e do', 'médio, deitadas na artéria'), VERDE, 16.4, 14); p.item(X, 164, 2, 'Quem só apoia', ('O polegar, atrás do punho:', 'ele tem pulso próprio', 'e engana'), COR, 16.4, 14); p.item(X, 276, 3, 'Onde procurar', ('No sulco entre o tendão', 'do flexor radial do carpo', 'e o rádio'), OCRE, 16.4, 14); p.salva()
 
 
 def _cab(p, x, w, t, sub, c, y=15): p.texto(x, y, t, 15.6, c, 900); p.texto(x + w, y, sub, 13, CINZA, 700, 'end') if sub else None; p.traco([(x, y + 10), (x + w, y + 10)], c, 2)

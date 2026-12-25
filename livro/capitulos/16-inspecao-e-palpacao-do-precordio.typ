@@ -37,6 +37,8 @@ Olhar e palpar não são etapas separadas. O olho vê de raspão, e a mão confi
 + *Procure frêmito* nos focos de ausculta.
 ]
 
+#figura("fig-16-1", largura: 100%)[Procure com vários dedos e termine com *um só*, em cima da batida. Daí sai o endereço: qual espaço, e a que distância da linha hemiclavicular.]
+
 === O endereço da ponta
 
 Na maioria dos adultos, o ictus bate no *5º espaço intercostal esquerdo, na linha hemiclavicular*. É a linha que desce do meio da clavícula, a meio caminho entre as duas pontas dela. #idx("linha hemiclavicular")
@@ -96,6 +98,8 @@ O ventrículo direito não chega à ponta. Por isso, ele pode crescer muito *sem
   [Apoie a borda da mão na beira esquerda do esterno, embaixo. A cada sístole, ela *sobe inteira*. Não é um ponto que bate, é um trecho largo de parede.],
   [O ventrículo direito está espessado, dilatado ou os dois. Costuma vir com retração da ponta e pulsação no epigástrio.],
   [hipertensão pulmonar; estenose pulmonar; cardiopatias de nascença com sobrecarga do lado direito.])
+
+#figura("fig-16-3", largura: 100%)[A mão mudou de lugar e de forma: agora é a *borda*, na beira do esterno. Quem empurra ali é o ventrículo direito, que mora logo atrás.]
 
 #sinal("Abaulamento precordial",
   [A região do coração é *saltada*, o que aparece melhor na luz rasante. Se a parede saltada também empurra na sístole, é do coração. Se não empurra, é do osso.],

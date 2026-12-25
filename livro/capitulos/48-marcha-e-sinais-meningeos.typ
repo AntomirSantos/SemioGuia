@@ -100,6 +100,8 @@ As duas últimas se confundem, porque nas duas os pés se afastam. Separe assim:
   [*Vem junto*], [Mão que erra o alvo], [Vibração e posição perdidas],
 )
 
+#figura("fig-48-2", largura: 100%)[Cinco marchas do capítulo. Comece pelos *pés*: afastados, cruzados, ou um passo mais curto que o outro. Depois olhe a *cabeça*: quem perdeu a informação dos pés não tira os olhos do chão.]
+
 === Passos curtos não são “da idade”
 
 A *marcha de pequenos passos* arrasta os pés em passadas mínimas. As fontes não concordam sobre a causa: idade, Alzheimer, lesão dos dois lados do cérebro, doença extrapiramidal. *A regra é a mesma em todas:* só chame de idade depois de afastar doença. #idx("marcha de pequenos passos", "marcha frontal")

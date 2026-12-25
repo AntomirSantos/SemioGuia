@@ -162,7 +162,7 @@ def f75():
 
 def f77():
     p = Placa(680, 512, 'fig-19-2'); g = p.prancha('s77', 0, 0, 680, (0, 0, 1, .985)); k = pts('s77'); q = lambda n: g(k[n])
-    p.chamada(8, 34, ('Topo da coluna: sobe mais', 'de 4 cm e fica no alto'), q('topo'), 'start', COR, 15, 900, halo=True); p.chamada(236, 100, ('Veia jugular', 'interna direita'), q('jug'), 'start', PET, 14, 900, halo=True) if False else None; p.chamada(8, 420, ('Átrio direito',), q('atrio'), 'start', PET, 14.4, 900, halo=True); p.chamada(8, 380, ('Veia jugular', 'interna direita'), q('jug'), 'start', PET, 14.4, 900, halo=True); p.chamada(8, 444, ('Veia cava inferior',), q('cava'), 'start', PET, 14.4, 900, halo=True)
+    a = q('topo'); p.linhas(8, 34, ('Topo da coluna: sobe mais', 'de 4 cm e fica no alto'), 15, COR, 900, halo=True); p.traco([(204, 34), (244, 34), (244, a[1] - 8), a[:2]], COR, 1.3); p.livre(f'<circle cx="{a[0]:.1f}" cy="{a[1]:.1f}" r="2.6" fill="{COR}"/>'); p.chamada(236, 100, ('Veia jugular', 'interna direita'), q('jug'), 'start', PET, 14, 900, halo=True) if False else None; p.chamada(8, 420, ('Átrio direito',), q('atrio'), 'start', PET, 14.4, 900, halo=True); p.chamada(8, 380, ('Veia jugular', 'interna direita'), q('jug'), 'start', PET, 14.4, 900, halo=True); p.chamada(8, 444, ('Veia cava inferior',), q('cava'), 'start', PET, 14.4, 900, halo=True)
     p.chamada(300, 470, ('Palma firme no abdome,', 'por 10 segundos'), q('mao'), 'start', PET, 14.4, 900, halo=True); p.salva()
 
 

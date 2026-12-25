@@ -44,6 +44,8 @@ Algumas perguntas são baratas hoje e caras amanhã. O ânus está aberto? O cé
 )
 #idx("atresia de cóanos", "ânus imperfurado", "hipospádia", "pé torto congênito", "coto umbilical")
 
+#figura("fig-55-2", largura: 100%)[O coto cortado, visto de frente. Conte os *furos*: um grande, de parede fina, e dois pequenos, de parede grossa.]
+
 *Mama inchada e um pouco de leite, no menino e na menina:* é o *leite de bruxa*. O hormônio da mãe caiu, e a mama reagiu. Some sozinho em semanas. Não aperte. #idx("leite de bruxa")
 
 #fazer("Ortolani e Barlow")[
@@ -71,6 +73,8 @@ O recém-nascido traz reflexos de fábrica. *Devem estar lá ao nascer, e devem 
 
 Há outros três: a *preensão palmar* (agarra o seu dedo), a *marcha reflexa*, ou passada (anda quando você o segura em pé), e a *braçada*. E há a postura: braços e pernas *dobrados*, cabeça que cai quando você o levanta de bruços, e um olhar que para no *rosto humano*.
 
+#figura("fig-55-1", largura: 100%)[Três reflexos de fábrica. Olhe os *braços*, a *mão* e os *pés*. O que se cobra deles é o prazo: estão lá ao nascer e vão embora.]
+
 *Nunca conclua por um reflexo só.* Um Babinski estranho ou um reflexo vivo, nessa idade, não diz nada sozinho. Quem fala é o conjunto.
 
 === O coração muda de endereço
@@ -84,6 +88,8 @@ O coração do bebê fica mais deitado e mais alto. Conforme ele cresce, a ponta
   [*De 2 anos em diante*], [5º], [Do lado de dentro],
 )
 #idx("ictus cordis na criança")
+
+#figura("fig-55-3", largura: 100%)[Siga o círculo vermelho de um tórax para o outro. Ele *desce* um espaço de cada vez e vai *para dentro* da linha.]
 
 Quem procura o coração do bebê no lugar do adulto *inventa coração grande*. E a segunda bulha também tem idade: na criança, ela é mais forte no *foco pulmonar*. Isso é normal.
 

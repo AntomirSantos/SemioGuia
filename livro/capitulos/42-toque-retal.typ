@@ -108,6 +108,8 @@ Ela está na parede da frente, a 3 ou 4 cm da entrada. É do tamanho de uma *cas
 )
 #idx("hiperplasia prostática benigna", "prostatite", "câncer de próstata")
 
+#figura("fig-42-2", largura: 100%)[As quatro, vistas por trás, que é por onde o dedo chega. Leia sempre duas coisas: o *sulco* do meio e a *superfície*.]
+
 Feche a mão e aperte a junta de um dedo. *É assim que se sente um nódulo de câncer.* Na hiperplasia, a consistência lembra uma bola de tênis.
 
 #alarme("Febre, calafrio e próstata que dói muito")[

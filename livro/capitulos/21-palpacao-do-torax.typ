@@ -68,6 +68,8 @@ Os seus polegares são a régua. Quando o tórax se abre, eles se afastam da col
 
 Mas isso só funciona se a mão estiver *colada* à pele. Mão apenas pousada escorrega, e a parede se move sem levá-la junto. Avalie primeiro na respiração calma. Depois, peça três ou quatro respirações fundas, que revelam as diferenças pequenas.
 
+#figura("fig-21-1", largura: 100%)[As mãos abraçam o tórax, e os *polegares* marcam a linha do meio. Olhe só para eles: os dois andaram o mesmo tanto?]
+
 #tabela("Abre menos: onde e por quê", (1.2fr, 1.5fr, 1.7fr),
   [Onde], [De um lado], [Dos dois lados],
   [*No ápice*], [Infecção ou cicatriz do ápice], [Infecção ou cicatriz dos dois ápices],
@@ -85,6 +87,8 @@ Este é um dos poucos sinais do tórax que mudam muito a probabilidade quando ap
 === Trinta e três
 
 A voz nasce na laringe, desce pelos brônquios, atravessa o pulmão e sacode a parede. “Trinta e três” serve porque vibra bem. Voz grave vibra mais do que voz fina. #idx("trinta e três")
+
+#figura("fig-21-2", largura: 100%)[O caminho da voz até a sua mão: laringe, brônquios, pulmão, parede. O que *atrapalha ou ajuda* esse caminho muda o que você sente.]
 
 Antes de chamar de anormal, conheça o normal:
 
@@ -106,6 +110,8 @@ Antes de chamar de anormal, conheça o normal:
   [*Enfisema*], [Fraco dos dois lados], [Ar demais, tecido de menos],
   [*Atelectasia por brônquio fechado*], [Fraco ou ausente], [O porquê ainda se discute. Guarde o achado],
 )
+
+#figura("fig-21-3", largura: 100%)[Pergunte o que há *entre o pulmão e a parede*. No normal, nada. No derrame, líquido. No pneumotórax, ar. Na pneumonia, quem mudou foi o próprio pulmão.]
 
 Em pessoas internadas por queixa respiratória, um frêmito diminuído de um lado aumenta bastante a probabilidade de *derrame pleural* (RV 5,7). Frêmito igual dos dois lados a diminui bastante (RV 0,2). É muito para um exame de dez segundos.
 

@@ -62,8 +62,6 @@ Você já está conversando. Aproveite para ouvir *como* a pessoa fala. O defeit
 
 *Fácies* é o conjunto dos traços e da expressão do rosto. Algumas doenças desenham o rosto de um jeito que se reconhece da porta. #idx("fácies")
 
-#figura("ectoscopia-1", largura: 100%)[Quatro exemplos em esquema. O que identifica é a combinação dos traços, nunca um detalhe sozinho.]
-
 Dois cuidados antes da lista. Primeiro: *a maioria das pessoas não tem fácies nenhuma*. Se nada lembra um padrão, escreva "fácies atípica". Não invente. Segundo: mudança lenta passa despercebida por quem convive. Peça uma *foto antiga de documento* e olhe pais e irmãos. Traço de família não é doença.
 
 #sinal("Fácies hipocrática",
@@ -85,6 +83,8 @@ Dois cuidados antes da lista. Primeiro: *a maioria das pessoas não tem fácies 
   [Rosto arredondado, nariz e lábios grossos, pele seca e espessa, pálpebras infiltradas, ar apático.],
   [É o espelho da anterior. O hipotireoidismo infiltra onde o hipertireoidismo consome.],
   [hipotireoidismo.])
+
+#figura("fig-08-1", largura: 100%)[Nos dois rostos de cima, olhe os *olhos*: fundos na hipocrática, inchados na renal. Os dois de baixo são opostos: hormônio da tireoide de mais e de menos.]
 
 #sinal("Fácies cushingoide (lua cheia)",
   [Rosto redondo com traços apagados, bochechas vermelhas e, às vezes, pelos em excesso.],
@@ -116,7 +116,11 @@ Dois cuidados antes da lista. Primeiro: *a maioria das pessoas não tem fácies 
   [A pele endurecida apaga a expressão.],
   [esclerose sistêmica.])
 
+#figura("fig-08-2", largura: 100%)[Olhe o que aconteceu com os *traços*. Na cushingoide, somem na lua cheia. Na acromegálica, crescem. Na parkinsoniana, param. Na esclerodérmica, ficam presos na pele dura.]
+
 Na lista clássica entra ainda a *fácies de depressão*: cabeça baixa, cantos da boca caídos, olhar sem brilho, preso em um ponto distante.
+
+#figura("fig-08-3", largura: 100%)[Três rostos, três detalhes: as *sobrancelhas que caem* na leonina, a *boca sempre entreaberta* na adenoidiana e os *cantos da boca caídos* na de depressão.]
 
 === A posição que o paciente escolhe
 
@@ -140,6 +144,8 @@ Por isso existe uma pergunta que resolve: *"o senhor fica assim porque é confor
 - *Em gatilho:* cabeça para trás, pernas dobradas, tronco encurvado. Irritação das meninges, mais comum na criança.
 ]
 
+#figura("fig-08-4", largura: 100%)[Quatro posições com motivo. As três primeiras são escolha, porque *aliviam*. No opistótono não há escolha: ele é *involuntário*, e é urgência.]
+
 === Biotipo: onde procurar o coração
 
 O *biotipo* não é estética nem prognóstico. É anatomia. A forma de fora acompanha a posição dos órgãos por dentro. #idx("biotipo")
@@ -149,6 +155,8 @@ O *biotipo* não é estética nem prognóstico. É anatomia. A forma de fora aco
 - *Mediolíneo:* o equilíbrio entre os dois.
 
 Quem define o biotipo antes de procurar o ictus, procura no lugar certo.
+
+#figura("fig-08-5", largura: 100%)[O mesmo coração em três corpos. Siga a inclinação dele: mais deitado no brevilíneo, mais em pé no longilíneo. O *ictus* muda de lugar junto.]
 
 === Postura e marcha
 

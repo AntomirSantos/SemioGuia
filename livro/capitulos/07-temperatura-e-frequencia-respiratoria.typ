@@ -15,6 +15,8 @@ Com essa imagem, a diferença mais importante do capítulo fica fácil.
 
 *Na febre, alguém girou o termostato para cima.* Substâncias liberadas na infecção ou na inflamação, os *pirogênios*, mudam o alvo para 39 °C. O corpo, em 37 °C, se sente frio. Por isso treme, se encolhe e pede cobertor: ele está produzindo calor para chegar ao novo alvo. #idx("febre", "hipertermia")
 
+#figura("fig-07-3", largura: 100%)[A pele obedece ao termostato. Quando a febre *sobe*, os vasos se fecham, e a pele fica fria e arrepiada. Quando *cede*, eles se abrem, e vem o suor.]
+
 *Na hipertermia, o termostato está normal, mas a casa pegou sol demais.* Insolação, roupa inadequada, esforço extremo. O alvo não mudou. O calor é que venceu.
 
 === Quando é febre
@@ -66,7 +68,7 @@ Idosos, diabéticos, pacientes em choque ou muito debilitados podem ter infecç�
 
 === O desenho da curva
 
-#figura("temperatura-e-frequencia-respiratoria-2", largura: 100%)[A linha tracejada é a temperatura normal. Pergunte sempre: a curva encosta nela ou não?]
+#figura("temperatura-e-frequencia-respiratoria-2", largura: 100%, onde: "aqui")[A linha tracejada é a temperatura normal. Pergunte sempre: a curva encosta nela ou não?]
 
 #tabela("Padrões de febre", (1fr, 2fr, 2fr),
   [Padrão], [O que a temperatura faz], [Exemplos],
@@ -110,6 +112,8 @@ Por isso o truque clássico: termine de contar o pulso, *mantenha os dedos no pu
 + Conte por *60 segundos completos*.
 + Anote também a amplitude e o ritmo.
 ]
+
+#figura("fig-07-2", largura: 100%)[O disfarce que dá certo. Os dedos ficam no punho, como se contassem o pulso, e os *olhos* contam o tórax. Quem sabe que está sendo contado respira diferente.]
 
 Contar 15 segundos e multiplicar por quatro identifica só cerca de *23%* dos pacientes com respiração rápida. O minuto inteiro identifica praticamente todos. Em prontuários comparados com a contagem real, quase todo mundo tinha entre 16 e 22 anotado, mesmo quem respirava 10 ou mais de 30.
 

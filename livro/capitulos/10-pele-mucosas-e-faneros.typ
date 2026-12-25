@@ -44,6 +44,8 @@ Volte às mangueiras. Quando você pisa em uma, a água corre para os lados e aq
 
 É isso que a *digitopressão* testa. A cor vem de sangue *dentro* do vaso ou *fora* dele? Você aperta com o dedo e olha ao soltar. Com uma lâmina de vidro, dá para ver enquanto aperta: é a *vitropressão*. #idx("digitopressão", "vitropressão")
 
+#figura("fig-10-7", largura: 100%)[Olhe só *embaixo do vidro*. Onde a cor some, o sangue ainda estava dentro do vaso. Onde ela fica, ele já saiu.]
+
 #tabela("O que a cor faz quando você aperta", (1fr, 1.4fr, 1.8fr),
   [Ao apertar], [Onde está o sangue], [Exemplos],
   [*Some*], [Dentro de vasos dilatados], [Eritema (vermelhidão), telangiectasia (vasinho visível), aranha vascular],
@@ -54,6 +56,8 @@ Volte às mangueiras. Quando você pisa em uma, a água corre para os lados e aq
   [*Não desaparecem à compressão.* Petéquia é um ponto, até 1 cm. Víbice é uma linha. Equimose é uma placa, acima de 1 cm. Se o sangue levanta a pele, chama-se hematoma.],
   [Sangue fora do vaso. Quando a causa está nos capilares ou na coagulação, e não em uma pancada, o quadro se chama *púrpura*.],
   [traumatismo; capilar frágil, como na púrpura senil; plaquetas baixas; infecção grave.])
+
+#figura("fig-10-8", largura: 100%)[Três nomes para o mesmo sangue fora do vaso. O que muda é a *forma*: ponto, linha ou placa.]
 
 #alarme("Febre com manchas que não somem")[
 Petéquias em quem tem febre, com mãos frias, respiração rápida ou sonolência, são emergência. Acesso venoso, volume, culturas e antimicrobiano cedo, sem esperar resultado de exame. Na criança, tire toda a roupa: só encontra petéquia quem despe por completo.
@@ -110,6 +114,8 @@ O pigmento se prende melhor onde há mais tecido conjuntivo e mais albumina. Por
   [Excesso de bilirrubina. A icterícia leve só aparece nos primeiros lugares. Se a pele já está amarela, o olho tem de estar também.],
   [hepatites e cirrose; obstrução da via biliar por cálculo ou tumor; hemólise.])
 
+#figura("fig-10-4", largura: 100%)[Os três primeiros endereços do amarelo. No olho, ele vai *até os cantos*. Para ver o freio, peça que a pessoa levante a língua. Para ver o palato, que incline a cabeça para trás.]
+
 *A partir de quanto se vê?* O normal é ter menos de 1 mg/dL de bilirrubina. O amarelo começa a poder ser visto entre 2 e 3 mg/dL. Só que *poder ser visto* não é *ser visto*.
 
 Nessa faixa, só 70% a 80% dos examinadores percebem. Acima de 10 mg/dL, são 83%. Acima de 15 mg/dL, 96%. Conclusão prática: olho branco não afasta bilirrubina alta. Se a história sugere, dose.
@@ -142,6 +148,8 @@ A primeira pergunta não é "quanto". É *onde*: o corpo todo ou um pedaço? Cia
   [*Oferece oxigênio*], [Melhora], [Não muda],
 )
 
+#figura("fig-10-5", largura: 100%)[A *língua* decide. Na central, ela está azul junto com as unhas. Na periférica, segue rosada, e só as pontas mudam de cor.]
+
 Unha azulada em mão quente também aponta para a central. E um aviso de segurança: *quem tem anemia pode estar com muito pouco oxigênio sem ficar azul*. Falta tinta para escurecer. O #ver("inspecao-do-torax") explica o limiar com calma.
 
 === Um vocabulário curto para as lesões
@@ -169,7 +177,11 @@ Duas regras evitam erro. *Mácula se confirma com o dedo, não com o olho:* desl
   [], [Cicatriz e queloide], [Cicatriz repõe a perda. O queloide cresce saliente, firme e róseo.],
 )
 
+#figura("fig-10-1", largura: 100%)[Seis lesões vistas por dentro. Pergunte duas coisas a cada uma: *passa do nível da pele?* E o que tem dentro: nada, sólido, líquido claro ou pus?]
+
 Ao registrar, junte quatro dados: *tipo, tamanho, formato e distribuição*. "Pápulas de 3 a 5 mm, agrupadas, no cotovelo direito" diz muito mais do que "lesões de pele".
+
+#figura("fig-10-2", largura: 100%)[Na fileira de cima, a pele *perdeu* tecido. Olhe até onde vai o buraco: só a úlcera, que chega à derme, deixa cicatriz. Na de baixo, o que sobra ou se forma depois.]
 
 === Cabelos, pelos e unhas guardam memória
 
@@ -195,6 +207,8 @@ Cabelo e unha crescem devagar. Por isso contam a história das últimas semanas 
   [*Unha distrófica*], [Grossa, rugosa, irregular], [Trauma repetido, micose, isquemia crônica das pernas],
   [*Paroníquia*], [Inflamação em volta da unha], [Mãos sempre na água; micose],
 )
+
+#figura("fig-10-6", largura: 100%)[Cinco unhas, de cima e de perfil. É no *perfil* que aparece o que importa: a curva do vidro de relógio e a colher da coiloníquia.]
 
 #procurar(titulo: "A volta completa pela pele")[
 - Mancha vermelha: aperte.

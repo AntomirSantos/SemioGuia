@@ -75,7 +75,7 @@ def f16():
 
 
 def f18():
-    p = Placa(680, 548, 'fig-06-2'); g = p.prancha('i18', 0, 0, 680); q = pts('i18'); a, w = g(q['apice']), g(q['pulso']); p.chamada(468, 70, ('No peito:', 'batimentos do coração'), (a[0] + 8, a[1] - 8), 'start', COR, 15.4, 900); p.chamada(6, 60, ('No punho:', 'pulsações'), (w[0] - 6, w[1] - 6), 'start', PET, 15.4, 900)
+    p = Placa(680, 548, 'fig-06-2'); g = p.prancha('i18', 0, 0, 680); q = pts('i18'); a, w = g(q['apice']), g(q['pulso']); p.chamada(468, 70, ('No peito:', 'batimentos do coração'), (a[0] + 8, a[1] - 8), 'start', COR, 15.4, 900); p.lente('i18z', 96, 98, 86, (.47, .56), .92, (w[0], w[1]), 24); p.linhas(8, 208, ('No punho:', 'pulsações'), 15.4, PET, 900)
     p.linhas(0, 512, ('Déficit de pulso: no mesmo minuto, você conta mais batimentos', 'no coração do que pulsações na artéria radial'), 15, NAN, 700); p.salva()
 
 
@@ -93,7 +93,7 @@ def f31():
 
 
 def f42():
-    p = Placa(680, 470, 'fig-11-3'); g = p.prancha('i42', 0, 0, 400, (.12, .02, .92, 1)); q = pts('i42'); p.lente('i42z', 540, 146, 130, (.52, .62), .74, None)
+    p = Placa(680, 470, 'fig-11-3'); g = p.prancha('i42', 0, 0, 400, (.12, .02, .92, 1)); q = pts('i42'); p.lente('i42z', 540, 146, 130, (.45, .55), .80, None)
     p.texto(400, 306, 'Atrás do paciente sentado', 16, PET, 900); p.linhas(400, 328, ('Pescoço levemente fletido', 'Polpas dos dedos, em pequenos', 'círculos', 'Os dois lados ao mesmo tempo'), 14.4, NAN, 700); p.salva()
 
 

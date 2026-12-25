@@ -23,6 +23,8 @@ O cavalo tem força própria. O cavaleiro manda, e também *segura*.
   [*Fraqueza*], [Metade do corpo; perde *movimentos*], [Um território; perde *músculos*],
 )
 
+#figura("fig-46-5", largura: 100%)[O cavaleiro é o fio *vermelho*: sai do córtex e desce até a medula. Ali ele passa a ordem ao cavalo, o fio *amarelo*, que vai ao músculo. Repare que o vermelho troca de lado no caminho.]
+
 *E no dia da queda?* O cavalo se assusta e *trava*. No AVC ou no trauma da medula de hoje, a perna está *mole e sem reflexos*. O tônus duro e os reflexos vivos só chegam dias ou semanas depois. Perna mole não afasta lesão central. #idx("fase flácida")
 
 Um só lugar tem cavaleiros e cavalos juntos: a *medula*. Uma lesão ali derruba os cavalos daquele nível e deixa *sem cavaleiro todos os de baixo*. Guarde essa frase. Ela resolve o caso do fim do capítulo.
@@ -150,6 +152,8 @@ Ele precisa estar *solto*. Quem está tenso resiste, e isso não é doença. Mov
 
 O martelo estica o músculo de repente, e ele responde. Por isso o segredo está em duas coisas: *músculo solto* e *um pouco esticado*. O golpe é curto, com o peso do martelo. Bata do lado direito e, em seguida, no mesmo ponto do esquerdo.
 
+#figura("fig-46-1", largura: 100%)[O caminho de uma pancada. O aviso entra na medula por *trás*, e a ordem sai pela *frente*. O cérebro nem foi consultado.]
+
 #tabela("Os cinco de sempre", (1.2fr, 1.5fr, 1.5fr, .95fr),
   [Reflexo], [Onde bater], [O que você vê], [Raízes],
   [*Bicipital*], [Seu polegar, sobre o tendão na dobra do cotovelo], [O cotovelo dobra], [C5 e C6],
@@ -181,6 +185,8 @@ Risque com um objeto rombo, *devagar*, por uns 5 ou 6 segundos. Comece no calcan
   [O dedão *sobe*. O tendão dele salta no dorso do pé. O resto da perna tende a encolher junto.],
   [A via piramidal está lesada, em algum ponto entre o córtex e a medula.],
   [AVC, tumor, compressão da medula. *Até 1 ou 2 anos de idade, é normal.*])
+
+#figura("fig-46-3", largura: 100%)[Siga a *linha vermelha*: calcanhar, borda de fora, curva para dentro. Depois, olhe só o *dedão*. Desceu, é normal. Subiu, é Babinski.]
 
 *O leque não conta.* Abrir os outros dedos é normal, e o próprio Babinski avisou. O que decide é o dedão subir *por força própria*, e de novo quando você repete.
 

@@ -29,6 +29,8 @@ Uma mão encosta, a outra bate. O dedo apoiado se chama *plexímetro*. O que bat
 + *Costas primeiro.* Depois os lados, com as mãos do paciente na cabeça, e a frente.
 ]
 
+#figura("fig-22-1", largura: 100%)[Conte os dedos que encostam na pele: *um só*. Os outros ficam no ar. Quem bate é a ponta de um dedo da outra mão, e o movimento vem do punho.]
+
 #pegadinha[Bater mais forte de um lado do que do outro. Golpe leve dá som mais surdo. A macicez que você achou pode ser sua. O mesmo vale para o dedo mal encostado e para a palma apoiada, que abafam qualquer tórax.]
 
 === Os cinco sons

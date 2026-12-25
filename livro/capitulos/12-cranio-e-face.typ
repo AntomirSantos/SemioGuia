@@ -128,6 +128,8 @@ A *articulação temporomandibular (ATM)* liga a mandíbula ao crânio, com um p
 
 O *trago* é a pequena saliência de cartilagem à frente do conduto. Palpe os dois pontos de boca fechada e de boca aberta. Depois, acompanhe uma abertura completa: a boca abre bem? O queixo desvia? Há estalo ou crepitação? #idx("trismo")
 
+#figura("fig-12-2", largura: 100%)[Por que a boca aberta entra no teste. Repare na *cabeça da mandíbula*: ao abrir, ela desliza para a frente, com o disco junto. É esse passeio que o seu dedo acompanha.]
+
 Quando a boca não abre, o nome é *trismo*. A causa pode estar na articulação, no músculo, no osso ou em uma infecção, como o abscesso de dente. O tétano também entra na lista.
 
 #pegadinha[Diagnosticar disfunção da ATM por um estalo. Estalo sem dor e sem limitação é comum. A disfunção é o *conjunto*: dor, boca que abre pouco e ruído. Um ruído sozinho é só um ruído.]

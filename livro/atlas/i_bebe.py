@@ -185,6 +185,7 @@ def mao_em(p, l, sol, alvo, fora, para, ini=(-12., 0., 0.), lim=(52, 50, 30), en
         fo += .7 * e
         for q in DED: f[q][:] = list(ini)
         AR.refaz(p, l, alvo, fora, para, r, folga=fo, flex=fx(), polegar=po, abre=abre); fecha_()
+    p.flexao = fx()
     if polegar is not None: polegar_abraca(p, l, [sol], -un(fora), para, ini=polegar)
     print('mão', l, 'custo', round(float(r[0]), 1), 'folga', round(fo, 1), 'entra', {o: round(fun(o), 1) for o in am if fun(o) > 1.}, {a: round(float(b), 1) for a, b in AR.mede(p, l).items()}); return r
 

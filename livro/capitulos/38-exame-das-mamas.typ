@@ -24,6 +24,8 @@ A mama é essa parede. Uma covinha rasa some na luz de frente e aparece na luz d
 
 Agora o mecanismo. Fios de tecido, os *ligamentos de Cooper*, prendem a mama à pele e ao músculo. Um tumor que agarra um desses fios o encurta. *A pele afunda naquele ponto.* Em repouso, o fio está frouxo, e a covinha pode não aparecer. Então você estica os fios: #idx("ligamentos de Cooper", "retração da pele")
 
+#figura("fig-38-1", largura: 100%)[Siga os *fios* que vão do músculo até a pele. À direita, o tumor encurtou um deles, e a pele afundou bem naquele ponto.]
+
 + *Braços para cima.*
 + *Mãos apertando a cintura.* O músculo do peito se contrai.
 + *Tronco para a frente,* se a mama for grande.
@@ -41,6 +43,8 @@ Covinha que só surge com o braço erguido *ainda é covinha*. E o contrário ta
   [Bolinhas na aréola], [Normais],
 )
 #idx("casca de laranja", "mastite", "carcinoma inflamatório")
+
+#figura("fig-38-2", largura: 100%)[A pele em corte. A linfa não escoa, e a pele incha. Só os *poros*, presos no fundo, não sobem junto: são eles os furinhos da casca.]
 
 #pegadinha[“É mastite.” Pergunte: *ela amamenta?* Mastite é doença da amamentação. Fora dela, mama vermelha e quente é rara e obriga a afastar câncer. O segundo antibiótico é o que atrasa o diagnóstico.]
 

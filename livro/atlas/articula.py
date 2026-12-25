@@ -54,7 +54,7 @@ def custo(m):
 
 def pousa_bem(p, l, alvo, fora, dedos_para, cone=70, passo=14, cot=None, livre=None, conta=False, inclina=0., **k):
     """como elenco.toca, mas testa direções dos dedos (até 'cone' graus em volta de dedos_para) e lugares do cotovelo, e fica com a pose mais natural. livre(cotovelo xyz, punho xyz) -> mm de multa"""
-    from elenco import toca
+    from elenco import _toca as toca
     n = un(fora); f = G(dedos_para, float); f = un(f - (f @ n) * n); t = np.cross(n, f); s = p.junta(f'braco.{l}'); v = un(G(alvo, float) - s); b = un(np.cross(v, [0, 0, 1.])) if abs(v[2]) < .98 else G([1., 0, 0]); z = np.cross(b, v); z = z if z[2] < 0 else -z; best = None; R0 = {o: p.R.get(o) for o in p.ossos if o.endswith('.' + l)}
     def tenta(g, h):
         q = np.cos(np.radians(g)) * f + np.sin(np.radians(g)) * t; q = q * np.sqrt(1 - inclina ** 2) + n * inclina; e = np.cos(np.radians(h)) * z + np.sin(np.radians(h)) * b
@@ -132,7 +132,7 @@ def relatorio(p, o=None, parte=False):
 def assenta(p, l, z, alvo, fora, dedos_para, sobra=.8, volta=5, **k):
     """mão aberta pousada em um tampo plano na altura z: a mesma pousa_bem, e depois sobe ou desce até o ponto mais baixo da mão encostar, sem afundar. Devolve quantos mm a mão ainda entra (0 = nada)"""
     w = sum((p.wp * (p.wi == i)).sum(1) for n, i in p.ix.items() if n.endswith('.' + l) and n.split('.')[0].rstrip('123') in ('mao', 'polegar', 'indicador', 'medio', 'anelar', 'minimo')) > .6; f0 = k.pop('folga', 16); r = pousa_bem(p, l, alvo, fora, dedos_para, folga=f0, **k)
-    from elenco import toca
+    from elenco import _toca as toca
     n = un(fora); f = G(dedos_para, float); f = un(f - (f @ n) * n); t = np.cross(n, f); s = p.junta(f'braco.{l}'); v = un(G(alvo, float) - s); b = un(np.cross(v, [0, 0, 1.])) if abs(v[2]) < .98 else G([1., 0, 0]); zz = np.cross(b, v); zz = zz if zz[2] < 0 else -zz; q = np.cos(np.radians(r[1])) * f + np.sin(np.radians(r[1])) * t; e = np.cos(np.radians(r[2])) * zz + np.sin(np.radians(r[2])) * b; fo = f0
     for _ in range(volta):
         d = z + sobra - float(np.asarray(p.pele()[0])[w][:, 2].min())
@@ -170,7 +170,7 @@ def manga_no_tampo(S, centro, tam, folga=1.2, fundo=95.):
 
 def refaz(p, l, alvo, fora, dedos_para, r, **k):
     """repete a pose achada por pousa_bem (r) mudando só a folga ou os dedos"""
-    from elenco import toca
+    from elenco import _toca as toca
     n = un(fora); f = G(dedos_para, float); f = un(f - (f @ n) * n); t = np.cross(n, f); s = p.junta(f'braco.{l}'); v = un(G(alvo, float) - s); b = un(np.cross(v, [0, 0, 1.])) if abs(v[2]) < .98 else G([1., 0, 0]); zz = np.cross(b, v); zz = zz if zz[2] < 0 else -zz
     return toca(p, l, alvo, n, np.cos(np.radians(r[1])) * f + np.sin(np.radians(r[1])) * t, np.cos(np.radians(r[2])) * zz + np.sin(np.radians(r[2])) * b, **k)
 

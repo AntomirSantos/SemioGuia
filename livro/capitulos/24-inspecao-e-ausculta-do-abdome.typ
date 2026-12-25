@@ -55,6 +55,8 @@ Uma barriga grande não é um diagnóstico. Pode ser *ar, líquido, gordura, beb
   [*Escavado*], [Afundado], [Emagrecimento acentuado],
 )
 
+#figura("fig-24-2", largura: 100%)[Compare para onde cada barriga foi. No globoso, tudo vem *para a frente*. No de batráquio, o líquido escorre *para os lados*. O avental só aparece com a pessoa em pé.]
+
 #idx("abdome globoso", "abdome em batráquio", "abdome escavado")
 
 Se só um lado cresceu, volte ao mapa. *À direita, em cima*, pense no fígado. *À esquerda, em cima*, no baço. *No meio, embaixo*, no útero ou na bexiga cheia, que na enfermaria se chama *bexigoma*. #idx("bexigoma")
@@ -72,6 +74,8 @@ O paciente levantou a cabeça e algo saltou? Se for uma faixa comprida na linha 
   [Mancha roxa *em volta do umbigo* (Cullen) ou *nos flancos* (Grey-Turner), sem pancada que a explique.],
   [Houve sangramento atrás ou dentro do abdome, e o sangue escorreu até a pele. São raros: aparecem em menos de 3% das pancreatites. *A ausência não afasta nada.*],
   [pancreatite grave; gravidez ectópica rota; aneurisma da aorta roto; baço rompido; procedimento recente no fígado ou nos vasos.])
+
+#figura("fig-24-3", largura: 100%)[A mesma mancha, em dois endereços: o *umbigo* e o *flanco*. O segundo se perde se você só olha o paciente de frente.]
 
 === O que se move
 
@@ -138,6 +142,8 @@ Junte os dois indicadores sobre a veia e aperte. Afaste-os devagar, sem soltar, 
 - *Tipo cava inferior:* parte de baixo e flancos, com fluxo que *sobe*.
 - *Tipo cava superior:* alto do tórax, com fluxo que *desce*. Vem com rosto e pescoço inchados. #idx("cabeça de medusa")
 ]
+
+#figura("fig-24-4", largura: 100%)[O desenho das veias confunde. A *seta* não: nos dois primeiros tipos, o sangue sobe. Só no tipo cava superior ele desce.]
 
 #alem("Quanto pesa cada achado na obstrução")[
 Em quem tem dor abdominal aguda:

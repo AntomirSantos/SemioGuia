@@ -10,7 +10,7 @@ ainda pede olho médico sai em uma lista separada.
 
 ```bash
 npm run build:content
-pip install typst pyyaml pypdf
+pip install typst pyyaml pypdf numpy pillow pikepdf
 python3 livro/figuras/desenhar.py    # redesenha os gráficos e esquemas (SVG)
 python3 livro/montar.py              # Diagno-Guia-de-Semiologia.pdf na raiz
 python3 livro/montar.py --lista      # a lista de conferência, só para o autor
@@ -22,6 +22,8 @@ python3 livro/album214.py            # álbum das 214 imagens do roteiro: as pro
 ```
 
 `--png` também solta as páginas em imagem, em `livro/gerado/`.
+As pinturas entram no PDF com cerca de 250 pontos por polegada, para o arquivo abrir
+bem no celular (`NITIDEZ=0` leva as originais, e o PDF quase dobra).
 
 Ficam fora do Git, porque não são do repositório público:
 
@@ -69,8 +71,8 @@ caírem sozinhas em outra página, use `#treino("...", justo: true)`.
 
 ## Gráficos e esquemas
 
-As 66 figuras do livro são desenhadas em código, em SVG, com as cores da marca.
-Cada uma é uma função com `@fig(nome, largura, altura)` em `figuras/`:
+O livro tem 221 figuras, mais a capa e as 13 aberturas de parte. Os gráficos e
+esquemas são desenhados em código, em SVG, com as cores da marca. Cada um é uma função com `@fig(nome, largura, altura)` em `figuras/`:
 
 - `tracos.py`: cores, texto, linhas, setas e formas básicas.
 - `corpo.py`: tronco, costas, cabeça, perfil, órgãos, membros, mãos e pés. Cada
@@ -111,8 +113,13 @@ saíram de fotos particulares. Sem eles, `atlas/` serve de registro do método.
 
 ## Imagens
 
-As ilustrações em aquarela são geradas pelo autor no ChatGPT, no estilo de atlas
-do Mini Guia de ECG. O roteiro sai das fichas em `imagens/fichas/*.yaml`:
+As 214 imagens do roteiro já estão no livro: 170 novas (`capa`, `abertura-NN` e
+`fig-CC-N`) e 44 que as figuras antigas já cobriam (`imagens/feitas.json`). Cada uma
+entra com `#figura("fig-CC-N", largura: 100%)[legenda]`, logo depois do trecho que
+explica. A legenda diz para onde olhar, em duas ou três frases, e não repete o rótulo.
+
+O mesmo roteiro serve para gerar as imagens em outra ferramenta, no estilo de atlas
+do Mini Guia de ECG. Ele sai das fichas em `imagens/fichas/*.yaml`:
 
 ```bash
 python3 livro/imagens/roteiro.py     # Diagno-prompts-imagens.md e dados da página

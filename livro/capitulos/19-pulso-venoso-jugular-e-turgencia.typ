@@ -46,6 +46,8 @@ A carótida passa ao lado. Se você confunde as duas, tudo o que vem depois est�
 + *Comprima o abdome por 10 segundos*, com a palma firme, e olhe o pescoço.
 ]
 
+#figura("fig-19-3", largura: 100%)[A régua por dentro. A jugular interna desce quase reta até o átrio direito, e por isso mostra a pressão dele. A medida é *vertical*: do ângulo esternal ao topo da coluna.]
+
 “O exame é a 45 graus.” Você vai ouvir isso muitas vezes, e é meia verdade. O que importa é *enxergar o topo*. Se a pressão é normal, ele só aparece com a pessoa quase deitada. Se é alta, só com ela bem sentada.
 
 #pegadinha[Fixar 45° e escrever o que viu. Não apareceu nada? A coluna pode estar baixa, e então você *deita* mais o paciente. Ou pode estar tão alta que o topo ficou *atrás da mandíbula*, e então você o *senta*. As duas situações parecem “jugular normal”, e uma delas é o contrário.]
@@ -77,6 +79,8 @@ Depois, descreva o próprio edema. Comprima com o polegar, firme e sem pressa, c
   [O líquido entre as células cede ao dedo e demora a voltar. Mole sugere edema recente. Duro sugere edema antigo, já com fibrose.],
   [edema do coração, do rim, do fígado ou da desnutrição; edema de veia ou de inflamação, em um lugar só.])
 
+#figura("fig-19-4", largura: 100%)[Aperte com o *polegar*, contra o osso, e olhe depois de tirar. Uma luz de lado ajuda: a sombra dentro do buraco é o cacifo.]
+
 #tabela("De quem é este edema?", (.95fr, 1.75fr, 2.1fr),
   [Origem], [Onde e quando], [Como é],
   [*Coração*], [Pernas, pior *à tarde*. No acamado, no *sacro*], [Mole, sem dor, demora a voltar. Vem com jugular cheia e fígado grande],
@@ -99,6 +103,8 @@ Por que o do coração piora à tarde? A gravidade. Quem passa o dia em pé acum
   [Palma firme no abdome por *10 segundos*. O normal é a coluna não mudar, ou subir por um ou dois batimentos e voltar. É positivo quando ela sobe *mais de 4 cm e fica lá* durante toda a compressão.],
   [As câmaras já trabalham cheias e não aceitam mais sangue. Indica pressão de enchimento alta *do lado esquerdo* do coração. Em quem tem falta de ar, parte do problema é cardíaca. O negativo diminui essa probabilidade.],
   [insuficiência cardíaca; insuficiência do ventrículo direito; pericardite constritiva.])
+
+#figura("fig-19-2", largura: 100%)[A palma fica no abdome, e os olhos, no *pescoço*. Espere os dez segundos inteiros. Subir e voltar é normal. Subir e *ficar* não é.]
 
 Na prática, muita gente lê o resultado ao *soltar*: se a coluna cai mais de 4 cm, é positivo. E não precisa ser em cima do fígado. Qualquer parte do abdome serve.
 

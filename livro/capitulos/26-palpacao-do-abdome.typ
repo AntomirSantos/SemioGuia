@@ -69,6 +69,8 @@ Uma pergunta que quase ninguém faz. Aperte o ponto dolorido até doer de forma 
 
 #figura("palpacao-do-abdome-1", largura: 100%)[O caminho da mão, de baixo para cima. Quem começa colado nas costelas pode já estar em cima de um fígado enorme, sem perceber.]
 
+#figura("fig-26-3", largura: 100%)[A técnica de *Mathieu*. Você olha para os pés do paciente, e os dedos, em gancho, esperam embaixo das costelas. Quem se mexe é o fígado.]
+
 #sinal("Borda hepática palpável",
   [Na inspiração, uma borda desce e toca os seus dedos, abaixo das costelas, à direita.],
   [É o fígado, quase com certeza. Mas *não quer dizer que ele esteja grande*. Em magros, e quando o pulmão cheio de ar o empurra, um fígado normal aparece. Junte com o limite de cima. E o contrário também vale: *não sentir não prova que é normal.*],
@@ -98,6 +100,8 @@ O baço normal mora atrás das costelas, na altura da 9ª à 11ª. Para aparecer
 + *Confira* se não é a última costela, que é solta e engana muita gente.
 ]
 
+#figura("fig-26-2", largura: 100%)[De lado, o baço cai na direção da sua mão. Repare nas duas: uma *empurra* as costelas, e a outra *espera*, parada, embaixo do rebordo.]
+
 #sinal("Baço palpável (esplenomegalia)",
   [Uma ponta firme desce e toca os dedos, abaixo das costelas esquerdas, na inspiração.],
   [O baço está aumentado (RV 8,5, aumenta bastante). Não sentir afasta pouco. Olhe os vizinhos: *linfonodos* aumentados falam de sangue ou infecção, e quase excluem o fígado. *Fígado palpável* aponta para doença do fígado. Baço até o umbigo, para doença do sangue.],
@@ -110,11 +114,15 @@ O baço normal mora atrás das costelas, na altura da 9ª à 11ª. Para aparecer
   [A saída da bile está *entupida* (RV 26, aumenta muito). A tradição diz “é câncer”. Os dados são mais modestos: aumenta só um pouco a probabilidade de tumor (RV 2,6). Cálculo também faz isso.],
   [tumor da cabeça do pâncreas; cálculo no canal da bile; tumor das vias biliares.])
 
+#figura("fig-26-5", largura: 100%)[O tumor fecha a saída, e a bile volta. Siga o caminho de trás para a frente: ducto colédoco, ductos do fígado e a *vesícula*, que estica lisa e sem dor.]
+
 === Rim, aorta e massas
 
 *Rim.* Uma mão atrás, na região lombar, outra na frente, no flanco. No fim da inspiração, aperte as duas. O polo do rim direito escapa para cima, de repente. É a *captura do rim*, comum em mulheres magras, e é normal. #idx("captura do rim")
 
 *Aorta.* Uma mão de cada lado do vaso, acima do umbigo. Em magros, ela pulsa, e isso é normal. A pergunta é outra: *as mãos se afastam a cada batida?* Pulsação que se *expande* aumenta bastante a probabilidade de *aneurisma* (RV 8,0). #idx("aneurisma da aorta abdominal", "pulsação expansiva")
+
+#figura("fig-26-4", largura: 100%)[O que importa não é a força da batida, e sim a *direção*. No aneurisma, as mãos se afastam. Na massa apoiada na aorta, as duas só sobem.]
 
 #alarme("Massa que se expande, com dor")[
 *Mais de 50 anos, massa pulsátil no epigástrio e dor na barriga ou nas costas* é aneurisma se expandindo ou se rompendo, até prova em contrário. #conferir[Não repita a palpação. Acesso venoso calibroso, sangue reservado e cirurgia vascular agora. A pressão ainda normal não tranquiliza.]

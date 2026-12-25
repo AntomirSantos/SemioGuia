@@ -62,6 +62,8 @@ Alguém percebeu uma coisa estranha. *Havia mesmo um objeto ali? E a pessoa sabe
 )
 #idx("ilusão", "alucinação", "alucinose")
 
+#figura("fig-50-1", largura: 100%)[A tabela em três cenas. Primeiro, procure o *objeto*: na ilusão há uma árvore, e nas outras duas a cadeira está vazia. Depois, olhe o *rosto*: ele acredita ou estranha?]
+
 #figura("funcoes-psiquicas-e-seus-disturbios-1", largura: 100%)[Siga as duas perguntas. A segunda, sobre a *crítica*, separa alucinação de alucinose.]
 
 O casaco na cadeira vira uma pessoa na meia-luz: *ilusão*. O viajante exausto vê gente num tronco: também. O medo ajuda a deformar.

@@ -43,6 +43,10 @@ A consulta começa antes da consulta. O jeito de chamar, a sala arrumada, você 
 
 E lembre: consulta de corredor é incompleta por construção. Tirar diagnóstico dali é adivinhação.
 
+#figura("fig-01-1", largura: 100%)[Cadeiras iguais, olhos na mesma altura e nada no meio. Antes da primeira pergunta, o corpo do médico já disse que há tempo para ouvir.]
+
+#figura("fig-01-2", largura: 100%)[Agora, com a tela no meio. Ninguém saiu do lugar, mas o olhar saiu, e a conversa para. Anote pouco e volte a olhar.]
+
 === Identificação não é burocracia
 
 Ela parece preenchimento de ficha. Na prática, muda as probabilidades de tudo o que vem depois. Três itens fazem trabalho pesado: #idx("identificação do paciente")

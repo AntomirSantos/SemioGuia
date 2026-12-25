@@ -72,6 +72,8 @@ O inchaço das pálpebras costuma ser *dos dois lados* quando a causa é retenç
   [É a marca da entrada do parasita da *doença de Chagas* pela conjuntiva.],
   [Chagas aguda; na lista de vizinhos, inflamação da borda da pálpebra (*blefarite*) e *celulite periorbitária*.])
 
+#figura("fig-13-5", largura: 100%)[Compare os dois lados. Um olho quase fechado de tão inchado, e o outro normal. É essa *diferença* que faz pensar na entrada do parasita pela conjuntiva.]
+
 #tabela("Inchaço ou bolsa de gordura?", (1.2fr, 1.5fr, 1.5fr),
   [Pergunta], [Inchaço], [Bolsa de gordura],
   [*Há quanto tempo?*], [É recente], [Anos],
@@ -91,6 +93,8 @@ Olho fundo é *enoftalmia*. Se é dos dois lados, pense em desidratação. Se pa
   [Algo ocupa espaço atrás do olho. Na doença de Graves, anticorpos inflamam a gordura e os músculos da órbita.],
   [dos dois lados, hipertireoidismo, sobretudo doença de Graves; de um lado só, tumor, hematoma da órbita ou trombose do seio cavernoso.])
 
+#figura("fig-13-2", largura: 100%)[De frente, o branco aparece *acima e abaixo* da íris. De perfil, você vê quem empurra: a gordura e os músculos inchados atrás do olho.]
+
 Olho saltado fecha mal. Sempre confira a córnea.
 
 ==== Dois sinais que entregam a tireoide
@@ -107,6 +111,8 @@ No excesso de hormônio da tireoide, o músculo que abre a pálpebra fica tenso 
   [Também aumenta muito a probabilidade (RV 18,6). A ausência, de novo, não tranquiliza.],
   [hipertireoidismo de qualquer causa.])
 
+#figura("fig-13-1", largura: 100%)[Três pares de olhos, uma pergunta: há *branco acima da íris*? No normal, não. No Dalrymple, há, mesmo com o olhar parado à frente. No von Graefe, ele surge quando o olhar desce.]
+
 Os dois pesam mais do que o tremor fino (RV 11,5), a pele quente e úmida (6,8) e o pulso acima de 90 bpm (4,5). Todos aumentam a probabilidade, mas nenhum tanto quanto a pálpebra. O exame da glândula vem no #ver("tireoide-e-pescoco").
 
 === O olho vermelho: onde ele é mais vermelho?
@@ -119,6 +125,8 @@ O olho tem duas redes de vasos. A *superficial* alimenta a conjuntiva e é mais 
   [*Em volta da córnea*, arroxeado], [A córnea ou o interior do olho], [*Ceratite, irite, glaucoma agudo*, corpo estranho],
   [*Mancha única*, lisa, de borda nítida], [Um vaso que se rompeu], [Hemorragia subconjuntival, muitas vezes depois de tosse ou vômito. Some em dias],
 )
+
+#figura("fig-13-4", largura: 100%)[Pergunte onde o vermelho é *mais forte*. Longe da íris, quem sofre é a conjuntiva. Em anel, colado nela, o problema está na córnea ou mais fundo.]
 
 Há uma segunda pista, e ela é ótima: *na doença grave, a pupila dói quando contrai*. Íris inflamada não gosta de se mexer. Você pode provocar a contração de três jeitos: iluminando o olho doente, iluminando o olho *são* ou aproximando o dedo do nariz.
 
@@ -234,6 +242,8 @@ O que sobrevive à discordância: diferença maior que 2 mm entre os lados é su
 #alem("Virar a pálpebra de cima")[
 Só vale na suspeita de *corpo estranho*. Ele olha para baixo. Segure os cílios, puxe para fora e para baixo e, com uma haste, pressione a pálpebra cerca de 1 cm acima da borda. Ela dobra. *Nunca aperte o globo.* Para desfazer, peça que ele olhe para cima.
 ]
+
+#figura("fig-13-6", largura: 100%)[Três tempos: puxar, dobrar, olhar. O que interessa é o *avesso* da pálpebra, que a lanterna sozinha não alcança.]
 
 #passos(
   [A sala está escura o bastante?], [Se não está, nem comece pelas pupilas.],
