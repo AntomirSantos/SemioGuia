@@ -23,12 +23,12 @@ class Olhos:
     def rosto(s, dist=32.):
         """relevo do rosto em volta dos olhos: ponte do nariz, órbita, maçã"""
         x, y = np.abs(s.x), s.y; naso = np.interp(y, [-30, -12, 4, 14, 26], [17, 13, 8.6, 7.2, 6.]); larg = np.interp(y, [-30, -10, 6, 20], [12.5, 8.8, 7.6, 11.]); s.h += naso * np.exp(-(x / larg) ** 2 * .9); s.h += -((x - 8) / 30.) ** 2 * 6. * (x > 8); s.h += 6.5 * P.sobe(-y, 9, 34) * np.exp(-((x - 40) / 26) ** 2); s.h += 5.2 * P.sobe(y, 9, 21) * (1 - .35 * P.sobe(y, 24, 40)) * np.exp(-((x - 30) / 34.) ** 2)
-    def olho(s, cx, lado, rp=2.4, abre=0., cor_esclera=None, conj=None, cima=CIMA, baixo=BAIXO, dy=0., sob=True, desce=0., conj_cor=None, olha=None, extra=None, nvasos=17, gcima=None, cil=1):
+    def olho(s, cx, lado, rp=2.4, abre=0., cor_esclera=None, conj=None, cima=CIMA, baixo=BAIXO, dy=0., sob=True, desce=0., conj_cor=None, olha=None, extra=None, nvasos=17, gcima=None, cil=1, prega=None):
         """lado: +1 olho esquerdo do paciente (à direita da folha), -1 o direito. desce: pálpebra de baixo puxada, (mm no meio)"""
         X = (s.x - cx) * lado; Y = s.y - dy; up = Pch(*cima, extrapolate=True)(np.clip(X, -15.2, 15.4)); lo = Pch(*baixo, extrapolate=True)(np.clip(X, -15.2, 15.4)); glo = lo.copy()
         if desce: vir = np.cos(np.clip((X - .3) / 14.6, -1, 1) * np.pi / 2) ** .72; glo = lo - 1.7 * vir; lo = lo - desce * vir
         s.bocas.append(dict(glo=glo, conj_cor=conj_cor, X=X, Y=Y, up=up, lo=lo, cx=cx, lado=lado, rp=rp, dy=dy, cor=cor_esclera, conj=conj, sob=sob, cima=cima, baixo=baixo, desce=desce, olha=olha, extra=extra, nvasos=nvasos, cil=cil, gup=None if gcima is None else Pch(*gcima, extrapolate=True)(np.clip(X, -15.2, 15.4)))); b = s.bocas[-1]
-        fora = P.sobe(np.abs(X), 15.2, 24.); w = 3.6 + .5 * np.clip(X, -14, 14) / 14; dob = Y - (up + w) - 1.2 * P.sobe(np.abs(X), 12.5, 19); b['w'] = w
+        fora = P.sobe(np.abs(X), 15.2, 24.); w = 3.6 + .5 * np.clip(X, -14, 14) / 14; w = w if prega is None else w + Pch(*prega, extrapolate=True)(np.clip(X, -15.2, 15.4)) - up; dob = Y - (up + w) - 1.2 * P.sobe(np.abs(X), 12.5, 19); b['w'] = w
         bulbo = np.sqrt(np.clip(13.6 ** 2 - (X * .93) ** 2 - (Y * 1.02) ** 2, 0, None)); bulbo = np.maximum(bulbo - 5.2, 0) * .78; s.h = np.maximum(s.h * .0 + s.h, 0) * 1.; s.h += P.borra(bulbo.astype(np.float32), .7 / s.mm)
         m = (1 - P.sobe(np.abs(X), 11.5, 18)); s.h += (1.25 * P.sobe(dob, -.25, .55) * (1 - .9 * P.sobe(dob, 1., 9.)) - .75 * np.exp(-(dob / .42) ** 2)) * m                                                      # dobra da pálpebra de cima
         bx = lo - Y; s.h += (.30 * np.exp(-((bx - 2.6) / 1.7) ** 2) - .12 * np.exp(-((bx - 6.6 - .02 * X) / 2.0) ** 2)) * m; q = Y - (-7.5 - .42 * (X + 13)); s.h -= .95 * np.exp(-(q / 2.1) ** 2) * P.sobe(X, -17, -11) * (1 - P.sobe(X, -4, 6))   # bolsa e sulco

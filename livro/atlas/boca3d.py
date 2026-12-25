@@ -55,7 +55,7 @@ def lingua(p, fora=1., desvio=0., larg=20.5, grossa=9., ponta_z=None, n=70, m=40
     r = (1 - (np.clip((s - .60) / .40, 0, 1)) ** 2.6) ** .5; r = np.maximum(r, .02); W = larg * (.80 + .20 * np.sin(np.pi * np.clip(s / .75, 0, 1))) * r; H = grossa * (.55 + .45 * r) * np.minimum(1, r * 1.6); u = np.linspace(0, 2 * np.pi, m, endpoint=False); cu, su = np.cos(u), np.sin(u); V = []
     for i in range(n):
         x = W[i] * np.sign(cu) * np.abs(cu) ** .82; h = H[i] * .5 * np.where(su > 0, np.abs(su) ** .75, -np.abs(su) ** .9); sulco = 1.7 * np.exp(-(x / 2.6) ** 2) * (su > 0) * min(1, s[i] * 2) * (1 - P.sobe(s[i], .86, .98)); V.append(C[i] + np.outer(x, [1, 0, 0]) + np.outer(h - sulco, N[i]) + np.outer(np.full(m, desvio * P.sobe(s[i], .3, 1.) ** 1.3), [1, 0, 0]))
-    V.append(C[0][None]); V.append(C[-1][None]); V = np.vstack(V); a = (np.arange(n - 1)[:, None] * m + np.arange(m)).ravel(); bb = (np.arange(n - 1)[:, None] * m + (np.arange(m) + 1) % m).ravel(); F = np.vstack([np.stack([a, bb, a + m], 1), np.stack([bb, bb + m, a + m], 1)]); k = n * m; F = np.vstack([F, np.stack([np.full(m, k), (np.arange(m) + 1) % m, np.arange(m)], 1), np.stack([np.full(m, k + 1), (n - 1) * m + np.arange(m), (n - 1) * m + (np.arange(m) + 1) % m], 1)]); import trimesh; M = trimesh.Trimesh(V, F, process=False)
+    V.append(C[0][None]); V.append(C[-1][None] + np.array([[desvio, 0, 0]])); V = np.vstack(V); a = (np.arange(n - 1)[:, None] * m + np.arange(m)).ravel(); bb = (np.arange(n - 1)[:, None] * m + (np.arange(m) + 1) % m).ravel(); F = np.vstack([np.stack([a, bb, a + m], 1), np.stack([bb, bb + m, a + m], 1)]); k = n * m; F = np.vstack([F, np.stack([np.full(m, k), (np.arange(m) + 1) % m, np.arange(m)], 1), np.stack([np.full(m, k + 1), (n - 1) * m + np.arange(m), (n - 1) * m + (np.arange(m) + 1) % m], 1)]); import trimesh; M = trimesh.Trimesh(V, F, process=False)
     if M.volume < 0: F = F[:, ::-1]
     A = np.zeros((len(V), 3)); A[:k, 0] = np.tile(cu, n); A[:k, 1] = np.repeat(s, m); A[:k, 2] = np.tile(su, n); A[k] = (0, 0, 0); A[k + 1] = (0, 1, 0)
     return cabeca_para(p, V), F, A
@@ -94,19 +94,19 @@ def pinta_lingua(seca=False, sem=3, molhada=.8, saburra=.18):
     return f
 
 
-def racha_labio(p, forca=.7, sem=2):
+def racha_labio(p, forca=.7, sem=2, alto=1., passo=3.6, fino=.42, lados=(1, -1), casca=.35):
     """riscos verticais e escamas nos lábios secos (coordenadas de repouso)"""
-    R = REST[p.tipo]; R_ = np.random.default_rng(sem); L = [(x + R_.uniform(-1, 1), R_.uniform(.6, 1.0), sg) for sg in (1, -1) for x in np.arange(-R['xc'] + 5, R['xc'] - 4, 3.6)]
+    R = REST[p.tipo]; R_ = np.random.default_rng(sem); L = [(x + R_.uniform(-1, 1), R_.uniform(.6, 1.0), sg) for sg in lados for x in np.arange(-R['xc'] + 5, R['xc'] - 4, passo)]
     def f(c, T, A, sk):
-        x, y, z = A[..., 0], A[..., 1], A[..., 2]; m = sk & (np.abs(x) < R['xc'] + 3) & (np.abs(z - R['z']) < 13) & (y < -90)
+        x, y, z = A[..., 0], A[..., 1], A[..., 2]; m = sk & (np.abs(x) < R['xc'] + 3) & (np.abs(z - R['z']) < 13) & (y < (-60 if p.tipo == 'cria' else -90))
         if not m.any(): return c
         d = np.zeros(x.shape, np.float32); s = z - R['z']
-        for x0, k, sg in L: a, b = (1.2, 7.8 * k) if sg > 0 else (-9.2 * k, -1.2); d = np.maximum(d, np.exp(-((x - x0 - .35 * np.sin(s * 1.3 + x0)) / .42) ** 2) * P.sobe(s, a - .6, a + .8) * P.sobe(b - s, -.6, .8))
-        d *= m; esc = m * np.exp(-((np.abs(s) - 5) / 4) ** 2) * (np.sin(x * 2.1 + 3 * np.sin(s * .9)) > .55) * .35; c = c * (1 - (forca * d)[..., None] * (1 - P.hexa('#6A2F26'))); return c * (1 - esc[..., None]) + P.hexa('#F0D6BE') * esc[..., None]
+        for x0, k, sg in L: a, b = (1.2, 7.8 * k * alto) if sg > 0 else (-9.2 * k * alto, -1.2); d = np.maximum(d, np.exp(-((x - x0 - .35 * np.sin(s * 1.3 + x0)) / fino) ** 2) * P.sobe(s, a - .6, a + .8) * P.sobe(b - s, -.6, .8))
+        d *= m; esc = m * np.exp(-((np.abs(s) - 5 * alto) / (4 * alto)) ** 2) * (np.sin(x * 2.1 + 3 * np.sin(s * .9)) > .55) * casca; c = c * (1 - (forca * d)[..., None] * (1 - P.hexa('#6A2F26'))); return c * (1 - esc[..., None]) + P.hexa('#F0D6BE') * esc[..., None]
     return f
 
 
 def brilho_labio(p, forca=.55):
     R = REST[p.tipo]
-    def f(c, T, A, sk): x, z = A[..., 0], A[..., 2] - R['z']; b = (np.exp(-(((np.abs(x) - 8) / 5.5) ** 2 + ((z + 5.6) / 1.15) ** 2)) + .6 * np.exp(-(((np.abs(x) - 6) / 3.4) ** 2 + ((z - 5.2) / .8) ** 2))) * sk * (A[..., 1] < -100) * forca; return c + (1 - c) * b[..., None]
+    def f(c, T, A, sk): x, z = A[..., 0], A[..., 2] - R['z']; b = (np.exp(-(((np.abs(x) - 8) / 5.5) ** 2 + ((z + 5.6) / 1.15) ** 2)) + .6 * np.exp(-(((np.abs(x) - 6) / 3.4) ** 2 + ((z - 5.2) / .8) ** 2))) * sk * (A[..., 1] < (-60 if p.tipo == 'cria' else -100)) * forca; return c + (1 - c) * b[..., None]
     return f

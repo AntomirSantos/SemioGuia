@@ -32,7 +32,8 @@ def palpacao_abdome():
     d = 'M%.1f %.1f ' % pts_[0]
     for i in range(1, len(pts_) - 1): m = ((pts_[i][0] + pts_[i + 1][0]) / 2, (pts_[i][1] + pts_[i + 1][1]) / 2); d += 'Q%.1f %.1f %.1f %.1f ' % (*pts_[i], *m)
     d += 'L%.1f %.1f' % pts_[-1]; p.livre(f'<path d="{d}" fill="{COR}" fill-opacity=".10" stroke="{CREME}" stroke-width="4" stroke-opacity=".7"/><path d="{d}" fill="none" stroke="{COR}" stroke-width="2" stroke-dasharray="7 4.5" stroke-linecap="round"/>')
-    t = g((52, 0, 1082)); p.texto(t[0], t[1], 'fígado normal', 14, NAN, 800, 'start', halo=True); t0 = g((20, 0, 1098)); p.traco([(t[0] - 4, t[1] - 5), t0], NAN, .9)
+    from rotulos9 import cartao
+    t0 = g((20, 0, 1098)); cartao(p, 340, g((0, 0, 1128))[1], ('Fígado normal',), t0, 'end', NAN, 14, 800)
     t = g((24, 0, 1012)); p.texto(t[0], t[1], 'hepatomegalia', 14, COR, 900, 'start', halo=True); t0 = g((-6, 0, 1026)); p.traco([(t[0] - 4, t[1] - 5), t0], COR, 1.1)
     for n, t, ls, c, z in ((1, 'Comece bem embaixo', ('na fossa ilíaca direita, e não', 'colado no rebordo costal'), COR, 938), (2, 'Suba 1 a 2 cm', ('a cada respiração.', 'Na expiração, ajuste a mão'), PET, 993), (3, 'Espere a borda', ('na inspiração, ela desce.', 'Aprofunde e vá ao encontro'), VERDE, 1052)):
         p.item(x, y, n, t, ls, c, tl=13); y += 84

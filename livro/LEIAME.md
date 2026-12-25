@@ -99,10 +99,13 @@ cima da pintura.
 - `f_*.py`, `g_*.py` e `i_*.py`: uma cena cada. `rotulos*.py` e `placa.py`: os rótulos.
 - `poses.py`, `objetos.py`, `ganglios.py`, `boca3d.py`, `dedo.py` e `ponta.py`: poses de exame, material, linfonodos,
   boca aberta e pontas de dedo. `fatia.py`: cortes pintados, em mm. `cria.py` e `cria_rig.py`: corpos de criança.
+- `articula.py` e `encosta.py`: conferem se cotovelo, antebraço e punho estão numa posição possível e se a mão
+  encosta sem afundar. `tapa.py`: confere se algum nome ficou em cima de uma legenda.
 
 Os modelos não entram no repositório: BodyParts3D, © The Database Center for Life
 Science, licença CC Atribuição 4.0 (exige crédito no livro), e Human Base Meshes,
-Blender Studio, CC0. Os rostos dos personagens também ficam de fora, com o autor:
+Blender Studio, CC0. Os corpos de bebê e de criança partem da malha do MakeHuman, CC0.
+Os rostos dos personagens também ficam de fora, com o autor:
 saíram de fotos particulares. Sem eles, `atlas/` serve de registro do método.
 `desenhar.py` não apaga prancha pintada.
 

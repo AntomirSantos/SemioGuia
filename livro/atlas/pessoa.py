@@ -93,10 +93,30 @@ def dedos(p, l, flex, polegar=None, abre=0):
     p.T = None; return p
 
 
+COTOVELO = False      # True: o úmero gira para o cotovelo dobrar sempre no plano da dobradiça (puxa um pouco o peito)
+
+
+def _dobradica(p, l):
+    """para onde o cotovelo dobra, no corpo em repouso (perpendicular ao úmero)"""
+    h, f = p.eixo('braco.' + l), p.eixo('antebraco.' + l); q = f - (f @ h) * h; return q / np.linalg.norm(q)
+
+
+def giro_umero(p, l):
+    """graus que o úmero ainda precisa girar no próprio eixo para o cotovelo dobrar no plano da dobradiça, e o seno da flexão"""
+    A, _ = p._fk(); B = A[p.ix['braco.' + l]]; h = B @ p.eixo('braco.' + l); e = B @ _dobradica(p, l); f = A[p.ix['antebraco.' + l]] @ p.eixo('antebraco.' + l); q = f - (f @ h) * h; s = float(np.linalg.norm(q))
+    return (0. if s < 1e-3 else float(np.degrees(np.arctan2(np.cross(e, q) @ h, e @ q)))), s
+
+
+def acerta_cotovelo(p, l, limite=95.):
+    """o cotovelo é uma dobradiça: quem vira o antebraço para o lado é o úmero, girando no ombro"""
+    g, s = giro_umero(p, l); A, _ = p._fk(); f = A[p.ix['antebraco.' + l]] @ p.eixo('antebraco.' + l); k = np.clip((s - .10) / .25, 0, 1); g = float(np.clip(g * k * k * (3 - 2 * k), -limite, limite)); o = 'braco.' + l; p.R[o] = p.R.get(o, np.eye(3)) @ rot(p.eixo(o), g); p.T = None; _nat(p, 'antebraco.' + l, f); return g
+
+
 def membro(p, l, coxa=None, perna=None, pe=None, braco=None, antebraco=None):
     """direções globais dos ossos longos"""
     for o, d in (('coxa', coxa), ('perna', perna), ('pe', pe), ('braco', braco), ('antebraco', antebraco)):
         if d is not None: _nat(p, f'{o}.{l}', d)
+    if COTOVELO and antebraco is not None: acerta_cotovelo(p, l)
     return p
 
 

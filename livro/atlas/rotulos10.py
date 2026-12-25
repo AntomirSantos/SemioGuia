@@ -69,7 +69,6 @@ def f87():
 def f88():
     import numpy as np
     p = Placa(680, 590, 'fig-21-2'); g = p.prancha('i88', 0, 0, 680, (0, 0, 1, .99)); k = pts('i88'); la, ca, br, pa = (g(k[n]) for n in ('laringe', 'carina', 'bron', 'palma')); q = [la, ((la[0] + ca[0]) / 2 - 2, (la[1] + ca[1]) / 2), ca, br, (pa[0], pa[1] - 24)]
-    p.livre('<path d="M' + ' '.join(f'{"C" if i == 1 else "" if i else ""}{a:.1f},{b:.1f}' for i, (a, b) in enumerate(q)) + f'" fill="none" stroke="{COR}" stroke-width="0"/>')
     for j in range(3):          # ondas chegando à palma e saindo da laringe
         r = 26 + 13 * j; p.livre(f'<path d="M{pa[0] - r * .82:.1f},{pa[1] - r * .10:.1f} A{r},{r} 0 0 1 {pa[0] + r * .82:.1f},{pa[1] - r * .10:.1f}" fill="none" stroke="{CREME}" stroke-width="5.4" stroke-linecap="round" stroke-opacity=".8"/><path d="M{pa[0] - r * .82:.1f},{pa[1] - r * .10:.1f} A{r},{r} 0 0 1 {pa[0] + r * .82:.1f},{pa[1] - r * .10:.1f}" fill="none" stroke="{COR}" stroke-width="2.6" stroke-linecap="round"/>')
     bo = g(k['boca']); p.livre(f'<path d="M{bo[0] + 74:.1f},{bo[1] - 34:.1f} h118 a14,14 0 0 1 14,14 v26 a14,14 0 0 1 -14,14 h-118 a14,14 0 0 1 -14,-14 v-4 l-26,4 l26,-18 v-8 a14,14 0 0 1 14,-14 z" fill="#FFFFFF" stroke="{PET}" stroke-width="1.8" stroke-linejoin="round"/>'); p.texto(bo[0] + 133, bo[1] + 1, 'Trinta e três', 16.4, PET, 900, 'middle')

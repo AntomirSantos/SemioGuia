@@ -173,7 +173,7 @@ def pinta_pessoa(F, vi, p, cam, tom_pele='pele', pupila=.40, olhar=(0, 0), iris=
     for l in 'LR':
         m = eh('olho' + l); olho |= m
         if m.any():
-            c = p.olho0[l][0].mean(0); d = A[m] - c; d /= np.linalg.norm(d, axis=1, keepdims=True); g = rot((0, 0, 1), olhar[0]) @ rot((1, 0, 0), olhar[1]) @ G([0, -1., 0]); ang[m] = np.degrees(np.arccos(np.clip(d @ g, -1, 1)))
+            c = p.olho0[l][0].mean(0); d = A[m] - c; d /= np.linalg.norm(d, axis=1, keepdims=True); g = rot((0, 0, 1), olhar[0] + (olhar[2] if len(olhar) > 2 else 0) * (1 if l == 'L' else -1)) @ rot((1, 0, 0), olhar[1]) @ G([0, -1., 0]); ang[m] = np.degrees(np.arccos(np.clip(d @ g, -1, 1)))
     r_ir, r_pu = raio_iris, raio_iris * pupila
     def mat(n): return 'esclera' if n.startswith('olho') else cor_cab if n in ('cabelo', 'coque') or n.startswith(tufo) else tom_pele if n == 'pele' else (tecido(n) if callable(tecido) else tecido)
     # lábios

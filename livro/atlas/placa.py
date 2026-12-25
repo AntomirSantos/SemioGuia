@@ -86,6 +86,9 @@ class Placa:
     def chamada(self, x, y, ls, alvo, ancora='start', cor=NAN, tam=12.4, peso=700, saida=None, corl=NAN, ponto=1.9, halo=False):
         """rótulo com fio até o ponto da imagem"""
         self.linhas(x, y, ls, tam, cor, peso, ancora, halo=halo); w = max(largura(l, tam, peso) for l in ls); ym = y - tam * .32 + (len(ls) - 1) * tam * .59; sx = saida[0] if saida else (x + w + 5 if ancora == 'start' and alvo[0] > x + w else x - 5 if ancora == 'start' else x - w - 5 if ancora == 'end' and alvo[0] < x - w else x + 5 if ancora == 'end' else x); sy = saida[1] if saida else ym
+        if not saida:      # o fio nunca passa por cima do próprio nome: se passaria, sai da borda mais próxima do alvo
+            x0 = x if ancora == 'start' else x - w / 2 if ancora == 'middle' else x - w; bx = (x0, y - tam * .74, x0 + w, y + tam * .22 + (len(ls) - 1) * tam * 1.18); t_ = np.linspace(0, 1, 60)[:, None]; q_ = np.array([sx, sy]) + (np.array(alvo[:2], float) - [sx, sy]) * t_
+            if ((q_[:, 0] > bx[0]) & (q_[:, 0] < bx[2]) & (q_[:, 1] > bx[1]) & (q_[:, 1] < bx[3])).any(): sx, sy = min(max(alvo[0], bx[0] - 4), bx[2] + 4), min(max(alvo[1], bx[1] - 3), bx[3] + 3)
         self.traco([(sx, sy), alvo], corl, .9); self.b.append(f'<circle cx="{alvo[0]:.1f}" cy="{alvo[1]:.1f}" r="{ponto}" fill="{corl}"/>'); return self
     def livre(self, s): self.b.append(s); return self
     def confere(self):
@@ -95,4 +98,4 @@ class Placa:
                 if min(a[2], b[2]) - max(a[0], b[0]) > 1 and min(a[3], b[3]) - max(a[1], b[1]) > 1: ruim.append(f'encosta: {a[4]} x {b[4]}')
         return ruim
     def salva(self, pasta='/home/user/SemioGuia/livro/figuras'):
-        r = self.confere(); open(f'{pasta}/{self.nome}.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 {self.w} {self.h}" width="{self.w}" height="{self.h}">' + ''.join(self.b) + '</svg>\n'); print(self.nome, f'{self.w}x{self.h}', self.kb, 'KB', 'OK' if not r else r)
+        r = self.confere(); open(f'{pasta}/{self.nome}.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 {self.w} {self.h}" width="{self.w}" height="{self.h}">' + ''.join(self.b) + '</svg>\n'); import tapa; r = r + [' '.join(q) for q in tapa.confere(f'{pasta}/{self.nome}.svg', False)[1]]; print(self.nome, f'{self.w}x{self.h}', self.kb, 'KB', 'OK' if not r else r)

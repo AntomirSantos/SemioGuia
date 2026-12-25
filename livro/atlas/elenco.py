@@ -130,6 +130,11 @@ def cena_(W, H, centro, az, el, larg, semente=7): r, u = olha(az, el); return Pa
 def pousa(d, l, alvo, fora, dedos_para, antebraco, folga=16., flex=14, polegar=(14, 10, 8, 0), abre=2, ponta=False, braco=None):
     """encosta a palma (ou as polpas dos dedos) do examinador em 'alvo'; 'fora' é a normal da pele do paciente; 'dedos_para' a direção dos dedos"""
     n = G(fora, float); n /= np.linalg.norm(n); f = G(dedos_para, float); f = f - (f @ n) * n * (0 if ponta else 1); f /= np.linalg.norm(f); a = G(antebraco, float)
+    import articula as AR
+    if AR.CORRIGE:
+        r_ = np.cross(f, -n) if l == 'R' else np.cross(-n, f); u_ = a / np.linalg.norm(a); fl_, dv_ = np.degrees(np.arctan2(u_ @ n, u_ @ f)), np.degrees(np.arctan2(-(u_ @ r_), u_ @ f))
+        if not (AR.LIM['flexao'][0] <= fl_ <= AR.LIM['flexao'][1] and AR.LIM['desvio'][0] <= dv_ <= AR.LIM['desvio'][1]):
+            a1 = AR.ante_bom(f, -n, l, a); print('  CORRIGIDO antebraço', l, 'flexao', round(float(fl_)), 'desvio', round(float(dv_)), 'gira', round(float(np.degrees(np.arccos(np.clip(a1 @ u_, -1, 1)))))); braco = a1 if braco is not None and G(braco, float) @ u_ / np.linalg.norm(braco) > .95 else braco; a = a1
     membro(d, l, braco=(0, .2, -1) if braco is None else braco, antebraco=a); mao(d, l, f, -n); dedos(d, l, flex, polegar, abre=abre); d.base = (d.base[0], np.zeros(3)); d.T = None
     c = .5 * (d.junta(f'indicador3.{l}', True) + d.junta(f'medio3.{l}', True)) if ponta else .45 * d.junta(f'mao.{l}') + .55 * d.junta(f'medio1.{l}'); d.base = (d.base[0], G(alvo, float) + n * folga - c); d.T = None; return d
 
@@ -176,6 +181,17 @@ def alcanca(p, l, punho, cotovelo=(0, 0, -1)):
 
 
 def toca(p, l, alvo, fora, dedos_para, cotovelo=(0, 0, -1), folga=16., flex=14, polegar=(14, 10, 8, 0), abre=2, ponta=False):
+    """sem sair do lugar, estende o braço e pousa a palma (ou as polpas) em 'alvo'. Se a pose passa do que um braço de verdade alcança, procura a mais natural com o mesmo toque. Devolve quanto faltou de braço (mm)"""
+    import articula as AR
+    k = dict(folga=folga, flex=flex, polegar=polegar, abre=abre, ponta=ponta); falta = _toca(p, l, alvo, fora, dedos_para, cotovelo, **k)
+    if not AR.CORRIGE or AR._dentro or not AR.ruim(p, l): return falta
+    n = G(fora, float); n /= np.linalg.norm(n); f = G(dedos_para, float); f /= np.linalg.norm(f); AR._dentro = True; m0 = AR.fora_do_limite(AR.mede(p, l))
+    try: r = AR.pousa_bem(p, l, alvo, n, f, cone=56, inclina=float(np.clip(f @ n, -.9, .9)) if ponta else 0., **k)
+    finally: AR._dentro = False
+    print('  CORRIGIDO', p.tipo, l, m0, '->', AR.fora_do_limite(AR.mede(p, l)) or 'natural'); return round(float(r[3]), 1)
+
+
+def _toca(p, l, alvo, fora, dedos_para, cotovelo=(0, 0, -1), folga=16., flex=14, polegar=(14, 10, 8, 0), abre=2, ponta=False):
     """sem sair do lugar, estende o braço e pousa a palma (ou as polpas) em 'alvo'. Devolve quanto faltou de braço (mm)"""
     n = G(fora, float); n /= np.linalg.norm(n); f = G(dedos_para, float); f = f - (f @ n) * n * (0 if ponta else 1); f /= np.linalg.norm(f); P_ = G(alvo, float) + n * folga; w = P_ - f * 80; falta = 0
     for _ in range(4):

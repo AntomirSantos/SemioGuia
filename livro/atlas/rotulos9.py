@@ -68,8 +68,8 @@ def f49():
     for i, (n, c, t, ls) in enumerate((('i49a', 'i49-1', 'Boca fechada', ()), ('i49b', 'i49-2', 'Boca aberta', ()))):
         x = i * 354; cab(p, x, w, t, '', PET, 20, 17); g = p.prancha(n, x, 36, w, (0, .02, 1, .885)); a = g(pts(n)['atm']); cx, cy, r = x + 163, 474, 124
         q = p.lente(c, cx, cy, r, (.5, .5), .86, a, 13)
-        if i == 0: p.chamada(x + 2, 356, ('Fossa', 'mandibular'), q((0, 11)), 'start', PET, 13.4, 900, halo=True); p.chamada(x + 326, 366, ('Disco',), q((5, 7.6)), 'end', PET, 13.4, 900, halo=True); p.chamada(x + 326, 590, ('Tecido atrás', 'do disco'), q((9, 1)), 'end', PET, 13.4, 900, halo=True); p.chamada(x + 2, 590, ('Cabeça da', 'mandíbula'), q((.4, 1)), 'start', PET, 13.4, 900, halo=True)
-        else: p.chamada(x + 2, 356, ('Eminência', 'articular'), q((-14.6, 2.6)), 'start', PET, 13.4, 900, halo=True); p.chamada(x + 326, 366, ('Conduto', 'auditivo'), q((22, 1)), 'end', PET, 13.4, 900, halo=True); p.chamada(x + 2, 590, ('A cabeça desliza', 'para a frente'), q((-14, -9)), 'start', COR, 13.4, 900, halo=True)
+        if i == 0: p.chamada(x + 2, 322, ('Fossa', 'mandibular'), q((0, 11)), 'start', PET, 13.4, 900, halo=True); p.chamada(x + 326, 366, ('Disco',), q((5, 7.6)), 'end', PET, 13.4, 900, halo=True); p.chamada(x + 326, 590, ('Tecido atrás', 'do disco'), q((9, 1)), 'end', PET, 13.4, 900, halo=True); p.chamada(x + 2, 590, ('Cabeça da', 'mandíbula'), q((.4, 1)), 'start', PET, 13.4, 900, halo=True)
+        else: p.chamada(x + 2, 322, ('Eminência', 'articular'), q((-14.6, 2.6)), 'start', PET, 13.4, 900, halo=True); p.chamada(x + 326, 366, ('Conduto', 'auditivo'), q((22, 1)), 'end', PET, 13.4, 900, halo=True); p.chamada(x + 2, 576, ('A cabeça', 'desliza para', 'a frente'), q((-14, -9)), 'start', COR, 13.4, 900, halo=True)
     p.texto(0, 632, 'Dois dedos, cerca de 1 cm à frente do trago. Sinta e escute com a boca fechada e com ela aberta.', 13.4, NAN, 700); p.salva()
 
 

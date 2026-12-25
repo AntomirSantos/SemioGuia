@@ -69,7 +69,7 @@ O recém-nascido traz reflexos de fábrica. *Devem estar lá ao nascer, e devem 
   [O sistema nervoso responde. Vai até o *5º ou 6º mês* e some sozinho.],
   [fraco ao nascer: veja tônus, postura e os outros reflexos. Ausente aos 7 meses: *normal*.])
 
-Há outros três: a *preensão* (agarra o seu dedo), a *passada* (anda quando você o segura em pé) e a *braçada*. E há a postura: braços e pernas *dobrados*, cabeça que cai quando você o levanta de bruços, e um olhar que para no *rosto humano*.
+Há outros três: a *preensão palmar* (agarra o seu dedo), a *marcha reflexa*, ou passada (anda quando você o segura em pé), e a *braçada*. E há a postura: braços e pernas *dobrados*, cabeça que cai quando você o levanta de bruços, e um olhar que para no *rosto humano*.
 
 *Nunca conclua por um reflexo só.* Um Babinski estranho ou um reflexo vivo, nessa idade, não diz nada sozinho. Quem fala é o conjunto.
 

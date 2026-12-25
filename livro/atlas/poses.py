@@ -164,7 +164,12 @@ def mao_solta(p, l, eixo, palma, ante):
     """mão e antebraço sem torção entre si (a pele do punho não se enrola): o antebraço aponta para 'ante' (do cotovelo ao punho). Só para mão solta, sem o ombro à vista"""
     from pessoa import _palma, _g, rot
     un = lambda v: G(v, float) / np.linalg.norm(v); a, n = _palma(p, l); A = un(eixo); N = G(palma, float); N = un(N - (N @ A) * A); alvo = np.stack([A, N, np.cross(A, N)], 1) @ np.stack([a, n, np.cross(a, n)], 1).T; fa, ma = 'antebraco.' + l, 'mao.' + l
-    v = un(alvo @ p.eixo(fa)); F = un(ante); x = np.cross(v, F); s = np.linalg.norm(x); Q = np.eye(3) if s < 1e-6 else rot(x / s, np.degrees(np.arctan2(s, v @ F))); p.R[fa] = _g(p, fa).T @ (Q @ alvo); p.T = None; p.R[ma] = _g(p, ma).T @ alvo; p.T = None; return p
+    v = un(alvo @ p.eixo(fa)); F = un(ante)
+    import articula as AR
+    if AR.CORRIGE:
+        r_ = np.cross(A, N) if l == 'R' else np.cross(N, A); fl_, dv_ = np.degrees(np.arctan2(-(F @ N), F @ A)), np.degrees(np.arctan2(-(F @ r_), F @ A))
+        if not (AR.LIM['flexao'][0] <= fl_ <= AR.LIM['flexao'][1] and AR.LIM['desvio'][0] <= dv_ <= AR.LIM['desvio'][1]): F0 = F; F = AR.ante_bom(A, N, l, F); print('  CORRIGIDO mão solta', l, 'flexao', round(float(fl_)), 'desvio', round(float(dv_)), 'gira', round(float(np.degrees(np.arccos(np.clip(F @ F0, -1, 1))))))
+    x = np.cross(v, F); s = np.linalg.norm(x); Q = np.eye(3) if s < 1e-6 else rot(x / s, np.degrees(np.arctan2(s, v @ F))); p.R[fa] = _g(p, fa).T @ (Q @ alvo); p.T = None; p.R[ma] = _g(p, ma).T @ alvo; p.T = None; return p
 
 
 def pinca(p, l, alvo, ponta, eixo, aberta=0., antebraco=None, braco=None, cotovelo=(0, 0, -1), resto=((34, 30, 16), (44, 38, 20), (52, 44, 22)), abre=3, frente=None, divide=.7):
