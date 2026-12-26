@@ -16,15 +16,15 @@ def de_cima(W, H, c, larg, tomba=14.):
 
 
 if q == 's66':
-    p, d = paciente(NV), medico(NV); deita(p, 3); a, n = pele_perto(p, 'torax', (74, 0, 1227), (.10, -1, 0)); c = p.ponto('torax', G([0, -100, 1262.])); S = de_cima(1000, 760, c, 560)
-    pousa(d, 'R', a, n, (-.66, .74, -.14), (-.66, .72, -.30), folga=7., flex={'indicador': (12, 10, 4), 'medio': (14, 12, 5), 'anelar': (34, 40, 20), 'minimo': (40, 46, 24)}, polegar=(-6, 6, 4, 0), abre=2, ponta=True, braco=(-.66, .72, -.30))
+    p, d = paciente(NV), medico(NV); deita(p, 3); a, n = pele_perto(p, 'torax', (74, 0, 1227), (.10, -1, 0)); c = p.ponto('torax', G([0, -100, float(os.environ.get('CZ', 1236))])); S = de_cima(1000, 760, c, float(os.environ.get('LG', 610)))
+    from i_corrige3 import dois_dedos, todo, estica, AR, med_; g_ = lambda k_, v_: float(os.environ.get(k_, v_)); AR.OLHO = None; em_pe(d, (float(a[0]) + g_('DX', 40), g_('DY', -560)), (-.30, 1), lombar=18, torax=8); dois_dedos(d, 'R', todo(p), a, n, (g_('PX', -.20), .97, g_('PZ', -.06)), polegar=((.80, .22, .56), (.90, .04, .44), (.95, -.08, .30))); estica(d, 'R'); med_(d, 'R')
     ele(S, p, ('calca',)); moveis(S, leito(p, 3)); so_antebraco(S, d, 'R', .0); S.pinta(luz=LZ_); lv = pe.livre_de(S, 0); on = lambda A: P.sobe(A[..., 2], 1120, 1150) * (np.abs(A[..., 0]) < 168) * P.sobe(1432 - A[..., 2], 0, 14)
     dentro(S, p, COR_, .80, onde=on, livre=lv); dentro(S, p, GR + [(CLAV, 'osso')], .44, onde=on, livre=lv); cena.moldura(S.F, lados='cbed', amp=.02); S.salva('i66', reduz=1000)
     L_ = [pele_perto(p, 'torax' if z < 1290 else 'torax2', (76, 0, z), (.1, -1, 0))[0] for z in (1378, 1340, 1300, 1260, 1215)]; anota('i66', apice=a, clav=L_[0], l1=L_[1], l2=L_[2], l3=L_[3], l4=L_[4], coracao=p.ponto('torax', G([10, -70, 1250.])), esterno=p.ponto('torax', G([0, -100, 1290.])), dedo=d.junta('indicador2.R'))
 
 if q == 's68':
     p, d = paciente(NV), medico(NV); deita(p, 3); a, n = pele_perto(p, 'torax', (30, 0, 1222), (.05, -1, 0)); c = p.ponto('torax', G([6, -100, 1270.])); S = de_cima(1000, 760, c, 520, 20.); f = un((-1, .30, .10)); palma = un((-.28, -1, .22))
-    membro(d, 'R', braco=(-.70, .62, -.34), antebraco=(-.70, .62, -.34)); mao(d, 'R', f, palma); dedos(d, 'R', {'indicador': (6, 8, 4), 'medio': (8, 10, 5), 'anelar': (9, 11, 5), 'minimo': (9, 12, 6)}, (-10, 2, 2, 0), abre=1); d.base = (d.base[0], np.zeros(3)); d.T = None
+    membro(d, 'R', braco=(-.70, .62, -.34), antebraco=(-.70, .62, -.34)); mao(d, 'R', f, palma); dedos(d, 'R', {'indicador': (-10, -2, 1), 'medio': (-8, 0, 2), 'anelar': (-7, 1, 2), 'minimo': (-4, 4, 3)}, (-6, -2, 0, -4), abre=6); d.base = (d.base[0], np.zeros(3)); d.T = None
     b_ = .5 * (d.junta('mao.R') + d.junta('minimo1.R')); d.base = (d.base[0], a + n * 13. - b_); d.T = None
     ele(S, p, ('calca',)); moveis(S, leito(p, 3, larg=900)); so_antebraco(S, d, 'R', .0); S.pinta(luz=LZ_); lv = pe.livre_de(S, 0); on = lambda A: P.sobe(A[..., 2], 1130, 1160) * (np.abs(A[..., 0]) < 160) * P.sobe(1432 - A[..., 2], 0, 14)
     dentro(S, p, COR_, .74, onde=on, livre=lv); cv_ = cena.malha('FJ2423')[0].mean(0); dentro(S, p, [(['FJ2423'], 'vd')], .84, desl=AT - .14 * cv_ * G([1, .925, 1]) + G([-4, -4, 0]), esc=(1.14, 1.14 * .925, 1.14), onde=on, livre=lv); dentro(S, p, [(CORON, 'arteria')], .80, onde=on, livre=lv); dentro(S, p, GR + [(CLAV, 'osso')], .40, onde=on, livre=lv); cena.moldura(S.F, lados='cbed', amp=.02); S.salva('i68', reduz=1000)

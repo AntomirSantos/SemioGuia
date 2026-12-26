@@ -6,7 +6,7 @@ from instrumentos import *
 NV = int(os.environ.get('NV', 3)); W, H = 800, 1000
 p = paciente(NV)
 for l, s in (('L', 1), ('R', -1)): membro(p, l, coxa=(s * .13, -1, -.02), perna=(s * .02, .03, -1), pe=(s * .16, -1, -.30))
-membro(p, 'L', braco=(.42, -.74, -.50), antebraco=(.16, -1, -.02)); mao(p, 'L', (.12, -1, -.03), (0, -.05, 1)); dedos(p, 'L', 20, (8, 8, 8, 0), abre=3)
+membro(p, 'L', braco=(.42, -.74, -.50), antebraco=(.16, -1, -.02)); mao(p, 'L', (.10, -1, -.03), (-.50, -.05, .87)); dedos(p, 'L', {'indicador': (0, 10, 6), 'medio': (4, 14, 8), 'anelar': (8, 18, 10), 'minimo': (12, 22, 12)}, (2, 3, 5, 0), abre=2)
 membro(p, 'R', braco=(-.30, -.10, -1), antebraco=(.28, -.95, -.28)); mao(p, 'R', (.22, -1, -.22), (.25, -.1, -1)); dedos(p, 'R', 16, (6, 6, 6, 0)); chao(p)
 cot, pun, qua, omb = p.junta('antebraco.L'), p.junta('mao.L'), p.junta('coxa.L'), p.junta('braco.L'); ass = qua[2] - 88; mesa = min(cot[2], pun[2]) - 42; v, _ = p.pele(); d_ant = (pun - cot) / np.linalg.norm(pun - cot); alvo = cot + d_ant * 14 + G([-10, 0, 0]); m = np.hypot(v[:, 0] - alvo[0], v[:, 1] - alvo[1]) < 13; fossa = v[m][v[m][:, 2].argmax()]; print('cot', cot.round(), 'pun', pun.round(), 'fossa', fossa.round(), 'mesa', round(mesa))
 S = cena_(W, H, (143, -273, 868), 50, 11, 748); cam = veste_personagem(p, ('calca',)); veste(cam, p, 'manguito', anel_membro(p, 'braco.L', .27, .78, 6.5)); cam.fecha(); S.pessoa(p, cam, tecido=lambda n: 'manguito' if n == 'manguito' else 'calca_ele' if n == 'calca' else None)

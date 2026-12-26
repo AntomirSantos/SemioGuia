@@ -118,19 +118,24 @@ def apoia_punho(d, l, p, lp, recuo=30, m=.55, cone=30, alto=0.):
     mao_em(d, l, sp, b, fo, V - m * T, cone=cone, ini=(-6., 6., 4.), lim=(80, 92, 56), po=(4, 6, 6, 0), abre=2, polegar=((.40, .55, .74), (.62, .10, .78), (.70, -.20, .68))); return pr
 
 
+def solta_lado(p, l, ang=0.):
+    """deitado: o braço que não está sendo examinado descansa ao lado do corpo, com a mão pousada na maca, sem entrar na coxa nem no colchão"""
+    from i_corrige2 import ao_lado; ao_lado(p, l)
+
+
 def c2b():
     """palpação: a palma direita aberta no meio do abdome, cotovelo baixo; a outra mão solta ao lado do corpo"""
-    p, d = paciente(NV), medico(NV); deita(p, 8); S = lado_direito(640, 640, E_('LG', 1720), E_('CX', -110), 930, 14); AR.olha(S); fr = (E_('FX', -.42), .90); em_pe(d, (E_('DX', 120), E_('DY', -500)), fr, lombar=E_('LO', 20), torax=12, pescoco=2, cabeca=8, gira=E_('GI', 0)); sp = todo(p)
+    p, d = paciente(NV), medico(NV); deita(p, 4); solta_lado(p, 'L', 4); S = lado_direito(640, 640, E_('LG', 1720), E_('CX', -110), 930, 14); AR.olha(S); fr = (E_('FX', -.42), .90); em_pe(d, (E_('DX', 120), E_('DY', -500)), fr, lombar=E_('LO', 20), torax=12, pescoco=2, cabeca=8, gira=E_('GI', 0)); sp = todo(p)
     a, _ = pele_perto(p, 'lombar', (E_('X1', -10), 0, E_('Z1', 1050)), (0, -1, 0)); n = plano_(p, a); mao_em(d, 'R', sp, a, n, un((E_('PX', -.75), .66, 0)), cone=28, polegar=POLG, **PALMA); med_(d, 'L', 'R')
     if ME: return
-    ele(S, p, ('calca',)); moveis(S, leito(p, 8) + sapatos(d)); dr(S, d, grosso=1.4, barra=640., **QK); S.pinta(luz=LZ_); S.salva('i2b' + SUF, reduz=640)
+    ele(S, p, ('calca',)); moveis(S, leito(p, 4) + sapatos(d)); dr(S, d, grosso=1.4, barra=640., **QK); S.pinta(luz=LZ_); S.salva('i2b' + SUF, reduz=640)
 
 
 def c18(zoom=False):
     """o pulso e a ponta do coração ao mesmo tempo: a mão esquerda firma o estetoscópio no ápice, a direita segura o punho levantado do paciente"""
     from tronco import cart
-    p, d = paciente(NV), medico(NV); AN = E_('AN_', 6); deita(p, AN); S = lado_direito(1100, 800, E_('LG', 1540), E_('CX', -200), E_('CZ', 1075), E_('EL', 20), 0); AR.olha(S); AR.BAIXO = E_('BX_', .35); GR_ = [(costelas(10) + ESTERNO, 'osso'), (cart(10), 'cartilagem')]
-    ergue_punho(p, 'R', (.90, -.30, -.10), un((E_('AX', .76), E_('AY', .32), E_('AZ', .66))), (0, 1, .12)); FR = E_('FRENTE', 1); fr = (E_('FX', 0 if FR else -.75), 1 if FR else .66); em_pe(d, (E_('DX', -160 if FR else 150), E_('DY', -520 if FR else -470)), fr, lombar=E_('LO', 20), torax=12, pescoco=4, cabeca=14, gira=E_('GI', 0))
+    p, d = paciente(NV), medico(NV); AN = E_('AN_', 6); deita(p, AN); solta_lado(p, 'L', AN); S = lado_direito(1100, 800, E_('LG', 1620), E_('CX', -200), E_('CZ', 1112), E_('EL', 20), 0); AR.olha(S); AR.BAIXO = E_('BX_', .35); GR_ = [(costelas(10) + ESTERNO, 'osso'), (cart(10), 'cartilagem')]
+    ergue_punho(p, 'R', (.90, -.30, -.10), un((E_('AX', .76), E_('AY', .32), E_('AZ', .66))), (0, 1, .12)); FR = E_('FRENTE', 1); fr = (E_('FX', 0 if FR else -.75), 1 if FR else .66); em_pe(d, (E_('DX', -160 if FR else 150), E_('DY', -520 if FR else -470)), fr, lombar=E_('LO', 20), torax=12, pescoco=E_('PE_', -12), cabeca=E_('CA_', -9), gira=E_('GI', 0))
     a, n = pele_perto(p, 'torax', (82, 0, 1207), (.10, -1, 0)); n = plano_(p, a, 40.); u = un((E_('UX', .50 if FR else -.60), .80, 0)); AR.pousa_bem(d, 'L' if FR else 'R', a + n * 24 - u * 4, n, u, cone=36, folga=14., flex=(16, 24, 14), polegar=(12, 12, 8, 0), abre=1, ponta=True)
     pr = apoia_punho(d, 'R', p, 'R', E_('RE', 64), E_('M', .55), alto=E_('ALT', 8)) if FR else pega_pulso(d, 'L', p, 'R', E_('RE', 44), E_('TV', .20)); med_(d, 'L', 'R'); med_(p, 'R')
     if ME: return
@@ -146,7 +151,7 @@ def c18z(): c18(True)
 
 def c21():
     """contar a respiração sem avisar: os dedos no pulso e os olhos no tórax"""
-    p, d = paciente(NV), medico(NV); AN = 38; deita(p, AN); S = lado_direito(1100, 800, E_('LG', 1740), E_('CX', -100), E_('CZ', 1112), E_('EL', 14), 0); AR.olha(S)
+    p, d = paciente(NV), medico(NV); AN = 38; deita(p, AN); solta_lado(p, 'L', AN); S = lado_direito(1100, 800, E_('LG', 1740), E_('CX', -100), E_('CZ', 1112), E_('EL', 14), 0); AR.olha(S)
     ergue_punho(p, 'R', (E_('BX', .60), -.30, E_('BZ', -.74)), un((E_('AX', .84), E_('AY', .34), E_('AZ', .40))), (0, 1, .12), {'indicador': (-10, 1, 3), 'medio': (-6, 4, 4), 'anelar': (-2, 8, 6), 'minimo': (3, 12, 8)}, 5); em_pe(d, (E_('DX', 200), E_('DY', -510)), (E_('FX', -.60), .80), lombar=E_('LO', 12), torax=8, pescoco=4, cabeca=6, gira=E_('GI', 14)); l = 'L'
     pr = pega_pulso(d, l, p, 'R', E_('RE', 44), E_('TV', .20)); med_(d, 'L', 'R'); med_(p, 'R')
     if ME: return

@@ -139,7 +139,7 @@ def _trac(p, q, cor=COR, esp=2.6, d='9 6'): p.livre('<polyline points="' + ' '.j
 
 def f66():
     p = Placa(680, 516, 'fig-16-1'); g = p.prancha('i66', 0, 0, 680, (0, .01, 1, .99)); k = pts('i66'); q = lambda n: g(k[n]); _trac(p, [q(n) for n in ('clav', 'l1', 'l2', 'l3', 'l4')])
-    cartao(p, 662, 150, ('Linha', 'hemiclavicular', 'esquerda'), q('l2'), 'end', COR, 15); cartao(p, 20, 150, ('Esterno',), q('esterno'), 'start', PET, 15); cartao(p, 20, 420, ('Ápice do coração,', 'no 5º espaço intercostal'), q('apice'), 'start', PET, 15); cartao(p, 662, 470, ('Uma ou duas polpas', 'digitais é o normal'), None, 'end', NAN, 14.6); p.salva()
+    cartao(p, 662, 150, ('Linha', 'hemiclavicular', 'esquerda'), q('l2'), 'end', COR, 15); cartao(p, 20, 150, ('Esterno',), q('esterno'), 'start', PET, 15); cartao(p, 20, 262, ('Ápice do coração,', 'no 5º espaço', 'intercostal'), q('apice'), 'start', PET, 15); cartao(p, 662, 470, ('Uma ou duas polpas', 'digitais é o normal'), None, 'end', NAN, 14.6); p.salva()
 
 
 def f68():

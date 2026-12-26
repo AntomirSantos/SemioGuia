@@ -67,17 +67,9 @@ def marcha1():
             a, b = g(k['quaL']), g(k['quaR']); d = ((b[0] - a[0]), (b[1] - a[1])); m = ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2 - 7); q = d[1] / d[0]; e = 40; p.traco([(m[0] - e, m[1] - q * e), (m[0] + e + 8, m[1] - q * e)], c, 1.8, trac='5 3.6'); p.traco([(m[0] - e, m[1] - q * e), (m[0] + e, m[1] + q * e)], CREME, 5.4); p.traco([(m[0] - e, m[1] - q * e), (m[0] + e, m[1] + q * e)], COR, 3); p.seta([(m[0] + e + 16, m[1] - q * e), (m[0] + e + 16, m[1] - q * e + 34)], COR, 3.4, cab=12)
     p.salva()
 def marcha2():
-    p = Placa(680, 372, 'marcha-e-sinais-meningeos-2'); w, X = 332, 348; hb, hk = w * 470 / 900, w * 640 / 900; base = 292
-    p.titulo(0, 15, w, 'Brudzinski: por cima', PET); p.titulo(X, 15, w, 'Kernig: por baixo', COR)
-    g = p.prancha('mening-brudzinski', 0, base - hb, w, corte=(0, 0, 1, 1)); k = pts('mening-brudzinski'); a = g(k['cabeca']); j = g(k['joe'])
-    p.linhas(2, 66, ('1. você flete', 'o pescoço'), 14.6, COR, 900); p.bezier((a[0] - 40, a[1] - 12), (a[0] - 34, a[1] - 42), (a[0] - 14, a[1] - 52), (a[0] + 8, a[1] - 50), COR, 3.2); p.seta([(a[0] + 4, a[1] - 50.4), (a[0] + 22, a[1] - 46)], COR, 3.2, cab=12)
-    p.linhas(w - 2, 66, ('2. quadris e joelhos', 'fletem sozinhos'), 14.6, PET, 900, 'end'); p.seta([(j[0] + 6, j[1] - 8), (j[0] + 6, j[1] - 42)], PET, 3.2, cab=12)
-    g = p.prancha('mening-kernig', X, base - hk + 2, w, corte=(0, 0, 1, 1)); k = pts('mening-kernig'); q, j, t, c = g(k['qua']), g(k['joe']), g(k['tor']), g(k['coxa'])
-    p.traco([(q[0] + 2, j[1] - 20), (q[0] + 2, j[1] - 100)], PET, 1.8, trac='5 4'); p.texto(q[0] - 30, j[1] + 26, 'coxa a 90°', 14.6, PET, 900, 'end')
-    import math
-    R = math.hypot(t[0] - j[0], t[1] - j[1]) + 58; a0 = math.degrees(math.atan2(j[1] - t[1], t[0] - j[0])); arco = [(j[0] + R * math.cos(math.radians(u)), j[1] - R * math.sin(math.radians(u))) for u in [a0 + 14 + i * (82 - a0 - 14) / 10 for i in range(11)]]; p.traco(arco[:-1], COR, 3.2); p.seta(arco[-3:], COR, 3.2, cab=12); p.texto(q[0] - 10, j[1] - 66, 'não estende', 14.6, COR, 900, 'end')
-    p.texto(c[0] + 20, c[1] - 12, 'dói', 16.5, COR, 900)
-    p.traco([(2, 330), (34, 330)], '#E2A81C', 6); p.texto(46, 328, 'A corda é a mesma: as meninges e as raízes, da nuca ao ciático.', 14.4, NAN, 900); p.texto(46, 348, 'Inflamada, ela não aceita ser esticada em nenhuma das pontas.', 14, CINZA, 600); p.salva()
+    from rotulos13 import f199; f199()
+
+
 def pulsos():
     h = 490; w = h * 600 / 1080; X = 204; p = Placa(680, 494, 'pulsos-arteriais-perifericos-1'); g = p.prancha('pulsos', X, 2, w, corte=(0, 0, 1, 1)); k = pts('pulsos')
     E = ((176, 'braquial', 'Braquial', ('na fossa cubital',)), (236, 'radial', 'Radial', ('punho, lado do polegar',)), (296, 'ulnar', 'Ulnar', ('punho, lado do', 'dedo mínimo')), (372, 'popliteo', 'Poplíteo', ('na fossa poplítea,', 'atrás do joelho')), (446, 'pedioso', 'Pedioso', ('no dorso do pé;', 'varra o pé inteiro')))

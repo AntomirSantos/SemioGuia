@@ -71,7 +71,8 @@ def esforco(p, fundo=7.5, peito=.25, prega=True):
 
 def s83():
     W = H = 1000; p = paciente(3); afina(p, {'braco': .86, 'antebraco': .90}); seca_peito(p); fu, mu = esforco(p, 8., .75); D = dir_((0, -1)); na_cadeira(p, (0, 0), (0, -1), abre=.24, incl=24., pescoco=-12., cabeca=-8.)
-    for l, s in (('L', 1), ('R', -1)): a = .10 * p.junta(f'coxa.{l}') + .90 * p.junta(f'perna.{l}'); toca(p, l, a + G([0, 0, 64]) + D(s * 4, 0, 0), (0, 0, 1), D(s * .30, -1, -.25), D(s * 1., .2, -.2), folga=15., flex=24, polegar=(8, 8, 8, 0))
+    from i_corrige3 import na_coxa
+    for l in 'LR': na_coxa(p, l, ('calca',), .84)
     c = p.ponto('torax', G([0, -20, 1290.])); S = cena_(W, H, (c[0] - 20, c[1] - 90, c[2] - 60), 36, 5, 960); idoso(S, p, ('calca',), mais=maos.soma(campo(p, fu, '#8A5242', .40)), oculos=True); S.pinta(luz=LZ_); cena.moldura(S.F, lados='b', amp=.03); S.salva('i83', reduz=int(W * ESC))
     q = lambda o, r: p.ponto(o, G(r, float)); anota('i83', alvo=q('torax2', (20, -60, 1392)), mao=p.junta('medio1.L'), nariz=q('cabeca', (20, -128, 1548)))
 
@@ -119,7 +120,8 @@ def s92():
     from instrumentos import peca_esteto, curva
     W, H = 1000, 1000; p = paciente(3); de_pe(p, .26); S = cena_(W, H, (0, 60, 1336), 180, 3, 640); ele(S, p, ('calca',), oculos=True); pv, fv_ = p.pele(); nn = gente.normais(pv, fv_); zt = float(corpo(cena.malha(_vert('tenth'))[0])[:, 2].mean())
     x0, z0 = 88., zt + 22; m = (np.abs(pv[:, 0] - x0) < 6) & (np.abs(pv[:, 2] - z0) < 6) & (pv[:, 1] > 20); a = pv[m][pv[m, 1].argmax()]; k = (np.linalg.norm(pv - a, axis=1) < 40) & (nn[:, 1] > .1); n = nn[k].mean(0); n /= np.linalg.norm(n); d = medico(3)
-    ab = G([-.62, -.50, .60]); pousa(d, 'L', a + n * 24 + G([6, 0, -6]), n, (-.42, -.1, .90), ab, folga=14, flex=(16, 24, 14), polegar=(12, 12, 8, 0), abre=1, braco=ab, ponta=True)
+    g_ = lambda k_, v_: float(os.environ.get(k_, v_)); un_ = lambda v: G(v, float) / np.linalg.norm(v); ante = un_((g_('AX', -.74), g_('AY', -.40), g_('AZ', .54))); ante = un_(ante - (ante @ n + .16) * n); para = un_(ante - (ante @ n) * n)
+    pousa(d, 'L', a + n * 23 + para * 5, n, para, ante, folga=8, flex={'indicador': (2, 8, 5), 'medio': (3, 9, 6), 'anelar': (8, 14, 8), 'minimo': (12, 18, 10)}, polegar=(6, 8, 8, -4), abre=5, ponta=True, braco=ante)
     c = a + n * 11; S.objeto('esteto', [(f'e{i}', v, f) for i, (mt, (v, f)) in enumerate(peca_esteto(a, n))], None, 'metal'); u = G([1., 0, -.25]); S.objeto('tubo', [('t', *curva([c + n * 10, c + n * 30 + u * 24, c + n * 34 + u * 90 + G([0, 0, -40.]), c + n * 40 + u * 190 + G([0, 0, -30.]), c + n * 50 + u * 330 + G([0, 0, 30.])], 6.2))], None, 'esteto')
     so_antebraco(S, d, 'L', .0, **QK); S.pinta(luz=LZ_)
     it = [(n_, 'pulm_t', leva_por(p, 'torax', v), f) for n_, v, f in pulmoes_()]; lv, A = interno(S, p, it, .55, linha=.7); interno(S, p, [(costelas(12), 'osso'), (VERT, 'osso'), (DISCO, 'cartilagem')], .40, desl=AT, esc=EY, livre=(lv, A), linha=.7); interno(S, p, [(ESCAP, 'osso')], .62, desl=AT, esc=EY, livre=(lv, A), linha=1.); cena.moldura(S.F, lados='bed', amp=.03); S.salva('i92', reduz=int(W * ESC))
@@ -171,7 +173,7 @@ def s86(q):
     W, H = 1240, 430; p = paciente(3); v = p.v0.astype(float); deita(p); base = p.pele()[0]; S0 = (W, H, (-160, 0, 0), 90, 0, 1120); bx = 1 - P.sobe(braços(p), .05, .3); f_ = 1 - P.sobe(v[:, 1], 10, 70)
     to = np.exp(-((v[:, 2] - 1290) / 92.) ** 2) * (1 - P.sobe(np.abs(v[:, 0]), 110, 170)) * f_ * bx; ba = np.exp(-(np.abs(v[:, 2] - 1035) / 92.) ** 2.6) * (1 - P.sobe(np.abs(v[:, 0]), 96, 165)) * f_ * bx
     p.v0 = (v - G([0, 1, 0]) * (20 * to + (24 if q == 'a' else -34) * ba)[:, None]).astype(p.v0.dtype); p.T = None; cz = float(p.junta('torax')[2]); cx = float(p.junta('lombar')[0]) - 130
-    for l, s in (('L', 1), ('R', -1)): membro(p, l, braco=G([.62, s * .74, -.18]), antebraco=G([1, s * .10, -.02]))
+    from i_corrige2 import ao_lado; ao_lado(p)
     S = cena_(W, H, (cx, 0, cz + 6), 0, 6, 1080); ele(S, p, ('calca',), oculos=True); moveis(S, leito(p, 0, x0=-930, x1=930)); S.pinta(luz=LZ_); cena.moldura(S.F, lados='bed', amp=.03); S.salva('i86' + q, reduz=int(W * ESC))
     xs = np.linspace(cx - 330, cx + 250, 60); lin = []
     for x in xs: m = (np.abs(base[:, 0] - x) < 5) & (np.abs(base[:, 1]) < 90); lin.append([float(t) for t in S.vi.pixel(base[m][base[m, 2].argmax()])[:2] / G([S.W, S.H])]) if m.any() else None

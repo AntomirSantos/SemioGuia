@@ -65,7 +65,7 @@ class Palco:
         return LZ.tom_do_render(bpy, sc, s.vi, amostras)
 
     def salva(s, nome, reduz=900):
-        c = nome if '/' in nome else os.path.join(PL, nome + '.png'); im = acaba(s.F, c, reduz=reduz); grava_camera(c, s.vi); print(os.path.basename(c), im.shape[1], im.shape[0], round(time.time() - s.t0, 1), 's', flush=True); return im
+        c = nome if '/' in nome else os.path.join(PL, nome + os.environ.get('SUFP', '') + '.png'); im = acaba(s.F, c, reduz=reduz); grava_camera(c, s.vi); print(os.path.basename(c), im.shape[1], im.shape[0], round(time.time() - s.t0, 1), 's', flush=True); return im
 
 
 def leva_osso(p, X, osso='cabeca'):

@@ -39,7 +39,7 @@ def senta(p, fr, **k):
 def s201(q):
     W, H = 500, 930; S = cena_(W, H, (dict(a=0, b=62, c=0, d=0)[q], 0, 640), 0, 11, 848); k = {}; pec = []; lin = {}
     if q == 'a':
-        p = paciente(NV); z, D = senta(p, (.10, -1), incl=-3, abre=.17, cabeca=2); print('colo', [mao_no_colo(p, l, D, .74) for l in 'LR']); ele(S, p, ('camiseta', 'calca'), tecido=tec('camisa_az', 'calca_ele')); fr = (.10, -1)
+        p = paciente(NV); z, D = senta(p, (.10, -1), incl=-3, abre=.17, cabeca=2); [__import__('i_corrige3').na_coxa(p, l, ('calca',), .74) for l in 'LR']; ele(S, p, ('camiseta', 'calca'), tecido=tec('camisa_az', 'calca_ele')); fr = (.10, -1)
     if q == 'b':
         p = mulher(NV); bravo(p, .55); fr = (.72, -1); z, D = senta(p, fr, incl=2, abre=.05, gira=0, cruza=0); p.dobra('pescoco', ('z', -8)); p.dobra('cabeca', ('z', -12))
         cruza_bracos(p, D); ela(S, p, ('camiseta', 'legging'), olhar=(-24, 0), tecido=tec('blusa_v', 'calca_g'))
@@ -50,7 +50,7 @@ def s201(q):
     if q == 'd':
         p = mulher(NV); [(EX.move(p, (x0 * 25, 1465.5), (10, 8), (x0 * 3., .8, 4.4)), EX.move(p, (x0 * 38, 1480), (14, 12), (0, -2., 2.4)), EX.move(p, (x0 * 38, 1553), (17, 12), (0, 0, 3.6)), EX.move(p, (x0 * 12, 1553), (13, 10), (0, 0, 1.)), EX.palpebra(p, 'L' if x0 > 0 else 'R', fecha=0., abre=.8)) for x0 in (-1, 1)]; cabelo_da_moca((.13, .040, .014), (.60, .25, .095), ['#EDBE92', '#C67E4C', '#8E4A28', '#57291A', '#33170F'], '#B4643F', '#5A2A18'); fr = (-.10, -1); z, D = senta(p, fr, incl=12, abre=.07, pescoco=-6, cabeca=-6); leva_a(p, 0, -120)
         for l, s, br, an in (('L', 1, (.44, -.36, -.72), (.30, -.52, 1)), ('R', -1, (-.34, -.46, -.80), (-.36, -.80, .62))): membro(p, l, braco=D(*br), antebraco=D(*an)); e = un(p.junta('mao.' + l) - p.junta('antebraco.' + l)); mao(p, l, un(e + D(-s * .12, 0, .3)), D(-s * .55, -.80, .1)); dedos(p, l, {'indicador': (-6, 2, 4), 'medio': (-2, 5, 5), 'anelar': (2, 8, 6), 'minimo': (4, 10, 6)}, (2, 4, 4, -8), abre=-2)
-        B3.abre(p, 5.); k['mais'] = B3.pinta_mucosa(p); ela(S, p, ('regata', 'legging'), tecido=tec('blusa_f', 'calca_v'), **k); S.objeto('dentes', *B3.dentes(p), 'dente')
+        B3.abre(p, 3.); k['mais'] = B3.pinta_mucosa(p); ela(S, p, ('regata', 'legging'), tecido=tec('blusa_f', 'calca_v'), **k)
         T = np.linspace(-1.42, 1.42, 23)      # colar, pulseiras e brincos
         cor = ('conta', 'conta_v', 'conta_r')
         for i, a in enumerate(T): r = na_frente(p, G([np.sin(a) * 71, -46, 1392 - 104 * np.cos(a) ** 1.15])); pec.append((cor[i % 3], esfera_(p.ponto('torax2', r), 8.2)))
@@ -124,8 +124,8 @@ def s202(q):
         W, H = 660, 640; S = cena_(W, H, (0, 0, 645), 0, 6, 1520); f1 = (1, -.62); X = 430
         if q == 'b': p = paciente(NV); z = na_cadeira(p, (-X + 20, 40), f1, incl=9, gira=0, cabeca=2); D = dir_(f1); p.dobra('cabeca', ('z', 16)); B3.abre(p, 7.); k['mais'] = B3.pinta_mucosa(p); braco_(p, 'L', D, (.22, -.42, -1), (-.10, -1, .46), (-.05, -.80, .55), (-.30, -.20, 1), {'indicador': (4, 10, 6), 'medio': (8, 14, 8), 'anelar': (14, 20, 10), 'minimo': (16, 22, 10)}, (4, 6, 6, -10), abre=-3); mao_na_coxa(p, 'R', D); ele(S, p, ('camiseta', 'calca'), oculos=False, olhar=(12, 0), cor_cab='cab_preto', tecido=tec('camisa_az', 'calca_g'), **k); S.objeto('dentes', *B3.dentes(p), 'dente')
         else:
-            p = mulher(NV); bravo(p, 1.); z = na_cadeira(p, (-X + 20, 40), f1, incl=4, gira=0, cabeca=3); D = dir_(f1); p.dobra('cabeca', ('z', 14), ('y', 7)); qx = p.ponto('cabeca', G([-5, -124, 1424.])); print('queixo', qx.round(), toca(p, 'R', qx, un(D(-.10, -.75, -.65)), un(D(.45, .10, .9)), un(D(-.35, -.45, -.85)), folga=15, flex={'indicador': (30, 40, 20), 'medio': (52, 62, 30), 'anelar': (58, 66, 32), 'minimo': (60, 68, 34)}, polegar=(10, 12, 10, -6)))
-            mao_no_colo(p, 'L', D, .66); ela(S, p, ('camiseta', 'legging'), olhar=(12, 0))
+            p = mulher(NV); z = na_cadeira(p, (-X + 20, 40), f1, incl=4, gira=0, cabeca=3); D = dir_(f1); p.dobra('cabeca', ('z', 14), ('y', 7)); qx = p.ponto('cabeca', G([-5, -124, 1424.])); print('queixo', qx.round(), __import__('articula').pousa_bem(p, 'R', qx, un(D(-.35, -.62, -.70)), un(D(.52, -.10, .85)), cone=44, passo=11, ponta=True, folga=4, flex={'indicador': (12, 22, 12), 'medio': (30, 44, 22), 'anelar': (40, 52, 26), 'minimo': (46, 56, 28)}, polegar=(8, 10, 8, -4), abre=4))
+            __import__('i_corrige3').na_coxa(p, 'L', ('legging',), .66); ela(S, p, ('camiseta', 'legging'), olhar=(12, 0))
         moveis(S, cadeira(-X + 20, 40, z, frente=(*f1, 0)) + cadeira(X, 40, z, frente=(-1, -.62, 0)) + sapatos(p)); S.pinta(luz=LZ_, amostras=16); chao_som(S, [p], [(x + a, 40 + b, 60) for x in (-X + 20, X) for a in (-180, 180) for b in (-180, 180)])
     S.salva('i202' + q, reduz=int(W * ESC)); anota('i202' + q, rosto=p.ponto('cabeca', G([0, -120, 1540.])), cadeira=G([X, 40, 460.]))
 

@@ -11,10 +11,10 @@ def f114(): p = Placa(680, 680, 'abertura-07'); p.imagem(PL + 'i114.png', 0, 0, 
 
 def f116():
     p = Placa(680, 752, 'fig-28-2'); w = 326
-    for i, (q, t, ls, c, f) in enumerate((('a', 'Femoral', ('No meio do caminho entre o púbis', 'e a ponta do osso da bacia'), (0, .08, 1, .92), 'eias'), ('b', 'Poplíteo', ('Joelho meio dobrado, as duas mãos', 'abraçam e os dedos vão ao fundo'), (0, .16, 1, 1), ''), ('c', 'Tibial posterior', ('Atrás do maléolo medial, no meio', 'do caminho até o tendão calcâneo'), (0, .08, 1, .92), ''), ('d', 'Pedioso', ('No dorso do pé. Ele muda de lugar:', 'varra o dorso inteiro'), (0, .02, 1, .86), ''))):
+    for i, (q, t, ls, c, f) in enumerate((('a', 'Femoral', ('No meio do caminho entre o púbis', 'e a ponta do osso da bacia'), (0, .08, 1, .92), 'eias'), ('b', 'Poplíteo', ('Visto por trás, joelho meio dobrado: as', 'duas mãos abraçam, os dedos vão ao fundo'), (0, .08, 1, .92), ''), ('c', 'Tibial posterior', ('Atrás do maléolo medial, no meio', 'do caminho até o tendão calcâneo'), (0, .08, 1, .92), ''), ('d', 'Pedioso', ('No dorso do pé. Ele muda de lugar:', 'varra o dorso inteiro'), (0, .02, 1, .86), ''))):
         x = (i % 2) * 354; y = 20 + (i // 2) * 376; g, yf = quadro(p, 'i116' + q, x, y, w, t, ls, c, PET, 17, 14); k = pts('i116' + q); L = lambda X, Y, ls_, A, an='start', c_=PET: cartao(p, x + X, y + Y, ls_, A, an, c_, 12.8)
         if q == 'a': L(10, 40, ('Espinha ilíaca', 'anterossuperior'), g(k['eias']), 'start'); L(316, 40, ('Púbis',), g(k['pubis']), 'end'); L(316, 262, ('Artéria femoral',), g(k['art']), 'end', COR) if False else None
-        if q == 'b': L(10, 36, ('Artéria poplítea',), (g(k['fossa'])[0] - 58, g(k['fossa'])[1] + 2), 'start', COR)
+        if q == 'b': L(10, 36, ('Artéria poplítea',), (g(k['fossa'])[0] - 13, g(k['fossa'])[1] - 54), 'start', COR)
         if q == 'c': L(10, 40, ('Artéria tibial', 'posterior'), g(k['art']), 'start', COR); L(10, 176, ('Maléolo', 'medial'), g(k['mal']), 'start'); L(316, 40, ('Tendão', 'calcâneo'), g(k['calc']), 'end')
         if q == 'd': L(316, 60, ('Artéria dorsal', 'do pé (pediosa)'), g(k['art']), 'end', COR)
     p.salva()
@@ -226,7 +226,7 @@ def f156():
     p = Placa(680, 700, 'fig-36-4')
     for i, (q, t, ls) in enumerate((('a', 'Teste de McMurray', ('Dobre o joelho todo, gire o pé e estique', 'devagar, com o dedo na linha articular')), ('b', 'Teste de Appley', ('De bruços, joelho a 90°: aperte o pé', 'contra a mesa e gire')), ('c', 'Teste de Steinmann', ()))):
         x = 354 * (i % 2); y = 20 + (i // 2) * 330; g, yf = quadro(p, 'i156' + q, x, y, 326, t, ls, (0, .0, 1, .985), PET, 16.4, 13.8); k = {n: np.array(g(v)) for n, v in pts('i156' + q).items()}
-        if q == 'c': a = k['dedos']; arco3(p, a + np.array([70, 34]), a + np.array([34, 52]), a + np.array([-10, 26]))
+        if q == 'c': a = k['pe']; arco3(p, a + np.array([-46, -40]), a + np.array([4, -18]), a + np.array([54, -40]))
     p.titulo(354, 350, 326, 'O que cada giro testa', PET, None, 16.4) if False else cab(p, 354, 326, 'O que cada giro testa', '', PET, 350, 16.4); p.linhas(354, 384, ('Sentado, pernas soltas a 90°. Gire o pé para', 'fora e para dentro.'), 13.8, NAN, 700); p.linhas(354, 436, ('Pé para fora: menisco medial.', 'Pé para dentro: menisco lateral.'), 14.4, COR, 900); p.linhas(354, 488, ('Dor na linha articular, ou um ressalto sob o', 'dedo, fala a favor de lesão do menisco.'), 13.8, NAN, 700); p.linhas(354, 540, ('No Appley, repita puxando o pé: se a dor', 'alivia, é menisco. Se continua, é outra', 'estrutura do joelho.'), 13.8, NAN, 700); p.h = yf + 8; p.salva()
 
 

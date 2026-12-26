@@ -161,5 +161,20 @@ def f210():
     p, r = _tres('fig-55-1', (('i210a', 'Reflexo de Moro', ('A cabeça cai um pouco:', 'os braços abrem e fecham.', 'Some aos 5 a 6 meses.')), ('i210b', 'Preensão palmar', ('O dedo na palma:', 'o bebê agarra.')), ('i210c', 'Marcha reflexa', ('Ou passada: em pé, com o', 'apoio do examinador,', 'ele anda.'))), alt=400); p.salva()
 
 
+def f199():
+    """Brudzinski e Kernig: a mesma corda, puxada por uma ponta ou pela outra"""
+    import math
+    p = Placa(680, 372, 'marcha-e-sinais-meningeos-2'); w, X = 332, 348; p.titulo(0, 15, w, 'Brudzinski: por cima', PET); p.titulo(X, 15, w, 'Kernig: por baixo', COR); y0 = 88
+    p.linhas(2, 52, ('1. Você flete o pescoço',), 14.6, COR, 900); p.linhas(2, 71, ('2. Quadris e joelhos fletem sozinhos',), 14.6, PET, 900)
+    p.linhas(X + 2, 52, ('1. Coxa dobrada a 90°',), 14.6, PET, 900); p.linhas(X + 2, 71, ('2. Você estica o joelho: trava, com dor',), 14.6, COR, 900)
+    g = p.prancha('i199a', 0, y0, w, (0, 0, 1, .985)); k = {a: np.array(g(v)) for a, v in pts('i199a').items()}; c, j = k['cabeca'], k['joe']
+    a = [(c[0] + 31 * math.cos(math.radians(u)), c[1] + 2 - 33 * math.sin(math.radians(u))) for u in range(2, 112, 9)]; p.traco(a[:-1], COR, 3.2); p.seta(a[-3:], COR, 3.2, cab=11); p.disco((c[0] + 44, c[1] - 26), 1, 9)
+    p.seta([(j[0] + 2, j[1] - 16), (j[0] + 2, j[1] - 52)], PET, 3.2, cab=12); p.disco((j[0] - 16, j[1] - 38), 2, 9)
+    g = p.prancha('i199b', X, y0, w, (0, 0, 1, .985)); k = {a: np.array(g(v)) for a, v in pts('i199b').items()}; q, j, t = k['qua'], k['joe'], k['pe']; R = math.hypot(*(t - j)) + 9; a0 = math.degrees(math.atan2(j[1] - t[1], t[0] - j[0]))
+    a = [(j[0] + R * math.cos(math.radians(u)), j[1] - R * math.sin(math.radians(u))) for u in np.linspace(a0 - 10, 88, 12)]; p.traco(a[:-1], COR, 3.2, trac='5 4'); p.seta(a[-2:], COR, 3.2, cab=11); u = math.radians(.5 * (a0 + 86)); p.disco((j[0] + (R - 20) * math.cos(u), j[1] - (R - 20) * math.sin(u)), 2, 9)
+    p.disco((q[0] - 32, .5 * (q[1] + j[1]) + 4), 1, 9)
+    yb = y0 + p.ult[3] + 26; p.traco([(2, yb - 5), (34, yb - 5)], '#E2A81C', 6); p.texto(46, yb, 'A corda é a mesma: as meninges e as raízes, da nuca ao ciático.', 14.4, NAN, 900); p.texto(46, yb + 20, 'Inflamada, ela não aceita ser esticada em nenhuma das pontas.', 14, CINZA, 600); p.h = yb + 32; p.salva()
+
+
 if __name__ == '__main__':
     for n in sys.argv[1:]: globals()['f' + n]()

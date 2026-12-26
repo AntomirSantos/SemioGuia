@@ -27,7 +27,7 @@ def perto_de(pts, r, atras=None):
 
 
 if q in ('i7a', 'i7b', 'i7c'):      # três dores, de costas
-    p = paciente(NV); de_pe(p, .20); S = cena_(420, 980, (0, 0, 905), 180, 0, 820); J = lambda o: p.cab[p.ix[o]]; k_ = J('perna.R'); mais = None
+    p = paciente(NV); de_pe(p, .20); [solto(p, l) for l in 'LR']; [__import__('i_corrige2').natural(p, l, (s * .10, -.12, -1), 14) for l, s in (('L', 1), ('R', -1))]; p.T = None; S = cena_(420, 980, (0, 0, 905), 180, 0, 820); J = lambda o: p.cab[p.ix[o]]; k_ = J('perna.R'); mais = None
     if q == 'i7a': c = k_ + G([-40, 0, 8.]); mais = pe.tinge('#D8402E', .86, lambda A: (1 - P.sobe(np.hypot(A[..., 0] - c[0], A[..., 2] - c[2]), 14, 36)) * (A[..., 0] < 0) * (A[..., 2] > 300) * (A[..., 2] < 640))
     cx, jo, to = J('coxa.R'), J('perna.R'), J('pe.R'); CIA = [((-26, 60, 1046), 'pelve'), ((-58, 78, 968), 'pelve'), ((-92, 80, 890), 'coxa.R'), (cx * .55 + jo * .45 + G([0, 42, 0]), 'coxa.R'), (jo + G([4, 30, 70]), 'coxa.R'), (jo + G([-10, 26, -30]), 'perna.R'), (jo * .55 + to * .45 + G([-22, 28, 0]), 'perna.R'), (to + G([-24, 30, 30]), 'perna.R'), (to + G([-26, 6, -34]), 'pe.R')]
     if q == 'i7b': L = [(a[0], a[2]) for a, _ in CIA]; banda = perto_de(L, 42, 1)
@@ -42,7 +42,7 @@ if q in ('i16a', 'i16b'):          # onde está o sangue: deitado e de pé
     if dt: deita(p, 0, z=640, x=0); S = Palco(1000, 440, (0, 0, 700), (1, 0, 0), (0, 1, 0), 2040)
     else:
         de_pe(p, .30); S = cena_(440, 900, (0, 0, 905), 0, 0, 918)
-        for l, s in (('L', 1), ('R', -1)): membro(p, l, braco=(s * .42, .16, -1), antebraco=(s * .30, -.05, -1)); mao(p, l, (s * .12, -.10, -1), (-s * .80, -.4, 0))
+        for l, s in (('L', 1), ('R', -1)): membro(p, l, braco=(s * .42, .16, -1), antebraco=(s * .30, -.05, -1)); __import__('i_corrige2').natural(p, l, (s * .12, -.10, -1), 14); dedos(p, l, {'indicador': (-4, 6, 4), 'medio': (0, 10, 6), 'anelar': (4, 14, 8), 'minimo': (8, 18, 10)}, (2, 3, 5, 0), abre=3)
     ele(S, p, ('short',)); moveis(S, maca(-985, 985, 637, larg=760, y=0, gros=110, chao_=None) + travesseiro(float(p.junta('cabeca')[0]) - 60, 632, 0, tam=(330, 500, 70))) if dt else None; S.pinta(luz=LZ_); chao_som(S, [p]) if not dt else None; V = []; f = 1. if dt else 0.
     rp, rc, ra, rt, rn = (9., 10., 12.5, 13., 9.) if dt else (16., 18., 18., 7., 3.8)
     for l, s in (('L', 1), ('R', -1)):
@@ -85,7 +85,7 @@ if q == 'i26c':                    # criança de cócoras
 if q == 'i26d':                    # opistótono
     p = paciente(NV); deita(p, 0); 
     for o, g in (('lombar', -17), ('torax', -13), ('torax2', -7), ('pescoco', -24), ('cabeca', -24)): p.dobra(o, ('x', g))
-    for l, s in (('L', 1), ('R', -1)): membro(p, l, coxa=(1, s * .05, -.30), perna=(1, s * .02, -.34), pe=(1, s * .06, -.10)); membro(p, l, braco=(.96, s * .22, .10), antebraco=(.86, s * .02, -.42)); mao(p, l, (.9, s * .05, -.42), (0, -s * .9, -.3)); dedos(p, l, 60, (30, 30, 20, 0))
+    for l, s in (('L', 1), ('R', -1)): membro(p, l, coxa=(1, s * .05, -.30), perna=(1, s * .02, -.34), pe=(1, s * .06, -.10)); membro(p, l, braco=(.96, s * .22, .10), antebraco=(.86, s * .02, -.42)); mao(p, l, (.9, s * .05, -.42), (0, -s * .9, -.3)); dedos(p, l, {'indicador': (62, 84, 44), 'medio': (66, 88, 46), 'anelar': (68, 90, 48), 'minimo': (70, 90, 48)}, (24, 30, 26, 14))
     from pessoa import rot
     for _ in range(6):             # gira até nuca e calcanhares ficarem na mesma altura
         v, _f = p.pele(); x = v[:, 0]; za = v[x < x.min() + 330][:, 2].min(); zb = v[x > x.max() - 260][:, 2].min(); xa, xb = x.min() + 100, x.max() - 60; g = np.degrees(np.arctan2(zb - za, xb - xa)); p.base = (rot((0, 1, 0), g) @ p.base[0], p.base[1]); p.T = None

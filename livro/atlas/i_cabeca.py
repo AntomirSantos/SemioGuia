@@ -21,8 +21,8 @@ if q in ('s62', 's62z'):
     fr = na_pele(p, (0, -200, 1368)); a0 = p.a0; m = (np.abs(a0[:, 0]) < 7) & (np.abs(a0[:, 2] - 1368) < 6); yw = float(a0[m, 1].min()); b, _ = cena.malha('FJ2810'); mb = (np.abs(b[:, 0]) < 7) & (np.abs(b[:, 2] - 1375) < 6); yb = float(b[mb, 1].min()); print('frente do pescoço', yw, yb)
     K = .90; leva = lambda v: (lambda r: p.leva(r, *p.perto(r)))(np.stack([v[:, 0] * K, (v[:, 1] - yb) * K + yw, (v[:, 2] - 1375) * .92 + 1368], 1))
     for l, s in (('L', 1), ('R', -1)):
-        a, n = pele_perto(p, 'pescoco', (s * 11, 0, 1364), (s * .30, -1, 0), lim=120); print(l, a.round(), n.round(2), 'falta', toca(d, l, a, n, (-s * .86, -.50, .06), (s * 1, .25, -.45), folga=7, flex={'indicador': (22, 26, 12), 'medio': (22, 26, 12), 'anelar': (24, 28, 14), 'minimo': (28, 32, 16)}, polegar=(-4, 6, 6, 0), abre=2, ponta=True))
-    c = p.junta('pescoco'); S = cena_(1000, 900, (0, 40, c[2] + 96), 34, 4, 1190) if q == 's62' else cena_(640, 640, p.ponto('pescoco', G([0, -40, 1384.])), 12, -6, 250)
+        a, n = pele_perto(p, 'pescoco', (s * 11, 0, 1364), (s * .30, -1, 0), lim=120); print(l, a.round(), n.round(2), 'falta', toca(d, l, a, n, (-s * .86, -.50, .06), (s * 1, .25, -.45), folga=7, flex={'indicador': (12, 16, 8), 'medio': (12, 17, 8), 'anelar': (14, 20, 10), 'minimo': (18, 24, 12)}, polegar=(-4, 6, 6, 0), abre=3, ponta=True))
+    c = p.junta('pescoco'); S = cena_(1000, 900, (0, 40, c[2] + 196), 34, 4, 1300) if q == 's62' else cena_(640, 640, p.ponto('pescoco', G([0, -40, 1384.])), 12, -6, 250)
     ela(S, p, ('regata', 'legging')); moveis(S, cadeira(0, 0, z, encosto=0)); dr(S, d, grosso=1.4, corte=None, **QK); S.pinta(luz=LZ_); lv = pe.livre_de(S, 0); on = lambda A: (P.sobe(A[..., 2], 1318, 1330) * P.sobe(1424 - A[..., 2], 0, 10) * (np.abs(A[..., 0]) < 46) * (A[..., 1] < 10)).astype(np.float32)
     P_ = lambda ks, mt: [(k, mt, *(lambda v, f_: (leva(v), f_))(*cena.malha(k))) for k in ks]; v, f_ = glandula_(); e_ = .70 if q == 's62' else .86
     interno(S, p, P_(['FJ2541'], 'cart_c') + P_(['FJ2808', 'FJ2440'], 'cartilagem'), e_, onde=on, livre=lv); interno(S, p, [('TIREO', 'tireoide', leva(v), f_)], e_ + .06, onde=on, livre=lv)
@@ -39,7 +39,7 @@ if q in ('s64a', 's64b'):
         mais.append(salta(p, [([(s_ * 60, -20, 1472), (s_ * 60, -30, 1440), (s_ * 64, -36, 1410), (s_ * 74, -34, 1380), (s_ * 84, -30, 1352)], 1.25) for s_ in (1, -1)] + [([(s_ * 22, -86, 1446), (s_ * 34, -90, 1420), (s_ * 41, -92, 1390), (s_ * 44, -78, 1356), (s_ * 66, -92, 1318), (s_ * 80, -104, 1276), (s_ * 72, -116, 1236)], .85) for s_ in (1, -1)] + [([(s_ * 60, -92, 1322), (s_ * 104, -80, 1308), (s_ * 138, -52, 1296)], .7) for s_ in (1, -1)], alto=2.6, meia=3.6, forca=.48))
     de_pe(p, .16)
     if b2:
-        for l, s in (('L', 1), ('R', -1)): membro(p, l, braco=(-s * .21, -.02, 1), antebraco=(-s * .06, -.05, 1)); mao(p, l, (-s * .10, -.04, 1), (-s * 1, 0, 0)); dedos(p, l, 10, (6, 6, 6, 0))
+        for l, s in (('L', 1), ('R', -1)): membro(p, l, braco=(-s * .21, -.02, 1), antebraco=(-s * .06, -.05, 1)); mao(p, l, (-s * .03, -.05, 1), (-s * 1, -.10, 0)); dedos(p, l, {'indicador': (-12, -3, 1), 'medio': (-9, -1, 1), 'anelar': (-9, 0, 1), 'minimo': (-6, 3, 2)}, (2, 3, 5, 0), abre=3)
         def roxo(c, T, A, sk):
             z_ = A[..., 2]; m = P.sobe(z_, 1412, 1470) * sk * .42 * (.86 + .28 * P.ruido(*z_.shape, 40 * S.e, 3, 5)) + .16 * sk * np.exp(-(((np.abs(A[..., 0]) - 40) / 30) ** 2 + ((z_ - 1532) / 34) ** 2)); m = np.clip(m * (np.abs(A[..., 0]) < 96), 0, .72); return c * (1 - m[..., None] * (1 - P.hexa('#AC5468')))
         mais.append(roxo); k.update(mat_labio='labio_azul', cor_labio=.60, bochecha=.10)
@@ -94,8 +94,8 @@ if q in ('s49a', 's49b'):          # palpar a articulação da mandíbula: boca 
     from boca3d import abre, dentes, lingua, pinta_mucosa, pinta_lingua
     ab_ = q == 's49b'; p = paciente(3); de_pe(p, .14); mais = []
     if ab_: abre(p, 15.); mais.append(pinta_mucosa(p))
-    S = cena_(700, 760, (0, -62, 1530), 90, 0, 262); k = dict(oculos=True); ele(S, p, ('camiseta',), **k)
+    S = cena_(700, 760, (0, -58, 1518), 90, 0, 286); k = dict(oculos=True); ele(S, p, ('camiseta',), **k)
     if ab_: S.objeto('dentes', *dentes(p), 'dente'); S.objeto('dentes2', *dentes(p, cima=False), 'dente'); pass
-    al, n_ = pele_perto(p, 'cabeca', (58, -69, 1549), (1, -.05, 0), lim=60); d = medico(NV); e_ = un((-.16, -.46, .87)); ab = un((-.10, -.62, .78)); pousa(d, 'L', al + n_ * 1.5, n_, e_, ab, folga=6.5, flex={'indicador': (-4, 3, 1), 'medio': (-3, 5, 2), 'anelar': (6, 12, 6), 'minimo': (9, 16, 8)}, polegar=(2, 6, 4, 0), abre=-1, ponta=True, braco=ab); so_antebraco(S, d, 'L', .0, **QK)
+    al, n_ = pele_perto(p, 'cabeca', (58, -69, 1549), (1, -.05, 0), lim=60); d = medico(NV); e_ = un((-.16, -.46, .87)); ab = un((-.10, -.62, .78)); pousa(d, 'L', al + n_ * 1.5, n_, e_, ab, folga=6.5, flex={'indicador': (-4, 3, 1), 'medio': (-3, 5, 2), 'anelar': (0, 9, 4), 'minimo': (5, 15, 8)}, polegar=(2, 6, 4, 0), abre=13, ponta=True, braco=ab); so_antebraco(S, d, 'L', .0, **QK)
     if mais: S.cam[0]['k']['mais'] = maos.soma(*mais)
     S.pinta(luz=LZ_); cena.moldura(S.F, lados='bd', amp=.03); anota('i' + q[1:], atm=al, trago=na_pele(p, (76, -50, 1552))); S.salva('i' + q[1:], reduz=700)

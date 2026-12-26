@@ -46,6 +46,21 @@ class Pessoa:
         t=cKDTree(self.v0); _,j=t.query(pts,k=1); return self.wi[j],self.wp[j]
 
 
+_F={}
+
+
+def firma_rosto(p, L=55.):
+    """a pele do rosto e do crânio passa a seguir a cabeça por inteiro; a passagem para o pescoço fica toda abaixo da mandíbula e do occipital (L mm). Sem isso, ao virar a cabeça, boca, queixo e pálpebras ficavam para trás dos olhos, dos óculos e da barba"""
+    if os.environ.get('FIRMA')=='0' or p.sexo not in ('male','female'): return p
+    k=(p.sexo,len(p.wp))
+    if k not in _F:
+        a=p.a0.astype(float); z0=1458.5 if p.sexo=='male' else 1420.; s=a[:,2]-(z0+.30*(np.clip(a[:,1],-150,60)+135)); t=np.clip((s+L)/L,0,1); alvo=t*t*(3-2*t); c=p.ix['cabeca']; wi,wp=p.wi.copy(),p.wp.astype(np.float64).copy(); w=(wp*(wi==c)).sum(1); novo=np.maximum(w,alvo); m=np.nonzero(novo>w+1e-4)[0]
+        for i in m:
+            q=np.nonzero(wi[i]==c)[0]; j=q[0] if len(q) else int(np.argmin(wp[i])); wp[i,j]=0; wp[i,wi[i]==c]=0; r=wp[i].sum(); wp[i]*=(1-novo[i])/r if r>1e-9 else 0; wi[i,j]=c; wp[i,j]=novo[i] if r>1e-9 else 1.
+        _F[k]=(wi,wp.astype(np.float32))
+    p.wi,p.wp=_F[k]; return p
+
+
 def senta(p, tronco=0, coxa=88, joelho=88, abre=6):
     for l,s in (('L',1),('R',-1)):
         q=p.eixo('coxa.'+l); p.aponta('coxa.'+l,(s*np.sin(np.radians(abre)),-np.sin(np.radians(coxa)),-np.cos(np.radians(coxa)))); p.dobra('perna.'+l)

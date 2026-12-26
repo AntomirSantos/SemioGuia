@@ -58,9 +58,9 @@ def pousa_bem(p, l, alvo, fora, dedos_para, cone=70, passo=14, cot=None, livre=N
     n = un(fora); f = G(dedos_para, float); f = un(f - (f @ n) * n); t = np.cross(n, f); s = p.junta(f'braco.{l}'); v = un(G(alvo, float) - s); b = un(np.cross(v, [0, 0, 1.])) if abs(v[2]) < .98 else G([1., 0, 0]); z = np.cross(b, v); z = z if z[2] < 0 else -z; best = None; R0 = {o: p.R.get(o) for o in p.ossos if o.endswith('.' + l)}
     def tenta(g, h):
         q = np.cos(np.radians(g)) * f + np.sin(np.radians(g)) * t; q = q * np.sqrt(1 - inclina ** 2) + n * inclina; e = np.cos(np.radians(h)) * z + np.sin(np.radians(h)) * b
-        falta = toca(p, l, alvo, n, q, e, **k); m = mede(p, l); c = custo(m) + .20 * abs(g) + 8 * max(falta, 0) + .10 * abs(h) + multa_escorco(p, l) + (0 if livre is None else livre(p.junta(f'antebraco.{l}'), p.junta(f'mao.{l}'))); return c, g, h, falta, m
+        falta = toca(p, l, alvo, n, q, e, **k); m = mede(p, l); c = custo(m) + .20 * abs(g) + 8 * max(falta, 0) + .10 * abs(h) + multa_escorco(p, l) + multa_tronco(p, l) + (0 if livre is None else livre(p.junta(f'antebraco.{l}'), p.junta(f'mao.{l}'))); return c, g, h, falta, m
     H = range(-80, 81, 20) if cot is None else [cot]
-    L = sorted((tenta(g, h) for g in range(-cone, cone + 1, passo) for h in H), key=lambda x: x[0]); c, g, h, _, _ = L[0]
+    L = sorted((tenta(g, h) for g in range(-int(cone), int(cone) + 1, passo) for h in H), key=lambda x: x[0]); c, g, h, _, _ = L[0]
     L2 = sorted((tenta(g + i, h + j) for i in (-7, 0, 7) for j in ((-10, 0, 10) if cot is None else (0,))), key=lambda x: x[0]); r = tenta(*L2[0][1:3])
     print('braço', l, 'custo', round(r[0], 1), 'dedos', r[1], 'cotovelo para', r[2], 'falta', r[3], {a: round(float(b), 2 if a == 'alca' else 0) for a, b in r[4].items()}); return r
 
@@ -74,9 +74,46 @@ def pinca_bem(p, l, alvo, eixo, palma, flex=None, polegar=(6., 12, 13, 15), giro
         M = rot((0, 0, 1), y) @ rot(T0, t) @ rot(A0, r); A, N = M @ A0, M @ N0; k = alvo - A * 120 - N * 30; e = np.cos(np.radians(h)) * z + np.sin(np.radians(h)) * b
         for _ in range(3): falta = alcanca(p, l, k, e); mao(p, l, A, N); dedos(p, l, flex, polegar, abre=abre); i, q = p.junta(f'indicador3.{l}', True), p.junta(f'polegar3.{l}', True); c = .5 * (i + q); k = alvo - (c - p.junta(f'mao.{l}'))
         web = .55 * p.junta(f'indicador1.{l}') + .45 * p.junta(f'polegar2.{l}') + (p.junta(f'indicador1.{l}') - p.junta(f'medio1.{l}')) * .45; d = un(web - c); m = mede(p, l)
-        return custo(m) + .12 * abs(y) + .10 * abs(t) + .08 * abs(r) + .10 * abs(h) + 8 * max(falta, 0) + 90 * max(.62 - d[2], 0) + 60 * max(d[2] - .92, 0) + multa_escorco(p, l) + (0 if extra is None else extra(p)), (y, t, r, h), falta, m, c, d
+        return custo(m) + .12 * abs(y) + .10 * abs(t) + .08 * abs(r) + .10 * abs(h) + multa_tronco(p, l) + 8 * max(falta, 0) + 90 * max(.62 - d[2], 0) + 60 * max(d[2] - .92, 0) + multa_escorco(p, l) + (0 if extra is None else extra(p)), (y, t, r, h), falta, m, c, d
     L = sorted((tenta(y, t, r, h) for y in giros[0] for t in giros[1] for r in giros[2] for h in (-50, -20, 10, 40)), key=lambda x: x[0]); q = tenta(*L[0][1])
     print('pinça', l, 'custo', round(q[0], 1), 'giros', q[1], 'falta', round(float(q[2]), 1), {a: round(float(b), 2 if a == 'alca' else 0) for a, b in q[3].items()}, 'haste', q[5].round(2)); return q[4], q[5]
+
+
+def multa_tronco(p, l):
+    """mm de braço dentro do próprio tronco, e cotovelo do lado de quem olha escondido atrás dele: os dois fazem a manga parecer cortada"""
+    J = p.junta; E = [J(k) for k in ('pelve', 'lombar', 'torax', 'torax2', 'pescoco')]; k = .88 if p.sexo == 'female' else 1.; ra, rb = 200. * k, 164. * k; lat = un(J('braco.L') - J('braco.R')); s, c, w = J(f'braco.{l}'), J(f'antebraco.{l}'), J(f'mao.{l}'); m = 0.
+    for q, pe_ in [(s + (c - s) * t, .8) for t in (.6, .8, 1.)] + [(c + (w - c) * t, 1.) for t in (.25, .5, .75, 1.)]:
+        b = 9.
+        for i, (x, y) in enumerate(zip(E[:-1], E[1:])):
+            u = y - x; t = float((q - x) @ u / (u @ u))
+            if (i == 0 and t < -.6) or (i == 3 and t > 1.): continue
+            d = q - x - u * np.clip(t, 0, 1); ax = un(u); la = un(lat - (lat @ ax) * ax); b = min(b, float(np.hypot(d @ la / ra, d @ np.cross(ax, la) / rb)))
+        m += pe_ * 130 * max(1 - b, 0)
+    if OLHO is not None and (s - J('braco.R' if l == 'L' else 'braco.L')) @ OLHO > 90:
+        g = c - J('torax'); fora = np.linalg.norm(g - (g @ OLHO) * OLHO - un(E[4] - E[1]) * (g @ un(E[4] - E[1]))); m += .9 * max(60 - g @ OLHO, 0) * float(np.clip((210 * k - fora) / 60, 0, 1))
+    return m
+
+
+def nao_tapa(p, l, pts, raio=95., peso=1.3):
+    """para livre=: o braço não passa na frente destes pontos (rosto, foco do exame)"""
+    def g(c, w):
+        s = p.junta(f'braco.{l}'); m = 0.
+        for q in pts:
+            for a, b in ((s, c), (c, w)):
+                A, B, Q = (v - (v @ OLHO) * OLHO for v in (a, b, G(q, float))); t = float(np.clip((Q - A) @ (B - A) / max((B - A) @ (B - A), 1.), 0, 1)); d = np.linalg.norm(A + (B - A) * t - Q); m += peso * max(raio - d, 0) * ((a + (b - a) * t - q) @ OLHO > -20)
+        return m
+    return g
+
+
+def fora_de(sol, raio=40., peso=1.2):
+    """para livre=: o antebraço não entra neste corpo (Solido do paciente)"""
+    def g(c, w):
+        u = un(w - c); a = un(np.cross(u, [0, 0, 1.]) if abs(u[2]) < .95 else np.cross(u, [1., 0, 0])); b = np.cross(u, a); P_ = [c + (w - c) * t + raio * (np.cos(h) * a + np.sin(h) * b) for t in (.0, .2, .4, .6, .8) for h in np.linspace(0, 2 * np.pi, 7)[:-1]]
+        P_ = G(P_); _, j = sol.K.query(P_); return peso * float(np.clip(-((P_ - sol.v[j]) * sol.n[j]).sum(1), 0, 60).sum())
+    return g
+
+
+def junto(*fs): return lambda c, w: sum(f(c, w) for f in fs)
 
 
 # ---------------------------------------------------------------- corpo inteiro: pernas, pescoço e escorço

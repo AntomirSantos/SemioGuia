@@ -22,7 +22,39 @@ def palpebra(p, l, fecha=1., sobe=.14, dobra=11.5, bolsa=8., cai=0., abre=0.):
 
 def move(p, centro, raio, desl, frente=-60.):
     """empurra uma região do rosto, com queda suave. centro (x, z), raio (rx, rz), desl (dx, dy, dz) em mm; coordenadas de repouso"""
+    p.mexido = True; _move(p, centro, raio, desl, frente)      # a cena pediu uma expressão: o rosto sereno não entra por cima
+
+
+def _move(p, centro, raio, desl, frente=-60.):
     a = p.a0; w = np.exp(-(((a[:, 0] - centro[0]) / raio[0]) ** 2 + ((a[:, 2] - centro[1]) / raio[1]) ** 2)) * (a[:, 1] < frente); p.v0 = (p.v0 + w[:, None] * G(desl, np.float32)).astype(np.float32)
+
+
+NIVELA = float(__import__('os').environ.get('NIVELA', .65))      # 0 desliga
+
+
+def nivela(p, S, k=None):
+    """rosto neutro visto de cima ou de baixo. A boca e a testa são curvas: de cima, os cantos da boca parecem subir (sorriso) e a ponta de dentro da sobrancelha parece descer (bravo).
+    Mede de que altura o leitor vê o rosto e desfaz esse engano, sem mudar a expressão da cena. Uma vez por pessoa"""
+    k = NIVELA if k is None else k
+    if not k or getattr(p, 'nivelado', False) or getattr(p, 'sexo', '') not in ('male', 'female') or hasattr(p, 'esc'): return 0.
+    R = np.asarray(p._fk()[0][p.ix['cabeca']], float); o = R.T @ np.asarray(S.vi.o, float); o = o / np.linalg.norm(o); e = np.degrees(np.arctan2(o[2], np.hypot(o[0], o[1])))
+    if -o[1] < .10 or abs(e) < 8: return 0.
+    t = float(np.tan(np.radians(np.clip(e, -42, 42)))) * k; F = p.sexo == 'female'; zb, xb, zs = (1465.5, 24., 1555.) if F else (1508.5, 28., 1596.); a = p.a0
+    def fundo(x, z): m = (np.abs(np.abs(a[:, 0]) - x) < 4) & (np.abs(a[:, 2] - z) < 4) & (a[:, 1] < -50); return float(np.percentile(p.v0[m, 1], 12)) if m.sum() > 3 else np.nan
+    cb = np.nan_to_num(fundo(xb, zb) - fundo(0, zb), nan=10.); cs = np.nan_to_num(fundo(44., zs) - fundo(13., zs), nan=14.); db, ds = float(np.clip((.45 if F else .85) * cb * t, -9, 9)), float(np.clip(.40 * cs * t, -6, 6))
+    for s in (1, -1): _move(p, (s * xb, zb), (12, 9), (0, 0, -db)); _move(p, (s * 13, zs), (11, 8), (0, 0, ds)); _move(p, (s * 44, zs + 2), (15, 9), (0, 0, -ds))
+    p.nivelado = True; p.T = None; return e
+
+
+SERENA = float(__import__('os').environ.get('SERENA', .8))      # 0 desliga
+
+
+def serena(p, k=None):
+    """o rosto aprovado da paciente, mais solto: canto da boca um pouco para cima e parte de dentro da sobrancelha sem franzir. Uma vez por pessoa"""
+    k = SERENA if k is None else k
+    if not k or getattr(p, 'serena_', False) or getattr(p, 'mexido', False) or getattr(p, 'sexo', '') != 'female' or hasattr(p, 'esc'): return
+    for s in (1, -1): _move(p, (s * 23.5, 1466), (9, 6), (s * k, .6 * k, 2.6 * k)); _move(p, (s * 13, 1554), (10, 7), (s * .5 * k, 0, 3.4 * k)); _move(p, (s * 38, 1557), (14, 8), (0, 0, -k))
+    p.serena_ = True; p.T = None
 
 
 def rugas(linhas, esp=.8, cor='#9C5C42', forca=.62, luz=.16):

@@ -221,7 +221,7 @@ def s207a():
     roupa = roupinha(p, 'body', manga=.55, folga=5., perna=.55); skin = solido((G(v, float), fc)); jo = .5 * (p.junta('perna.L') + p.junta('perna.R'))
     d = medico(NV); em_pe(d, (float(jo[0]) + 185, bb + 440), (0, -1), lombar=13, torax=9, pescoco=6, cabeca=8, abre=.07)
     AR.OLHO = None; tj = float(v[np.hypot(v[:, 0] - jo[0], v[:, 1] - jo[1]) < 60][:, 2].max()); mao_em(d, 'R', skin, G([float(jo[0]) + 4, float(jo[1]) + 12, tj]), (0, 0, 1), (-.22, -1, 0), cone=40, abre=1, polegar=((.40, .80, .10), (.62, .62, .12), (.72, .50, .12)))
-    mao_em(d, 'L', denso(*movel), G([x1 + 22, bb + 6, zb + 100]), (1, 0, 0), (0, -1, -.25), cone=50, livre=AR.livre_caixa(movel, base), ini=(-22., -8., -4.), lim=(6, 16, 12), polegar=((.62, .72, .10), (.74, .62, .05), (.80, .52, .02)))
+    mao_em(d, 'L', denso(*movel), G([x1 + 22, bb + 6, zb + 100]), (1, 0, 0), (0, -1, -.25), cone=50, livre=AR.livre_caixa(movel, base), ini=(-22., -8., -4.), lim=(6, 16, 12), polegar=((.90, .40, .12), (.95, .26, .10), (.97, .18, .10)))
     a = mulher(NV); hc = p.junta('cabeca'); ds = []; skh = skin
     for l, k in (('R', -1), ('L', 1)):
         q = mulher(NV); lado = v[(np.abs(v[:, 0] - (x0 + 80)) < 14) & (np.abs(v[:, 2] - (zb + float(os.environ.get('ZH', 56)))) < 12)]; y = float(lado[:, 1].min() if k < 0 else lado[:, 1].max()); segura_tronco(q, l, skin, G([x0 + 60, y, zb + float(os.environ.get('ZH', 56))]), (0, -k * .95, .24), (.99, k * .03, float(os.environ.get('DZ', -.04))), un((.84, -k * .34, -.40)), ini=(-24., -6., -4.), lim=(26, 26, 16), polegar=((.62, .76, .16), (.80, .58, .12), (.90, .42, .12))); ds.append((q, l))

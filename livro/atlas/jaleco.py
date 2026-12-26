@@ -350,14 +350,15 @@ def jaleco(p, h=8, quadros=24, peso=1., mang=None, guarda=True):
     V, a = liso(V, 2, 14), liso(a, 2, 14); mg = alisa_l(J['manga'].astype(float)[:, None], f, 4)[:, 0]; V, f, a, d, mg = subdivide(V, f, a, d, mg); V, a = liso(V, 5, 12), liso(a, 5, 12); V = V + normais(V, f) * (vincos_jaleco(a, mg) * P.sobe(np.minimum(d, 60), 0, 26))[:, None]; return V, f, normais(V, f), a, d
 
 
-def por_baixo(q, a, g, V, N, aV, dV, folga=5., alcance=75., lado=13., voltas=4):
+def por_baixo(q, a, g, V, N, aV, dV, folga=5., alcance=75., lado=13., voltas=4, ate=None):
     """roupa de baixo que furaria o jaleco nesta pose: cada ponto coberto pelo pano volta para 'folga' mm abaixo dele. q, a, g: roupa na pose, em repouso e faces; V, N, aV, dV: jaleco (dV = distância até a borda do pano)"""
     from scipy.spatial import cKDTree
-    c = dV > 4; V, N, aV = V[c], N[c], aV[c]; t = cKDTree(V); q = q.astype(float).copy(); a = np.asarray(a, float); i = np.arange(len(q))
+    c = dV > 4; V, N, aV = V[c], N[c], aV[c]; t = cKDTree(V); q = q.astype(float).copy(); a = np.asarray(a, float); i = np.arange(len(q)); peso_ = 1. if ate is None else P.sobe(q[:, 2], ate - 130, ate - 20)[:, None]   # abaixo da barra à vista o pano não empurra a calça
     for n in range(voltas):
         d, j = t.query(q, k=16, distance_upper_bound=alcance); ok = np.isfinite(d); j = np.where(ok, j, 0); w = q[:, None] - V[j]; h = (w * N[j]).sum(-1); lat = np.linalg.norm(w - h[..., None] * N[j], axis=-1)
-        bom = ok & (lat < lado) & (np.linalg.norm(a[:, None] - aV[j], axis=-1) < 95) & (h > -folga); k = np.where(bom, np.abs(h) + lat, 1e9).argmin(1); D = -N[j[i, k]] * np.where(bom.any(1), h[i, k] + folga, 0.)[:, None]
+        bom = ok & (lat < lado) & (np.linalg.norm(a[:, None] - aV[j], axis=-1) < 95) & (h > -folga); k = np.where(bom, np.abs(h) + lat, 1e9).argmin(1); D = -N[j[i, k]] * np.where(bom.any(1), h[i, k] + folga, 0.)[:, None] * peso_
         q += alisa_l(D, g, 3, lam=.5) if n < voltas - 1 else D
+    for _ in range(3): s = alisa_l(q, g, 8); m = np.linalg.norm(q - s, axis=1) > 9; q[m] = s[m]   # nenhum ponto solto vira espeto
     return q
 
 
@@ -365,7 +366,7 @@ def veste_medico(p, so=None, esteto=True, h=8, quadros=24, roupas=('pijama', 'ca
     """corte: altura (no corpo em repouso) em que o jaleco termina quando ele está sentado; a calça aparece inteira. camada pronta do médico: corpo, pijama, jaleco com gola, bolsos e botões, e o estetoscópio no pescoço (se pedido). barra: altura em que o jaleco some (atrás da maca)"""
     c = veste_personagem(p, (), so=so, **k); V, F, N, a, d = jaleco(p, h, quadros, peso, manga); n = Camada(); Vc, Fc, ac = V, F, a
     if corte is not None: Vc, Fc, (ac,) = corta(V, F, a[:, 2] - corte, a); Vc = alisa_borda(Vc, Fc, 10).astype(float)
-    esconde = lambda q: _tapado(p, q) & (q[:, 2] > (0 if corte is None else corte + 45)); A5 = lambda q: q + G([0, 0, 5000.])
+    esconde = lambda q: _tapado(p, q) & (q[:, 2] > ((barra or 0) + 100 if corte is None else corte + 45)); A5 = lambda q: q + G([0, 0, 5000.])
     for i, nm in enumerate(c.nomes):
         o = sum(len(x) for x in c.v[:i]); v_, f_, a_, b_ = c.v[i], c.f[i] - o, c.a[i], c.b[i]
         if nm == 'pele':
@@ -373,7 +374,7 @@ def veste_medico(p, so=None, esteto=True, h=8, quadros=24, roupas=('pijama', 'ca
         n.junta(nm, v_, f_, 0, a_, b_)
     if manga is None:
         for nm, arq in (('pijama', 'camisa_medico'), ('calca', 'calca_medico')):
-            if nm in roupas: q = np.load(os.path.join(FI, f'pano_{arq}.npz')); a_ = q['a'].astype(float); u, g = parte(q['v'], q['f'], ~esconde(a_) & ((nm != 'calca') | (a_[:, 2] < (849 if corte is None else 1001)))); y_ = p.leva(q['v'][u], q['wi'][u], q['wp'][u]); y_ = por_baixo(y_, q['a'][u], g, V, N, a, d) if not os.environ.get('SEM_AJUSTE') else y_; n.junta(nm, y_, g, 0, q['a'][u])
+            if nm in roupas: q = np.load(os.path.join(FI, f'pano_{arq}.npz')); a_ = q['a'].astype(float); u, g = parte(q['v'], q['f'], ~esconde(a_) & ((nm != 'calca') | (a_[:, 2] < (849 if corte is None else 1001)))); y_ = p.leva(q['v'][u], q['wi'][u], q['wp'][u]); y_ = por_baixo(y_, q['a'][u], g, V, N, a, d, ate=barra if corte is None else None) if not os.environ.get('SEM_AJUSTE') else y_; n.junta(nm, y_, g, 0, q['a'][u])
     n.junta('jaleco', Vc, Fc if barra is None or corte is not None else F[(V[F][:, :, 2] > barra).all(1)], 0, A5(ac))
     if manga is None:
         rolo = lambda e0, e1, b: (lambda q: e0 + (e1 - e0) * np.exp(-((q - b) / 9.) ** 2)); extra = []

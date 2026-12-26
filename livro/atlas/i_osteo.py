@@ -24,10 +24,10 @@ def incha_joelho(p, l, forca=1.):
 
 def s135():
     from i_prec_cam import de_cima
-    p = paciente(NV); pe.joelho(p); pe.esculpe(p); incha_joelho(p, 'R', 1.25); deita(p, 4); [membro(p, l, coxa=un((1, s * .10, .10)), perna=un((1, s * .06, -.10)), pe=(.42, s * .30, 1)) for l, s in (('L', 1), ('R', -1))]; poe(p, 60, 800, 0); J = {l: p.junta(f'perna.{l}') for l in 'LR'}; c = .5 * (J['L'] + J['R']); W, H = 960, 760; larg = 640.; S = de_cima(W, H, (c[0] + 6, 0, c[2]), larg, 24.)
+    p = paciente(NV); pe.joelho(p); pe.esculpe(p); incha_joelho(p, 'R', 1.25); deita(p, 4); [membro(p, l, coxa=un((1, s * .10, .10)), perna=un((1, s * .06, -.10)), pe=(.42, s * .30, 1), braco=(-.80, s * .60, .04), antebraco=(-.90, s * .30, .04)) for l, s in (('L', 1), ('R', -1))]; p.T = None; poe(p, 60, 800, 0); J = {l: p.junta(f'perna.{l}') for l in 'LR'}; c = .5 * (J['L'] + J['R']); W, H = 960, 760; larg = 640.; S = de_cima(W, H, (c[0] + 6, 0, c[2]), larg, 24.)
     jj = p.cab[p.ix['perna.R']]; ver = pe.tinge('#D8503F', .55, lambda A: np.exp(-(((A[..., 0] - jj[0]) / 64) ** 2 + ((A[..., 2] - jj[2] - 14) / 80) ** 2) ** 1.6)); pts = {}; D = []
     for l, s, m in (('R', -1, 'L'), ('L', 1, 'R')):
-        a, n = pele_perto(p, f'perna.{l}', tuple(p.cab[p.ix[f'perna.{l}']] + G([0, 0, 0.])), (0, -1, .06)); d = medico(NV); print(l, a.round(), n.round(2)); ab = un((-.62, -s * .78, -.16)); dorso_em(d, m, a + G([24, s * 34, 4]), un((0, 0, 1)), un((-.42, -s * .90, 0)), ab, folga=11.); D.append((d, m)); pts['k' + l] = a
+        a, n = pele_perto(p, f'perna.{l}', tuple(p.cab[p.ix[f'perna.{l}']] + G([0, 0, 0.])), (0, -1, .06)); d = medico(NV); print(l, a.round(), n.round(2)); ab = un((-.62, -s * .78, -.16)); dorso_em(d, m, a + G([-26, s * 6, 4]), un((0, 0, 1)), un((-.42, -s * .90, 0)), ab, folga=11., abre=7); D.append((d, m)); pts['k' + l] = a
     ele(S, p, ('short',), oculos=False, mais=pe.junta(ver, pe.relevo_joelho(p, S.vi.mm, 'LR', .30))); [so_antebraco(S, d, l, .0, **QK) for d, l in D]; moveis(S, maca(-930, 960, 797, larg=1100, gros=96)); S.pinta(luz=LZ_); cena.moldura(S.F, lados='cbed', amp=.03); S.salva('i135', reduz=int(W * ESC)); anota('i135', **pts)
 
 

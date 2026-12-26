@@ -3,7 +3,7 @@ import os, sys
 from poses import *
 from elenco import *
 from i_psi import tec, esfera_, cabelo_da_moca
-import cena, maos, pe, expressao as EX, boca3d as B3, articula as AR
+import cena, maos, pe, expressao as EX, boca3d as B3, articula as AR, acama as AC
 QK = {} if os.environ.get('Q', '') == '' else dict(quadros=0); NV = int(os.environ.get('NV', 2)); un = lambda v: G(v, float) / np.linalg.norm(v)
 P.CORES.update({'ouro': ['#FFF3C2', '#F0CF72', '#CB9C36', '#8F6A1E', '#57400F'], 'hosp': ['#F1F6F2', '#D6E4DC', '#AEC6BA', '#7F9A8D', '#566E63'], 'hosp_c': ['#E3ECE7', '#C2D5CB', '#98B2A5', '#6D877A', '#4A5F55'], 'leito_a': ['#F4F8F9', '#D9E5E8', '#B1C6CC', '#7F989F', '#556A70'], 'malha_l': ['#F0E3F0', '#D9BEDA', '#B391B8', '#836589', '#573F5D'], 'comida1': ['#FFFDF4', '#F6EFD8', '#E2D6B2', '#B9A97E', '#857650'], 'comida2': ['#F3B27A', '#DC8444', '#B5602A', '#80401B', '#552A12'], 'comida3': ['#BBD68A', '#8DB45A', '#648A3A', '#446226', '#2C4018'], 'agua_c': ['#F3FAFC', '#DCEEF3', '#B7D6DF', '#86AEBA', '#5C828E'], 'branco_p': ['#FFFFFF', '#F7F7F4', '#E4E4DE', '#BFC0B8', '#8E9088']})
 
@@ -67,12 +67,23 @@ def s203():
 ANG, XB, ZL, LC = 48., -60., 620., 860.      # encosto (graus), dobra da cama, altura do colchão, largura
 
 
-def cama(u_=None):
+PLANO = AC.Plano(G([XB, 0, ZL]), G([-np.cos(np.radians(ANG)), 0, np.sin(np.radians(ANG))]), G([np.sin(np.radians(ANG)), 0, np.cos(np.radians(ANG))]))
+
+
+def fofo(p, larg=(310, 520), marca=20., desce=0., gira=0.):
+    """travesseiro já afundado pela cabeça e pelos ombros de quem está na cama. Devolve ([peça], face de cima, limites)"""
+    s_, y_, h_ = PLANO.vai(p.ponto('cabeca', G([0, 0, p.cab[p.ix['cabeca']][2] + 82.]))); pv, pf = p.pele(); q = np.abs(p.a0[:, 0]) < 70; q &= p.a0[:, 2] > p.cab[p.ix['cabeca']][2] + 30; hc = float(PLANO.vai(pv[q])[2].min()); tam = (*larg, max(hc + marca, 52.)); v, f_ = travesseiro(0, 0, 0, tam=tam)[0][1]; v = G(v, float); v = v - G([0, 0, v[:, 2].min()]); c_, s2 = np.cos(np.radians(gira)), np.sin(np.radians(gira)); a, b = v[:, 0] * c_ - v[:, 1] * s2, v[:, 0] * s2 + v[:, 1] * c_
+    v = PLANO.volta(a + s_ + 14 - desce, b + y_ * .55, v[:, 2]); lim = (s_ - 420, s_ + 330, y_ - 420, y_ + 420); m = AC.altura(PLANO, AC.denso(G(pv, float), pf), lim); tz = AC.afunda(v, f_, PLANO, m); print('cabeça a %.0f mm do colchão, travesseiro de %.0f' % (hc, tam[2]))
+    return [('leito_a', (tz[0].astype(np.float32), tz[1]))], AC.topo(PLANO, lim, tz), lim
+
+
+def cama(u_=None, travesseiro_=True):
     """cama de hospital, igual nos dois quadros: cabeça em -x. Devolve as peças"""
     a = np.radians(ANG); u = G([-np.cos(a), 0, np.sin(a)]); nb = G([-np.sin(a), 0, -np.cos(a)]); g = 120.; o = G([XB, 0, ZL]); r = [('lencol', bloco((XB + 520, 0, ZL - g / 2), (1100, LC, g), 34, n=8)), ('lencol', bloco(o + u * 400 + nb * (g / 2), (880, LC, g), 34, R=np.stack([u, G([0, 1., 0]), np.cross(u, [0, 1., 0])], 1), n=8))]
     r += [('leito_a', bloco((XB + 110, 0, ZL - g - 24), (1960, LC - 30, 46), 12, n=6)), ('leito_a', bloco((-900, 0, ZL + 130), (46, LC + 40, 620), 40, n=8)), ('leito_a', bloco((1110, 0, ZL - 30), (46, LC + 40, 330), 34, n=8))]
     r += [('aco', cano([(x, s * (LC / 2 - 70), ZL - g - 40), (x, s * (LC / 2 - 70), 60)], 22, n=10)) for x in (-760, 960) for s in (-1, 1)] + [('preto', cilindro_((x, s * (LC / 2 - 70), 52), (0, 1, 0), 34, 52)) for x in (-760, 960) for s in (-1, 1)]
     y = LC / 2 + 26; r += [('aco', tubo_var([(-640, y, ZL - 60), (-640, y, ZL + 190), (-590, y, ZL + 236), (-120, y, ZL + 236), (-70, y, ZL + 190), (-70, y, ZL - 60)], [13] * 6, 80, 12))] + [('aco', cano([(x, y, ZL - 60), (x, y, ZL + 232)], 8, n=8)) for x in (-520, -400, -280, -160)]
+    if not travesseiro_: return r
     pt = o + u * 700; R = np.stack([u, G([0, 1., 0]), np.cross(u, [0, 1., 0])], 1); R = R if R[2, 2] > 0 else R * G([1, -1, -1.]); q = travesseiro(0, 0, 0, tam=(330, 560, 130)); r += [('leito_a', ((v - G([0, 0, 52.])) @ R.T + pt - nb * 40, f)) for _, (v, f) in q]
     return r
 
@@ -146,13 +157,13 @@ def bandeja(x, zt):
 def s204b(zoom=False):
     """hipoativo: quieta, afundada no travesseiro, olhar perdido, prato intocado"""
     W, H = 780, 780; p = mulher(3 if zoom else NV); velhinho(p, 1.3)
-    for l, s in (('L', 1), ('R', -1)): EX.palpebra(p, l, fecha=.50, sobe=.06, dobra=11., bolsa=10.); EX.move(p, (s * 12, 1554), (13, 10), (0, 0, 4.4)); EX.move(p, (s * 47, 1552), (15, 10), (0, 0, -3.6)); EX.move(p, (s * 25, 1465), (9, 8), (0, .4, -1.2))
-    B3.abre(p, 2.4); deita(p, ANG, z=ZL + 4); a = np.radians(ANG); nb = G([-np.sin(a), 0, -np.cos(a)]); v, _ = p.pele(); t = (p.a0[:, 2] > 1050) & (p.a0[:, 2] < 1330) & (np.abs(p.a0[:, 0]) < 150); d = ((v[t] - G([XB, 0, ZL])) @ nb).max() - 16; p.base = (p.base[0], p.base[1] + G([d / np.sin(a), 0, 0])); p.T = None
-    p.dobra('torax', ('x', 2)); p.dobra('pescoco', ('x', 1), ('z', -12), ('y', -5)); p.dobra('cabeca', ('x', 6), ('z', -22), ('y', -12)); hq = p.junta('coxa.L')[0]; (cb, fc), (dv, fd), alt = coberta(p, float(hq) + 34)
-    for l, s, x, y in (('R', -1, 96, -196), ('L', 1, 104, 96)): X = float(hq) + x; q = G([X, y, alt(X, y)]); AR.pousa_bem(p, l, q, un((.05, s * .10, 1)), (1, -s * .35, 0), cone=56, folga=17, flex=18, polegar=(8, 10, 10, 2), abre=2)
-    AR.confere(p); ro = p.ponto('cabeca', G([0, -100, 1510.])); S = cena_(420, 420, ro, 30, 12, 330) if zoom else cena_(W, H, (0, -130, 880), 24, 17, 1880); idosa(S, p, ('camiseta', 'legging'), tecido=tec_h, colar=False, olhar=(-17, -12), mais=B3.pinta_mucosa(p))
+    for l, s in (('L', 1), ('R', -1)): EX.palpebra(p, l, fecha=float(os.environ.get('FE', .62)), sobe=.10, dobra=11., bolsa=6.); EX.move(p, (s * 12, 1554), (13, 10), (0, 0, 4.0)); EX.move(p, (s * 47, 1552), (15, 10), (0, 0, -3.0)); EX.move(p, (s * 25, 1465), (9, 8), (0, .3, -.8))
+    B3.abre(p, float(os.environ.get('AB', 1.2))); deita(p, ANG, z=ZL + 4); a = np.radians(ANG); nb = G([-np.sin(a), 0, -np.cos(a)]); AC.sobe(p, PLANO, (1, 0, 0), entra=2.)
+    p.dobra('torax', ('x', 2)); p.dobra('pescoco', ('x', 9), ('z', -12), ('y', -5)); p.dobra('cabeca', ('x', 4), ('z', -20), ('y', -9)); hq = p.junta('coxa.L')[0]; (cb, fc), (dv, fd), alt = coberta(p, float(hq) + 34)
+    for l, s, x, y in (('R', -1, 96, -196), ('L', 1, 104, 96)): X = float(hq) + x; q = G([X, y, alt(X, y)]); AR.pousa_bem(p, l, q, un((.05, s * .10, 1)), (1, -s * .35, 0), cone=56, folga=17, flex={'indicador': (6, 10, 6), 'medio': (8, 12, 6), 'anelar': (10, 14, 7), 'minimo': (13, 18, 9)}, polegar=(4, 6, 8, 0), abre=3, livre=lambda co, pu: 5 * sum(max(float((x_ - G([XB, 0, ZL])) @ nb) + 48, 0) for x_ in (co, .5 * (co + pu), .5 * (co + p.junta(f'braco.{l}')))))
+    AR.confere(p); trav, sup, lim = fofo(p); ro = p.ponto('cabeca', G([0, -100, 1510.])); S = cena_(420, 420, ro, 30, 12, 330) if zoom else cena_(W, H, (0, -130, 880), 24, 17, 1880); idosa(S, p, ('camiseta', 'legging'), tecido=tec_h, colar=False, olhar=(float(os.environ.get('OH', -12)), float(os.environ.get('OV', 8))), mais=B3.pinta_mucosa(p)); print('fios levantados até %.0f mm' % AC.cabelo(S, PLANO, sup, lim))
     if not zoom: S.objeto('manta', [('manta', cb, fc), ('manta2', dv, fd)], None, 'malha_l', quina=2.)
-    moveis(S, cama() + ([] if zoom else bandeja(float(hq) + 440, ZL + 330))); S.pinta(luz=LZ_, amostras=16); cena.moldura(S.F, lados='cbed', amp=.02); S.salva('i204d' if zoom else 'i204b', reduz=420 if zoom else int(W * ESC))
+    moveis(S, cama(travesseiro_=False) + trav + ([] if zoom else bandeja(float(hq) + 440, ZL + 330))); S.pinta(luz=LZ_, amostras=16); cena.moldura(S.F, lados='cbed', amp=.02); S.salva('i204d' if zoom else 'i204b', reduz=420 if zoom else int(W * ESC))
     if not zoom: anota('i204b', rosto=ro, mao=p.junta('medio1.R'), prato=(float(hq) + 444, -110, ZL + 360))
 
 

@@ -39,9 +39,31 @@ def apoia(p, z=0., x=None, y=None):
     p.base = (p.base[0], p.base[1] + t); p.T = None; return p
 
 
+LIVRA = True      # braço solto abre sozinho até a mão sair da coxa e da roupa
+FLEX_SOLTA = {'indicador': (8, 14, 8), 'medio': (12, 18, 10), 'anelar': (16, 22, 12), 'minimo': (18, 24, 13)}      # dedos meio dobrados, de mão relaxada
+
+
+def livra(p, l, poe, a0, folga=None, passo=.02, lim=.50):
+    """braço solto: abre só o necessário para a mão e o antebraço não afundarem na coxa, no quadril nem na roupa. poe(a): põe o braço com abertura a"""
+    if not LIVRA: poe(a0); return a0
+    from scipy.spatial import cKDTree
+    folga = ({'medico': 24., 'mulher': 6.}.get(getattr(p, 'tipo', ''), 11.) * float(getattr(p, 'esc', 1.) or 1.)) if folga is None else folga; dom = p.wi[np.arange(len(p.wi)), np.argmax(p.wp, 1)]; R_ = ('antebraco', 'mao', 'polegar', 'indicador', 'medio', 'anelar', 'minimo')
+    m = np.isin(dom, [i for n, i in p.ix.items() if n.endswith('.' + l) and n.split('.')[0].rstrip('123') in R_]); c = np.isin(dom, [p.ix[n] for n in ('pelve', 'lombar', 'torax', 'coxa.L', 'coxa.R')]); a = a0; K = None
+    while True:
+        poe(a); p.T = None; v, f_ = p.pele(); v = np.asarray(v, float)
+        if K is None: n = normais(v, f_)[c]; B = v[c]; K = cKDTree(B)
+        P = v[m][::3]; d, j = K.query(P); e = float((-((P - B[j]) * n[j]).sum(1))[d < 95].max(initial=-95.))
+        if e < -folga or a >= lim:
+            if os.environ.get('LOGLIVRA') and a > a0 + .045: open(os.environ['LOGLIVRA'], 'a').write(f'{" ".join(sys.argv[-2:])} | {getattr(p, "tipo", "")} {l} {a0:.2f} -> {a:.2f}\n')      # para saber quais cenas mudaram
+            return a
+        a += passo
+
+
 def solto(p, l, abre=.17, frente=.05):
     """braço solto ao lado do corpo, mão meio fechada (de pé)"""
-    s = 1 if l == 'L' else -1; membro(p, l, braco=(s * abre, frente, -1), antebraco=(s * abre * .6, frente - .21, -1)); mao(p, l, (s * .03, -.12, -1), (-s * .92, .30, 0)); dedos(p, l, {'indicador': (14, 20, 10), 'medio': (18, 26, 13), 'anelar': (22, 30, 15), 'minimo': (25, 32, 16)}, (10, 8, 8, 0)); return p
+    s = 1 if l == 'L' else -1
+    def poe(a): membro(p, l, braco=(s * a, frente, -1), antebraco=(s * a * .8, frente - .19, -1)); mao(p, l, (s * a * .45, -.13, -1), (-s * .80, .60, 0)); dedos(p, l, FLEX_SOLTA, (8, 8, 8, 0))
+    livra(p, l, poe, min(abre, .12) if LIVRA else abre); return p
 
 
 def de_pe(p, abre=.17):
@@ -92,16 +114,29 @@ def moveis(S, pecas, **k):
 
 
 # ------------------------------------------------------------ elenco vestido
-def ele(S, p, roupas=('calca',), oculos=True, so=None, cabelo=None, **k): cabelo = (so is None or bool(so(p)[p.a0[:, 2] > p.cab[p.ix['cabeca']][2]].any())) if cabelo is None else cabelo; k.setdefault('tecido', lambda n: 'calca_ele' if n in ('calca', 'short') else 'camisa_ele' if n == 'camiseta' else None); return S.pessoa(p, veste_personagem(p, roupas, armacao=oculos and cabelo, so=so, cabelo_=cabelo), **k)
+def ele(S, p, roupas=('calca',), oculos=True, so=None, cabelo=None, **k):
+    import expressao; expressao.nivela(p, S); cabelo = (so is None or bool(so(p)[p.a0[:, 2] > p.cab[p.ix['cabeca']][2]].any())) if cabelo is None else cabelo; k.setdefault('tecido', lambda n: 'calca_ele' if n in ('calca', 'short') else 'camisa_ele' if n == 'camiseta' else None); return S.pessoa(p, veste_personagem(p, roupas, armacao=oculos and cabelo, so=so, cabelo_=cabelo), **k)
 
 
 def ela(S, p, roupas=('regata', 'legging'), cabelo='preso', so=None, **k):
-    cam, _ = veste_pano(p, list(roupas), so=so); fs = fios_de(p, cabelo) if cabelo else None; k.setdefault('tecido', lambda n: n if n in P.CORES else None); return S.pessoa(p, cam, 'mulher', fs, **k)
+    import expressao; expressao.nivela(p, S); expressao.serena(p); cam, _ = veste_pano(p, list(roupas), so=so); fs = fios_de(p, cabelo) if cabelo else None; k.setdefault('tecido', lambda n: n if n in P.CORES else None); return S.pessoa(p, cam, 'mulher', fs, **k)
+
+
+LEVANTA = float(os.environ.get('LEVANTA', 15.)) if 'os' in globals() else 15.
+
+
+def levanta(p, S, lim=None, maximo=26.):
+    """cabeça muito baixa, vista de frente, faz a boca parecer riso e esconde os olhos atrás dos óculos: ergue a cabeça (pescoço e crânio) até o leitor ver o rosto a 'lim' graus; quem desce é o olhar"""
+    lim = LEVANTA if lim is None else lim; R = np.asarray(p._fk()[0][p.ix['cabeca']], float); o = R.T @ np.asarray(S.vi.o, float); o = o / np.linalg.norm(o); e = float(np.degrees(np.arctan2(o[2], np.hypot(o[0], o[1])))); fr = -o[1] / max(float(np.hypot(o[0], o[1])), 1e-6)
+    if e <= lim or fr < .30: return 0.
+    g = min(e - lim, maximo) * min((fr - .30) / .25, 1.); p.dobra('pescoco', ('x', -.45 * g)); p.dobra('cabeca', ('x', -.55 * g)); p.T = None; return g
 
 
 def dr(S, p, roupas=('pijama', 'calca'), so=None, esteto=True, h=8, quadros=24, grosso=1., manga=None, armacao=True, cabelo_=True, luva=None, peso=1., barra=None, corte=None, **k):
     """o médico: pijama azul, jaleco branco aberto e estetoscópio no pescoço (esteto=False quando ele está em uso). manga=(lado, desde): só o braço dele"""
-    from jaleco import veste_medico, tecido_medico, costura
+    from jaleco import veste_medico, tecido_medico, costura; import expressao; g_ = levanta(p, S) if esteto else 0.; e_ = expressao.nivela(p, S)
+    if g_ > 3 and 'olhar' not in k: k['olhar'] = (0, 20.); [expressao.palpebra(p, l, fecha=.34, sobe=.10, dobra=12.) for l in 'LR']; p.T = None
+    if e_ > 12: k.setdefault('olhar', (0, min(.45 * e_, 13)))      # cabeça baixa: ele olha para o que as mãos fazem, e não para o leitor
     f = costura(); mm = S.vi.mm; m0 = k.pop('mais', None); k.setdefault('tecido', tecido_medico)
     if luva: m0 = lambda C, T, A, sk: np.where(sk[..., None], P.paleta(np.clip(T, 0, 1), luva), C)
     k['mais'] = lambda C, T, A, sk: f(C if m0 is None else m0(C, T, A, sk), T, A, sk, mm); return S.pessoa(p, veste_medico(p, so, esteto, h, quadros, roupas, manga, peso, grosso=grosso, barra=barra, corte=corte, armacao=armacao, cabelo_=cabelo_), **k)
@@ -117,7 +152,7 @@ def so_braco(l, desde=-.6):
     return f
 
 
-def anota(nome, **k): json.dump({a: (np.asarray(b, float).round(1).tolist()) for a, b in k.items()}, open(os.path.join(PL, nome + '-pts.json'), 'w'))
+def anota(nome, **k): json.dump({a: (np.asarray(b, float).round(1).tolist()) for a, b in k.items()}, open(os.path.join(PL, nome + os.environ.get('SUFP', '') + '-pts.json'), 'w'))
 
 
 LZ_ = os.environ.get('LUZ', '1') == '1'; ESC = float(os.environ.get('ESC', 1.))
@@ -171,7 +206,9 @@ def em_pe(p, xy, frente, lombar=0., torax=0., pescoco=0., cabeca=0., gira=0., ab
     if pescoco: p.dobra('pescoco', ('x', pescoco))
     if cabeca or gira: p.dobra('cabeca', ('x', cabeca), ('z', gira))
     for l, s in (('L', 1), ('R', -1)):
-        membro(p, l, coxa=R @ G([s * abre, -.02 - s * passo, -1]), perna=R @ G([s * abre * .5, .055 - s * passo * .4, -1]), pe=R @ G([s * .18, -1, -.42])); membro(p, l, braco=R @ G([s * .16, .06, -1]), antebraco=R @ G([s * .10, -.20, -1])); mao(p, l, R @ G([s * .03, -.12, -1]), R @ G([-s * .92, .30, 0])); dedos(p, l, {'indicador': (14, 20, 10), 'medio': (18, 26, 13), 'anelar': (22, 30, 15), 'minimo': (25, 32, 16)}, (10, 8, 8, 0))
+        membro(p, l, coxa=R @ G([s * abre, -.02 - s * passo, -1]), perna=R @ G([s * abre * .5, .055 - s * passo * .4, -1]), pe=R @ G([s * .18, -1, -.42]))
+        def poe(a, l=l, s=s): membro(p, l, braco=R @ G([s * a, .06, -1]), antebraco=R @ G([s * a * .8, -.18, -1])); mao(p, l, R @ G([s * a * .45, -.13, -1]), R @ G([-s * .80, .60, 0])); dedos(p, l, FLEX_SOLTA, (8, 8, 8, 0))
+        livra(p, l, poe, .12)
     chao(p, z); m = .5 * (p.junta('pe.L') + p.junta('pe.R')); p.base = (p.base[0], p.base[1] + G([xy[0] - m[0], xy[1] - m[1], 0])); p.T = None; return p
 
 
