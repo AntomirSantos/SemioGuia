@@ -107,7 +107,7 @@ def modelo(s):
 
 
 def texto(s):
-    s = s.replace('Em coral, o lugar', 'Em laranja, o lugar')
+    s = s.replace('Em coral, o lugar', 'Em vermelho, o lugar')
     return s.replace('\\ Diagno. O personagem Dino', '\\ Consolida Estudos. O personagem Dino').replace('Fontes Nunito e Source Serif 4 (', 'Fontes Nunito, Source Serif 4 e Anton (')
 
 
