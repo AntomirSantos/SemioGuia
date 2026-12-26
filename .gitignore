@@ -49,6 +49,7 @@ __pycache__/
 # fonte, o PDF é uma saída e se regenera com um comando.
 SemioGuia-*.pdf
 Diagno-*.pdf
+consolida-*.pdf
 
 # Baralho do Anki gerado por scripts/gerar-anki.py: o conteúdo é a fonte,
 # o baralho é uma saída e se regenera com `npm run anki`.
@@ -58,4 +59,5 @@ SemioGuia*.apkg
 # ficam fora do repositório; livro/LEIAME.md diz de onde vêm.
 livro/fontes/
 livro/dino/
+livro/marca/
 livro/gerado/

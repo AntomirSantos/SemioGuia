@@ -136,3 +136,10 @@ cena e o formato, e para se achar travessão, número repetido, pedido de texto 
 imagem ou capítulo sem figura. `imagens/pagina.html` é a página de trabalho com
 os prompts para copiar e o lugar para devolver as imagens. Rótulos, setas,
 gráficos e o Dino entram no livro, nunca na imagem gerada.
+
+## Edição nas cores do Consolida Estudos
+
+`python3 livro/consolida.py` (depois de `montar.py`) gera `consolida-guia-de-semiologia-AAAA-MM-DD.pdf`. A página, as
+fontes, o espaçamento e o texto são os da edição Diagno: o script só troca as cores e a capa, então toda correção feita
+no livro vale para as duas. Ficam fora do Git, em `livro/marca/`: `logo-escuro.png` (o `public/logo.png` do repositório
+do Consolida, sem a margem transparente) e `fontes/Anton-Regular.ttf` (Google Fonts, licença OFL).
