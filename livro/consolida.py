@@ -1,5 +1,5 @@
 """Edição do livro nas cores do Consolida Estudos: a mesma página, as mesmas fontes, o mesmo espaçamento e o mesmo
-texto da edição Diagno. Mudam só a capa e as cores.
+texto da edição Diagno. Mudam a capa e as cores, e sai o Dino, que pertence à Diagno.
 
 Uso (depois de `python3 livro/montar.py`, que prepara o conteúdo e as figuras):
   python3 livro/consolida.py          monta consolida-guia-de-semiologia-AAAA-MM-DD.pdf na raiz
@@ -80,6 +80,17 @@ CAPA = '''#let capa(volume: none, capitulos: none) = page(margin: 0pt, fill: pap
 '''
 
 
+# o Dino é da Diagno: nesta edição a fala de abertura fica só na caixa, na largura toda
+FALA = '''#let dino(pose, titulo, corpo) = block(width: 100%, above: 1.1em, below: 1.7em, breakable: false, fill: creme, radius: 9pt, inset: (x: 14pt, y: 11pt), {
+  set text(font: "Nunito", size: 10.2pt, weight: 600, fill: tinta, hyphenate: false)
+  set par(justify: false, leading: .62em, spacing: .6em)
+  block(above: 0pt, below: 5pt, text(weight: 900, size: 12.4pt, fill: petroleo, titulo))
+  corpo
+})
+
+'''
+
+
 def troca(s, de, para, n=1):
     assert s.count(de) >= 1 and (n is None or s.count(de) == n), (s.count(de), de[:90])
     return s.replace(de, para)
@@ -103,18 +114,23 @@ def modelo(s):
     s = '\n'.join(linhas)
     a = s.index('#let capa(')
     s = s[:a] + CAPA + s[s.index('/// Lista do que ainda', a):]
+    a = s.index('#let dino(')
+    s = s[:a] + FALA + s[s.index('#let fazer(', a):]
+    s = troca(s, '"Dica do Dino"', '"Dica"')
+    s = troca(s, 'grid(columns: (1fr, 1.5cm), align: (left + horizon, right + bottom), {', '{')
+    s = troca(s, '  }, image("dino/dino-" + t.pose + ".png", height: 1.5cm)))', '  })')
     return troca(s, 'author: "Diagno"', 'author: "Consolida Estudos"')
 
 
 def texto(s):
-    s = s.replace('Em coral, o lugar', 'Em vermelho, o lugar')
-    return s.replace('\\ Diagno. O personagem Dino', '\\ Consolida Estudos. O personagem Dino').replace('Fontes Nunito e Source Serif 4 (', 'Fontes Nunito, Source Serif 4 e Anton (')
+    s = s.replace('Dica do Dino', 'Dica').replace('Em coral, o lugar', 'Em vermelho, o lugar')
+    return s.replace('\\ Diagno. O personagem Dino pertence à Diagno.', '\\ Consolida Estudos.').replace('Fontes Nunito e Source Serif 4 (', 'Fontes Nunito, Source Serif 4 e Anton (')
 
 
 def main():
     for d in ('gerado/fig', 'capitulos'):
         os.makedirs(os.path.join(OBRA, d), exist_ok=True)
-    for d in ('icones', 'marca', 'dino'):
+    for d in ('icones', 'marca'):
         shutil.copytree(os.path.join(AQUI, d), os.path.join(OBRA, d), dirs_exist_ok=True)
     for f in glob.glob(os.path.join(AQUI, 'gerado/*.json')):
         shutil.copy(f, os.path.join(OBRA, 'gerado'))
