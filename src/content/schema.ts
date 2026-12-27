@@ -1,5 +1,7 @@
 import { z } from 'zod';
+import { aulaSchema } from './aulaSchema';
 import { casoSchema } from './casoSchema';
+import { arquivoDeSomSchema } from './somSchema';
 
 export const quizPerguntaSchema = z
   .object({
@@ -53,33 +55,11 @@ export const blocoSchema = z.discriminatedUnion('tipo', [
       message: 'corretaIndex fora do intervalo de opcoes',
     }),
   // Som de ausculta (didática 2026-09): player de um som sintetizado do
-  // registro em src/config/sons.ts. O enum espelha as chaves de lá: o
-  // build recusa um bloco que aponte para som inexistente.
+  // registro em src/config/sons.ts (chaves em somSchema.ts).
   z.object({
     tipo: z.literal('som'),
     titulo: z.string().min(1),
-    arquivo: z.enum([
-      'bulhas-normais',
-      'galope-b3',
-      'galope-b4',
-      'desdobramento-b2',
-      'sopro-sistolico',
-      'sopro-regurgitacao',
-      'sopro-diastolico',
-      'ruflar-pre-sistolico',
-      'sopro-continuo',
-      'atrito-pericardico',
-      'som-traqueal',
-      'som-bronquico',
-      'som-broncovesicular',
-      'murmurio-vesicular',
-      'sibilos',
-      'roncos',
-      'estridor',
-      'estertores-finos',
-      'estertores-grossos',
-      'atrito-pleural',
-    ]),
+    arquivo: arquivoDeSomSchema,
     descricao: z.string().min(1),
     ...nivelCommon,
   }),
@@ -120,6 +100,8 @@ export const conteudoSchema = z.object({
   versao: z.string().min(1),
   sistemas: z.array(sistemaSchema),
   casos: z.array(casoSchema).default([]),
+  // Aulas em passos e fichas (piloto 2026-12), uma por tópico.
+  aulas: z.array(aulaSchema).default([]),
 });
 
 export type QuizPergunta = z.infer<typeof quizPerguntaSchema>;

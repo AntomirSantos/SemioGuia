@@ -13,6 +13,16 @@ export interface EntradaChangelog {
 
 export const CHANGELOG: EntradaChangelog[] = [
   {
+    versao: '1.4.0',
+    data: '2026-12-27',
+    linhas: [
+      'Exame do coração em um jeito novo de estudar: os 4 tópicos ganham aula em passos, com um paciente, uma ideia por tela e perguntas no caminho',
+      'Ausculte, toque no foco e palpe o ictus na figura; cada resposta errada explica o motivo, e no fim você revê só o que travou',
+      'Consultar: o essencial em três linhas, o resto em gavetas com nome, e o texto completo a um toque',
+      'As aulas novas ainda estão em revisão pelo autor: conte no fim de cada uma onde ela travou',
+    ],
+  },
+  {
     versao: '1.3.2',
     data: '2026-12-27',
     linhas: [

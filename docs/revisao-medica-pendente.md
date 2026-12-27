@@ -127,3 +127,26 @@ revisões deferiram ao autor: nenhum é defeito.
     exatos, mas McGee estratifica por contexto clínico, não lateralidade);
     percussão comparativa atribuída a Auenbrugger (ele descreveu a
     percussão direta em 1761; a dígito-digital comparativa é posterior).
+
+## Aulas em passos do exame do coração (piloto, dezembro de 2026)
+
+As quatro aulas de `content/aulas/` resumem o texto já aprovado, mas foram
+escritas agora e aparecem no app como "Em revisão pelo autor". Depois de ler,
+troque `revisao: pendente` por `revisao: ok` no começo de cada arquivo. Pontos
+que pedem o seu olhar:
+
+23. **Condutas dos casos, escritas para a aula:** B3 aos 62 anos com falta de ar
+    ("discuta o caso no mesmo dia"); jugular alta com edema ("leve à equipe
+    hoje"); ictus desviado com sopro ("justificam o ecocardiograma"); menino de
+    7 anos com sopro 2/6 que some ao sentar (explicar sem alarme, sem suspender
+    o esporte).
+24. **Números que a aula simplifica:** jugular normal de 1 a 2 cm e alta acima de
+    3 cm (a faixa de 2 a 3 cm não é comentada); teste abdominojugular positivo
+    com mais de 4 cm sustentados por 10 segundos; B3 "deixa de ser esperada"
+    depois dos 40 anos; frêmito a partir do grau 4.
+25. **Longilíneo:** a aula ensina 5º espaço, 1 a 2 cm para dentro da linha. A
+    ficha registra que há referência que o situa no 6º espaço.
+26. **Simulações são ilustrativas:** a altura e a velocidade da coluna jugular e a
+    força da batida no dedo foram desenhadas para mostrar o sentido do achado,
+    não para medir.
+27. **Comunicação com a família** no caso do sopro inocente: conferir o tom.

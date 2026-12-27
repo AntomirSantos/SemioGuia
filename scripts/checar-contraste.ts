@@ -37,6 +37,12 @@ export const PARES: Array<{ texto: keyof Paleta; fundo: keyof Paleta; minimo: nu
   { texto: 'acentoTinta', fundo: 'fundo', minimo: 4.5 },
   { texto: 'perolaTexto', fundo: 'perolaFundo', minimo: 4.5 },
   { texto: 'superficie', fundo: 'acento', minimo: 3.0 },
+  // Aulas em passos: retorno de acerto, caixas cinzas e abas em pílula.
+  { texto: 'ok', fundo: 'okFundo', minimo: 4.5 },
+  { texto: 'tinta', fundo: 'okFundo', minimo: 4.5 },
+  { texto: 'tinta', fundo: 'superficie2', minimo: 4.5 },
+  { texto: 'tinta2', fundo: 'superficie2', minimo: 4.5 },
+  { texto: 'superficie', fundo: 'tinta', minimo: 4.5 },
 ];
 
 export interface ResultadoPar {

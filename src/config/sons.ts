@@ -72,3 +72,9 @@ export const ORIGEM_DE_SOM: Record<ChaveDeSom, 'sintetizado' | 'gravacao'> = {
   'estertores-grossos': 'gravacao',
   'atrito-pleural': 'sintetizado',
 };
+
+/** O aviso de origem que acompanha todo som na tela. */
+export function avisoDoSom(arquivo: ChaveDeSom): string {
+  if (ORIGEM_DE_SOM[arquivo] !== 'gravacao') return AVISO_SOM_SINTETIZADO;
+  return SONS_DO_CIRCOR.has(arquivo) ? AVISO_SOM_GRAVACAO_CARDIACA : AVISO_SOM_GRAVACAO;
+}

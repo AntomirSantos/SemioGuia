@@ -1,7 +1,8 @@
 import { createContext, useContext, useMemo, type ReactNode } from 'react';
-import { carregarConteudo, listarCasos, obterCaso, obterSistema, obterTopico } from './store';
+import { carregarConteudo, listarCasos, obterAula, proximaAula, obterCaso, obterSistema, obterTopico } from './store';
 import type { Conteudo, Sistema, Topico } from './schema';
 import type { Caso } from './casoSchema';
+import type { Aula } from './aulaSchema';
 
 const Ctx = createContext<Conteudo | null>(null);
 
@@ -36,4 +37,12 @@ export function useCasos(): Caso[] {
 
 export function useCaso(casoId: string): Caso | undefined {
   return obterCaso(useConteudo(), casoId);
+}
+
+export function useAula(topicoId: string): Aula | undefined {
+  return obterAula(useConteudo(), topicoId);
+}
+
+export function useProximaAula(topicoId: string) {
+  return proximaAula(useConteudo(), topicoId);
 }

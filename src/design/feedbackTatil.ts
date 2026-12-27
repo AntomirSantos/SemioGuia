@@ -21,3 +21,19 @@ export function hapticaErro() {
 export function hapticaConclusao() {
   disparar(Haptics.NotificationFeedbackType.Success);
 }
+
+// Batida do ictus na palpação simulada: aqui o toque é o conteúdo, então
+// também tenta na web, onde o expo-haptics usa a vibração do navegador.
+export function hapticaBatida(forca: number) {
+  const estilo =
+    forca > 0.8
+      ? Haptics.ImpactFeedbackStyle.Heavy
+      : forca > 0.45
+        ? Haptics.ImpactFeedbackStyle.Medium
+        : Haptics.ImpactFeedbackStyle.Light;
+  try {
+    Haptics.impactAsync(estilo)?.catch?.(() => {});
+  } catch {
+    // Aparelho sem motor: a barra na tela mostra a mesma força.
+  }
+}

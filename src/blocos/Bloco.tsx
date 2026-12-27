@@ -75,6 +75,11 @@ function renderConteudo(bloco: Bloco, onIniciarQuiz?: (p: QuizPergunta[]) => voi
   }
 }
 
+/** O bloco sem o cabeçalho "Aprofundar": na ficha, a gaveta já tem nome. */
+export function ConteudoDoBloco({ bloco, topicoId }: { bloco: Bloco; topicoId?: string }) {
+  return renderConteudo(bloco, undefined, topicoId);
+}
+
 export function BlocoView({
   bloco,
   onIniciarQuiz,

@@ -3,8 +3,10 @@ import * as path from 'path';
 import { load } from 'js-yaml';
 import { parseTopico } from './parse-topico';
 import { parseCaso } from './parse-caso';
+import { parseAula } from './parse-aula';
 import { conteudoSchema, topicoSchema, type Conteudo, type Topico } from '../src/content/schema';
 import { casoSchema, validarGrafoCaso, type Caso } from '../src/content/casoSchema';
+import { aulaSchema, conferirGavetas, figurasDaAula, type Aula } from '../src/content/aulaSchema';
 
 interface TaxCapitulo { id: string; titulo: string; ordem: number }
 interface TaxSistema { id: string; titulo: string; cor: string; icone: string; ordem: number; capitulos: TaxCapitulo[] }
@@ -123,8 +125,36 @@ export function compilarConteudo(contentDir: string): Conteudo {
     }
   }
 
+  // Aulas em passos (piloto 2026-12): além do formato, confere que o tópico e
+  // as figuras existem e que a ficha guarda todos os blocos do tópico.
+  const aulas: Aula[] = [];
+  const dirAulas = path.join(contentDir, 'aulas');
+  if (fs.existsSync(dirAulas)) {
+    const assets = path.join(contentDir, '..', 'assets');
+    const topicos = new Map(sistemas.flatMap((s) => s.capitulos.flatMap((c) => c.topicos.map((t) => [t.id, t] as const))));
+    for (const arq of fs.readdirSync(dirAulas).filter((f) => f.endsWith('.md')).sort()) {
+      const caminho = path.join(dirAulas, arq);
+      try {
+        const aula = aulaSchema.parse(parseAula(fs.readFileSync(caminho, 'utf8'), caminho));
+        if (aulas.some((a) => a.topicoId === aula.topicoId)) erros.push(`${caminho}: já existe aula para "${aula.topicoId}"`);
+        const topico = topicos.get(aula.topicoId);
+        if (!topico) erros.push(`${caminho}: tópico inexistente "${aula.topicoId}"`);
+        else erros.push(...conferirGavetas(topico.blocos, aula.ficha.gavetas).map((e) => `${caminho}: ${e}`));
+        for (const nome of figurasDaAula(aula)) {
+          if (!fs.existsSync(path.join(assets, 'aulas', `${nome}.webp`))) erros.push(`${caminho}: figura de aula inexistente "${nome}"`);
+        }
+        for (const nome of [aula.ficha.imagem, ...aula.ficha.gavetas.flatMap((g) => g.imagem ?? [])]) {
+          if (!fs.existsSync(path.join(assets, 'ilustracoes', `${nome}.webp`))) erros.push(`${caminho}: ilustração inexistente "${nome}"`);
+        }
+        aulas.push(aula);
+      } catch (e) {
+        erros.push(`${caminho}: ${(e as Error).message}`);
+      }
+    }
+  }
+
   if (erros.length > 0) throw new Error(`Conteúdo inválido (${erros.length} erro(s)):\n` + erros.join('\n'));
-  return conteudoSchema.parse({ versao: tax.versao, sistemas, casos });
+  return conteudoSchema.parse({ versao: tax.versao, sistemas, casos, aulas });
 }
 
 // CLI
@@ -138,6 +168,6 @@ if (require.main === module) {
   const pendentes = topicos.filter((t) => t.revisao === 'pendente').length;
   console.log(
     `OK: ${c.sistemas.length} sistemas, ${topicos.length} tópicos (${pendentes} com revisão pendente), ` +
-      `${c.casos.length} casos → ${destino}`
+      `${c.casos.length} casos, ${c.aulas.length} aulas → ${destino}`
   );
 }

@@ -8,15 +8,16 @@ import { Rotulo } from '../../design/Rotulo';
 import { SumarioSecoes } from '../../design/SumarioSecoes';
 import { IndicadorSecao, NavegacaoSecao } from '../../design/NavegacaoSecao';
 import { EntradaAnimada } from '../../design/EntradaAnimada';
+import { rolarPara } from '../../design/rolarPara';
 import { useReducedMotion } from '../../design/useReducedMotion';
 import { useTema } from '../../design/ThemeContext';
 import { espaco, fonte, raio, tipo } from '../../design/tokens';
-import { useSistema, useTopico } from '../../content/ContentContext';
+import { useAula, useSistema, useTopico } from '../../content/ContentContext';
+import { TopicoComAula } from '../../aulas/TopicoComAula';
 import { useProgresso } from '../../progress/ProgressContext';
+import { useAcoesDoTopico } from '../../progress/useAcoesDoTopico';
 import { useSync } from '../../sync/orquestrador';
 import { BlocoView } from '../../blocos/Bloco';
-import { semearTopico } from '../../revisao/fila';
-import { agoraIso, hojeLocal } from '../../revisao/hoje';
 import { track } from '../../analytics/analytics';
 import { FolhaFeedback } from '../../feedback/FolhaFeedback';
 import { PortaoDeConteudo } from '../../anuncios/PortaoDeConteudo';
@@ -143,14 +144,22 @@ function secaoDaAncora(secoes: SecaoTopico[], ancora: string): number | null {
   return null;
 }
 
+// Tópico com aula em passos abre em dois modos (piloto 2026-12); os demais
+// seguem na leitura por seções.
 export function TelaTopico({ topicoId, ancora }: { topicoId: string; ancora?: string }) {
+  const topico = useTopico(topicoId);
+  const aula = useAula(topicoId);
+  if (topico && aula) return <TopicoComAula key={`${topicoId}#${ancora ?? ''}`} aula={aula} topico={topico} ancora={ancora} />;
+  return <LeituraPorSecoes topicoId={topicoId} ancora={ancora} />;
+}
+
+function LeituraPorSecoes({ topicoId, ancora }: { topicoId: string; ancora?: string }) {
   const { paleta, escala } = useTema();
   const topico = useTopico(topicoId);
   const sistema = useSistema(topico?.sistemaId ?? '');
   const progresso = useProgresso();
   const { notificarEscrita } = useSync();
-  const [estudado, setEstudado] = useState(false);
-  const [favorito, setFavorito] = useState(false);
+  const { estudado, favorito, definirEstudado, alternarFavorito } = useAcoesDoTopico(topicoId, topico);
   const [secaoAtiva, setSecaoAtiva] = useState(0);
   const [feedbackAberto, setFeedbackAberto] = useState(false);
   const scrollRef = useRef<ScrollView>(null);
@@ -177,18 +186,7 @@ export function TelaTopico({ topicoId, ancora }: { topicoId: string; ancora?: st
   function rolarParaAncora() {
     if (jaRolouParaAncora.current) return;
     jaRolouParaAncora.current = true;
-    setTimeout(() => {
-      const alvo = alvoAncoraRef.current;
-      const scroll = scrollRef.current;
-      if (!alvo || !scroll) return;
-      const noInterno =
-        (scroll as unknown as { getInnerViewNode?: () => number }).getInnerViewNode?.() ?? scroll;
-      (alvo as unknown as {
-        measureLayout: (no: unknown, ok: (x: number, y: number) => void, erro?: () => void) => void;
-      }).measureLayout(noInterno, (_x, y) => {
-        scroll.scrollTo({ y: Math.max(0, y - espaco.m), animated: reduzidoMovimento === false });
-      }, () => {});
-    }, 250);
+    setTimeout(() => rolarPara(scrollRef.current, alvoAncoraRef.current, reduzidoMovimento === false), 250);
   }
 
   // Revisão de fase P1 (central): volta o scroll ao topo a cada troca de
@@ -222,18 +220,6 @@ export function TelaTopico({ topicoId, ancora }: { topicoId: string; ancora?: st
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [secaoAtiva]);
 
-  useEffect(() => {
-    let cancelado = false;
-    Promise.all([progresso.listarEstudados(), progresso.listarFavoritos()]).then(([estudados, favoritos]) => {
-      if (cancelado) return;
-      setEstudado(estudados.includes(topicoId));
-      setFavorito(favoritos.includes(topicoId));
-    });
-    return () => {
-      cancelado = true;
-    };
-  }, [progresso, topicoId]);
-
   // "Continuar de onde parou" (spec §3.3): grava o último tópico aberto numa
   // preferência genérica: mesmo mecanismo de `tema`/`fonte` no Perfil, sem
   // migração de store nem de firestore.rules (chave e valor já cabem no
@@ -261,37 +247,6 @@ export function TelaTopico({ topicoId, ancora }: { topicoId: string; ancora?: st
   const topicoAtual: Topico = topico;
 
   const capitulo = sistema?.capitulos.find((c) => c.id === topicoAtual.capituloId);
-
-  function alternarEstudado() {
-    const novo = !estudado;
-    setEstudado(novo);
-    // Spec §3.2, 4º gatilho: notifica após a escrita de progresso, com debounce.
-    progresso.marcarEstudado(topicoId, novo).catch(() => {}).finally(() => notificarEscrita());
-    if (novo) {
-      semearRevisao(topicoAtual);
-    }
-  }
-
-  // Semeadura da revisão espaçada ao marcar o tópico como estudado:
-  // fire-and-forget (não bloqueia a UI) com falha silenciosa, se o store
-  // falhar, o pior caso é o tópico não ter itens na fila de revisão ainda,
-  // não uma tela quebrada.
-  async function semearRevisao(topicoAtual: Topico) {
-    try {
-      const existentes = await progresso.listarItensRevisao();
-      const novos = semearTopico(topicoAtual, existentes, hojeLocal(), agoraIso());
-      await Promise.all(novos.map((item) => progresso.salvarItemRevisao(item)));
-    } catch {
-      // silencioso, ver comentário acima.
-    }
-  }
-
-  function alternarFavorito() {
-    const novo = !favorito;
-    setFavorito(novo);
-    // Spec §3.2, 4º gatilho: notifica após a escrita de progresso, com debounce.
-    progresso.favoritar(topicoId, novo).catch(() => {}).finally(() => notificarEscrita());
-  }
 
   function iniciarQuiz(_perguntas: QuizPergunta[]) {
     router.push(`/quiz/${topicoId}`);
@@ -357,7 +312,7 @@ export function TelaTopico({ topicoId, ancora }: { topicoId: string; ancora?: st
 
       <View style={{ flexDirection: 'row', marginBottom: espaco.l }}>
         <BotaoAcao ativo={favorito} rotulo="Favoritar" rotuloAtivo="Favoritado" Icone={Heart} onPress={alternarFavorito} />
-        <BotaoAcao ativo={estudado} rotulo="Marcar estudado" rotuloAtivo="Estudado" Icone={CheckCircle2} onPress={alternarEstudado} />
+        <BotaoAcao ativo={estudado} rotulo="Marcar estudado" rotuloAtivo="Estudado" Icone={CheckCircle2} onPress={() => definirEstudado(!estudado)} />
       </View>
 
       {totalSecoes > 0 ? (

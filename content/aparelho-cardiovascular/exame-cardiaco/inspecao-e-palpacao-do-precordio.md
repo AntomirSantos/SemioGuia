@@ -246,7 +246,7 @@ nome: Frêmito cardiovascular
 descricao: |
   Vibração que a mão sente sobre o precórdio ou sobre um vaso, nascida de turbulência no fluxo. A tradição semiológica a batiza de catária pela semelhança com o gato que ronrona sob os dedos.
 
-  Três perguntas fecham a descrição. **Onde?**: referencie pelas áreas de ausculta. **Quando?**: palpe o ictus ou a carótida ao mesmo tempo e veja se a vibração cai na sístole, na diástole ou nas duas. **Quanto?**: gradue a intensidade.
+  Três perguntas fecham a descrição. **Onde?** Referencie pelas áreas de ausculta. **Quando?** Palpe o ictus ou a carótida ao mesmo tempo e veja se a vibração cai na sístole, na diástole ou nas duas. **Quanto?** Gradue a intensidade.
 significado: O frêmito é o **equivalente palpável de um sopro** e denuncia turbulência importante. Sua presença acompanha os sopros de maior intensidade e reforça a suspeita de lesão estrutural.
 causas:
   - "Estenose aórtica"

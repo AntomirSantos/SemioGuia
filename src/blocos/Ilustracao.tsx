@@ -6,11 +6,12 @@ import type { Bloco } from '../content/schema';
 import { ILUSTRACOES } from '../content/ilustracoes';
 import { useTema } from '../design/ThemeContext';
 import { espaco, fonte, raio, tipo } from '../design/tokens';
+import { useAlinhamento } from './leitura';
 
 type IlustracaoBloco = Pick<Extract<Bloco, { tipo: 'ilustracao' }>, 'imagem' | 'legenda'>;
 
 // O papel das pranchas: a figura traz o próprio fundo claro, também no modo escuro.
-const PAPEL = '#FFFBF7';
+export const PAPEL = '#FFFBF7';
 const AMPLIADA = 2.4;
 
 // Tela cheia. No celular os nomes da prancha ficam pequenos: um toque
@@ -64,21 +65,32 @@ function FiguraAmpliada({ imagem, legenda, aoFechar }: IlustracaoBloco & { aoFec
   );
 }
 
-export function Ilustracao({ bloco }: { bloco: IlustracaoBloco }) {
-  const { paleta, escala } = useTema();
+/** A figura que abre em tela cheia. A legenda vai no leitor de tela; quem chama decide se a escreve. */
+export function FiguraQueAmplia({ imagem, legenda }: IlustracaoBloco) {
   const [aberta, setAberta] = useState(false);
-  const { fonte: origem, razao } = ILUSTRACOES[bloco.imagem];
-
+  const { fonte: origem, razao } = ILUSTRACOES[imagem];
   return (
-    <View style={{ marginVertical: espaco.xl }}>
+    <>
       <Pressable
         accessibilityRole="button"
-        accessibilityLabel={`Ampliar a figura: ${bloco.legenda}`}
+        accessibilityLabel={`Ampliar a figura: ${legenda}`}
         onPress={() => setAberta(true)}
         style={{ backgroundColor: PAPEL, borderRadius: raio.m, overflow: 'hidden', padding: espaco.s }}
       >
         <Image source={origem} contentFit="contain" style={{ width: '100%', aspectRatio: razao }} />
       </Pressable>
+      {aberta ? <FiguraAmpliada imagem={imagem} legenda={legenda} aoFechar={() => setAberta(false)} /> : null}
+    </>
+  );
+}
+
+export function Ilustracao({ bloco }: { bloco: IlustracaoBloco }) {
+  const { paleta, escala } = useTema();
+  const alinhamento = useAlinhamento();
+
+  return (
+    <View style={{ marginVertical: espaco.xl }}>
+      <FiguraQueAmplia imagem={bloco.imagem} legenda={bloco.legenda} />
       <Text
         android_hyphenationFrequency="full"
         style={{
@@ -86,13 +98,12 @@ export function Ilustracao({ bloco }: { bloco: IlustracaoBloco }) {
           fontSize: Math.round(tipo.small * escala),
           lineHeight: Math.round(tipo.small * escala * 1.5),
           color: paleta.tinta2,
-          textAlign: 'justify',
+          textAlign: alinhamento,
           marginTop: espaco.s,
         }}
       >
         {bloco.legenda}
       </Text>
-      {aberta ? <FiguraAmpliada {...bloco} aoFechar={() => setAberta(false)} /> : null}
     </View>
   );
 }

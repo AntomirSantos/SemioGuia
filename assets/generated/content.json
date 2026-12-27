@@ -7065,7 +7065,7 @@
         {
          "tipo": "sinal",
          "nome": "Frêmito cardiovascular",
-         "descricao": "Vibração que a mão sente sobre o precórdio ou sobre um vaso, nascida de turbulência no fluxo. A tradição semiológica a batiza de catária pela semelhança com o gato que ronrona sob os dedos.\n\nTrês perguntas fecham a descrição. **Onde?**: referencie pelas áreas de ausculta. **Quando?**: palpe o ictus ou a carótida ao mesmo tempo e veja se a vibração cai na sístole, na diástole ou nas duas. **Quanto?**: gradue a intensidade.\n",
+         "descricao": "Vibração que a mão sente sobre o precórdio ou sobre um vaso, nascida de turbulência no fluxo. A tradição semiológica a batiza de catária pela semelhança com o gato que ronrona sob os dedos.\n\nTrês perguntas fecham a descrição. **Onde?** Referencie pelas áreas de ausculta. **Quando?** Palpe o ictus ou a carótida ao mesmo tempo e veja se a vibração cai na sístole, na diástole ou nas duas. **Quanto?** Gradue a intensidade.\n",
          "significado": "O frêmito é o **equivalente palpável de um sopro** e denuncia turbulência importante. Sua presença acompanha os sopros de maior intensidade e reforça a suspeita de lesão estrutural.",
          "causas": [
           "Estenose aórtica",
@@ -37336,6 +37336,2870 @@
      "ensino": "Tranquilização sem base custa a urgência e a confiança. Diante de uma lesão que ainda não tem diagnóstico, o correto é dizer o que se viu, o que não se sabe e quando se saberá, e garantir que a data do próximo passo esteja marcada."
     }
    ]
+  }
+ ],
+ "aulas": [
+  {
+   "topicoId": "aparelho-cardiovascular/exame-cardiaco/ausculta-cardiaca",
+   "revisao": "pendente",
+   "minutos": 8,
+   "caso": {
+    "titulo": "Qual é a primeira bulha?",
+    "texto": "Homem de 62 anos, com falta de ar aos esforços. O coração bate a 130 por minuto, e no estetoscópio todos os sons parecem iguais. Você precisa saber onde cada um cai.",
+    "figura": "posicao-deitado"
+   },
+   "passos": [
+    {
+     "tipo": "pergunta",
+     "titulo": "Tudo soa igual. Como achar a B1?",
+     "texto": "A 130 por minuto, o silêncio curto e o longo duram quase o mesmo.",
+     "marcas": [],
+     "ciclos": [],
+     "opcoes": [
+      {
+       "texto": "A mais forte é a B1",
+       "retorno": "Na ponta costuma ser. Na base, a mais forte é a B2. A força muda com o lugar, então não serve de âncora.",
+       "certa": false
+      },
+      {
+       "texto": "Dois dedos na carótida",
+       "retorno": "A bulha que bate junto com a onda é a B1.",
+       "certa": true
+      },
+      {
+       "texto": "Peço para ele prender a respiração",
+       "retorno": "Isso limpa o ruído do pulmão, mas não diz qual som é qual.",
+       "certa": false
+      }
+     ],
+     "explica": "A B1 marca o começo da sístole, e a onda da carótida vem logo com ela. Ache a B1 e o resto do ciclo se organiza sozinho.",
+     "barras": []
+    },
+    {
+     "tipo": "toque",
+     "titulo": "TUM-TA. Onde fica a sístole?",
+     "texto": "Ouça as bulhas normais. Depois toque, no desenho, no silêncio que corresponde à sístole.",
+     "marcas": [],
+     "ciclos": [
+      {
+       "extras": [],
+       "fases": false
+      }
+     ],
+     "som": "bulhas-normais",
+     "alvo": {
+      "x0": 0.19,
+      "y0": 0,
+      "x1": 0.43,
+      "y1": 1
+     },
+     "zonas": [
+      {
+       "x0": 0.43,
+       "y0": 0,
+       "x1": 0.87,
+       "y1": 1,
+       "texto": "Este é o silêncio longo, depois da B2: a diástole. A sístole é o silêncio curto."
+      }
+     ],
+     "perto": "Este trecho vem antes da B1: ainda é a diástole do ciclo anterior. Procure o silêncio curto, entre B1 e B2.",
+     "explica": "A sístole é o **pequeno silêncio**, entre **B1 (TUM)** e **B2 (TA)**. A diástole é o grande silêncio. Acima de 120 por minuto os dois se igualam, e a carótida vira a pista mais segura.",
+     "depois": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Quem faz cada som?",
+     "texto": "Cada bulha é a batida de duas valvas que se fecham quase juntas.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "B1, TUM",
+       "texto": "Fecham as valvas de entrada, **mitral e tricúspide**. A sístole começa. Som mais grave e um pouco mais longo.",
+       "figura": "valvas-b1",
+       "marcas": [
+        {
+         "forma": "letra",
+         "x": 0.8,
+         "y": 0.475,
+         "texto": "M",
+         "cor": "alerta",
+         "rotulo": "Mitral"
+        },
+        {
+         "forma": "letra",
+         "x": 0.207,
+         "y": 0.576,
+         "texto": "T",
+         "cor": "alerta",
+         "rotulo": "Tricúspide"
+        }
+       ],
+       "ciclos": []
+      },
+      {
+       "nome": "B2, TA",
+       "texto": "Fecham as valvas de saída, **aórtica e pulmonar**. A diástole começa. Som mais agudo, curto e seco.",
+       "figura": "valvas-b2",
+       "marcas": [
+        {
+         "forma": "letra",
+         "x": 0.587,
+         "y": 0.375,
+         "texto": "A",
+         "cor": "alerta",
+         "rotulo": "Aórtica"
+        },
+        {
+         "forma": "letra",
+         "x": 0.433,
+         "y": 0.275,
+         "texto": "P",
+         "cor": "alerta",
+         "rotulo": "Pulmonar"
+        }
+       ],
+       "ciclos": []
+      }
+     ]
+    },
+    {
+     "tipo": "toque",
+     "titulo": "Toque no foco aórtico",
+     "texto": "Você quer ouvir a valva aórtica. Onde encosta o estetoscópio primeiro?",
+     "figura": "torax-focos",
+     "marcas": [],
+     "ciclos": [],
+     "alvo": {
+      "x": 0.4447,
+      "y": 0.3528,
+      "raio": 0.055
+     },
+     "zonas": [
+      {
+       "x0": 0.5,
+       "y0": 0.28,
+       "x1": 0.64,
+       "y1": 0.4,
+       "texto": "Este é o foco pulmonar: 2º espaço, do lado esquerdo. O aórtico fica na mesma altura, do outro lado do esterno."
+      },
+      {
+       "x0": 0.5,
+       "y0": 0.4,
+       "x1": 0.62,
+       "y1": 0.5,
+       "texto": "Este é o foco aórtico acessório. Ele é ótimo para a insuficiência aórtica, mas o foco principal fica mais acima, à direita do paciente."
+      },
+      {
+       "x0": 0.46,
+       "y0": 0.5,
+       "x1": 0.6,
+       "y1": 0.7,
+       "texto": "Aqui se ouve a tricúspide, junto do apêndice xifoide. Suba até o 2º espaço."
+      },
+      {
+       "x0": 0.6,
+       "y0": 0.5,
+       "x1": 0.8,
+       "y1": 0.75,
+       "texto": "Este é o foco mitral, na ponta. O aórtico fica na base, do lado direito do esterno."
+      }
+     ],
+     "perto": "Procure o 2º espaço, colado ao esterno, do lado direito do paciente. Na figura, é o lado esquerdo da tela.",
+     "explica": "**2º espaço intercostal direito**, junto ao esterno. O sangue que sai pela aorta sobe nessa direção.",
+     "depois": [
+      {
+       "forma": "ponto",
+       "x": 0.4447,
+       "y": 0.3528,
+       "cor": "ok",
+       "rotulo": "Foco aórtico"
+      }
+     ]
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Os cinco focos",
+     "texto": "Toque nos números da figura.",
+     "juntos": true,
+     "estados": [
+      {
+       "nome": "Aórtico",
+       "texto": "**2º espaço direito**, junto ao esterno.",
+       "figura": "torax-focos",
+       "marcas": [
+        {
+         "forma": "letra",
+         "x": 0.4447,
+         "y": 0.3528,
+         "texto": "1",
+         "cor": "alerta"
+        }
+       ],
+       "ciclos": []
+      },
+      {
+       "nome": "Pulmonar",
+       "texto": "**2º espaço esquerdo**, junto ao esterno. É o único lugar para estudar o desdobramento da B2.",
+       "figura": "torax-focos",
+       "marcas": [
+        {
+         "forma": "letra",
+         "x": 0.5553,
+         "y": 0.3528,
+         "texto": "2",
+         "cor": "azul"
+        }
+       ],
+       "ciclos": []
+      },
+      {
+       "nome": "Aórtico acessório",
+       "texto": "**Entre o 3º e o 4º espaço esquerdo**, junto ao esterno. É o melhor lugar para a insuficiência aórtica.",
+       "figura": "torax-focos",
+       "marcas": [
+        {
+         "forma": "letra",
+         "x": 0.5638,
+         "y": 0.4391,
+         "texto": "3",
+         "cor": "alerta"
+        }
+       ],
+       "ciclos": []
+      },
+      {
+       "nome": "Tricúspide",
+       "texto": "**Base do apêndice xifoide**, um pouco para a esquerda.",
+       "figura": "torax-focos",
+       "marcas": [
+        {
+         "forma": "letra",
+         "x": 0.5319,
+         "y": 0.5633,
+         "texto": "4",
+         "cor": "azul"
+        }
+       ],
+       "ciclos": []
+      },
+      {
+       "nome": "Mitral",
+       "texto": "**No ictus:** 5º espaço esquerdo, na linha hemiclavicular. Se a ponta mudou de lugar, o foco muda junto.",
+       "figura": "torax-focos",
+       "marcas": [
+        {
+         "forma": "letra",
+         "x": 0.6618,
+         "y": 0.6065,
+         "texto": "5",
+         "cor": "alerta"
+        }
+       ],
+       "ciclos": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "O som sumiu quando você apertou",
+     "texto": "Você ouvia um ruído grave na ponta, com a campânula. Apertou com força e ele desapareceu. O que isso diz?",
+     "marcas": [],
+     "ciclos": [],
+     "opcoes": [
+      {
+       "texto": "Era ruído do ambiente",
+       "retorno": "Ruído do ambiente não obedece à pressão da sua mão. Este obedeceu, e isso é uma pista.",
+       "certa": false
+      },
+      {
+       "texto": "Era um som de baixa frequência",
+       "retorno": "A pressão apaga os graves.",
+       "certa": true
+      },
+      {
+       "texto": "Era um som de alta frequência",
+       "retorno": "É o contrário. Os agudos continuam, ou até melhoram, quando você aperta.",
+       "certa": false
+      }
+     ],
+     "explica": "Apertar estica a pele. Ela vira uma membrana, e a campânula passa a funcionar como diafragma.\n\nEste é o jeito de confirmar uma **B3**: ela aparece com a campânula leve e some com a pressão.\n",
+     "barras": [],
+     "depois": {
+      "figura": "campanula",
+      "marcas": [],
+      "ciclos": []
+     }
+    },
+    {
+     "tipo": "compara",
+     "titulo": "A mesma pele, duas forças",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Diafragma",
+       "texto": "**Aperte até a pele afundar.** Ele capta os agudos: B1, B2, cliques, estalidos e a maioria dos sopros.",
+       "figura": "diafragma",
+       "marcas": [],
+       "ciclos": []
+      },
+      {
+       "nome": "Campânula",
+       "texto": "**Só encoste.** Ela capta os graves: B3, B4 e o ruflar da estenose mitral. Se a pele estica, eles somem.",
+       "figura": "campanula",
+       "marcas": [],
+       "ciclos": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Há um som a mais. Qual?",
+     "texto": "A frequência caiu. Com a campânula leve, na ponta, aparecem três tempos. Ouça e escolha o desenho.",
+     "marcas": [],
+     "ciclos": [],
+     "som": "galope-b3",
+     "opcoes": [
+      {
+       "texto": "Vem logo antes da B1",
+       "retorno": "Aí seria a B4, que cola na B1 seguinte. Ouça de novo e repare que o som extra vem depois do TA.",
+       "certa": false,
+       "ciclo": {
+        "extras": [
+         "b4"
+        ],
+        "fases": false
+       }
+      },
+      {
+       "texto": "Vem logo depois da B2",
+       "retorno": "É a B3. A cadência é PA-TA-TA.",
+       "certa": true,
+       "ciclo": {
+        "extras": [
+         "b3"
+        ],
+        "fases": false
+       }
+      },
+      {
+       "texto": "A B2 está dividida",
+       "retorno": "O desdobramento tem dois sons curtos e agudos, colados. Aqui o som extra é grave e vem com uma folga.",
+       "certa": false,
+       "ciclo": {
+        "extras": [
+         "b2-dividida"
+        ],
+        "fases": false
+       }
+      }
+     ],
+     "explica": "O sangue entra rápido no ventrículo e a parede vibra. Depois dos 40 anos a B3 deixa de ser esperada. Aos 62, com falta de ar, ela é **ritmo de galope**: o músculo está em sofrimento.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "B3 ou B4?",
+     "texto": "As duas são graves e pedem a campânula leve. O lugar no ciclo separa.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "B3",
+       "texto": "**Logo depois da B2.** Fala de ventrículo **dilatado**, com pressão de enchimento alta.\n\nEm criança e adulto jovem pode ser normal.\n",
+       "marcas": [],
+       "ciclos": [
+        {
+         "extras": [
+          "b3"
+         ],
+         "fases": true
+        }
+       ],
+       "som": "galope-b3"
+      },
+      {
+       "nome": "B4",
+       "texto": "**Logo antes da B1.** Fala de ventrículo **rígido**: hipertensão grave, isquemia, estenose aórtica.\n\nDepende do átrio. Some na fibrilação atrial.\n",
+       "marcas": [],
+       "ciclos": [
+        {
+         "extras": [
+          "b4"
+         ],
+         "fases": true
+        }
+       ],
+       "som": "galope-b4"
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "A B2 virou duas. E daí?",
+     "texto": "Na área pulmonar, a B2 se divide quando o paciente inspira e volta a ser uma só quando ele expira.",
+     "marcas": [],
+     "ciclos": [
+      {
+       "rotulo": "Inspiração",
+       "extras": [
+        "b2-dividida"
+       ],
+       "fases": false
+      },
+      {
+       "rotulo": "Expiração",
+       "extras": [],
+       "fases": false
+      }
+     ],
+     "opcoes": [
+      {
+       "texto": "É o desdobramento normal",
+       "retorno": "Aparece na inspiração e some na expiração.",
+       "certa": true
+      },
+      {
+       "texto": "É uma comunicação interatrial",
+       "retorno": "Na comunicação interatrial, a divisão não muda com a respiração. Aqui ela muda.",
+       "certa": false
+      },
+      {
+       "texto": "É um bloqueio do ramo esquerdo",
+       "retorno": "No bloqueio do ramo esquerdo é ao contrário. A divisão aparece na expiração.",
+       "certa": false
+      }
+     ],
+     "explica": "Inspirar traz mais sangue para o lado direito. O ventrículo direito demora mais para esvaziar, e a valva pulmonar fecha um pouco depois da aórtica.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Três jeitos de dividir a B2",
+     "texto": "Sempre na área pulmonar, comparando inspiração e expiração.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Normal",
+       "texto": "**Aparece na inspiração** e some na expiração. Quase toda criança tem.",
+       "marcas": [],
+       "ciclos": [
+        {
+         "rotulo": "Inspiração",
+         "extras": [
+          "b2-dividida"
+         ],
+         "fases": false
+        },
+        {
+         "rotulo": "Expiração",
+         "extras": [],
+         "fases": false
+        }
+       ],
+       "som": "desdobramento-b2"
+      },
+      {
+       "nome": "Fixo",
+       "texto": "**Igual nos dois tempos.** É a marca da comunicação interatrial.",
+       "marcas": [],
+       "ciclos": [
+        {
+         "rotulo": "Inspiração",
+         "extras": [
+          "b2-dividida"
+         ],
+         "fases": false
+        },
+        {
+         "rotulo": "Expiração",
+         "extras": [
+          "b2-dividida"
+         ],
+         "fases": false
+        }
+       ]
+      },
+      {
+       "nome": "Paradoxal",
+       "texto": "**Aparece na expiração.** Pense em bloqueio do ramo esquerdo ou estenose aórtica acentuada.",
+       "marcas": [],
+       "ciclos": [
+        {
+         "rotulo": "Inspiração",
+         "extras": [],
+         "fases": false
+        },
+        {
+         "rotulo": "Expiração",
+         "extras": [
+          "b2-dividida"
+         ],
+         "fases": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "A ausculta dele acabou?",
+     "texto": "Você ouviu o paciente deitado de costas, nos focos clássicos. O que ainda falta?",
+     "marcas": [],
+     "ciclos": [],
+     "opcoes": [
+      {
+       "texto": "Nada, os focos cobrem tudo",
+       "retorno": "Os focos são pontos de referência. E a posição muda qual parte do coração encosta na parede.",
+       "certa": false
+      },
+      {
+       "texto": "Repetir os focos com ele em pé",
+       "retorno": "Ficar em pé ajuda em algumas manobras. Mas não aproxima nem a ponta nem a base da parede.",
+       "certa": false
+      },
+      {
+       "texto": "De lado, à esquerda, e sentado, inclinado para a frente",
+       "retorno": "Três posições, sempre.",
+       "certa": true
+      }
+     ],
+     "explica": "**De lado, para a esquerda:** a ponta encosta na parede. É a posição da B3, da B4 e do ruflar mitral, com a campânula.\n\n**Sentado, inclinado e sem ar no peito:** a base encosta. É a posição dos sopros da aorta e do atrito pericárdico.\n",
+     "barras": [],
+     "depois": {
+      "figura": "posicao-de-lado",
+      "marcas": [],
+      "ciclos": []
+     }
+    },
+    {
+     "tipo": "fim",
+     "titulo": "O som tinha endereço",
+     "desfecho": "A B3 apareceu de lado, com a campânula leve, quando a frequência caiu. Em um homem de 62 anos com falta de ar, isso aponta para insuficiência cardíaca. Procure jugular cheia, crepitações e edema, e discuta o caso no mesmo dia.",
+     "linhas": [
+      "**Carótida primeiro:** a bulha que bate com a onda é a B1.",
+      "**Aperte o diafragma para os agudos, só encoste a campânula para os graves.**",
+      "**Três posições:** de costas, de lado para a esquerda e sentado, inclinado para a frente."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Ache a B1 com a carótida.** B1 é TUM, B2 é TA, e a sístole fica no silêncio curto.",
+     "**Diafragma apertado para agudos. Campânula só encostada para graves** (B3, B4 e ruflar).",
+     "**Três posições:** de costas, de lado para a esquerda e sentado, inclinado para a frente."
+    ],
+    "imagem": "ausculta-cardiaca-1",
+    "gavetas": [
+     {
+      "titulo": "Como auscultar",
+      "resumo": "Ordem, posições e quatro perguntas por ponto",
+      "nivel": "essencial",
+      "passos": [
+       "Silêncio na sala, receptor na pele, olivas bem ajustadas.",
+       "Ache o ictus antes. Ele diz onde fica o foco mitral.",
+       "Percorra o precórdio com o diafragma, sem pular a beira esquerda do esterno.",
+       "Em cada ponto, pergunte: como está a B1? E a B2? Há algo a mais na sístole? E na diástole?",
+       "Volte à ponta com a campânula, só encostada.",
+       "Mude a posição: lado esquerdo e, depois, sentado, inclinado e sem ar no peito.",
+       "Siga para o pescoço, a axila esquerda e o dorso."
+      ],
+      "pontos": [],
+      "imagem": "fig-17-2",
+      "sons": [],
+      "blocos": [
+       "manobra:Ausculta cardíaca sistemática",
+       "ilustracao:fig-17-2",
+       "checklist:Ausculta cardíaca: roteiro de 10 pontos"
+      ]
+     },
+     {
+      "titulo": "Os cinco focos",
+      "resumo": "Onde cada valva se ouve melhor",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Aórtico:** 2º espaço direito, junto ao esterno.",
+       "**Pulmonar:** 2º espaço esquerdo, junto ao esterno.",
+       "**Aórtico acessório:** entre o 3º e o 4º espaço esquerdo, junto ao esterno.",
+       "**Tricúspide:** base do apêndice xifoide, um pouco à esquerda.",
+       "**Mitral:** no ictus. Normalmente, 5º espaço esquerdo, na linha hemiclavicular.",
+       "**B1 se julga na ponta. B2, na base.** O desdobramento, só na área pulmonar."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Os focos e as áreas vizinhas",
+       "ilustracao:ausculta-cardiaca-1",
+       "entendimento:Onde cada bulha se avalia"
+      ]
+     },
+     {
+      "titulo": "B1 e B2",
+      "resumo": "Quem fecha, como soa, como separar",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**B1 (TUM):** mitral e tricúspide. Bate com a carótida. Mais grave e mais longa.",
+       "**B2 (TA):** aórtica e pulmonar. Mais aguda, curta e seca.",
+       "**Sístole:** o silêncio curto. Acima de 120 por minuto, os dois silêncios se igualam.",
+       "**Na dúvida:** vá ao 2º espaço esquerdo, onde a B2 é mais forte, e volte sem perdê-la."
+      ],
+      "imagem": "fig-17-3",
+      "sons": [
+       {
+        "arquivo": "bulhas-normais",
+        "nome": "Bulhas normais"
+       }
+      ],
+      "blocos": [
+       "conceito:A chave é reconhecer B1 e B2",
+       "som:bulhas-normais",
+       "conceito:Como as bulhas se formam",
+       "ilustracao:fig-17-3"
+      ]
+     },
+     {
+      "titulo": "Diafragma ou campânula",
+      "resumo": "Aperte para agudos, só encoste para graves",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Diafragma, apertado:** B1, B2, cliques, estalidos e a maioria dos sopros.",
+       "**Campânula, só encostada:** B3, B4 e o ruflar da estenose mitral.",
+       "**Teste da pressão:** o som sumiu quando você apertou a campânula? Era grave."
+      ],
+      "imagem": "fig-17-4",
+      "sons": [],
+      "blocos": [
+       "conceito:Diafragma ou campânula",
+       "ilustracao:fig-17-4",
+       "pense:1"
+      ]
+     },
+     {
+      "titulo": "B2 desdobrada",
+      "resumo": "Normal, fixa, constante e paradoxal",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Normal:** aparece na inspiração e some na expiração.",
+       "**Constante e variável:** nos dois tempos, maior na inspiração. Bloqueio do ramo direito.",
+       "**Fixa:** igual nos dois tempos. Comunicação interatrial; também estenose pulmonar.",
+       "**Paradoxal:** aparece na expiração. Bloqueio do ramo esquerdo ou estenose aórtica acentuada.",
+       "**Onde:** só na área pulmonar."
+      ],
+      "sons": [
+       {
+        "arquivo": "desdobramento-b2",
+        "nome": "Desdobramento normal"
+       }
+      ],
+      "blocos": [
+       "conceito:O desdobramento fisiológico",
+       "som:desdobramento-b2",
+       "tabela:Desdobramentos patológicos de B2",
+       "sinal:Desdobramento fixo de B2"
+      ]
+     },
+     {
+      "titulo": "B3 e B4",
+      "resumo": "Depois da B2 ou antes da B1",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**B3:** logo depois da B2. Ventrículo dilatado. Pode ser normal em criança e adulto jovem, mas não é esperada depois dos 40 anos.",
+       "**B4:** logo antes da B1. Ventrículo rígido. Some na fibrilação atrial.",
+       "**Como ouvir:** campânula leve, na ponta, com o paciente sobre o lado esquerdo.",
+       "**De que lado vem?** Galope que aumenta na inspiração é do ventrículo direito."
+      ],
+      "sons": [
+       {
+        "arquivo": "galope-b3",
+        "nome": "Galope por B3"
+       },
+       {
+        "arquivo": "galope-b4",
+        "nome": "Galope por B4"
+       }
+      ],
+      "blocos": [
+       "conceito:Quando o ritmo passa a ter três tempos",
+       "sinal:Ritmo de galope por B3",
+       "som:galope-b3",
+       "sinal:Galope atrial por B4",
+       "som:galope-b4"
+      ]
+     },
+     {
+      "titulo": "Bulha forte, fraca ou que varia",
+      "resumo": "O que muda a intensidade de B1 e de B2",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**B1 forte:** taquicardia, hipertireoidismo, PR curto, estenose mitral com valva flexível.",
+       "**B1 fraca:** insuficiência cardíaca, PR longo, obesidade, enfisema, derrame pericárdico.",
+       "**B1 que varia:** irregular na fibrilação atrial, regular no bloqueio atrioventricular total.",
+       "**B2 forte:** hipertensão arterial no foco aórtico, hipertensão pulmonar no foco pulmonar.",
+       "**B2 fraca:** estenose aórtica calcificada, estenose pulmonar, obesidade, enfisema."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Intensidade das bulhas: o que altera",
+       "entendimento:Fibrilação atrial × bloqueio atrioventricular total"
+      ]
+     },
+     {
+      "titulo": "Estalido e atrito",
+      "resumo": "Estenose mitral e pericardite",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Estalido de abertura mitral:** curto, agudo e seco, no começo da diástole. É o achado que mais aponta para estenose mitral. Some se a valva calcifica.",
+       "**Atrito pericárdico:** som raspado, de couro novo, na sístole e na diástole. Procure com o paciente sentado, inclinado e sem ar no peito.",
+       "**O atrito não afasta derrame** nem tamponamento."
+      ],
+      "imagem": "ausculta-cardiaca-2",
+      "sons": [
+       {
+        "arquivo": "atrito-pericardico",
+        "nome": "Atrito pericárdico"
+       }
+      ],
+      "blocos": [
+       "sinal:Estalido de abertura mitral",
+       "sinal:Atrito pericárdico",
+       "ilustracao:ausculta-cardiaca-2",
+       "som:atrito-pericardico"
+      ]
+     },
+     {
+      "titulo": "Erros comuns",
+      "resumo": "Cinco jeitos de não ouvir",
+      "nivel": "essencial",
+      "passos": [
+       "Auscultar sobre a roupa ou com barulho na sala.",
+       "Apertar a campânula: some o que você foi procurar.",
+       "Ficar só nos cinco focos.",
+       "Procurar desdobramento da B2 na ponta. Ali ela é sempre única.",
+       "Auscultar em uma posição só."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Cinco erros frequentes",
+       "perola:1",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "Por que fixo e por que paradoxal",
+      "resumo": "O mecanismo dos dois desdobramentos",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Fixo:** na comunicação interatrial, o lado direito recebe volume extra nos dois tempos. A pulmonar atrasa sempre igual.",
+       "**Paradoxal:** no bloqueio do ramo esquerdo, a aórtica fecha por último. Inspirar atrasa a pulmonar, e as duas se encontram."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Por que o desdobramento fixo é fixo",
+       "conceito:Por que o desdobramento paradoxal é ao contrário"
+      ]
+     },
+     {
+      "titulo": "O que B3 e B4 dizem na prática",
+      "resumo": "Uma vai e vem, a outra fica",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**B3** aumenta a chance de fração de ejeção baixa. Costuma sumir quando a congestão é tratada.",
+       "**B4** é durável. Não prevê bem a pressão de enchimento nem a gravidade da estenose aórtica."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O que B3 e B4 significam na prática"
+      ]
+     },
+     {
+      "titulo": "Cliques, rumor venoso e constritiva",
+      "resumo": "Sons que imitam doença, e um que denuncia",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Clique no meio ou no fim da sístole:** muda com a posição e a respiração. Prolapso valvar.",
+       "**Ruído de ejeção, no começo da sístole:** aorta ou artéria pulmonar.",
+       "**Rumor venoso:** zumbido no pescoço, some ao deitar ou ao comprimir a jugular. Não é doença.",
+       "**Pericardite constritiva:** som seco, um pouco antes de onde cairia a B3, preso à ponta e ao xifoide."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Estalidos e cliques sistólicos",
+       "conceito:Rumor venoso e ruído da pericardite constritiva"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as três frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "topicoId": "aparelho-cardiovascular/exame-cardiaco/pulso-venoso-jugular-e-turgencia",
+   "revisao": "pendente",
+   "minutos": 8,
+   "caso": {
+    "titulo": "\"É o coração, doutor?\"",
+    "texto": "Homem de 66 anos, com as pernas inchadas há três semanas e falta de ar para subir a escada. A resposta pode não estar nas pernas.",
+    "figura": "pescoco-perfil"
+   },
+   "passos": [
+    {
+     "tipo": "pergunta",
+     "titulo": "Pernas inchadas. O que diz se é o coração?",
+     "marcas": [],
+     "ciclos": [],
+     "opcoes": [
+      {
+       "texto": "Apertar as pernas e ver o cacifo",
+       "retorno": "O cacifo confirma o edema. Ele não diz se a causa é o coração, o rim ou o fígado.",
+       "certa": false
+      },
+      {
+       "texto": "Olhar o pescoço",
+       "retorno": "O pescoço mostra a pressão do coração direito.",
+       "certa": true
+      },
+      {
+       "texto": "Só o ecocardiograma",
+       "retorno": "Ele pode vir depois. O pescoço responde agora se a pressão venosa está alta.",
+       "certa": false
+      }
+     ],
+     "explica": "A jugular interna direita desce quase reta até o átrio direito. A altura do sangue dentro dela mostra a **pressão venosa**. O pescoço é um manômetro.",
+     "barras": []
+    },
+    {
+     "tipo": "toque",
+     "titulo": "Ache o topo da coluna",
+     "texto": "O sangue enche a veia até um ponto e para. Toque onde a parte cheia, em azul, termina.",
+     "figura": "pescoco-perfil",
+     "marcas": [],
+     "ciclos": [],
+     "alvo": {
+      "x": 0.47,
+      "y": 0.552,
+      "raio": 0.065
+     },
+     "zonas": [
+      {
+       "x0": 0.54,
+       "y0": 0.55,
+       "x1": 0.8,
+       "y1": 0.95,
+       "texto": "Aqui é o começo da veia, perto do átrio direito. Siga o azul para cima, até onde ele acaba."
+      },
+      {
+       "x0": 0.28,
+       "y0": 0.4,
+       "x1": 0.41,
+       "y1": 0.56,
+       "texto": "Aqui a veia já está vazia. O topo fica mais embaixo, onde o azul cheio termina."
+      }
+     ],
+     "perto": "Siga a veia azul, do tórax para o pescoço, até onde ela deixa de estar cheia.",
+     "explica": "É daqui que se mede. Acima do topo, a veia está vazia e achatada.",
+     "depois": [
+      {
+       "forma": "coluna",
+       "nivel": 2,
+       "rotulo": "Coluna de sangue"
+      },
+      {
+       "forma": "ponto",
+       "x": 0.477,
+       "y": 0.552,
+       "cor": "ok",
+       "rotulo": "Topo da coluna"
+      }
+     ]
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Quanto é normal?",
+     "texto": "Meça na **vertical**, do ângulo esternal até o topo da coluna. É a linha vermelha.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Normal",
+       "texto": "O topo fica **1 a 2 cm** acima do ângulo esternal.",
+       "figura": "pescoco-perfil",
+       "marcas": [
+        {
+         "forma": "coluna",
+         "nivel": 2,
+         "rotulo": "Coluna de sangue"
+        }
+       ],
+       "ciclos": []
+      },
+      {
+       "nome": "Pressão alta",
+       "texto": "**Mais de 3 cm** acima do ângulo esternal. A pressão no coração direito está represada.",
+       "figura": "pescoco-perfil",
+       "marcas": [
+        {
+         "forma": "coluna",
+         "nivel": 5,
+         "rotulo": "Coluna de sangue"
+        }
+       ],
+       "ciclos": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "A 45 graus, você não vê coluna nenhuma",
+     "texto": "Você treina antes em um colega saudável, com a cabeceira a 45 graus, como decorou. O que fazer?",
+     "marcas": [],
+     "ciclos": [],
+     "opcoes": [
+      {
+       "texto": "Anoto \"jugulares não avaliáveis\"",
+       "retorno": "Falta um passo. Com pressão normal, o topo pode estar escondido, abaixo da clavícula.",
+       "certa": false
+      },
+      {
+       "texto": "Peço que ele faça força com a barriga",
+       "retorno": "A força enche as veias de qualquer pessoa, e a medida deixa de valer.",
+       "certa": false
+      },
+      {
+       "texto": "Abaixo a cabeceira até o topo aparecer",
+       "retorno": "O ângulo certo é o que mostra o topo.",
+       "certa": true
+      }
+     ],
+     "explica": "Quarenta e cinco graus não é regra. Com pressão normal, o topo só aparece com o paciente **quase deitado**. Com pressão alta, só aparece com ele **mais sentado**.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Qual lado do pescoço você usa?",
+     "marcas": [],
+     "ciclos": [],
+     "opcoes": [
+      {
+       "texto": "O direito",
+       "retorno": "O caminho é reto até o átrio.",
+       "certa": true
+      },
+      {
+       "texto": "O esquerdo, que fica mais perto do coração",
+       "retorno": "Parece mais perto, mas o caminho é torto. A veia cruza o mediastino, e a aorta pode apertá-la.",
+       "certa": false
+      },
+      {
+       "texto": "Tanto faz",
+       "retorno": "A jugular esquerda pode ficar cheia com pressão normal. Por isso a direita é a que vale.",
+       "certa": false
+      }
+     ],
+     "explica": "Vire a cabeça dele um pouco para a esquerda e ilumine de lado, para a sombra mostrar a ondulação.",
+     "barras": [],
+     "depois": {
+      "figura": "pescoco-frente",
+      "marcas": [
+       {
+        "forma": "letra",
+        "x": 0.378,
+        "y": 0.2,
+        "texto": "1",
+        "cor": "azul",
+        "rotulo": "Jugular interna direita"
+       },
+       {
+        "forma": "letra",
+        "x": 0.43,
+        "y": 0.804,
+        "texto": "2",
+        "cor": "azul",
+        "rotulo": "Átrio direito"
+       }
+      ],
+      "ciclos": []
+     }
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Isso que pulsa é veia ou carótida?",
+     "texto": "Você comprime de leve a base do pescoço, logo acima da clavícula. A pulsação desaparece.",
+     "marcas": [],
+     "ciclos": [],
+     "opcoes": [
+      {
+       "texto": "Carótida",
+       "retorno": "A carótida não se apaga com pressão leve. Ela continua batendo, e o dedo sente.",
+       "certa": false
+      },
+      {
+       "texto": "Veia",
+       "retorno": "Pressão leve apaga a veia.",
+       "certa": true
+      },
+      {
+       "texto": "Ainda não dá para saber",
+       "retorno": "Este teste decide: a pressão leve apaga a veia e não apaga a carótida.",
+       "certa": false
+      }
+     ],
+     "explica": "**Veia:** ondulante, mais visível que palpável, muda com a posição e com a respiração.\n\n**Carótida:** uma batida só, palpável, que não muda com nada disso.\n",
+     "barras": []
+    },
+    {
+     "tipo": "simula",
+     "titulo": "Palma na barriga, olho no pescoço",
+     "texto": "É o **teste abdominojugular**: a mão comprime o abdome por 10 segundos, e você olha a coluna.",
+     "figura": "pescoco-perfil",
+     "segundos": 14,
+     "botao": "Comprimir o abdome",
+     "fases": [
+      [
+       0,
+       "Palma firme no abdome. Olhe a coluna."
+      ],
+      [
+       5,
+       "Ainda comprimindo. Ela ficou ou voltou?"
+      ],
+      [
+       10,
+       "Soltou o abdome."
+      ]
+     ],
+     "estados": [
+      {
+       "nome": "Negativo",
+       "texto": "Subiu por um ou dois batimentos e voltou. É a resposta normal.",
+       "niveis": [
+        [
+         0,
+         1.5
+        ],
+        [
+         1.6,
+         3.2
+        ],
+        [
+         3.4,
+         1.7
+        ],
+        [
+         4.4,
+         1.5
+        ],
+        [
+         14,
+         1.5
+        ]
+       ]
+      },
+      {
+       "nome": "Positivo",
+       "texto": "Subiu **mais de 4 cm** e **ficou** enquanto a mão apertava. Caiu quando ela soltou.",
+       "niveis": [
+        [
+         0,
+         0.9
+        ],
+        [
+         2,
+         5.3
+        ],
+        [
+         10,
+         5.3
+        ],
+        [
+         11.4,
+         1.1
+        ],
+        [
+         14,
+         0.9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "No nosso paciente, subiu e ficou",
+     "texto": "Em repouso, a coluna dele já está 5 cm acima do ângulo esternal. Com a mão no abdome, ela sobe mais de 4 cm e só cai quando você solta. O que isso indica?",
+     "figura": "abdominojugular",
+     "marcas": [],
+     "ciclos": [],
+     "opcoes": [
+      {
+       "texto": "O fígado está aumentado",
+       "retorno": "O nome antigo, refluxo hepatojugular, engana. Comprimir qualquer parte do abdome serve.",
+       "certa": false
+      },
+      {
+       "texto": "A valva tricúspide está doente",
+       "retorno": "Já se pensou assim. Depois se viu que o teste é positivo também com a tricúspide normal.",
+       "certa": false
+      },
+      {
+       "texto": "As pressões de enchimento estão altas",
+       "retorno": "O coração não acomoda o sangue que chega.",
+       "certa": true
+      }
+     ],
+     "explica": "A mão empurra sangue do abdome para o coração. Se há folga, ele acomoda. Se já está cheio, a coluna sobe e fica. Com falta de ar, isso aponta para **insuficiência cardíaca**.",
+     "barras": []
+    },
+    {
+     "tipo": "simula",
+     "titulo": "E quando ele inspira?",
+     "texto": "Repare para que lado a coluna vai na inspiração.",
+     "figura": "pescoco-perfil",
+     "segundos": 9,
+     "botao": "Ver a respiração",
+     "fases": [
+      [
+       0,
+       "Expira"
+      ],
+      [
+       1.5,
+       "Inspira: olhe agora"
+      ],
+      [
+       5,
+       "Expira"
+      ]
+     ],
+     "estados": [
+      {
+       "nome": "Normal",
+       "texto": "A coluna **desce**: a pressão no tórax cai e o sangue entra. Por isso, meça na **expiração**.",
+       "niveis": [
+        [
+         0,
+         2
+        ],
+        [
+         1.5,
+         2
+        ],
+        [
+         4,
+         0.6
+        ],
+        [
+         5,
+         0.6
+        ],
+        [
+         7,
+         2
+        ],
+        [
+         9,
+         2
+        ]
+       ]
+      },
+      {
+       "nome": "Sinal de Kussmaul",
+       "texto": "A coluna **sobe**: o ventrículo direito não acomoda o volume a mais.\n\nPense em pericardite constritiva, infarto do ventrículo direito e insuficiência cardíaca grave.\n",
+       "niveis": [
+        [
+         0,
+         3.3
+        ],
+        [
+         1.5,
+         3.3
+        ],
+        [
+         4,
+         5.3
+        ],
+        [
+         5,
+         5.3
+        ],
+        [
+         7,
+         3.3
+        ],
+        [
+         9,
+         3.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Agora, sim, as pernas",
+     "texto": "Compressão firme e sustentada, contra o osso.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Aperte",
+       "texto": "Polegar contra a tíbia. Em quem está acamado, procure no sacro.",
+       "figura": "cacifo-aperta",
+       "marcas": [],
+       "ciclos": []
+      },
+      {
+       "nome": "Solte",
+       "texto": "O buraco que fica é o **cacifo**, ou sinal de Godet. Gradue de + a ++++. Luz de lado mostra a sombra.",
+       "figura": "cacifo-solta",
+       "marcas": [],
+       "ciclos": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Outro paciente, as mesmas pernas",
+     "texto": "Edema nas duas pernas e barriga crescida por ascite. A 45 graus, as jugulares estão vazias. O que você conclui?",
+     "marcas": [],
+     "ciclos": [],
+     "opcoes": [
+      {
+       "texto": "É o coração, porque há edema",
+       "retorno": "O edema sozinho não escolhe a causa. Se fosse o coração direito, a pressão estaria represada no pescoço.",
+       "certa": false
+      },
+      {
+       "texto": "Provavelmente não é o coração",
+       "retorno": "Jugular vazia fala contra causa cardíaca.",
+       "certa": true
+      },
+      {
+       "texto": "É tamponamento",
+       "retorno": "No tamponamento, a jugular está cheia em quase todos os casos. Vazia, ela fala contra.",
+       "certa": false
+      }
+     ],
+     "explica": "Edema e ascite com pressão venosa normal apontam para o **fígado**. No edema do **rim**, o inchaço prefere o rosto e é pior de manhã.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "A resposta estava no pescoço",
+     "desfecho": "Coluna alta, teste abdominojugular positivo e edema mole nas pernas: o conjunto aponta para **insuficiência cardíaca**. Leve à equipe hoje, com a medida da coluna anotada. Ela serve para acompanhar o tratamento.",
+     "linhas": [
+      "**Lado direito, topo visível.** Quem escolhe o ângulo da cama é a coluna, não o número 45.",
+      "**Mais de 3 cm acima do ângulo esternal** é pressão venosa alta.",
+      "**Jugular vazia** é argumento forte contra coração, tamponamento e constrição."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Lado direito, com o topo da coluna visível.** Meça na vertical, a partir do ângulo esternal.",
+     "**Normal: 1 a 2 cm. Alta: mais de 3 cm.** Leia na expiração.",
+     "**Edema com jugular cheia:** coração ou pulmão. **Com jugular vazia:** procure outra causa."
+    ],
+    "imagem": "pulso-venoso-jugular-e-turgencia-1",
+    "gavetas": [
+     {
+      "titulo": "Como examinar",
+      "resumo": "Da cabeceira à respiração, em sete passos",
+      "nivel": "essencial",
+      "passos": [
+       "Ajuste a cabeceira até ver o topo da coluna: quase deitado se a pressão é normal, perto de 45 graus se é alta.",
+       "Lado direito, cabeça um pouco para a esquerda, luz de lado.",
+       "Confirme que é veia: a pressão leve na base do pescoço apaga.",
+       "Meça na vertical, do ângulo esternal ao topo da coluna.",
+       "Leia na expiração.",
+       "Comprima o abdome por 10 segundos e olhe o pescoço.",
+       "Peça respiração tranquila. A coluna não deve subir na inspiração."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "manobra:Exame do pulso venoso e da turgência jugular",
+       "checklist:Pescoço e sinais de congestão em 10 passos",
+       "entendimento:Por que 45° não é uma regra"
+      ]
+     },
+     {
+      "titulo": "Veia ou carótida?",
+      "resumo": "Cinco diferenças que decidem na hora",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Veia:** ondulante, mais visível que palpável, com movimento marcante para dentro.",
+       "**Muda** com a posição e com a respiração.",
+       "**Apaga** com pressão leve na base do pescoço.",
+       "**Carótida:** uma batida só, palpável, para fora, que não muda com nada disso."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Veia ou carótida",
+       "pense:1"
+      ]
+     },
+     {
+      "titulo": "Turgência jugular",
+      "resumo": "Mais de 3 cm acima do ângulo esternal",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**O que é:** veia cheia com o dorso a cerca de 45 graus, ou com o paciente sentado.",
+       "**Coração direito,** por doença própria, do coração esquerdo ou do pulmão.",
+       "**Pericárdio:** tamponamento e pericardite constritiva.",
+       "**Veia cava superior** obstruída.",
+       "**Edema ou ascite com jugular normal:** pense em fígado."
+      ],
+      "sons": [],
+      "blocos": [
+       "sinal:Turgência jugular",
+       "conceito:Turgência jugular",
+       "ilustracao:pulso-venoso-jugular-e-turgencia-1"
+      ]
+     },
+     {
+      "titulo": "Teste abdominojugular",
+      "resumo": "Dez segundos de palma no abdome",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Normal:** sobe por um ou dois batimentos e volta.",
+       "**Positivo:** sobe mais de 4 cm e fica durante os 10 segundos.",
+       "**Significa:** pressões de enchimento altas. Com falta de ar, aponta para o coração.",
+       "**Na prática:** solte o abdome e veja se a coluna cai mais de 4 cm."
+      ],
+      "imagem": "fig-19-2",
+      "sons": [],
+      "blocos": [
+       "sinal:Refluxo hepatojugular (teste abdominojugular)",
+       "ilustracao:fig-19-2"
+      ]
+     },
+     {
+      "titulo": "Sinal de Kussmaul",
+      "resumo": "A coluna sobe quando devia descer",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Normal:** a coluna desce na inspiração.",
+       "**Kussmaul:** a coluna sobe na inspiração.",
+       "**Pense em:** pericardite constritiva, infarto do ventrículo direito, insuficiência cardíaca grave e embolia pulmonar.",
+       "**Jugular normal** é argumento forte contra tamponamento e constrição."
+      ],
+      "sons": [],
+      "blocos": [
+       "sinal:Sinal de Kussmaul",
+       "perola:1"
+      ]
+     },
+     {
+      "titulo": "Edema e cacifo",
+      "resumo": "Onde, a que horas e com que consistência",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Como fazer:** polegar firme contra a tíbia ou o sacro. O buraco que fica é o cacifo, de + a ++++.",
+       "**Cardíaco:** pernas, pior à tarde, mole. Vem com jugular cheia.",
+       "**Renal:** rosto, pior de manhã.",
+       "**Hepático:** pernas com ascite, e pressão venosa normal.",
+       "**Localizado:** pense em veia, linfático ou inflamação.",
+       "**Acamado:** procure na região pré-sacra."
+      ],
+      "imagem": "fig-19-4",
+      "sons": [],
+      "blocos": [
+       "sinal:Edema com cacifo (sinal de Godet)",
+       "ilustracao:fig-19-4",
+       "tabela:Edema cardíaco × outras causas de edema generalizado (intensidade na escala de cruzes)",
+       "entendimento:Por que o edema cardíaco é vespertino"
+      ]
+     },
+     {
+      "titulo": "Erros comuns",
+      "resumo": "Seis jeitos de errar o pescoço",
+      "nivel": "essencial",
+      "passos": [
+       "Examinar o lado esquerdo.",
+       "Fixar 45 graus e não procurar o topo da coluna.",
+       "Ler na inspiração: a coluna desce, e a medida sai baixa.",
+       "Confundir com a carótida.",
+       "Descartar tamponamento ou constrição sem olhar o pescoço.",
+       "Tratar o enchimento capilar como veredito."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Seis erros que falseiam o pescoço",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "Por que o pescoço mostra a pressão",
+      "resumo": "Do átrio ao ângulo esternal",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "A jugular interna direita desce quase reta até o átrio direito.",
+       "**Pressão em cmH₂O:** altura acima do ângulo esternal, mais 5.",
+       "**2 cm** acima dão cerca de 7 cmH₂O. **Mais de 3 cm** passam de 8.",
+       "A estimativa fica a até 4 cmH₂O do cateter em cerca de 85% das vezes.",
+       "**O erro mais comum** é medir para menos."
+      ],
+      "imagem": "fig-19-3",
+      "sons": [],
+      "blocos": [
+       "conceito:Uma janela para o coração direito",
+       "conceito:Estimar a pressão pelo método de Lewis",
+       "ilustracao:fig-19-3"
+      ]
+     },
+     {
+      "titulo": "As ondas do pulso venoso",
+      "resumo": "Dois afundamentos por batimento",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**O olho vê dois afundamentos:** o x′, maior, na sístole, e o y, menor, na diástole.",
+       "**Onda a gigante:** átrio contra obstrução. Estenose tricúspide, hipertensão pulmonar grave.",
+       "**Onda a ausente:** fibrilação atrial.",
+       "**Onda grande na sístole:** insuficiência tricúspide.",
+       "**y profundo:** pericardite constritiva. **y ausente com pressão alta:** tamponamento."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Componentes do flebograma",
+       "conceito:O que o olho realmente vê",
+       "tabela:Alterações do pulso venoso"
+      ]
+     },
+     {
+      "titulo": "Descrever um edema",
+      "resumo": "Seis atributos",
+      "nivel": "completo",
+      "passos": [
+       "Intensidade, de + a ++++.",
+       "Consistência: mole ou duro.",
+       "Elasticidade: a pele volta na hora ou não.",
+       "Temperatura da pele.",
+       "Dor à compressão.",
+       "Aspecto da pele: palidez, cianose, vermelhidão e brilho."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Como descrever um edema"
+      ]
+     },
+     {
+      "titulo": "Perfusão e tópicos vizinhos",
+      "resumo": "Uma impressão, não um número",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "Temperatura, cor e retorno da cor formam uma impressão de perfusão.",
+       "Compare os dois lados. Assimetria vale mais que um valor isolado."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Perfusão como moldura, não como número",
+       "conceito:Onde este tópico encontra os outros"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as três frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "topicoId": "aparelho-cardiovascular/exame-cardiaco/inspecao-e-palpacao-do-precordio",
+   "revisao": "pendente",
+   "minutos": 7,
+   "caso": {
+    "titulo": "O sopro que sumiu",
+    "texto": "Homem de 58 anos, hipertenso mal controlado. O preceptor descreveu um sopro na ponta do coração. Você encosta o estetoscópio no 5º espaço, na linha hemiclavicular, e não ouve nada.",
+    "figura": "precordio-normal"
+   },
+   "passos": [
+    {
+     "tipo": "pergunta",
+     "titulo": "O sopro não está onde devia. E agora?",
+     "texto": "Seu estetoscópio está no 5º espaço, na linha hemiclavicular. Silêncio.",
+     "marcas": [],
+     "ciclos": [],
+     "opcoes": [
+      {
+       "texto": "Registro que não há sopro",
+       "retorno": "É tentador confiar no ponto decorado. Mas o sopro da ponta se ouve onde a ponta está, e você ainda não sabe onde ela bate.",
+       "certa": false
+      },
+      {
+       "texto": "Palpo o tórax e procuro a ponta",
+       "retorno": "Primeiro a mão, depois o estetoscópio.",
+       "certa": true
+      },
+      {
+       "texto": "Aperto mais o estetoscópio",
+       "retorno": "Apertar ajuda a ouvir sons agudos. Se o lugar estiver errado, a força não resolve.",
+       "certa": false
+      }
+     ],
+     "explica": "O 5º espaço é o endereço mais comum. Só a mão diz o endereço **deste** paciente. Quem palpa antes de auscultar, ausculta no lugar certo.",
+     "barras": []
+    },
+    {
+     "tipo": "toque",
+     "titulo": "Onde a ponta deve bater?",
+     "texto": "Adulto de porte médio, coração de tamanho normal. Toque no lugar.",
+     "figura": "precordio-normal",
+     "marcas": [],
+     "ciclos": [],
+     "alvo": {
+      "x": 0.6515,
+      "y": 0.7015,
+      "raio": 0.085
+     },
+     "zonas": [
+      {
+       "x0": 0,
+       "y0": 0,
+       "x1": 0.42,
+       "y1": 1,
+       "texto": "Você foi para o lado direito do paciente. A ponta aponta para a esquerda dele, que fica à sua direita na figura."
+      },
+      {
+       "x0": 0.42,
+       "y0": 0,
+       "x1": 0.56,
+       "y1": 1,
+       "texto": "Aqui é o esterno e a beira dele. Quem fica logo atrás é o ventrículo direito. A ponta fica mais para fora."
+      },
+      {
+       "x0": 0.56,
+       "y0": 0,
+       "x1": 1,
+       "y1": 0.6,
+       "texto": "Alto demais. Desça contando os espaços até o 5º."
+      },
+      {
+       "x0": 0.56,
+       "y0": 0.8,
+       "x1": 1,
+       "y1": 1,
+       "texto": "Baixo demais para um coração de tamanho normal. Suba até o 5º espaço."
+      },
+      {
+       "x0": 0.735,
+       "y0": 0,
+       "x1": 1,
+       "y1": 1,
+       "texto": "Para fora demais. O normal fica na linha que desce do meio da clavícula."
+      }
+     ],
+     "perto": "Quase. Procure o 5º espaço, na linha que desce do meio da clavícula.",
+     "explica": "Este é o **ictus cordis**, ou choque da ponta: a ponta do ventrículo esquerdo encostando na parede. No adulto de porte médio, ele bate no **5º espaço**, na **linha hemiclavicular esquerda**.",
+     "depois": [
+      {
+       "forma": "linha",
+       "x1": 0.6515,
+       "y1": 0.2,
+       "x2": 0.6515,
+       "y2": 0.86,
+       "cor": "neutra",
+       "rotulo": "Linha hemiclavicular esquerda"
+      },
+      {
+       "forma": "ponto",
+       "x": 0.6515,
+       "y": 0.7015,
+       "cor": "ok",
+       "rotulo": "Ictus cordis"
+      }
+     ]
+    },
+    {
+     "tipo": "mostra",
+     "titulo": "Achou? Então meça",
+     "texto": "Procure com vários dedos. Termine com um só, em cima da batida.\n\nO ictus normal cabe em **uma ou duas polpas digitais**: cerca de 2 a 3 cm.\n",
+     "figura": "ictus-dedo",
+     "marcas": [
+      {
+       "forma": "linha",
+       "x1": 0.622,
+       "y1": 0.215,
+       "x2": 0.659,
+       "y2": 0.51,
+       "cor": "neutra",
+       "rotulo": "Linha hemiclavicular esquerda"
+      }
+     ],
+     "ciclos": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "O corpo muda o endereço",
+     "texto": "Os três são normais. Compare onde a ponta bate em cada um.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Mediolíneo",
+       "texto": "Porte médio: **5º espaço, na linha**. É a posição de referência.",
+       "figura": "precordio-normal",
+       "marcas": [
+        {
+         "forma": "linha",
+         "x1": 0.6515,
+         "y1": 0.2,
+         "x2": 0.6515,
+         "y2": 0.86,
+         "cor": "neutra",
+         "rotulo": "Linha hemiclavicular"
+        },
+        {
+         "forma": "ponto",
+         "x": 0.6515,
+         "y": 0.7015,
+         "cor": "ok",
+         "rotulo": "Ictus"
+        }
+       ],
+       "ciclos": []
+      },
+      {
+       "nome": "Brevilíneo",
+       "texto": "Tórax largo e curto: o ictus sobe para o **4º espaço**, cerca de **2 cm para fora**.",
+       "figura": "precordio-normal",
+       "marcas": [
+        {
+         "forma": "linha",
+         "x1": 0.6515,
+         "y1": 0.2,
+         "x2": 0.6515,
+         "y2": 0.86,
+         "cor": "neutra",
+         "rotulo": "Linha hemiclavicular"
+        },
+        {
+         "forma": "ponto",
+         "x": 0.707,
+         "y": 0.545,
+         "cor": "ok",
+         "rotulo": "Ictus"
+        }
+       ],
+       "ciclos": []
+      },
+      {
+       "nome": "Longilíneo",
+       "texto": "Tórax estreito e comprido: **5º espaço**, de **1 a 2 cm para dentro** da linha.",
+       "figura": "precordio-normal",
+       "marcas": [
+        {
+         "forma": "linha",
+         "x1": 0.6515,
+         "y1": 0.2,
+         "x2": 0.6515,
+         "y2": 0.86,
+         "cor": "neutra",
+         "rotulo": "Linha hemiclavicular"
+        },
+        {
+         "forma": "ponto",
+         "x": 0.61,
+         "y": 0.692,
+         "cor": "ok",
+         "rotulo": "Ictus"
+        }
+       ],
+       "ciclos": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Você procurou e não achou. É doença?",
+     "texto": "Paciente deitado de costas. A mão não sente batida nenhuma na ponta.",
+     "marcas": [],
+     "ciclos": [],
+     "opcoes": [
+      {
+       "texto": "Não, e anoto \"precórdio normal\"",
+       "retorno": "A primeira metade está certa. Mas você não sentiu o ictus, então não sabe se ele é normal. Anote \"ictus não palpável\" e siga o exame.",
+       "certa": false
+      },
+      {
+       "texto": "Sim, o coração bate fraco",
+       "retorno": "Parece lógico, mas em boa parte dos adultos saudáveis o ictus não chega à mão.",
+       "certa": false
+      },
+      {
+       "texto": "Não, por si só",
+       "retorno": "Não achar, sozinho, não é doença.",
+       "certa": true
+      }
+     ],
+     "explica": "Obesidade, enfisema, músculo e mama escondem a batida.\n\nVire o paciente para o lado esquerdo e peça para soltar todo o ar. A ponta encosta na parede e aparece mais.\n\n**Adultos em que o ictus é palpável:**\n",
+     "barras": [
+      {
+       "nome": "Deitado de costas",
+       "de": 25,
+       "ate": 40
+      },
+      {
+       "nome": "Deitado sobre o lado esquerdo",
+       "de": 50,
+       "ate": 73
+      }
+     ]
+    },
+    {
+     "tipo": "compara",
+     "titulo": "E se o ventrículo esquerdo dilatar?",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Normal",
+       "texto": "A ponta bate no 5º espaço, na linha. Cabe em uma ou duas polpas.",
+       "figura": "precordio-normal",
+       "marcas": [
+        {
+         "forma": "linha",
+         "x1": 0.6515,
+         "y1": 0.2,
+         "x2": 0.6515,
+         "y2": 0.86,
+         "cor": "neutra",
+         "rotulo": "Linha hemiclavicular"
+        },
+        {
+         "forma": "ponto",
+         "x": 0.6515,
+         "y": 0.7015,
+         "cor": "ok",
+         "rotulo": "Ictus"
+        }
+       ],
+       "ciclos": []
+      },
+      {
+       "nome": "Dilatado",
+       "texto": "O ventrículo cresce e **empurra a ponta para baixo e para fora**. O ictus também alarga: **três polpas ou mais**.",
+       "figura": "precordio-dilatado",
+       "marcas": [
+        {
+         "forma": "linha",
+         "x1": 0.6515,
+         "y1": 0.2,
+         "x2": 0.6515,
+         "y2": 0.86,
+         "cor": "neutra",
+         "rotulo": "Linha hemiclavicular"
+        },
+        {
+         "forma": "ponto",
+         "x": 0.746,
+         "y": 0.784,
+         "cor": "alerta",
+         "rotulo": "Ictus"
+        }
+       ],
+       "ciclos": []
+      }
+     ]
+    },
+    {
+     "tipo": "procura",
+     "titulo": "Agora é com a sua mão",
+     "texto": "Volte ao paciente de 58 anos. O desenho mostra um coração normal, e o dele pode não ser. Arraste o dedo pelo tórax e pare onde a batida for mais forte.",
+     "figura": "precordio-normal",
+     "figuraDepois": "precordio-dilatado",
+     "alvo": {
+      "x": 0.746,
+      "y": 0.784,
+      "raio": 0.06
+     },
+     "alcance": 0.34,
+     "medidor": "Força da batida no seu dedo",
+     "explica": "O ictus deste paciente está no **6º espaço, para fora da linha hemiclavicular**, e ocupa **três polpas**. O coração dele não é o do primeiro desenho.",
+     "depois": [
+      {
+       "forma": "linha",
+       "x1": 0.6515,
+       "y1": 0.2,
+       "x2": 0.6515,
+       "y2": 0.86,
+       "cor": "neutra",
+       "rotulo": "Linha hemiclavicular"
+      },
+      {
+       "forma": "ponto",
+       "x": 0.6515,
+       "y": 0.7015,
+       "cor": "neutra",
+       "rotulo": "Onde se esperava"
+      },
+      {
+       "forma": "ponto",
+       "x": 0.746,
+       "y": 0.784,
+       "cor": "alerta",
+       "rotulo": "Onde ele bate"
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "O que esse ictus conta?",
+     "texto": "6º espaço, para fora da linha, três polpas digitais.",
+     "marcas": [],
+     "ciclos": [],
+     "opcoes": [
+      {
+       "texto": "O ventrículo esquerdo dilatou",
+       "retorno": "Posição e tamanho contam a mesma história.",
+       "certa": true
+      },
+      {
+       "texto": "O ventrículo direito cresceu",
+       "retorno": "É a troca mais comum. Mas o ventrículo direito não forma a ponta, e quase não muda o ictus.",
+       "certa": false
+      },
+      {
+       "texto": "É só o biotipo dele",
+       "retorno": "O biotipo muda a posição. Ele não explica um ictus que ocupa três polpas.",
+       "certa": false
+      }
+     ],
+     "explica": "Quem forma a ponta é o ventrículo esquerdo. Ao dilatar, ele leva a ponta para baixo e para fora, e ela encosta em um pedaço maior da parede.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "E se fosse o ventrículo direito?",
+     "texto": "Ele também pode crescer. Onde a sua mão perceberia?",
+     "marcas": [],
+     "ciclos": [],
+     "opcoes": [
+      {
+       "texto": "Na ponta, como o esquerdo",
+       "retorno": "Quem forma a ponta é o esquerdo. Por isso um ictus normal não afasta doença do lado direito.",
+       "certa": false
+      },
+      {
+       "texto": "Na fúrcula, acima do esterno",
+       "retorno": "O que pulsa ali é a aorta. Em gente saudável, isso aparece depois de esforço ou emoção.",
+       "certa": false
+      },
+      {
+       "texto": "Na beira esquerda do esterno",
+       "retorno": "Ele mora logo atrás do esterno.",
+       "certa": true
+      }
+     ],
+     "explica": "Apoie a borda da mão na beira do esterno, embaixo. Se ela for **erguida em bloco a cada sístole**, pense em ventrículo direito hipertrofiado ou dilatado.",
+     "barras": [],
+     "depois": {
+      "figura": "borda-esternal",
+      "marcas": [
+       {
+        "forma": "ponto",
+        "x": 0.478,
+        "y": 0.545,
+        "cor": "azul",
+        "rotulo": "Ventrículo direito, atrás do esterno"
+       }
+      ],
+      "ciclos": []
+     }
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Ache o que faltou",
+     "texto": "Um colega anotou: \"Ictus no 6º espaço, para fora da linha. Coração aumentado.\" O que ele precisava conferir antes de concluir?",
+     "marcas": [],
+     "ciclos": [],
+     "opcoes": [
+      {
+       "texto": "A frequência cardíaca",
+       "retorno": "A frequência não muda o endereço da ponta. Procure algo que empurre o coração inteiro.",
+       "certa": false
+      },
+      {
+       "texto": "O formato do tórax",
+       "retorno": "O coração pode mudar de lugar sem mudar de tamanho.",
+       "certa": true
+      },
+      {
+       "texto": "A percussão do coração",
+       "retorno": "Ela só acerta nos corações muito grandes e saiu da rotina. Não separa coração grande de coração deslocado.",
+       "certa": false
+      }
+     ],
+     "explica": "Escoliose, tórax infundibuliforme (o peito escavado), derrame pleural e diafragma elevado, como na ascite, **deslocam o coração sem aumentá-lo**. Olhe o tórax primeiro.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Onde você ausculta a ponta agora?",
+     "texto": "De volta ao paciente de 58 anos. Escolha o ponto.",
+     "figura": "precordio-dilatado",
+     "marcas": [
+      {
+       "forma": "letra",
+       "x": 0.53,
+       "y": 0.63,
+       "texto": "A",
+       "cor": "neutra"
+      },
+      {
+       "forma": "letra",
+       "x": 0.6515,
+       "y": 0.7015,
+       "texto": "B",
+       "cor": "neutra"
+      },
+      {
+       "forma": "letra",
+       "x": 0.746,
+       "y": 0.784,
+       "texto": "C",
+       "cor": "neutra"
+      }
+     ],
+     "ciclos": [],
+     "opcoes": [
+      {
+       "texto": "A: na beira do esterno",
+       "retorno": "Ali se ouve melhor a tricúspide. O sopro descrito era o da ponta.",
+       "certa": false
+      },
+      {
+       "texto": "B: no 5º espaço, na linha",
+       "retorno": "É o endereço decorado, e foi ali que o sopro sumiu. Neste paciente, a ponta se mudou.",
+       "certa": false
+      },
+      {
+       "texto": "C: em cima do ictus",
+       "retorno": "O foco mitral acompanha a ponta.",
+       "certa": true
+      }
+     ],
+     "explica": "Você muda o estetoscópio dois dedos para fora, e o sopro aparece. Ouça.",
+     "barras": [],
+     "depois": {
+      "figura": "precordio-dilatado",
+      "marcas": [
+       {
+        "forma": "ponto",
+        "x": 0.746,
+        "y": 0.784,
+        "cor": "ok",
+        "rotulo": "Foco mitral deste paciente"
+       }
+      ],
+      "ciclos": [],
+      "som": "sopro-regurgitacao"
+     }
+    },
+    {
+     "tipo": "fim",
+     "titulo": "O sopro estava lá",
+     "desfecho": "O ventrículo esquerdo dilatou e levou a ponta para o 6º espaço. O sopro foi junto. Anote os dois achados e leve à equipe: eles justificam o ecocardiograma.",
+     "linhas": [
+      "**Palpe antes de auscultar.** A mão dá o endereço do foco mitral.",
+      "**Ictus para baixo e para fora, com três polpas ou mais:** pense em ventrículo esquerdo dilatado.",
+      "**Beira do esterno que sobe em bloco:** pense em ventrículo direito."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Normal:** 5º espaço, linha hemiclavicular esquerda, uma ou duas polpas digitais.",
+     "**Desceu e saiu, com três polpas ou mais:** pense em ventrículo esquerdo dilatado.",
+     "**Beira do esterno que sobe em bloco:** pense em ventrículo direito."
+    ],
+    "imagem": "inspecao-e-palpacao-do-precordio-1",
+    "gavetas": [
+     {
+      "titulo": "Como examinar",
+      "resumo": "Do olhar ao frêmito, em sete passos",
+      "nivel": "essencial",
+      "texto": "**Ausculte enquanto palpa:** só as bulhas dizem se o movimento é da sístole.",
+      "passos": [
+       "Paciente de costas, tórax descoberto. Você do lado direito dele.",
+       "Olhe de lado, com luz rasante, e dos pés do leito. Procure abaulamento.",
+       "Procure o ictus com vários dedos, da ponta para o esterno. Termine com um só.",
+       "Anote o espaço, a distância da linha hemiclavicular e quantas polpas ele ocupa.",
+       "Não achou? Decúbito lateral esquerdo, soltar todo o ar e segurar.",
+       "Borda da mão na beira esquerda do esterno. Depois, epigástrio e fúrcula.",
+       "Face palmar dos dedos nos focos, à procura de frêmito."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Duas mãos, um só gesto",
+       "manobra:Inspeção e palpação do precórdio",
+       "checklist:Inspeção e palpação do precórdio em 10 passos"
+      ]
+     },
+     {
+      "titulo": "Onde fica e quanto mede o ictus",
+      "resumo": "5º espaço, linha hemiclavicular, uma ou duas polpas",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Mediolíneo:** 5º espaço, na linha hemiclavicular esquerda.",
+       "**Brevilíneo:** 4º espaço, cerca de 2 cm para fora.",
+       "**Longilíneo:** 5º espaço, 1 a 2 cm para dentro. Há referência que o situa no 6º espaço.",
+       "**Extensão:** uma ou duas polpas, cerca de 2 a 3 cm.",
+       "**Mobilidade:** anda 1 a 2 cm quando o paciente vira de lado.",
+       "**É palpável** em 25 a 40% dos adultos de costas e em 50 a 73% sobre o lado esquerdo."
+      ],
+      "imagem": "fig-16-1",
+      "sons": [],
+      "blocos": [
+       "conceito:Localização",
+       "ilustracao:fig-16-1",
+       "conceito:Extensão, intensidade e mobilidade",
+       "pense:1"
+      ]
+     },
+     {
+      "titulo": "Ictus desviado ou aumentado",
+      "resumo": "Para baixo e para fora: ventrículo esquerdo",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Para baixo e para fora:** o ventrículo esquerdo dilatou.",
+       "**Três polpas ou mais:** dilatação ou hipertrofia.",
+       "**Antes de concluir, olhe o tórax:** escoliose, tórax infundibuliforme, derrame pleural e diafragma elevado deslocam o coração sem aumentá-lo.",
+       "**Ictus normal não afasta** sobrecarga do ventrículo direito."
+      ],
+      "sons": [],
+      "blocos": [
+       "sinal:Ictus cordis desviado ou aumentado",
+       "ilustracao:inspecao-e-palpacao-do-precordio-1",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "Beira do esterno que levanta",
+      "resumo": "Ventrículo direito hipertrofiado ou dilatado",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Como sentir:** borda da mão na beira esquerda do esterno, embaixo. Ela é erguida em bloco a cada sístole.",
+       "**Pense em:** hipertrofia do ventrículo direito, hipertensão pulmonar, estenose pulmonar e cardiopatias congênitas.",
+       "**Costuma vir com:** retração na ponta e pulsação no epigástrio."
+      ],
+      "imagem": "fig-16-3",
+      "sons": [],
+      "blocos": [
+       "sinal:Levantamento em massa do precórdio (impulsão sistólica)",
+       "ilustracao:fig-16-3",
+       "entendimento:Por que o ventrículo direito não desloca o ictus"
+      ]
+     },
+     {
+      "titulo": "Frêmito",
+      "resumo": "O sopro que a mão sente",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Responda três perguntas:** onde, em que fase do ciclo e com que intensidade.",
+       "**Significa** turbulência importante. Acompanha os sopros mais intensos.",
+       "**Pense em:** estenose aórtica, estenose pulmonar, insuficiência mitral importante, comunicação interventricular e persistência do canal arterial."
+      ],
+      "sons": [],
+      "blocos": [
+       "sinal:Frêmito cardiovascular"
+      ]
+     },
+     {
+      "titulo": "Abaulamento e outras pulsações",
+      "resumo": "Parede que cresceu, epigástrio e fúrcula",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Abaulamento:** procure de lado, com luz rasante. O responsável habitual é o ventrículo direito dilatado, sobretudo na criança.",
+       "**Epigástrio:** quase sempre é a aorta. No ângulo xifoesternal, pense em ventrículo direito. No fígado, pense na valva tricúspide.",
+       "**Fúrcula:** é a crossa da aorta, comum depois de esforço. Batida muito forte pede investigar a aorta ou um estado hipercinético."
+      ],
+      "sons": [],
+      "blocos": [
+       "sinal:Abaulamento precordial",
+       "conceito:Pulsações epigástricas e de fúrcula"
+      ]
+     },
+     {
+      "titulo": "Erros comuns",
+      "resumo": "Cinco jeitos de perder o achado",
+      "nivel": "essencial",
+      "passos": [
+       "Palpar sem auscultar.",
+       "Julgar a força do ictus em decúbito lateral. A posição serve para achar e medir.",
+       "Usar a linha mamilar como referência.",
+       "Concluir coração aumentado sem olhar o tórax.",
+       "Escrever \"precórdio normal\" quando o ictus não foi achado. Escreva \"ictus não palpável\"."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Cinco erros que custam achados",
+       "perola:1",
+       "perola:2"
+      ]
+     },
+     {
+      "titulo": "Propulsivo ou difuso?",
+      "resumo": "Força fala de hipertrofia, área fala de dilatação",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Difuso:** ocupa três polpas ou mais. Fala de dilatação.",
+       "**Propulsivo:** levanta a mão a cada batida. Fala de hipertrofia.",
+       "Na clínica, os dois costumam vir juntos."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Propulsivo, difuso e globoso"
+      ]
+     },
+     {
+      "titulo": "Hipercinético, sustentado ou retrátil?",
+      "resumo": "O tempo do movimento, contra as bulhas",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Hipercinético:** acaba no meio da sístole, só que mais amplo. Vale pouco sozinho.",
+       "**Sustentado:** vai até B2 ou além. É sempre anormal.",
+       "**Retrátil:** afunda na sístole. Pense em pericardite constritiva ou insuficiência tricúspide grave."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Hipercinético, sustentado e retrátil",
+       "conceito:Choque valvar e ritmo de galope à palpação"
+      ]
+     },
+     {
+      "titulo": "Quando não é o coração",
+      "resumo": "O que desloca o ictus sem aumentar nada",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "Escoliose e tórax infundibuliforme.",
+       "Derrame pleural.",
+       "Diafragma elevado: ascite e obesidade.",
+       "**A melhor referência** é a linha hemiclavicular. A pior é a linha mamilar."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Deslocamento do ictus, quando não é o coração"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as três frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "topicoId": "aparelho-cardiovascular/exame-cardiaco/sopros-cardiacos",
+   "revisao": "pendente",
+   "minutos": 8,
+   "caso": {
+    "titulo": "Apareceu um sopro no leito 12",
+    "texto": "O residente já quer pedir o ecocardiograma. Antes disso, você tem dois minutos, duas mãos e um estetoscópio. Dá para chegar perto do diagnóstico.",
+    "figura": "posicao-sentado"
+   },
+   "passos": [
+    {
+     "tipo": "pergunta",
+     "titulo": "O que você quer saber primeiro?",
+     "texto": "Você encostou o estetoscópio e o sopro está lá.",
+     "marcas": [],
+     "ciclos": [],
+     "opcoes": [
+      {
+       "texto": "Se ele é forte ou fraco",
+       "retorno": "A força chama a atenção, mas não aponta a causa. Sopro forte pode vir de defeito pequeno.",
+       "certa": false
+      },
+      {
+       "texto": "Em que foco ele é mais alto",
+       "retorno": "O foco ajuda, mas engana. Um sopro mais alto na ponta pode ter nascido na aorta.",
+       "certa": false
+      },
+      {
+       "texto": "Se ele é da sístole ou da diástole",
+       "retorno": "O lugar no ciclo vem primeiro.",
+       "certa": true
+      }
+     ],
+     "explica": "Palpe a carótida enquanto ausculta. O sopro que bate junto com a onda é **sistólico**. O que vem depois dela é **diastólico**.\n\nNo leito 12 ele bate junto: é **sistólico**.\n",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "O que faz o sangue soprar?",
+     "texto": "A mancha vermelha é o jato. Na **estenose**, ele vai no sentido certo, espremido. Na **insuficiência**, ele volta.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Estenose aórtica",
+       "texto": "**Sístole.** A valva de saída abre mal, e o jato passa espremido.",
+       "figura": "jato-estenose-aortica",
+       "marcas": [],
+       "ciclos": []
+      },
+      {
+       "nome": "Insuficiência mitral",
+       "texto": "**Sístole.** A valva de entrada não fecha direito, e o jato volta para o átrio.",
+       "figura": "jato-insuficiencia-mitral",
+       "marcas": [],
+       "ciclos": []
+      },
+      {
+       "nome": "Insuficiência aórtica",
+       "texto": "**Diástole.** A valva de saída não fecha direito, e o jato volta para o ventrículo.",
+       "figura": "jato-insuficiencia-aortica",
+       "marcas": [],
+       "ciclos": []
+      },
+      {
+       "nome": "Estenose mitral",
+       "texto": "**Diástole.** A valva de entrada abre mal, e o jato passa espremido.",
+       "figura": "jato-estenose-mitral",
+       "marcas": [],
+       "ciclos": []
+      }
+     ]
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Dois sopros da sístole",
+     "texto": "Esqueça a força do sopro. Repare se a B1 aparece limpa.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Ejeção",
+       "texto": "Começa **depois da B1** e acaba **antes da B2**. Sobe e desce, como um diamante.\n\nEstenose aórtica e estenose pulmonar.\n",
+       "marcas": [],
+       "ciclos": [
+        {
+         "extras": [],
+         "sopro": "ejecao",
+         "fases": true
+        }
+       ],
+       "som": "sopro-sistolico"
+      },
+      {
+       "nome": "Regurgitação",
+       "texto": "**Cobre a B1** e vai igual até a B2.\n\nInsuficiência mitral, insuficiência tricúspide e comunicação interventricular.\n",
+       "marcas": [],
+       "ciclos": [
+        {
+         "extras": [],
+         "sopro": "regurgitacao",
+         "fases": true
+        }
+       ],
+       "som": "sopro-regurgitacao"
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Às cegas: o sopro do leito 12",
+     "texto": "Ouça duas ou três vezes. Qual desenho combina?",
+     "marcas": [],
+     "ciclos": [],
+     "som": "sopro-regurgitacao",
+     "opcoes": [
+      {
+       "texto": "Ejeção: B1 limpa, sobe e desce",
+       "retorno": "Procure a B1. Na ejeção ela soa limpa, antes do sopro. Aqui o sopro começa junto com ela.",
+       "certa": false,
+       "ciclo": {
+        "extras": [],
+        "sopro": "ejecao",
+        "fases": false
+       }
+      },
+      {
+       "texto": "Regurgitação: cobre a B1 e vai igual",
+       "retorno": "Ele nasce colado na B1 e não muda de força.",
+       "certa": true,
+       "ciclo": {
+        "extras": [],
+        "sopro": "regurgitacao",
+        "fases": false
+       }
+      },
+      {
+       "texto": "Contínuo: atravessa tudo",
+       "retorno": "O contínuo passa por cima da B2 e não para. Aqui a diástole fica em silêncio.",
+       "certa": false,
+       "ciclo": {
+        "extras": [],
+        "sopro": "continuo",
+        "fases": false
+       }
+      }
+     ],
+     "explica": "Na regurgitação há diferença de pressão desde o começo da sístole, então o sangue vaza desde a B1. A lista do leito 12 ficou curta: **mitral**, **tricúspide** ou **comunicação interventricular**.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "E os que não são da sístole?",
+     "texto": "Agora repare no espaço logo depois da B2.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Aspirativo",
+       "texto": "**Cola na B2**, é agudo e vai sumindo. Insuficiência aórtica ou pulmonar.\n\nDiafragma, com o paciente sentado e inclinado para a frente.\n",
+       "marcas": [],
+       "ciclos": [
+        {
+         "extras": [],
+         "sopro": "aspirativo",
+         "fases": true
+        }
+       ],
+       "som": "sopro-diastolico"
+      },
+      {
+       "nome": "Ruflar",
+       "texto": "**Guarda distância da B2**, é grave e cresce antes da B1. Estenose mitral.\n\nCampânula só encostada, com o paciente sobre o lado esquerdo.\n",
+       "marcas": [],
+       "ciclos": [
+        {
+         "extras": [],
+         "sopro": "ruflar",
+         "fases": true
+        }
+       ],
+       "som": "ruflar-pre-sistolico"
+      },
+      {
+       "nome": "Contínuo",
+       "texto": "**Atravessa a B2 e não para.** Persistência do canal arterial ou fístula arteriovenosa.\n\nNo pescoço pode ser só o rumor venoso, que não é doença.\n",
+       "marcas": [],
+       "ciclos": [
+        {
+         "extras": [],
+         "sopro": "continuo",
+         "fases": true
+        }
+       ],
+       "som": "sopro-continuo"
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Às cegas, de novo",
+     "texto": "Outro paciente, outro sopro. Qual desenho combina?",
+     "marcas": [],
+     "ciclos": [],
+     "som": "sopro-diastolico",
+     "opcoes": [
+      {
+       "texto": "Aspirativo: cola na B2 e vai sumindo",
+       "retorno": "Começa colado na B2 e vai sumindo.",
+       "certa": true,
+       "ciclo": {
+        "extras": [],
+        "sopro": "aspirativo",
+        "fases": false
+       }
+      },
+      {
+       "texto": "Ruflar: pausa, grave, cresce no fim",
+       "retorno": "O ruflar deixa uma pausa depois da B2 e é grave. Este começa colado nela.",
+       "certa": false,
+       "ciclo": {
+        "extras": [],
+        "sopro": "ruflar",
+        "fases": false
+       }
+      },
+      {
+       "texto": "Ejeção: entre a B1 e a B2",
+       "retorno": "A ejeção acaba antes da B2. Este começa justamente nela.",
+       "certa": false,
+       "ciclo": {
+        "extras": [],
+        "sopro": "ejecao",
+        "fases": false
+       }
+      }
+     ],
+     "explica": "É o sopro das **insuficiências aórtica e pulmonar**. Quando a B2 soa, a pressão no vaso já é maior que a do ventrículo, e o sangue volta na hora.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "O som segue o sangue",
+     "texto": "Achou o ponto mais alto? Siga o sopro. O caminho aponta a origem.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Estenose aórtica",
+       "texto": "Sobe com o sangue que sai do coração: **pescoço**.",
+       "figura": "irradia-estenose-aortica",
+       "marcas": [],
+       "ciclos": []
+      },
+      {
+       "nome": "Insuficiência mitral",
+       "texto": "O átrio esquerdo fica atrás, e o jato vai para lá: **axila**.",
+       "figura": "irradia-insuficiencia-mitral",
+       "marcas": [],
+       "ciclos": []
+      },
+      {
+       "nome": "Insuficiência aórtica",
+       "texto": "O sangue volta para baixo: **beira esquerda do esterno, até a ponta**.",
+       "figura": "irradia-insuficiencia-aortica",
+       "marcas": [],
+       "ciclos": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Sopro 4/6 é pior que 2/6?",
+     "marcas": [],
+     "ciclos": [],
+     "opcoes": [
+      {
+       "texto": "Sim, quanto mais alto, mais grave",
+       "retorno": "É a conclusão mais natural, e engana. Uma comunicação interventricular pequena sopra alto. Uma grande, quase nada.",
+       "certa": false
+      },
+      {
+       "texto": "Só se for diastólico",
+       "retorno": "A fase do ciclo aponta o mecanismo. A força do som não mede a gravidade em nenhuma das duas.",
+       "certa": false
+      },
+      {
+       "texto": "Não, intensidade não é gravidade",
+       "retorno": "Força do som não mede o tamanho da lesão.",
+       "certa": true
+      }
+     ],
+     "explica": "A escala vai de 1 a 6, e o corte que importa está entre 3 e 4: **a partir do grau 4, a mão sente frêmito**.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Leito 12: peça para inspirar fundo",
+     "texto": "Estetoscópio na área tricúspide, respiração regular. Na inspiração, o sopro aumenta. De onde ele vem?",
+     "marcas": [],
+     "ciclos": [],
+     "opcoes": [
+      {
+       "texto": "Da valva mitral",
+       "retorno": "Sopro do lado esquerdo não cresce na inspiração. Ele fica igual ou diminui.",
+       "certa": false
+      },
+      {
+       "texto": "Da valva tricúspide",
+       "retorno": "Cresceu na inspiração, vem do lado direito.",
+       "certa": true
+      },
+      {
+       "texto": "Não dá para saber",
+       "retorno": "Seria verdade se ele respirasse mal. Com respiração regular, a resposta vale.",
+       "certa": false
+      }
+     ],
+     "explica": "Inspirar traz mais sangue para o coração direito, e o sopro de lá cresce. É a **manobra de Rivero-Carvallo**.\n\nSopro de regurgitação que cresce na inspiração: **insuficiência tricúspide**.\n",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Três manobras, três perguntas",
+     "texto": "O estetoscópio não sai do lugar. Muda o sangue que chega, ou a resistência que ele encontra.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Agachar",
+       "texto": "Chega **mais sangue** ao coração. O sopro que **diminui** sugere cardiomiopatia hipertrófica.",
+       "figura": "manobra-agachar",
+       "marcas": [],
+       "ciclos": []
+      },
+      {
+       "nome": "Levantar",
+       "texto": "Chega **menos sangue**, como na manobra de Valsalva. O sopro que **aumenta** sugere cardiomiopatia hipertrófica.",
+       "figura": "manobra-levantar",
+       "marcas": [],
+       "ciclos": []
+      },
+      {
+       "nome": "Apertar as mãos",
+       "texto": "A **resistência sobe**. O sopro que **aumenta** sugere insuficiência mitral ou comunicação interventricular.",
+       "figura": "manobra-apertar",
+       "marcas": [],
+       "ciclos": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "\"Tem alguma coisa no coração dele?\"",
+     "texto": "Menino de 7 anos, consulta de rotina. Sopro sistólico 2/6, curto, sem irradiar, que some quando ele senta. A mãe percebeu a sua demora. O que você diz?",
+     "marcas": [],
+     "ciclos": [],
+     "opcoes": [
+      {
+       "texto": "Explico o achado com clareza, sem alarme",
+       "retorno": "Falar com clareza, sem criar medo.",
+       "certa": true
+      },
+      {
+       "texto": "Não falo do sopro, para não preocupar",
+       "retorno": "Outro médico vai achar o sopro depois, e o silêncio de hoje vira desconfiança.",
+       "certa": false
+      },
+      {
+       "texto": "Suspendo o esporte até o ecocardiograma",
+       "retorno": "O quadro aponta para sopro inocente. Restringir agora cria medo e uma limitação sem motivo.",
+       "certa": false
+      }
+     ],
+     "explica": "Sistólico, fraco, sem irradiar, sem frêmito e que muda com a posição: tudo aponta para **sopro inocente**.\n\nAntes de fechar, afaste febre e anemia. Inocente é uma **conclusão**, depois do exame completo.\n",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "Dois minutos, três respostas",
+     "desfecho": "Leito 12: sopro **sistólico**, de **regurgitação**, que **cresce na inspiração**. A hipótese é insuficiência tricúspide. Agora o pedido do ecocardiograma leva a pergunta certa.",
+     "linhas": [
+      "**Carótida na mão:** bateu junto, é sistólico. Veio depois, é diastólico.",
+      "**Ouça as bulhas:** a ejeção deixa a B1 limpa, a regurgitação cobre a B1.",
+      "**Intensidade não é gravidade.** Irradiação e manobras apontam a origem."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Fase primeiro:** junto com a carótida é sistólico. Depois dela, diastólico.",
+     "**Ejeção** deixa a B1 limpa. **Regurgitação** cobre a B1. **Aspirativo** cola na B2. **Ruflar** guarda distância dela.",
+     "**Cresceu na inspiração,** vem do lado direito. **Intensidade não é gravidade.**"
+    ],
+    "imagem": "sopros-cardiacos-1",
+    "gavetas": [
+     {
+      "titulo": "Como descrever um sopro",
+      "resumo": "Sete características, nesta ordem",
+      "nivel": "essencial",
+      "passos": [
+       "Fase do ciclo, com a carótida na mão.",
+       "Local em que ele é mais alto.",
+       "Irradiação: pescoço, axila e dorso.",
+       "Intensidade, de 1 a 6.",
+       "Timbre: suave, rude, aspirativo ou em ruflar.",
+       "Desenho: diamante, platô ou decrescente.",
+       "O que muda com a respiração, a posição e as manobras."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Sete características a descrever",
+       "manobra:Caracterização de um sopro à beira do leito",
+       "checklist:Descrição completa de um sopro"
+      ]
+     },
+     {
+      "titulo": "Sopros da sístole",
+      "resumo": "Ejeção ou regurgitação",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Ejeção:** começa depois da B1 e acaba antes da B2, em diamante. Estenoses aórtica e pulmonar.",
+       "**Regurgitação:** cobre a B1 e vai igual até a B2. Insuficiências mitral e tricúspide, comunicação interventricular."
+      ],
+      "sons": [
+       {
+        "arquivo": "sopro-sistolico",
+        "nome": "Ejeção"
+       },
+       {
+        "arquivo": "sopro-regurgitacao",
+        "nome": "Regurgitação"
+       }
+      ],
+      "blocos": [
+       "conceito:Sistólicos - ejeção × regurgitação",
+       "som:bulhas-normais",
+       "som:sopro-sistolico",
+       "som:sopro-regurgitacao",
+       "entendimento:Duas regurgitações que não são a mesma coisa"
+      ]
+     },
+     {
+      "titulo": "Sopros da diástole e contínuos",
+      "resumo": "Aspirativo, ruflar e em maquinaria",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Aspirativo:** cola na B2, agudo, vai sumindo. Insuficiências aórtica e pulmonar.",
+       "**Ruflar:** pausa depois da B2, grave, com reforço antes da B1. Estenose mitral.",
+       "**Contínuo:** atravessa a B2 sem parar. Persistência do canal arterial, fístula arteriovenosa, rumor venoso."
+      ],
+      "sons": [
+       {
+        "arquivo": "sopro-diastolico",
+        "nome": "Aspirativo"
+       },
+       {
+        "arquivo": "ruflar-pre-sistolico",
+        "nome": "Ruflar"
+       },
+       {
+        "arquivo": "sopro-continuo",
+        "nome": "Contínuo"
+       }
+      ],
+      "blocos": [
+       "conceito:Diastólicos e contínuos",
+       "ilustracao:sopros-cardiacos-1",
+       "som:sopro-diastolico",
+       "som:ruflar-pre-sistolico",
+       "som:sopro-continuo"
+      ]
+     },
+     {
+      "titulo": "As quatro valvopatias",
+      "resumo": "O sopro, o lugar e o que vem junto",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Estenose aórtica:** ejeção, rude, no foco aórtico, irradia para o pescoço. Pulso pequeno e lento, B2 fraca.",
+       "**Insuficiência aórtica:** aspirativo, no foco aórtico acessório, com o paciente sentado e inclinado. Pulso em martelo d'água.",
+       "**Estenose mitral:** ruflar na ponta, com a campânula, sobre o lado esquerdo. B1 forte e estalido de abertura.",
+       "**Insuficiência mitral:** regurgitação na ponta, irradia para a axila. B1 coberta e B3."
+      ],
+      "imagem": "fig-18-1",
+      "sons": [],
+      "blocos": [
+       "tabela:Estenose aórtica, insuficiência aórtica, estenose mitral e insuficiência mitral",
+       "conceito:1",
+       "ilustracao:fig-18-1"
+      ]
+     },
+     {
+      "titulo": "Para onde irradia",
+      "resumo": "O som segue o sangue",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Estenose aórtica:** pescoço.",
+       "**Insuficiência mitral:** axila.",
+       "**Insuficiência aórtica:** beira esquerda do esterno, até a ponta.",
+       "**Persistência do canal arterial:** entre a escápula e a coluna, à esquerda.",
+       "O foco mais alto não é, necessariamente, a origem."
+      ],
+      "imagem": "fig-18-2",
+      "sons": [],
+      "blocos": [
+       "conceito:Irradiação: a direção da corrente",
+       "ilustracao:fig-18-2"
+      ]
+     },
+     {
+      "titulo": "Intensidade de 1 a 6",
+      "resumo": "A partir do grau 4, há frêmito",
+      "nivel": "essencial",
+      "texto": "**Intensidade não é gravidade.**",
+      "passos": [],
+      "pontos": [
+       "**1/6:** só com esforço e silêncio.",
+       "**2/6:** fraco, mas reconhecido logo.",
+       "**3/6:** alto, sem frêmito.",
+       "**4/6:** alto, **com frêmito**.",
+       "**5/6:** audível com só a borda do receptor na pele.",
+       "**6/6:** audível com o receptor afastado."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Intensidade dos sopros: graduação de Levine (1 a 6)",
+       "pense:1"
+      ]
+     },
+     {
+      "titulo": "Manobras",
+      "resumo": "O que cada uma responde",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Inspiração funda (Rivero-Carvallo):** aumentou, vem do lado direito.",
+       "**Levantar ou Valsalva:** aumentou, pense em cardiomiopatia hipertrófica.",
+       "**Agachar ou elevar as pernas:** diminuiu, pense em cardiomiopatia hipertrófica.",
+       "**Apertar as mãos:** aumentou, pense em insuficiência mitral ou comunicação interventricular.",
+       "**Sentado, inclinado e sem ar no peito:** destaca as lesões aórticas.",
+       "**Sobre o lado esquerdo:** destaca o ruflar da estenose mitral."
+      ],
+      "imagem": "fig-18-3",
+      "sons": [],
+      "blocos": [
+       "tabela:O que cada manobra faz e o que ela responde",
+       "ilustracao:fig-18-3",
+       "sinal:Sinal de Carvallo (manobra de Rivero-Carvallo)"
+      ]
+     },
+     {
+      "titulo": "Sopro inocente",
+      "resumo": "Uma conclusão, não um tipo de som",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Como é:** sistólico, 1 a 2 em 6, suave, sem irradiar, muda com a posição.",
+       "**O que não tem:** frêmito, bulha alterada, sopro que ocupe toda a sístole nem sinal de coração aumentado.",
+       "**Antes de fechar:** afaste febre e anemia e complete a investigação indicada.",
+       "**Com a família:** conte o achado com clareza, sem restringir sem motivo."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Uma conclusão, não um tipo de sopro",
+       "perola:1",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "Erros comuns",
+      "resumo": "Cinco jeitos de errar o diagnóstico",
+      "nivel": "essencial",
+      "passos": [
+       "Deduzir gravidade pela força do sopro.",
+       "Batizar o sopro pelo foco em que ele é mais alto.",
+       "Interpretar a manobra respiratória com o paciente respirando mal.",
+       "Chamar de contínuo um sopro sistólico somado a um diastólico.",
+       "Dizer \"inocente\" antes de completar a investigação."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Cinco erros que mudam o diagnóstico"
+      ]
+     },
+     {
+      "titulo": "Por que o sopro nasce",
+      "resumo": "Cinco jeitos de criar turbilhão",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Sangue mais rápido:** exercício, febre, anemia, hipertireoidismo.",
+       "**Sangue menos viscoso:** anemia.",
+       "**Passagem estreita:** estenoses, comunicação interventricular, canal arterial.",
+       "**Passagem para um lugar largo:** aneurisma.",
+       "**Borda solta:** cúspide que não coapta."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Sopro é fluxo que deixou de ser laminar"
+      ]
+     },
+     {
+      "titulo": "Quanto vale cada manobra",
+      "resumo": "Quais respostas mais mudam a hipótese",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Respiração:** aumento na inspiração é argumento forte para o lado direito.",
+       "**Valsalva:** o aumento do sopro é o achado que mais aponta para cardiomiopatia hipertrófica.",
+       "**Manguitos nos dois braços, acima da sistólica:** o aumento é a resposta mais forte para insuficiência mitral ou comunicação interventricular."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O peso das manobras"
+      ]
+     },
+     {
+      "titulo": "Sinais de gravidade",
+      "resumo": "O que gradua, além de identificar",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Estenose aórtica:** pulso carotídeo lento, B2 fraca, ictus sustentado e sopro de pico tardio.",
+       "**Insuficiência aórtica:** diastólica de 50 mmHg ou menos e pressão diferencial de 80 mmHg ou mais.",
+       "**Estenose mitral:** ictus hipercinético denuncia uma segunda lesão.",
+       "**Insuficiência mitral:** o aumento ao apertar as mãos ajuda a confirmar."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Sinais que graduam, não apenas identificam"
+      ]
+     },
+     {
+      "titulo": "Escalas e nomes antigos",
+      "resumo": "Cruzes, orgânico e funcional",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "\"3/6\" e \"+++\" não são a mesma coisa. Diga qual escala usou.",
+       "\"Orgânico ou funcional\" falha no meio do caminho: lesão grave pode soar fraca."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Sobre a graduação e as cruzes",
+       "conceito:Orgânico × funcional: uma divisão que envelheceu mal"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as três frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
   }
  ]
 }

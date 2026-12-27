@@ -1,0 +1,103 @@
+import { aulaSchema, chavesDosBlocos, conferirGavetas, figurasDaAula, type Aula } from './aulaSchema';
+
+const gaveta = (titulo: string, blocos: string[]) => ({ titulo, resumo: 'Resumo.', blocos });
+
+const aulaBase = {
+  topicoId: 'a/b/c',
+  revisao: 'pendente',
+  minutos: 5,
+  caso: { titulo: 'Caso', texto: 'Um caso.', figura: 'figura-do-caso' },
+  passos: [
+    { tipo: 'mostra', titulo: 'Veja', texto: 'Texto.', figura: 'figura-um' },
+    {
+      tipo: 'compara',
+      titulo: 'Compare',
+      estados: [
+        { nome: 'Um', texto: 'T1.', figura: 'figura-dois' },
+        { nome: 'Dois', texto: 'T2.' },
+      ],
+    },
+    {
+      tipo: 'pergunta',
+      titulo: 'E agora?',
+      opcoes: [
+        { texto: 'Certa', retorno: 'Porque sim.', certa: true },
+        { texto: 'Errada', retorno: 'Veja o motivo.' },
+      ],
+      explica: 'Explicação.',
+      depois: { figura: 'figura-tres' },
+    },
+    { tipo: 'fim', titulo: 'Acabou', desfecho: 'Desfecho.', linhas: ['Um.', 'Dois.', 'Três.'] },
+  ],
+  ficha: {
+    linhas: ['Um.', 'Dois.', 'Três.'],
+    imagem: 'prancha',
+    gavetas: [gaveta('A', ['conceito:1']), gaveta('B', ['sinal:Um sinal']), gaveta('C', ['perola:1'])],
+  },
+};
+
+const com = (mudanca: (a: any) => void) => {
+  const copia = JSON.parse(JSON.stringify(aulaBase));
+  mudanca(copia);
+  return aulaSchema.safeParse(copia);
+};
+
+test('aceita a aula completa e preenche os padrões', () => {
+  const aula = aulaSchema.parse(aulaBase);
+  expect(aula.ficha.gavetas[0]).toMatchObject({ nivel: 'essencial', passos: [], pontos: [], sons: [] });
+  expect(aula.passos[0]).toMatchObject({ marcas: [], ciclos: [] });
+});
+
+test('a pergunta precisa de exatamente uma opção certa', () => {
+  expect(com((a) => { a.passos[2].opcoes[1].certa = true; }).success).toBe(false);
+  expect(com((a) => { a.passos[2].opcoes[0].certa = false; }).success).toBe(false);
+});
+
+test('toda opção precisa de retorno próprio: não existe erro sem explicação', () => {
+  expect(com((a) => { delete a.passos[2].opcoes[1].retorno; }).success).toBe(false);
+});
+
+test('a aula termina em um único passo fim', () => {
+  expect(com((a) => { a.passos.pop(); a.passos.push(a.passos[0]); }).success).toBe(false);
+  expect(com((a) => { a.passos.unshift(a.passos[3]); }).success).toBe(false);
+});
+
+test('lista as figuras da capa, dos estados e a que aparece depois da resposta', () => {
+  expect(figurasDaAula(aulaSchema.parse(aulaBase)).sort()).toEqual(['figura-do-caso', 'figura-dois', 'figura-tres', 'figura-um']);
+});
+
+test('lista a figura que a palpação mostra depois de achar', () => {
+  const r = com((a) => {
+    a.passos[0] = {
+      tipo: 'procura', titulo: 'Procure', texto: 'T.', figura: 'antes', figuraDepois: 'depois',
+      alvo: { x: 0.5, y: 0.5, raio: 0.1 }, alcance: 0.4, medidor: 'Força', explica: 'E.',
+    };
+  });
+  expect(figurasDaAula(r.data as Aula)).toEqual(expect.arrayContaining(['antes', 'depois']));
+});
+
+const blocos = [
+  { tipo: 'secao', titulo: 'Começo' },
+  { tipo: 'conceito' },
+  { tipo: 'sinal', nome: 'Um sinal' },
+  { tipo: 'perola' },
+  { tipo: 'perola' },
+  { tipo: 'ilustracao', imagem: 'prancha' },
+  { tipo: 'quiz' },
+];
+
+test('cada bloco ganha um nome estável: pelo nome, pela figura ou pela posição', () => {
+  expect(chavesDosBlocos(blocos)).toEqual(['secao:Começo', 'conceito:1', 'sinal:Um sinal', 'perola:1', 'perola:2', 'ilustracao:prancha', 'quiz:1']);
+});
+
+test('a ficha que guarda tudo uma vez passa; título de seção e quiz ficam de fora', () => {
+  expect(conferirGavetas(blocos, [gaveta('A', ['conceito:1', 'sinal:Um sinal']), gaveta('B', ['perola:1', 'perola:2', 'ilustracao:prancha'])])).toEqual([]);
+});
+
+test('a ficha acusa bloco esquecido, repetido e inexistente', () => {
+  const erros = conferirGavetas(blocos, [gaveta('A', ['conceito:1', 'sinal:Um sinal', 'sinal:Outro']), gaveta('B', ['conceito:1', 'perola:1', 'ilustracao:prancha'])]);
+  expect(erros).toHaveLength(3);
+  expect(erros.join('\n')).toMatch(/não existe: "sinal:Outro"/);
+  expect(erros.join('\n')).toMatch(/"conceito:1" está em duas gavetas: "A" e "B"/);
+  expect(erros.join('\n')).toMatch(/"perola:2" não está em nenhuma gaveta/);
+});

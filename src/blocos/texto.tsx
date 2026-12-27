@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
-import { Text, type TextStyle } from 'react-native';
+import { Text, View, type TextStyle } from 'react-native';
 import { fonte } from '../design/tokens';
+import { separarListas, useLeituraDeFicha } from './leitura';
 
 // Itálico dentro de um segmento sem negrito: `*a* b *c*` → nós de texto com
 // `fontStyle: 'italic'` intercalados com texto plano. Só reconhece pares de
@@ -52,9 +53,43 @@ function renderizarInline(texto: string, chavePrefixo: string): ReactNode[] {
 // `lineHeight` explícito em `style` continua vencendo (é o último item do
 // array).
 export function TextoRico({ children, style }: { children: string; style?: TextStyle }) {
+  const ficha = useLeituraDeFicha();
   const paragrafos = children.trim().split(/\n{2,}/);
   const tamanho = typeof style?.fontSize === 'number' ? style.fontSize : undefined;
   const lineHeightPadrao = tamanho && style?.lineHeight === undefined ? Math.round(tamanho * 1.62) : undefined;
+
+  // Na ficha de consulta: margem só à esquerda e listas com marcador.
+  if (ficha) {
+    const estilo: TextStyle = { fontFamily: fonte.leitura, lineHeight: lineHeightPadrao, textAlign: 'left', ...style };
+    return (
+      <>
+        {paragrafos.flatMap((p, i) =>
+          separarListas(p).map((trecho, j) => {
+            const chave = `${i}-${j}`;
+            const topo = i || j ? 8 : 0;
+            if ('texto' in trecho) {
+              return (
+                <Text key={chave} style={[estilo, { marginTop: topo }]}>
+                  {renderizarInline(trecho.texto, chave)}
+                </Text>
+              );
+            }
+            return (
+              <View key={chave} style={{ marginTop: topo, gap: 6 }}>
+                {trecho.itens.map((item, k) => (
+                  <View key={k} style={{ flexDirection: 'row' }}>
+                    <Text style={[estilo, { minWidth: 20 }]}>{item.marca}</Text>
+                    <Text style={[estilo, { flex: 1 }]}>{renderizarInline(item.texto, `${chave}-${k}`)}</Text>
+                  </View>
+                ))}
+              </View>
+            );
+          }),
+        )}
+      </>
+    );
+  }
+
   return (
     <>
       {paragrafos.map((p, i) => (

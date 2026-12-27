@@ -1,0 +1,222 @@
+import { z } from 'zod';
+import { arquivoDeSomSchema } from './somSchema';
+
+// Aula em passos + ficha de consulta de um tópico (piloto 2026-12).
+// Fonte: content/aulas/*.md, no mesmo formato de blocos dos tópicos.
+// A aula ensina uma ideia por tela; a ficha guarda o texto inteiro do
+// tópico em gavetas com nome (o build confere que nenhum bloco ficou fora).
+
+const frac = z.number().min(0).max(1);
+const nomeDeFigura = z.string().regex(/^[a-z0-9-]+$/);
+const frase = z.string().min(1);
+
+const cor = z.enum(['ok', 'alerta', 'azul', 'neutra']);
+
+// Marcas por cima da figura, em frações da largura e da altura. O `rotulo`
+// sai na legenda abaixo da figura, nunca sobre o desenho.
+export const marcaSchema = z.discriminatedUnion('forma', [
+  z.object({ forma: z.literal('ponto'), x: frac, y: frac, cor: cor.default('ok'), rotulo: frase.optional() }),
+  z.object({ forma: z.literal('letra'), x: frac, y: frac, texto: z.string().min(1).max(2), cor: cor.default('neutra'), rotulo: frase.optional() }),
+  z.object({ forma: z.literal('linha'), x1: frac, y1: frac, x2: frac, y2: frac, cor: cor.default('neutra'), rotulo: frase.optional() }),
+  // Coluna da jugular sobre a figura pescoco-perfil: nível em cm acima do ângulo esternal.
+  z.object({ forma: z.literal('coluna'), nivel: z.number().min(0).max(6.5), rotulo: frase.optional() }),
+]);
+
+// Uma linha do desenho do ciclo cardíaco (B1, B2 e o que houver entre elas).
+export const cicloSchema = z.object({
+  rotulo: frase.optional(),
+  extras: z.array(z.enum(['b3', 'b4', 'b2-dividida', 'estalido'])).default([]),
+  sopro: z.enum(['ejecao', 'regurgitacao', 'aspirativo', 'ruflar', 'continuo']).optional(),
+  fases: z.boolean().default(false),
+});
+
+const visual = {
+  figura: nomeDeFigura.optional(),
+  marcas: z.array(marcaSchema).default([]),
+  ciclos: z.array(cicloSchema).max(3).default([]),
+  som: arquivoDeSomSchema.optional(),
+};
+
+const visualSchema = z.object(visual);
+// Raio em frações da LARGURA da figura.
+const alvo = z.object({ x: frac, y: frac, raio: z.number().positive().max(0.5) });
+const caixa = z.object({ x0: frac, y0: frac, x1: frac, y1: frac });
+
+const mostra = z.object({ tipo: z.literal('mostra'), titulo: frase, texto: frase, ...visual });
+
+const compara = z.object({
+  tipo: z.literal('compara'),
+  titulo: frase,
+  texto: frase.optional(),
+  // Mostra juntas as marcas de todos os estados: tocar em uma escolhe o estado.
+  juntos: z.boolean().default(false),
+  estados: z.array(z.object({ nome: frase, texto: frase, ...visual })).min(2).max(5),
+});
+
+const pergunta = z
+  .object({
+    tipo: z.literal('pergunta'),
+    titulo: frase,
+    texto: frase.optional(),
+    ...visual,
+    opcoes: z
+      .array(z.object({ texto: frase, retorno: frase, certa: z.boolean().default(false), ciclo: cicloSchema.optional() }))
+      .min(2)
+      .max(4),
+    explica: frase,
+    // Faixas de porcentagem mostradas na explicação.
+    barras: z.array(z.object({ nome: frase, de: z.number().min(0).max(100), ate: z.number().min(0).max(100) })).default([]),
+    depois: visualSchema.optional(),
+  })
+  .refine((p) => p.opcoes.filter((o) => o.certa).length === 1, { message: 'a pergunta precisa de exatamente uma opção certa' });
+
+// Toque no desenho (figura ou ciclo). As zonas explicam o erro típico; fora
+// delas, `perto` serve para qualquer lugar errado.
+const toque = z.object({
+  tipo: z.literal('toque'),
+  titulo: frase,
+  texto: frase,
+  ...visual,
+  alvo: z.union([alvo, caixa]),
+  zonas: z.array(caixa.extend({ texto: frase })).default([]),
+  perto: frase,
+  explica: frase,
+  depois: z.array(marcaSchema).default([]),
+});
+
+// Palpação: arrastar o dedo até sentir a batida mais forte.
+const procura = z.object({
+  tipo: z.literal('procura'),
+  titulo: frase,
+  texto: frase,
+  figura: nomeDeFigura,
+  // Figura mostrada depois de achar (ex.: o coração que o paciente tem de fato).
+  figuraDepois: nomeDeFigura.optional(),
+  alvo,
+  alcance: z.number().positive().max(1),
+  medidor: frase,
+  explica: frase,
+  depois: z.array(marcaSchema).default([]),
+});
+
+// Um achado que só aparece com o tempo: a coluna da jugular sobe e desce.
+const simula = z.object({
+  tipo: z.literal('simula'),
+  titulo: frase,
+  texto: frase,
+  figura: nomeDeFigura,
+  segundos: z.number().positive().max(20),
+  botao: frase,
+  // O que o examinador ou o paciente faz a cada momento: [segundo, texto].
+  fases: z.array(z.tuple([z.number().min(0), frase])).default([]),
+  estados: z
+    .array(z.object({ nome: frase, texto: frase, niveis: z.array(z.tuple([z.number().min(0), z.number().min(0).max(6.5)])).min(2) }))
+    .min(2)
+    .max(3),
+});
+
+const fim = z.object({ tipo: z.literal('fim'), titulo: frase, desfecho: frase, linhas: z.array(frase).length(3) });
+
+export const passoSchema = z.discriminatedUnion('tipo', [mostra, compara, pergunta, toque, procura, simula, fim]);
+
+export const gavetaSchema = z.object({
+  titulo: frase,
+  resumo: frase,
+  nivel: z.enum(['essencial', 'completo']).default('essencial'),
+  texto: frase.optional(),
+  passos: z.array(frase).default([]),
+  pontos: z.array(frase).default([]),
+  imagem: nomeDeFigura.optional(),
+  sons: z.array(z.object({ arquivo: arquivoDeSomSchema, nome: frase })).default([]),
+  // Referências aos blocos do tópico (ver chavesDosBlocos).
+  blocos: z.array(frase).min(1),
+});
+
+export const fichaSchema = z.object({
+  linhas: z.array(frase).length(3),
+  imagem: nomeDeFigura,
+  gavetas: z.array(gavetaSchema).min(3),
+});
+
+export const aulaSchema = z.object({
+  topicoId: z.string().min(1),
+  revisao: z.preprocess((v) => (v === 'ok' ? 'aprovada' : v), z.enum(['pendente', 'aprovada'])),
+  minutos: z.number().int().positive(),
+  caso: z.object({ titulo: frase, texto: frase, figura: nomeDeFigura }),
+  passos: z
+    .array(passoSchema)
+    .min(4)
+    .refine((ps) => ps.findIndex((p) => p.tipo === 'fim') === ps.length - 1, {
+      message: 'a aula precisa terminar em um único passo "fim"',
+    }),
+  ficha: fichaSchema,
+});
+
+export type AlvoDeToque = z.infer<typeof toque>['alvo'];
+export type Marca = z.infer<typeof marcaSchema>;
+export type CorDeMarca = z.infer<typeof cor>;
+export type CicloDesenho = z.infer<typeof cicloSchema>;
+export type Visual = z.infer<typeof visualSchema>;
+export type Passo = z.infer<typeof passoSchema>;
+export type PassoDe<T extends Passo['tipo']> = Extract<Passo, { tipo: T }>;
+export type Gaveta = z.infer<typeof gavetaSchema>;
+export type Ficha = z.infer<typeof fichaSchema>;
+export type Aula = z.infer<typeof aulaSchema>;
+
+/** Os passos em que o aluno responde (contam no placar). */
+export function ehPassoDeResposta(p: Passo): boolean {
+  return p.tipo === 'pergunta' || p.tipo === 'toque';
+}
+
+/** Nomes de todas as figuras de aula que a aula usa. */
+export function figurasDaAula(aula: Aula): string[] {
+  const nomes = new Set<string>([aula.caso.figura]);
+  for (const p of aula.passos) {
+    if (p.tipo === 'fim') continue;
+    if (p.tipo === 'compara') p.estados.forEach((e) => e.figura && nomes.add(e.figura));
+    else {
+      if (p.figura) nomes.add(p.figura);
+      if (p.tipo === 'pergunta' && p.depois?.figura) nomes.add(p.depois.figura);
+      if (p.tipo === 'procura' && p.figuraDepois) nomes.add(p.figuraDepois);
+    }
+  }
+  return [...nomes];
+}
+
+type BlocoComNome = { tipo: string; titulo?: string; nome?: string; imagem?: string; arquivo?: string };
+
+/**
+ * Nome estável de cada bloco do tópico, usado pelas gavetas da ficha:
+ * `tipo:nome` quando o bloco tem nome (ex.: "sinal:Frêmito cardiovascular"),
+ * `tipo:N` quando não tem (ex.: a segunda pérola é "perola:2").
+ */
+export function chavesDosBlocos(blocos: readonly BlocoComNome[]): string[] {
+  const semNome = new Map<string, number>();
+  return blocos.map((b) => {
+    const nome = b.nome ?? b.imagem ?? b.arquivo ?? b.titulo;
+    if (nome) return `${b.tipo}:${nome}`;
+    const n = (semNome.get(b.tipo) ?? 0) + 1;
+    semNome.set(b.tipo, n);
+    return `${b.tipo}:${n}`;
+  });
+}
+
+/** Blocos que a ficha mostra por conta própria: os títulos de seção e o quiz. */
+export const FORA_DAS_GAVETAS: ReadonlySet<string> = new Set(['secao', 'quiz']);
+
+/** Diferenças entre os blocos do tópico e as gavetas: vazio quando a ficha guarda tudo, uma vez só. */
+export function conferirGavetas(blocos: readonly BlocoComNome[], gavetas: readonly { titulo: string; blocos: string[] }[]): string[] {
+  const erros: string[] = [];
+  const chaves = chavesDosBlocos(blocos);
+  const validas = new Set(chaves.filter((_, i) => !FORA_DAS_GAVETAS.has(blocos[i].tipo)));
+  const dono = new Map<string, string>();
+  for (const g of gavetas) {
+    for (const ref of g.blocos) {
+      if (!validas.has(ref)) erros.push(`a gaveta "${g.titulo}" aponta para um bloco que não existe: "${ref}"`);
+      else if (dono.has(ref)) erros.push(`o bloco "${ref}" está em duas gavetas: "${dono.get(ref)}" e "${g.titulo}"`);
+      else dono.set(ref, g.titulo);
+    }
+  }
+  for (const c of validas) if (!dono.has(c)) erros.push(`o bloco "${c}" não está em nenhuma gaveta da ficha`);
+  return erros;
+}

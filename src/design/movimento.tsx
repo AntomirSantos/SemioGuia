@@ -34,12 +34,15 @@ const DURACAO_FADE_REDUZIDO_MS = 200;
 export function Pressionavel({
   children,
   style,
+  containerStyle,
   onPressIn,
   onPressOut,
   ...props
 }: Omit<PressableProps, 'children' | 'style'> & {
   children: ReactNode;
   style?: StyleProp<ViewStyle>;
+  /** Estilo da área de toque externa (ex.: dividir a linha entre abas). */
+  containerStyle?: StyleProp<ViewStyle>;
 }) {
   const reduzido = useReducedMotion();
   const escala = useRef(new Animated.Value(1)).current;
@@ -62,6 +65,7 @@ export function Pressionavel({
   return (
     <Pressable
       {...props}
+      style={containerStyle}
       onPressIn={(e) => {
         animarPara(ESCALA_PRESS);
         onPressIn?.(e);

@@ -1,4 +1,5 @@
 import {
+  calcularAulas,
   calcularRelatorio,
   calcularRetencao,
   calcularSessoesPorSemana,
@@ -125,5 +126,37 @@ describe('calcularRelatorio', () => {
     expect(r.eventosPorTipo).toEqual({ app_aberto: 2, topico_aberto: 1 });
     expect(r.retencaoD1.elegiveis).toBe(1);
     expect(r.sessoesPorSemana).toHaveLength(1);
+  });
+});
+
+describe('calcularAulas', () => {
+  const aula = (evento: EventoAnalytics, minuto: number, extra: RegistroEvento['propriedades'] = {}): RegistroEvento => ({
+    evento, propriedades: { topicoId: 'a/b/c', ...extra }, em: T0 + minuto * MIN, userId: 'x',
+  });
+
+  test('conta a primeira resposta de cada aluno, quem terminou e onde os outros pararam', () => {
+    const [r, ...resto] = calcularAulas([
+      { userId: 'u1', eventos: [
+        aula('aula_iniciada', 0, { passo: 1 }),
+        aula('aula_respondida', 1, { passo: 1, certo: false }),
+        aula('aula_respondida', 2, { passo: 3, certo: true }),
+        aula('aula_concluida', 3),
+        aula('aula_respondida', 9, { passo: 1, certo: true }), // refez depois: não conta
+      ] },
+      { userId: 'u2', eventos: [aula('aula_iniciada', 0, { passo: 1 }), aula('aula_respondida', 1, { passo: 1, certo: true })] },
+      { userId: 'u3', eventos: [aula('aula_iniciada', 0, { passo: 1 })] },
+    ]);
+    expect(resto).toHaveLength(0);
+    expect(r).toEqual({
+      topicoId: 'a/b/c',
+      iniciaram: 3,
+      concluiram: 1,
+      passos: [{ passo: 1, alunos: 2, dePrimeira: 1 }, { passo: 3, alunos: 1, dePrimeira: 1 }],
+      pararam: [{ passo: 0, alunos: 1 }, { passo: 1, alunos: 1 }],
+    });
+  });
+
+  test('sem eventos de aula, a lista é vazia', () => {
+    expect(calcularAulas([exp('u1', [T0])])).toEqual([]);
   });
 });

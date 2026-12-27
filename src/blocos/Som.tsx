@@ -1,15 +1,14 @@
-import { useEffect, useRef } from 'react';
 import { Text, View } from 'react-native';
-import { useAudioPlayer, useAudioPlayerStatus } from 'expo-audio';
 import { Pause, Play, Volume2 } from 'lucide-react-native';
 import type { Bloco } from '../content/schema';
 import { useTema } from '../design/ThemeContext';
 import { espaco, fonte, raio, tipo } from '../design/tokens';
 import { Pressionavel } from '../design/movimento';
-import { AVISO_SOM_GRAVACAO, AVISO_SOM_GRAVACAO_CARDIACA, AVISO_SOM_SINTETIZADO, FONTES_DE_SOM, ORIGEM_DE_SOM, SONS_DO_CIRCOR } from '../config/sons';
+import { avisoDoSom } from '../config/sons';
 import { ENVELOPES_DE_SOM } from '../config/envelopes';
-import { DURACAO_MAX_DE_SOM_MS, assumirReproducao, encerrarReproducao } from '../audio/reprodutor-unico';
+import { useAusculta } from '../audio/useAusculta';
 import { IdentidadeBloco } from './identidade';
+import { useAlinhamento } from './leitura';
 
 type SomBloco = Extract<Bloco, { tipo: 'som' }>;
 
@@ -17,7 +16,7 @@ type SomBloco = Extract<Bloco, { tipo: 'som' }>;
 // barras, com o trecho já tocado tingido de acento. Liga o que se ouve ao
 // que se vê: B1/B2 são os picos, o sopro é o platô entre eles. O cursor vem
 // de currentTime/duration do próprio player, então acompanha o loop.
-function Fonocardiograma({ arquivo, fracao, tocando }: { arquivo: string; fracao: number; tocando: boolean }) {
+export function Fonocardiograma({ arquivo, fracao, tocando }: { arquivo: string; fracao: number; tocando: boolean }) {
   const { paleta } = useTema();
   const envelope = ENVELOPES_DE_SOM[arquivo];
   if (!envelope) return null;
@@ -47,54 +46,14 @@ function Fonocardiograma({ arquivo, fracao, tocando }: { arquivo: string; fracao
 // por scripts/gerar-sons.py (livres de direitos) e o aviso deixa claro ao
 // estudante que é representação didática, não gravação clínica. O player
 // toca em loop enquanto ativo: ausculta se escuta em ciclos, não em takes.
-// Só um som toca por vez em todo o app (reprodutor-unico), e cada clique
-// concede no máximo DURACAO_MAX_DE_SOM_MS de escuta antes de pausar sozinho.
+// As regras de reprodução (um som por vez, dez segundos por clique) vivem em
+// useAusculta, que as aulas também usam.
 export function Som({ bloco }: { bloco: SomBloco }) {
   const { paleta, escala } = useTema();
-  const player = useAudioPlayer(FONTES_DE_SOM[bloco.arquivo]);
-  const status = useAudioPlayerStatus(player);
-  const tocando = status.playing;
+  const { tocando, fracao, alternar } = useAusculta(bloco.arquivo);
+  const alinhamento = useAlinhamento();
   const corpo = Math.round(tipo.corpo * escala);
   const small = Math.round(tipo.small * escala);
-
-  const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-  // Ref estável por instância: identifica este bloco junto ao coordenador
-  // mesmo quando o player é recriado entre renders.
-  const paradorRef = useRef<() => void>(() => {});
-  paradorRef.current = () => {
-    if (timerRef.current) {
-      clearTimeout(timerRef.current);
-      timerRef.current = null;
-    }
-    try {
-      player.pause();
-    } catch {
-      // O player pode já ter sido liberado no desmonte; pausar vira no-op.
-    }
-  };
-
-  useEffect(() => {
-    return () => {
-      paradorRef.current();
-      encerrarReproducao(paradorRef);
-    };
-  }, []);
-
-  function alternar() {
-    if (tocando) {
-      paradorRef.current();
-      encerrarReproducao(paradorRef);
-      return;
-    }
-    assumirReproducao(paradorRef);
-    player.loop = true;
-    player.play();
-    if (timerRef.current) clearTimeout(timerRef.current);
-    timerRef.current = setTimeout(() => {
-      paradorRef.current();
-      encerrarReproducao(paradorRef);
-    }, DURACAO_MAX_DE_SOM_MS);
-  }
 
   return (
     <View
@@ -139,7 +98,7 @@ export function Som({ bloco }: { bloco: SomBloco }) {
               lineHeight: Math.round(small * 1.45),
               color: paleta.tinta2,
               marginTop: 2,
-              textAlign: 'justify',
+              textAlign: alinhamento,
             }}
           >
             {bloco.descricao}
@@ -148,16 +107,12 @@ export function Som({ bloco }: { bloco: SomBloco }) {
       </View>
       <Fonocardiograma
         arquivo={bloco.arquivo}
-        fracao={status.duration > 0 ? (status.currentTime ?? 0) / status.duration : 0}
+        fracao={fracao}
         tocando={tocando}
       />
       <View style={{ borderTopWidth: 1, borderTopColor: paleta.linha, marginTop: espaco.m, paddingTop: espaco.s }}>
         <Text style={{ fontFamily: fonte.corpo, fontSize: tipo.tag + 1, color: paleta.tinta2 }}>
-          {ORIGEM_DE_SOM[bloco.arquivo] !== 'gravacao'
-            ? AVISO_SOM_SINTETIZADO
-            : SONS_DO_CIRCOR.has(bloco.arquivo)
-              ? AVISO_SOM_GRAVACAO_CARDIACA
-              : AVISO_SOM_GRAVACAO}
+          {avisoDoSom(bloco.arquivo)}
         </Text>
       </View>
     </View>

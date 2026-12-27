@@ -7,7 +7,7 @@ import { Cabecalho } from '../../design/Cabecalho';
 import { Pressionavel } from '../../design/movimento';
 import { useTema } from '../../design/ThemeContext';
 import { espaco, fonte, raio, tipo } from '../../design/tokens';
-import { useSistema } from '../../content/ContentContext';
+import { useAula, useSistema } from '../../content/ContentContext';
 import { useDesbloqueio } from '../../anuncios/DesbloqueioContext';
 import { ParedeOffline, PortaoDeAnuncio } from '../../anuncios/PecasDeAnuncio';
 import { useProgresso } from '../../progress/ProgressContext';
@@ -42,6 +42,7 @@ function IndicadorEstudado({ estudado }: { estudado: boolean }) {
 
 function LinhaTopico({ topico, estudado, trancado }: { topico: Topico; estudado: boolean; trancado: boolean }) {
   const { paleta, escala } = useTema();
+  const aula = useAula(topico.id);
   return (
     <Pressionavel
       accessibilityRole="button"
@@ -59,16 +60,22 @@ function LinhaTopico({ topico, estudado, trancado }: { topico: Topico; estudado:
         minHeight: 44,
       }}
     >
-      <Text
-        style={{
-          flex: 1,
-          fontFamily: fonte.corpo,
-          fontSize: Math.round(tipo.corpo * escala),
-          color: trancado ? paleta.tinta2 : paleta.tinta,
-        }}
-      >
-        {topico.titulo}
-      </Text>
+      <View style={{ flex: 1 }}>
+        <Text
+          style={{
+            fontFamily: fonte.corpo,
+            fontSize: Math.round(tipo.corpo * escala),
+            color: trancado ? paleta.tinta2 : paleta.tinta,
+          }}
+        >
+          {topico.titulo}
+        </Text>
+        {aula ? (
+          <Text style={{ fontFamily: fonte.corpoBold, fontSize: tipo.small, color: paleta.acentoTinta, marginTop: 2 }}>
+            {`Aula em ${aula.passos.length} passos`}
+          </Text>
+        ) : null}
+      </View>
       {trancado ? (
         <Lock size={16} color={paleta.tinta2} style={{ marginLeft: espaco.s }} />
       ) : (

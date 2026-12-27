@@ -3,6 +3,13 @@
 Uma entrada por publicação em gh-pages, a mais recente primeiro.
 Gerado de `src/versao/changelog.ts` por `npm run changelog`: edite lá.
 
+## 1.4.0 (2026-12-27)
+
+- Exame do coração em um jeito novo de estudar: os 4 tópicos ganham aula em passos, com um paciente, uma ideia por tela e perguntas no caminho
+- Ausculte, toque no foco e palpe o ictus na figura; cada resposta errada explica o motivo, e no fim você revê só o que travou
+- Consultar: o essencial em três linhas, o resto em gavetas com nome, e o texto completo a um toque
+- As aulas novas ainda estão em revisão pelo autor: conte no fim de cada uma onde ela travou
+
 ## 1.3.2 (2026-12-27)
 
 - A marca nas figuras do guia passa a ser SemioGuia, clara e sempre por baixo dos nomes

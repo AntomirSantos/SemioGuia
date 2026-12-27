@@ -1,5 +1,6 @@
 import { conteudoSchema, type Conteudo, type Sistema, type Topico } from './schema';
 import type { Caso } from './casoSchema';
+import type { Aula } from './aulaSchema';
 
 export function carregarConteudo(dados: unknown): Conteudo {
   return conteudoSchema.parse(dados);
@@ -27,6 +28,20 @@ export function listarCasos(c: Conteudo): Caso[] {
 
 export function obterCaso(c: Conteudo, casoId: string): Caso | undefined {
   return c.casos.find((caso) => caso.id === casoId);
+}
+
+export function obterAula(c: Conteudo, topicoId: string): Aula | undefined {
+  return c.aulas.find((a) => a.topicoId === topicoId);
+}
+
+/** O tópico com aula que vem depois deste, na ordem do guia. */
+export function proximaAula(c: Conteudo, topicoId: string): Topico | undefined {
+  const comAula = new Set(c.aulas.map((a) => a.topicoId));
+  const ordem = c.sistemas.flatMap((s) =>
+    s.capitulos.flatMap((k) => [...k.topicos].sort((a, b) => a.ordem - b.ordem).filter((t) => comAula.has(t.id))),
+  );
+  const i = ordem.findIndex((t) => t.id === topicoId);
+  return i < 0 ? undefined : ordem[i + 1];
 }
 
 /**
