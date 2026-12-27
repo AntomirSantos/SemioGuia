@@ -186,6 +186,11 @@ texto: |
   Duas regras de uso poupam erro. A primeira: **mácula se confirma com o dedo, não com o olho**. É preciso deslizar as polpas de três dedos (o indicador, o médio e o anular) pela área alterada e por suas vizinhanças, porque só assim se percebem elevações discretas e mudanças de superfície que a inspeção não pega. A segunda: **o tamanho separa nomes**, e a fronteira quase sempre é 1 cm, pápula e vesícula abaixo, tubérculo e bolha acima.
 :::
 
+::: ilustracao
+imagem: fig-10-1
+legenda: "Seis lesões vistas por dentro. Pergunte duas coisas a cada uma: passa do nível da pele? E o que tem dentro: nada, sólido, líquido claro ou pus?"
+:::
+
 ::: tabela
 titulo: Resumo operacional das lesões elementares
 colunas:
@@ -234,6 +239,11 @@ linhas:
     - "Escara é a porção de tecido necrosado por pressão, isolada ou somada a fricção e cisalhamento, insensível, escurecida e separada do tecido sadio por um sulco; cicatriz é a reposição por tecido fibroso; queloide é a formação fibrosa saliente, firme, róseo-avermelhada, de bordas nítidas e ramificações curtas"
 :::
 
+::: ilustracao
+imagem: fig-10-2
+legenda: "Na fileira de cima, a pele perdeu tecido. Olhe até onde vai o buraco: só a úlcera, que chega à derme, deixa cicatriz. Na de baixo, o que sobra ou se forma depois."
+:::
+
 ::: conceito
 titulo: Digitopressão, vitropressão e puntipressão
 texto: |
@@ -247,6 +257,11 @@ texto: |
   A puntipressão tem um uso elegante nas **aranhas vasculares**: comprimindo exatamente o ponto central, oclui-se a arteríola que alimenta os vasos radiados, e a lesão inteira empalidece de uma vez.
 
   A mesma manobra serve a outras perguntas: separa mancha hipocrômica de nevo anêmico, e revela nas lesões granulomatosas a coloração característica descrita como geleia de maçã.
+:::
+
+::: ilustracao
+imagem: fig-10-7
+legenda: "Olhe só embaixo do vidro. Onde a cor some, o sangue ainda estava dentro do vaso. Onde ela fica, ele já saiu."
 :::
 
 ::: secao
@@ -315,71 +330,8 @@ causas:
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="58" y="14">pálpebra inferior</text>
-      <text x="160" y="14">boca e língua</text>
-      <text x="264" y="14">mão</text>
-    </g>
-    <!-- A: globo ocular e pálpebra inferior tracionada -->
-    <path d="M 20 54 C 34 38, 82 38, 96 54 C 82 68, 34 68, 20 54 Z" stroke-width="1.8" />
-    <circle cx="58" cy="53" r="10" stroke-width="1.6" />
-    <circle cx="58" cy="53" r="3.6" stroke-width="1.4" />
-    <!-- banda da pálpebra evertida: superior (face interna) e inferior (rima) -->
-    <path d="M 26 64 C 38 78, 78 78, 90 64" stroke-width="1.6" />
-    <path d="M 24 65 C 37 86, 79 86, 92 65" stroke-width="1.2" stroke-dasharray="4 3" />
-    <path d="M 22 66 C 36 94, 80 94, 94 66" stroke-width="1.8" />
-    <!-- guias, uma para cada estrutura -->
-    <path d="M 34 50 L 24 40" stroke-width="1.1" />
-    <path d="M 62 79 L 100 73" stroke-width="1.1" />
-    <path d="M 62 89 L 100 97" stroke-width="1.1" />
-    <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none">
-      <text x="14" y="36">1</text>
-      <text x="102" y="72">3</text>
-      <text x="102" y="100">2</text>
-    </g>
-    <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="60" y="112">1 esclera e conjuntiva</text>
-      <text x="60" y="123">2 rima · 3 face interna</text>
-    </g>
-    <!-- B: boca aberta, língua elevada -->
-    <path d="M 124 46 C 142 34, 178 34, 196 46 C 180 78, 140 78, 124 46 Z" stroke-width="1.8" />
-    <path d="M 132 45 C 146 40, 174 40, 188 45" stroke-width="1.2" />
-    <path d="M 160 52 C 152 56, 150 66, 154 74" stroke-width="1.4" />
-    <path d="M 160 52 C 168 56, 170 66, 166 74" stroke-width="1.4" />
-    <path d="M 160 54 L 160 74" stroke-width="1.2" stroke-dasharray="3 3" />
-    <path d="M 160 40 L 160 34" stroke-width="1.2" />
-    <path d="M 160 78 L 160 96" stroke-width="1.2" />
-    <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="160" y="28">4 palato duro</text>
-      <text x="160" y="106">5 freio da língua</text>
-    </g>
-    <!-- C: mão, palma -->
-    <path d="M 240 96 C 236 78, 238 62, 244 56 C 248 52, 252 54, 252 60 L 252 74" stroke-width="1.6" />
-    <path d="M 252 74 L 252 44 C 252 39, 258 39, 258 44 L 258 74" stroke-width="1.6" />
-    <path d="M 258 74 L 258 42 C 258 37, 264 37, 264 42 L 264 74" stroke-width="1.6" />
-    <path d="M 264 74 L 264 46 C 264 41, 270 41, 270 46 L 270 76" stroke-width="1.6" />
-    <path d="M 270 76 L 274 54 C 275 49, 281 50, 280 56 L 278 82" stroke-width="1.6" />
-    <path d="M 240 96 C 246 108, 274 108, 278 82" stroke-width="1.6" />
-    <g stroke-width="1.2">
-      <path d="M 246 82 C 254 76, 264 76, 272 80" />
-      <path d="M 246 90 C 256 84, 266 84, 274 88" />
-    </g>
-    <g stroke-width="1.2">
-      <path d="M 252 44 C 254 42, 257 42, 258 44" />
-      <path d="M 258 42 C 260 40, 263 40, 264 42" />
-    </g>
-    <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="262" y="122">6 pregas palmares</text>
-    </g>
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="14" y="150">Palidez: 2 rima conjuntival (maior rendimento), 6 pregas palmares.</text>
-      <text x="14" y="166">Icterícia: 1 esclera e conjuntiva, 5 freio da língua, 4 palato duro.</text>
-      <text x="14" y="182">Em pele escura, palma e planta substituem a pele na busca de palidez.</text>
-    </g>
-  </svg>
-legenda: "Os mesmos três sítios servem a duas perguntas diferentes, mas por estruturas distintas. No olho, a icterícia se procura na superfície do globo (1) e a palidez, na rima da pálpebra evertida (2), comparada com a face interna mais profunda (3)."
+imagem: pele-mucosas-e-faneros-1
+legenda: "Um olho, duas perguntas. A icterícia se procura na superfície do globo (1). A palidez, na borda da pálpebra virada para fora (2), comparada com a parte mais funda (3)."
 :::
 
 ::: pense
@@ -415,6 +367,11 @@ causas:
   - "Icterícia hepatocelular (hepatites, cirrose)"
   - "Icterícia obstrutiva (coledocolitíase, neoplasia, e a vesícula de Courvoisier)"
   - "Hemólise"
+:::
+
+::: ilustracao
+imagem: fig-10-4
+legenda: "Os três primeiros endereços do amarelo. No olho, ele vai até os cantos. Para ver o freio, peça que a pessoa levante a língua. Para ver o palato, que incline a cabeça para trás."
 :::
 
 ::: entendimento
@@ -511,6 +468,11 @@ causas:
   - "Alteração da hemoglobina (metemoglobinemia, sulfemoglobinemia)"
 :::
 
+::: ilustracao
+imagem: fig-10-5
+legenda: "A língua decide. Na central, ela está azul junto com as unhas. Na periférica, segue rosada, e só as pontas mudam de cor."
+:::
+
 ::: sinal
 nome: Manchas hemorrágicas (petéquias, víbices e equimoses)
 descricao: |
@@ -532,6 +494,11 @@ causas:
   - "Alterações capilares: as púrpuras vasculares, incluindo a púrpura senil"
   - "Discrasias sanguíneas, com destaque para as plaquetopenias, como a púrpura trombocitopênica"
   - "Infecções graves com comprometimento vascular e de coagulação"
+:::
+
+::: ilustracao
+imagem: fig-10-8
+legenda: "Três nomes para o mesmo sangue fora do vaso. O que muda é a forma: ponto, linha ou placa."
 :::
 
 ::: perola
@@ -600,6 +567,11 @@ linhas:
   - - "Onicofagia"
     - "Sinais do hábito de roer as unhas"
     - "Indicativo de ansiedade"
+:::
+
+::: ilustracao
+imagem: fig-10-6
+legenda: "Cinco unhas, de cima e de perfil. É no perfil que aparece o que importa: a curva do vidro de relógio e a colher da coiloníquia."
 :::
 
 ::: entendimento

@@ -69,44 +69,8 @@ texto: "A percussão da área cardíaca saiu da rotina. Comparada à radiografia
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <!-- contorno da parede toracica anterior -->
-    <path d="M 38 26 C 34 70, 40 126, 54 184 L 168 184 C 182 126, 188 70, 184 26" stroke-width="2" />
-    <!-- clavículas -->
-    <path d="M 44 36 L 100 44" />
-    <path d="M 122 44 L 178 36" />
-    <!-- esterno e apêndice xifoide -->
-    <path d="M 102 42 L 102 134" stroke-width="1.5" />
-    <path d="M 120 42 L 120 134" stroke-width="1.5" />
-    <path d="M 102 134 L 111 150 L 120 134" stroke-width="1.5" />
-    <!-- arcos costais do lado esquerdo do paciente -->
-    <g stroke-width="1.5">
-      <path d="M 120 56 C 142 58, 160 68, 172 82" />
-      <path d="M 120 74 C 142 76, 162 88, 174 104" />
-      <path d="M 120 92 C 142 95, 162 108, 174 126" />
-      <path d="M 120 110 C 140 114, 158 128, 168 146" />
-      <path d="M 120 128 C 138 133, 154 147, 162 166" />
-    </g>
-    <!-- linha hemiclavicular esquerda -->
-    <path d="M 150 40 L 150 188" stroke-width="1.5" stroke-dasharray="5 4" />
-    <!-- ictus cordis normal -->
-    <circle cx="150" cy="122" r="6" fill="currentColor" stroke="none" />
-    <!-- ictus deslocado para baixo e para fora -->
-    <circle cx="166" cy="150" r="8" stroke-width="1.5" stroke-dasharray="4 3" />
-    <!-- legenda -->
-    <circle cx="204" cy="48" r="5" fill="currentColor" stroke="none" />
-    <circle cx="204" cy="100" r="6" stroke-width="1.5" stroke-dasharray="4 3" />
-    <g font-family="sans-serif" font-size="10" fill="currentColor" stroke="none">
-      <text x="216" y="46">ictus normal</text>
-      <text x="216" y="60">5º EIC, na LHC</text>
-      <text x="216" y="98">ictus deslocado</text>
-      <text x="216" y="112">dilatação do VE</text>
-      <text x="196" y="156">LHC = linha</text>
-      <text x="196" y="169">hemiclavicular</text>
-    </g>
-  </svg>
-legenda: "O ictus cordis normal cruza a linha hemiclavicular esquerda no 5º espaço intercostal. A dilatação do ventrículo esquerdo o empurra para baixo e para fora."
+imagem: inspecao-e-palpacao-do-precordio-1
+legenda: "Compare os dois corações. Quando o ventrículo esquerdo dilata, a ponta desce, e o ictus sai da linha hemiclavicular."
 :::
 
 ::: secao
@@ -161,6 +125,11 @@ texto: |
   - **Longilíneos**: 5º espaço, 1 a 2 cm para dentro da linha hemiclavicular (posição que este guia adota; as referências divergem, e uma delas situa os longilíneos no 6º espaço).
 
   Em muita gente saudável o ictus simplesmente não é encontrado. Enfisema pulmonar, obesidade, musculatura peitoral desenvolvida e mamas volumosas o tornam invisível e impalpável. Em decúbito dorsal, o choque da ponta é palpável em cerca de 25 a 40% dos adultos; em decúbito lateral esquerdo, em 50 a 73%. Não achar o ictus, isoladamente, não é sinal de doença.
+:::
+
+::: ilustracao
+imagem: fig-16-1
+legenda: "Procure com vários dedos e termine com um só, em cima da batida. Daí sai o endereço: qual espaço, e a que distância da linha hemiclavicular."
 :::
 
 ::: conceito
@@ -265,6 +234,11 @@ causas:
   - "Hipertensão pulmonar"
   - "Estenose pulmonar"
   - "Cardiopatias congênitas com sobrecarga de câmaras direitas"
+:::
+
+::: ilustracao
+imagem: fig-16-3
+legenda: "A mão mudou de lugar e de forma: agora é a borda, na beira do esterno. Quem empurra ali é o ventrículo direito, que mora logo atrás."
 :::
 
 ::: sinal

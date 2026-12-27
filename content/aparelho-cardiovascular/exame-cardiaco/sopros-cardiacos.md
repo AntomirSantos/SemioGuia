@@ -74,6 +74,11 @@ texto: |
   A velocidade se soma a qualquer um dos outros, e disso se tira proveito: pedir um exercício ao paciente aumenta a velocidade e pode revelar um sopro que estava inaudível em repouso.
 :::
 
+::: ilustracao
+imagem: fig-18-1
+legenda: "Duas valvas, dois defeitos em cada uma. Siga a mancha vermelha, que é o jato. Na estenose, ele vai no sentido certo, espremido. Na insuficiência, ele volta."
+:::
+
 ::: conceito
 titulo: Sete características a descrever
 texto: |
@@ -91,71 +96,8 @@ texto: |
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <!-- marcadores de B1 e B2 no topo -->
-    <g font-family="sans-serif" font-size="10" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="48" y="14">B1</text>
-      <text x="150" y="14">B2</text>
-      <text x="282" y="14">B1</text>
-    </g>
-    <!-- faixa 1: sistólico de ejeção -->
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="6" y="30">sistólico de ejeção</text>
-    </g>
-    <g stroke-width="1.5">
-      <path d="M 40 46 L 292 46" stroke-dasharray="3 3" />
-      <path d="M 48 32 L 48 46" stroke-width="2" />
-      <path d="M 150 32 L 150 46" stroke-width="2" />
-      <path d="M 282 32 L 282 46" stroke-width="2" />
-    </g>
-    <path id="anima-1" d="M 62 46 L 100 33 L 140 46" stroke-width="2" />
-    <!-- faixa 2: sistólico de regurgitação -->
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="6" y="66">sistólico de regurgitação</text>
-    </g>
-    <g stroke-width="1.5">
-      <path d="M 40 82 L 292 82" stroke-dasharray="3 3" />
-      <path d="M 48 68 L 48 82" stroke-width="2" />
-      <path d="M 150 68 L 150 82" stroke-width="2" />
-      <path d="M 282 68 L 282 82" stroke-width="2" />
-    </g>
-    <path id="anima-2" d="M 48 82 L 48 70 L 152 70 L 152 82" stroke-width="2" />
-    <!-- faixa 3: diastólico aspirativo -->
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="6" y="102">diastólico aspirativo</text>
-    </g>
-    <g stroke-width="1.5">
-      <path d="M 40 118 L 292 118" stroke-dasharray="3 3" />
-      <path d="M 48 104 L 48 118" stroke-width="2" />
-      <path d="M 150 104 L 150 118" stroke-width="2" />
-      <path d="M 282 104 L 282 118" stroke-width="2" />
-    </g>
-    <path id="anima-3" d="M 150 105 L 216 118" stroke-width="2" />
-    <!-- faixa 4: ruflar diastólico com reforço pré-sistólico -->
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="6" y="138">ruflar com reforço pré-sistólico</text>
-    </g>
-    <g stroke-width="1.5">
-      <path d="M 40 154 L 292 154" stroke-dasharray="3 3" />
-      <path d="M 48 140 L 48 154" stroke-width="2" />
-      <path d="M 150 140 L 150 154" stroke-width="2" />
-      <path d="M 282 140 L 282 154" stroke-width="2" />
-    </g>
-    <path id="anima-4" d="M 176 148 L 244 148 L 278 141 L 282 154" stroke-width="2" />
-    <!-- faixa 5: contínuo -->
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="6" y="174">contínuo (em maquinaria)</text>
-    </g>
-    <g stroke-width="1.5">
-      <path d="M 40 190 L 292 190" stroke-dasharray="3 3" />
-      <path d="M 48 176 L 48 190" stroke-width="2" />
-      <path d="M 150 176 L 150 190" stroke-width="2" />
-      <path d="M 282 176 L 282 190" stroke-width="2" />
-    </g>
-    <path id="anima-5" d="M 48 190 L 150 177 L 282 188" stroke-width="2" />
-  </svg>
-legenda: "Cada tipo de sopro ocupa um lugar próprio entre as bulhas, e é esse lugar, mais que a intensidade, que aponta o mecanismo."
+imagem: sopros-cardiacos-1
+legenda: "Olhe para o espaço entre as bulhas, e não para a altura das ondas. É o lugar que aponta o mecanismo."
 :::
 
 ::: som
@@ -327,6 +269,11 @@ texto: |
   Por isso a localização isolada não basta: um sopro mais audível na área mitral não nasceu necessariamente na valva mitral. É a irradiação que aponta a origem.
 :::
 
+::: ilustracao
+imagem: fig-18-2
+legenda: "O som segue o sangue. Veja para onde vai a mancha vermelha em cada lesão. É para lá que você leva o estetoscópio em seguida."
+:::
+
 ::: pense
 pergunta: |
   Um sopro sistólico intenso (4/6) é necessariamente mais grave do que um sopro discreto (2/6)?
@@ -386,6 +333,11 @@ linhas:
     - "Sentar e deitar repetidamente ou exercício equivalente"
     - "Aumenta a velocidade do fluxo e o tônus adrenérgico"
     - "Intensifica sopros discretos, em especial o ruflar da estenose mitral"
+:::
+
+::: ilustracao
+imagem: fig-18-3
+legenda: "Repare que o receptor não sai do lugar durante a manobra. O que muda é a quantidade de sangue que chega ao coração, ou a resistência que ele encontra."
 :::
 
 ::: conceito

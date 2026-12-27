@@ -165,49 +165,8 @@ itens:
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="10" y="16">Pescoço de cisne e botoeira: duas deformidades invertidas</text>
-    </g>
-    <path d="M 12 40 L 12 56" stroke-width="1" />
-    <path d="M 12 40 L 9 45 M 12 40 L 15 45" stroke-width="1" />
-    <path d="M 12 140 L 12 156" stroke-width="1" />
-    <path d="M 12 156 L 9 151 M 12 156 L 15 151" stroke-width="1" />
-    <g font-family="sans-serif" font-size="7" fill="currentColor" stroke="none">
-      <text x="19" y="38">dorso</text>
-      <text x="19" y="162">palma</text>
-    </g>
-    <path d="M 22 96 L 75 96" stroke-width="1.4" />
-    <path d="M 75 96 L 105 114 L 140 88 L 160 108" stroke-width="2.2" />
-    <circle cx="75" cy="96" r="4" stroke-width="1.4" />
-    <circle cx="105" cy="114" r="4" stroke-width="1.4" />
-    <circle cx="140" cy="88" r="4" stroke-width="1.4" />
-    <path d="M 170 96 L 215 96" stroke-width="1.4" />
-    <path d="M 215 96 L 248 104 L 262 134 L 292 122" stroke-width="2.2" />
-    <circle cx="215" cy="96" r="4" stroke-width="1.4" />
-    <circle cx="248" cy="104" r="4" stroke-width="1.4" />
-    <circle cx="262" cy="134" r="4" stroke-width="1.4" />
-    <g font-family="sans-serif" font-size="7" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="75" y="84">MCF</text>
-      <text x="105" y="128">IFP</text>
-      <text x="140" y="76">IFD</text>
-      <text x="215" y="84">MCF</text>
-      <text x="252" y="94">IFP</text>
-      <text x="270" y="150">IFD</text>
-    </g>
-    <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="91" y="172">pescoço de cisne</text>
-      <text x="245" y="172">botoeira</text>
-    </g>
-    <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="91" y="183">proximal para o dorso,</text>
-      <text x="91" y="192">distal para a palma</text>
-      <text x="245" y="183">proximal para a palma,</text>
-      <text x="245" y="192">distal para o dorso</text>
-    </g>
-  </svg>
-legenda: "As duas deformidades clássicas da mão reumatoide são a mesma articulação contando histórias opostas. No pescoço de cisne, a interfalangiana proximal se dobra para o dorso e a distal se dobra para a palma, e a descrição mais completa acrescenta a flexão da metacarpofalangiana que abre a sequência. Na botoeira, a ordem se inverte: a proximal se dobra para a palma e a distal para o dorso, por desinserção da faixa central do tendão extensor sobre a interfalangiana proximal. Repare no que o desenho não mostra e o exame precisa registrar: as duas são inicialmente redutíveis, e só com o tempo passam à contratura fixa. Tentar desfazê-las com o dedo custa um segundo e data a doença."
+imagem: punho-e-mao-1
+legenda: "Compare a junta do meio, a IFP. No cisne, ela afunda para trás. Na botoeira, ela salta."
 :::
 
 ::: secao
@@ -265,6 +224,11 @@ significado: |
   Traduzem **crescimento ósseo excessivo** (também chamados osteófitos) e marcam a **osteoartrite das mãos**, sobretudo as formas hereditárias, com predomínio no sexo feminino. A fileira escolhida separa as doenças: a osteoartrite prefere as **distais** e a base do polegar; a artrite reumatoide, as metacarpofalangianas e proximais, **poupando as distais**.
 causas:
   - "Osteoartrite das mãos"
+:::
+
+::: ilustracao
+imagem: fig-35-2
+legenda: "Duas mãos, dois endereços. Na osteoartrite, procure na ponta e no meio dos dedos, e o que você sente é osso. Na artrite reumatoide, procure nos nós e no punho, e o que você sente é inchaço."
 :::
 
 ::: sinal
@@ -344,6 +308,11 @@ causas:
   - "Tenossinovite de De Quervain"
 :::
 
+::: ilustracao
+imagem: fig-35-5
+legenda: "O polegar fica preso dentro da mão. Quem estica os dois tendões é a inclinação do punho. Siga a seta: para o lado do mínimo."
+:::
+
 ::: entendimento
 titulo: Por que esta tabela não tem uma coluna de razão de verossimilhança
 texto: |
@@ -407,6 +376,11 @@ causas:
   - "Forma espontânea, sem doença de base identificada"
 :::
 
+::: ilustracao
+imagem: fig-35-6
+legenda: "Os dois prendem um dedo, por motivos opostos. No Dupuytren, um cordão na palma não deixa esticar. No gatilho, um caroço do tendão esbarra no anel."
+:::
+
 ::: conceito
 titulo: A força que a mão perde, e o que se pode medir dela
 texto: |
@@ -460,6 +434,11 @@ texto: |
   **O que de fato argumenta contra é o padrão improvável**, definido pela ausência de sintomas nos **dedos 1, 2 e 3**, e é ele que rende **0,2**. A pergunta que vale, portanto, não é "dói na palma?", e sim "**o polegar, o indicador ou o médio estão dentro da queixa?**".
 :::
 
+::: ilustracao
+imagem: fig-35-3
+legenda: "O túnel do carpo em corte: osso de um lado, ligamento do outro. Repare quantos tendões dividem o espaço com um nervo só. À direita, a área de que ele cuida, sem o mínimo."
+:::
+
 ::: sinal
 nome: Hipoalgesia no território do mediano
 descricao: |
@@ -490,6 +469,11 @@ causas:
   - "Polineuropatia, que produz disestesia da mão e falseia a manobra"
   - "Neuropatia ulnar"
   - "Radiculopatia cervical, cuja separação exige as manobras da coluna cervical"
+:::
+
+::: ilustracao
+imagem: fig-35-4
+legenda: "O Phalen aperta o nervo por um minuto. O Tinel bate em cima dele. Conheça os dois pelo nome, e não decida por eles."
 :::
 
 ::: secao

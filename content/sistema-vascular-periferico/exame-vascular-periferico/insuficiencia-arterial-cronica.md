@@ -87,6 +87,11 @@ texto: |
   - a **oximetria de pulso no hálux** e o **ITB por palpação**, alternativas engenhosas ao Doppler, com a ressalva de que foram testadas sobretudo em pacientes assintomáticos.
 :::
 
+::: ilustracao
+imagem: fig-29-3
+legenda: "A artéria por dentro. Com a placa, falta sangue só no esforço. Quando o coágulo fecha o que restava, a perna passa a viver da circulação colateral."
+:::
+
 ::: perola
 texto: "O paciente que dorme com a perna para fora da cama já contou o diagnóstico antes do exame. A dor isquêmica de repouso piora deitado, porque a gravidade que ajudava o sangue a descer deixou de existir, e o preço desse alívio é o edema do pé pendente, que piora a isquemia no dia seguinte."
 :::
@@ -136,52 +141,8 @@ itens:
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="10" y="14">1 · elevação a 90° por 1 min</text>
-      <text x="178" y="14">2 · pernas pendentes</text>
-    </g>
-    <path d="M 168 22 L 168 158" stroke-width="1" stroke-dasharray="3 3" />
-    <!-- 1 : deitado com pernas elevadas -->
-    <path d="M 14 120 L 156 120" stroke-width="1.5" />
-    <circle cx="28" cy="106" r="9" stroke-width="1.5" />
-    <path d="M 37 108 L 84 108" stroke-width="1.5" />
-    <path d="M 37 116 L 84 116" stroke-width="1.5" />
-    <path d="M 84 112 L 86 60" stroke-width="1.6" />
-    <path d="M 86 60 L 96 56" stroke-width="1.4" />
-    <path d="M 92 112 L 94 60" stroke-width="1.6" />
-    <path d="M 94 60 L 104 56" stroke-width="1.4" />
-    <path d="M 108 74 L 122 74" stroke-width="1.1" />
-    <path d="M 116 68 L 122 74 L 116 80" stroke-width="1.1" />
-    <g font-family="sans-serif" font-size="8" fill="currentColor" stroke="none">
-      <text x="106" y="92">palidez</text>
-      <text x="106" y="102">plantar</text>
-      <text x="106" y="112">do lado doente</text>
-    </g>
-    <path d="M 82 46 Q 90 40, 98 46" stroke-width="1.1" stroke-dasharray="2 2" />
-    <!-- 2 : sentado, pes pendentes -->
-    <path d="M 186 118 L 262 118" stroke-width="1.5" />
-    <path d="M 262 118 L 262 158" stroke-width="1.5" />
-    <circle cx="200" cy="80" r="9" stroke-width="1.5" />
-    <path d="M 200 89 L 200 116" stroke-width="1.6" />
-    <path d="M 202 116 L 262 118" stroke-width="1.5" />
-    <path d="M 264 120 L 272 156" stroke-width="1.6" />
-    <path d="M 272 156 L 282 160" stroke-width="1.4" />
-    <path d="M 288 140 L 276 148" stroke-width="1.1" />
-    <path d="M 288 134 L 288 141 L 281 141" stroke-width="1.1" />
-    <g font-family="sans-serif" font-size="8" fill="currentColor" stroke="none" text-anchor="end">
-      <text x="316" y="118">rubor</text>
-      <text x="316" y="128">pendente</text>
-    </g>
-    <path d="M 268 166 Q 276 172, 286 166" stroke-width="1.1" stroke-dasharray="2 2" />
-    <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none">
-      <text x="10" y="172">Normal: a elevação altera pouco ou nada a cor das plantas.</text>
-      <text x="10" y="182">Isquemia: palidez plantar à elevação e rubor escuro na posição</text>
-      <text x="10" y="192">pendente, descrito sem tempo definido.</text>
-    </g>
-  </svg>
-legenda: "As duas posições que revelam a isquemia. À esquerda, a elevação drena o pouco sangue que o membro isquêmico consegue reter e revela a palidez plantar que o decúbito escondia: é o segundo tempo da manobra. À direita, a posição pendente devolve a gravidade e o leito capilar dilatado se enche de uma vez, produzindo o rubor escuro descrito, e que não é cronometrado. Repare no que a figura deliberadamente não traz: o relógio. Os 5 a 12 segundos medem o retorno da cor quando o membro volta à posição HORIZONTAL, no terceiro tempo, e não valem para o membro pendente: nessa posição a gravidade acelera o reenchimento e um membro isquêmico passaria por normal."
+imagem: insuficiencia-arterial-cronica-1
+legenda: "À esquerda, a perna erguida empalidece: é a palidez à elevação. À direita, pendurada, fica vermelho-escura: é o rubor pendente. Compare sempre com a outra perna."
 :::
 
 ::: sinal
@@ -322,6 +283,11 @@ causas:
   - "Acrocianose primária, de curso benigno"
 :::
 
+::: ilustracao
+imagem: fig-29-6
+legenda: "Duas cores que não vêm de artéria entupida. No livedo, a pele vira uma rede. Na acrocianose, a cor é cheia e para no punho."
+:::
+
 ::: sinal
 nome: Fenômeno de Raynaud
 descricao: |
@@ -335,66 +301,18 @@ causas:
   - "Afecções hematológicas e intoxicações (metais pesados, derivados do ergot)"
 :::
 
+::: ilustracao
+imagem: fig-29-4
+legenda: "A cor conta o que o vaso está fazendo: fechou, parou, voltou. Nem toda crise mostra as três cores."
+:::
+
 ::: secao
 titulo: Úlceras, gangrena e o pé em risco
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="14" y="14">A · úlcera arterial</text>
-      <text x="186" y="14">B · úlcera venosa</text>
-    </g>
-    <path d="M 168 20 L 168 170" stroke-width="1" stroke-dasharray="3 3" />
-    <!-- A perna e pe -->
-    <path d="M 60 24 L 54 100" stroke-width="1.5" />
-    <path d="M 96 24 L 100 100" stroke-width="1.5" />
-    <path d="M 54 100 Q 52 118, 60 128" stroke-width="1.5" />
-    <path d="M 100 100 Q 104 116, 100 126" stroke-width="1.5" />
-    <path d="M 60 128 L 120 136" stroke-width="1.5" />
-    <path d="M 120 136 L 122 146" stroke-width="1.4" />
-    <path d="M 122 146 L 58 146" stroke-width="1.5" />
-    <path d="M 58 146 Q 50 140, 54 128" stroke-width="1.5" />
-    <path d="M 54 128 L 60 128" stroke-width="1.2" />
-    <g stroke-width="1.4">
-      <circle cx="116" cy="140" r="4" />
-      <circle cx="105" cy="143" r="3.4" />
-      <circle cx="63" cy="142" r="4.2" />
-      <circle cx="57" cy="112" r="3.6" />
-      <circle cx="101" cy="110" r="3.6" />
-    </g>
-    <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none">
-      <text x="14" y="162">bordas do pé, calcanhar,</text>
-      <text x="14" y="172">maléolos, polpas e unhas</text>
-      <text x="14" y="184">fundo necrótico · dói muito</text>
-      <text x="14" y="194">pior deitado e à noite</text>
-    </g>
-    <!-- B perna e pe -->
-    <path d="M 224 24 L 218 100" stroke-width="1.5" />
-    <path d="M 260 24 L 264 100" stroke-width="1.5" />
-    <path d="M 218 100 Q 216 118, 224 128" stroke-width="1.5" />
-    <path d="M 264 100 Q 268 116, 264 126" stroke-width="1.5" />
-    <path d="M 224 128 L 284 136" stroke-width="1.5" />
-    <path d="M 284 136 L 286 146" stroke-width="1.4" />
-    <path d="M 286 146 L 222 146" stroke-width="1.5" />
-    <path d="M 222 146 Q 214 140, 218 128" stroke-width="1.5" />
-    <path d="M 218 128 L 224 128" stroke-width="1.2" />
-    <ellipse cx="266" cy="112" rx="9" ry="7" stroke-width="1.4" />
-    <path d="M 276 112 L 288 112" stroke-width="0.9" />
-    <g font-family="sans-serif" font-size="8" fill="currentColor" stroke="none">
-      <text x="290" y="115">medial</text>
-    </g>
-    <path d="M 254 96 L 278 96" stroke-width="1" stroke-dasharray="2 2" />
-    <path d="M 254 126 L 278 126" stroke-width="1" stroke-dasharray="2 2" />
-    <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none">
-      <text x="186" y="162">região perimaleolar interna,</text>
-      <text x="186" y="172">entre as linhas: a polaina</text>
-      <text x="186" y="184">rasa · secreção serosa · dói menos</text>
-      <text x="186" y="194">pior com a perna pendente</text>
-    </g>
-  </svg>
-legenda: "A localização já separa as duas úlceras na maioria das vezes. A arterial procura os pontos mais distais e os pontos de apoio, onde a pressão de perfusão é menor; a venosa fica presa à região perimaleolar interna, vizinha das perfurantes que se tornam insuficientes. O segundo separador é a posição: a arterial dói mais deitado, a venosa dói mais com a perna pendente, e cada uma alivia exatamente com o que piora a outra."
+imagem: insuficiencia-arterial-cronica-2
+legenda: "Dois endereços. A ferida arterial procura a ponta e os pontos de apoio. A venosa mora acima do maléolo medial, o osso saltado de dentro do tornozelo."
 :::
 
 ::: tabela
@@ -450,6 +368,11 @@ causas:
   - "Pequenos traumatismos, compressão, infecção ou micose interdigital sobre membro isquêmico"
 :::
 
+::: ilustracao
+imagem: fig-29-5
+legenda: "Procure a fronteira. Na seca, ela é nítida, e a pele murchou. Na úmida, a vermelhidão passa dela e sobe pelo pé."
+:::
+
 ::: conceito
 titulo: O pé em risco
 texto: |
@@ -490,6 +413,11 @@ texto: |
   As três concordam no essencial e discordam nas bordas. Como referência única, **este guia adota o primeiro conjunto de cortes**: anormal abaixo de 0,9; claudicação tipicamente entre 0,5 e 0,8; isquemia ameaçadora abaixo de 0,5, com as demais faixas atribuídas acima. O que sobrevive a qualquer divergência é a leitura clínica: **um índice baixo confirma e gradua o que o exame já sugeriu; um índice alto demais não tranquiliza, denuncia artéria rígida.**
 
   E há o uso que o exame físico não alcança: **ITB abaixo de 0,9 sem qualquer manifestação clínica define a doença arterial periférica assintomática**, que é, afinal, metade dos casos.
+:::
+
+::: ilustracao
+imagem: insuficiencia-arterial-cronica-3
+legenda: "Cada faixa conta uma história. O exemplo, 84 no tornozelo e 140 no braço, cai onde costuma estar quem claudica. Entre 0,9 e 1,3, o índice não aponta doença arterial."
 :::
 
 ::: secao

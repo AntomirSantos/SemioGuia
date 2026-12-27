@@ -86,44 +86,8 @@ texto: |
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <!-- linha de base do traçado -->
-    <path d="M 24 116 L 306 116" stroke-width="1.5" stroke-dasharray="4 4" />
-    <!-- traçado do pulso venoso: ondas a, c, v e deflexões x' (profunda) e y (rasa) -->
-    <path id="anima-1" d="M 24 106 L 55 66 L 72 100 L 88 82 L 132 128 L 150 74 L 180 106 L 205 100 L 227 66 L 244 100 L 260 82 L 302 128" stroke-width="2" />
-    <!-- guias verticais das bulhas -->
-    <g stroke-width="1.5" stroke-dasharray="3 4">
-      <path d="M 78 92 L 78 156" />
-      <path d="M 140 100 L 140 156" />
-      <path d="M 250 92 L 250 156" />
-    </g>
-    <!-- régua das bulhas cardíacas -->
-    <path d="M 24 168 L 306 168" stroke-width="1.5" />
-    <g stroke-width="2">
-      <path d="M 78 158 L 78 178" />
-      <path d="M 140 158 L 140 178" />
-      <path d="M 250 158 L 250 178" />
-    </g>
-    <!-- rótulos das ondas -->
-    <g font-family="sans-serif" font-size="12" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="55" y="58">a</text>
-      <text x="94" y="74">c</text>
-      <text x="152" y="66">v</text>
-      <text x="227" y="58">a</text>
-      <text x="126" y="146">x′</text>
-      <text x="192" y="134">y</text>
-    </g>
-    <g font-family="sans-serif" font-size="10" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="78" y="192">B1</text>
-      <text x="140" y="192">B2</text>
-      <text x="250" y="192">B1</text>
-    </g>
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="24" y="20">pulso venoso jugular</text>
-    </g>
-  </svg>
-legenda: "O que o pescoço mostra: as ondas a, c e v e os dois descensos visíveis. O x′ é o profundo e termina pouco antes de B2; o y é raso e começa logo depois dela."
+imagem: pulso-venoso-jugular-e-turgencia-1
+legenda: "O nível conta quanto: aqui, o sangue para 2 cm acima do ângulo esternal, e isso é normal. O desenho conta como: o olho enxerga dois afundamentos por batimento, e o primeiro é o maior."
 :::
 
 ::: secao
@@ -193,6 +157,12 @@ texto: |
 
   - **A jugular externa serve.** O ensino tradicional privilegia a interna por causa das válvulas da externa, mas a interna também tem válvulas, e as medidas nas duas são semelhantes: é o que a maioria dos estudos modernos encontra, contra um único estudo antigo discordante. O que a interna oferece de melhor não é a pressão, e sim o formato das ondas.
   - **O examinador tende a subestimar.** A distância vertical entre o ângulo esternal e o átrio direito muda com a posição: é maior no decúbito dorsal e menor na posição semissentada. Como as pressões altas só são visíveis em posições mais verticalizadas, o método pode devolver um valor normal em pacientes com pressão discretamente elevada.
+:::
+
+::: ilustracao
+imagem: fig-19-3
+legenda: "O pescoço por dentro. A jugular interna desce quase reta até o átrio direito, e por isso mostra a pressão dele. A medida é vertical: do ângulo esternal ao topo da coluna."
+nivel: avancado
 :::
 
 ::: sinal
@@ -303,6 +273,11 @@ causas:
   - "Pericardite constritiva"
 :::
 
+::: ilustracao
+imagem: fig-19-2
+legenda: "A palma fica no abdome, e os olhos, no pescoço. Espere os dez segundos inteiros. Subir e voltar é normal. Subir e ficar não é."
+:::
+
 ::: sinal
 nome: Sinal de Kussmaul
 descricao: "**Elevação paradoxal** da coluna venosa jugular **durante a inspiração**. O normal é o oposto: a queda da pressão intratorácica reduz as pressões no coração direito e a coluna desce."
@@ -366,6 +341,11 @@ significado: |
 causas:
   - "Edema cardíaco (vespertino, ascendente) e demais edemas generalizados (renal, hepático, carencial)"
   - "Edema inflamatório e venoso localizado"
+:::
+
+::: ilustracao
+imagem: fig-19-4
+legenda: "Aperte com o polegar, contra o osso, e olhe depois de tirar. Uma luz de lado ajuda: a sombra dentro do buraco é o cacifo."
 :::
 
 ::: tabela

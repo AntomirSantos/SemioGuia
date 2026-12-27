@@ -104,62 +104,8 @@ texto: |
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="10" y="16">Mama direita, vista pelo examinador</text>
-    </g>
-    <circle cx="82" cy="116" r="52" stroke-width="1.6" />
-    <circle cx="82" cy="116" r="9" stroke-width="1.2" />
-    <circle cx="82" cy="116" r="1.6" fill="currentColor" stroke="none" />
-    <path d="M 82 58 L 82 174" stroke-width="1.2" stroke-dasharray="4 3" />
-    <path d="M 24 116 L 140 116" stroke-width="1.2" stroke-dasharray="4 3" />
-    <path d="M 45 82 Q 28 60 20 44" stroke-width="1.6" />
-    <path d="M 60 70 Q 44 52 34 38" stroke-width="1.6" />
-    <g font-family="sans-serif" font-size="8" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="54" y="92">QSE</text>
-      <text x="112" y="92">QSI</text>
-      <text x="54" y="148">QIE</text>
-      <text x="112" y="148">QII</text>
-    </g>
-    <g font-family="sans-serif" font-size="7" fill="currentColor" stroke="none">
-      <text x="6" y="30">axila</text>
-      <text x="26" y="186">externo</text>
-      <text x="104" y="186">interno</text>
-    </g>
-    <circle cx="238" cy="116" r="52" stroke-width="1.6" />
-    <circle cx="238" cy="116" r="9" stroke-width="1.2" />
-    <circle cx="238" cy="116" r="1.6" fill="currentColor" stroke="none" />
-    <path d="M 238 71 L 238 64" stroke-width="1.2" />
-    <path d="M 260.5 77 L 264 71" stroke-width="1.2" />
-    <path d="M 277 93.5 L 283 90" stroke-width="1.2" />
-    <path d="M 283 116 L 290 116" stroke-width="1.2" />
-    <path d="M 277 138.5 L 283 142" stroke-width="1.2" />
-    <path d="M 260.5 155 L 264 161" stroke-width="1.2" />
-    <path d="M 238 161 L 238 168" stroke-width="1.2" />
-    <path d="M 215.5 155 L 212 161" stroke-width="1.2" />
-    <path d="M 199 138.5 L 193 142" stroke-width="1.2" />
-    <path d="M 193 116 L 186 116" stroke-width="1.2" />
-    <path d="M 199 93.5 L 193 90" stroke-width="1.2" />
-    <path d="M 215.5 77 L 212 71" stroke-width="1.2" />
-    <path d="M 238 107 L 238 71" stroke-width="0.8" />
-    <path d="M 247 116 L 283 116" stroke-width="0.8" />
-    <path d="M 238 125 L 238 161" stroke-width="0.8" />
-    <path d="M 229 116 L 193 116" stroke-width="0.8" />
-    <circle cx="267.4" cy="99" r="4.5" stroke-width="2.2" />
-    <g font-family="sans-serif" font-size="8" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="238" y="58">12</text>
-      <text x="298" y="119">3</text>
-      <text x="238" y="180">6</text>
-      <text x="178" y="119">9</text>
-      <text x="258" y="88">2 h</text>
-    </g>
-    <g font-family="sans-serif" font-size="7" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="82" y="196">quadrantes</text>
-      <text x="238" y="196">raios horários (convenção)</text>
-    </g>
-  </svg>
-legenda: "Dois sistemas de endereço para a mesma mama direita, vista de frente pelo examinador. À esquerda, os quadrantes: uma linha vertical e uma horizontal traçadas pelo mamilo separam o superior externo (QSE), o superior interno (QSI), o inferior externo (QIE) e o inferior interno (QII), o lado externo é o da axila, para onde sobe o prolongamento axilar desenhado no alto. À direita, a notação por raios horários, que as referências deste guia não descrevem e o guia registra como convenção dos laudos: a posição como num mostrador de relógio, mais a distância da papila, o nódulo do exemplo está às 2 horas. Repare que os dois mostradores se espelham entre as mamas: às 9 horas é lateral na mama direita e medial na esquerda, enquanto o quadrante superior externo é superior externo dos dois lados."
+imagem: nodulo-mamario-e-descarga-papilar-1
+legenda: "Dois endereços para o mesmo nódulo. O relógio é a língua dos laudos. Cuidado: 9 horas é o lado externo na mama direita e o interno na esquerda. O quadrante não engana."
 :::
 
 ::: checklist
@@ -207,6 +153,11 @@ linhas:
     - "Retração, casca de laranja, sinais inflamatórios persistentes"
 :::
 
+::: ilustracao
+imagem: fig-39-1
+legenda: "Dois nódulos, vistos por dentro. O primeiro corre debaixo do dedo. O segundo está preso em cima e embaixo, e puxa a pele com ele."
+:::
+
 ::: entendimento
 titulo: Como ler a tabela sem ser traído por ela
 texto: |
@@ -244,6 +195,11 @@ texto: |
   **E uma divergência real, declarada em vez de fundida:** a secreção **esverdeada** muda de lado conforme a referência. Uma descrição a coloca, junto da sanguinolenta, entre as que costumam indicar doença ductal: papiloma ou carcinoma intraductal; outra a lista no perfil **fisiológico**, ao lado da amarela e da escura. Diante de uma secreção esverdeada, quem desempata são os outros eixos: **multiductal, bilateral e provocada**, ela repousa no perfil fisiológico; **uniductal, unilateral e espontânea**, investiga-se como qualquer derrame patológico.
 
   **O gesto que localiza** vem do tópico anterior: a **pesquisa do ponto de gatilho**, a digitopressão em círculo pelos pontos cardinais da aréola, identifica o ducto responsável, dado que orienta a cirurgia. E uma moldura declarada: a **citologia do derrame** é desaconselhada, pelas baixas sensibilidade e especificidade; o líquido não substitui a investigação do ducto.
+:::
+
+::: ilustracao
+imagem: fig-39-2
+legenda: "Conte os furos. Um só, com sangue, aponta para um ducto doente. Vários, com líquido verde, falam de ductos dilatados."
 :::
 
 ::: secao

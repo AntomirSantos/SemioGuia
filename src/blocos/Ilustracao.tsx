@@ -1,42 +1,84 @@
-import { useMemo } from 'react';
-import { Text, View } from 'react-native';
-import { SvgXml } from 'react-native-svg';
+import { useState } from 'react';
+import { Modal, Pressable, ScrollView, Text, View, useWindowDimensions } from 'react-native';
+import { Image } from 'expo-image';
+import { X } from 'lucide-react-native';
 import type { Bloco } from '../content/schema';
+import { ILUSTRACOES } from '../content/ilustracoes';
 import { useTema } from '../design/ThemeContext';
-import { espaco, fonte, tipo } from '../design/tokens';
-import { TracadoAnimado } from './TracadoAnimado';
+import { espaco, fonte, raio, tipo } from '../design/tokens';
 
-type IlustracaoBloco = Extract<Bloco, { tipo: 'ilustracao' }>;
+type IlustracaoBloco = Pick<Extract<Bloco, { tipo: 'ilustracao' }>, 'imagem' | 'legenda'>;
 
-const RAZAO_PADRAO = 16 / 9;
+// O papel das pranchas: a figura traz o próprio fundo claro, também no modo escuro.
+const PAPEL = '#FFFBF7';
+const AMPLIADA = 2.4;
 
-// Deriva a proporção largura/altura do viewBox do SVG, para reservar o
-// espaço certo antes da imagem carregar (width 100% + aspectRatio, sem
-// depender de medir o SVG em runtime).
-function razaoDoViewBox(svg: string): number {
-  const match = svg.match(/viewBox=["']\s*[\d.-]+\s+[\d.-]+\s+([\d.]+)\s+([\d.]+)\s*["']/);
-  if (!match) return RAZAO_PADRAO;
-  const largura = parseFloat(match[1]);
-  const altura = parseFloat(match[2]);
-  if (!largura || !altura) return RAZAO_PADRAO;
-  return largura / altura;
+// Tela cheia. No celular os nomes da prancha ficam pequenos: um toque
+// amplia a figura, que passa a rolar nos dois sentidos, e outro reduz.
+function FiguraAmpliada({ imagem, legenda, aoFechar }: IlustracaoBloco & { aoFechar: () => void }) {
+  const { width, height } = useWindowDimensions();
+  const { fonte: origem, razao } = ILUSTRACOES[imagem];
+  const cabe = Math.min(width, (height - 120) * razao);
+  const [ampliada, setAmpliada] = useState(false);
+  const largura = ampliada ? cabe * AMPLIADA : cabe;
+  const altura = largura / razao;
+  return (
+    <Modal visible transparent animationType="fade" onRequestClose={aoFechar}>
+      <View style={{ flex: 1, backgroundColor: PAPEL }}>
+        <ScrollView style={{ flex: 1 }} contentContainerStyle={{ flexGrow: 1, justifyContent: 'center' }}>
+          <ScrollView horizontal style={{ flexGrow: 0 }} contentContainerStyle={{ flexGrow: 1, justifyContent: 'center' }}>
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel={ampliada ? 'Reduzir a figura' : 'Aumentar a figura'}
+              onPress={() => setAmpliada((v) => !v)}
+            >
+              <Image
+                source={origem}
+                contentFit="contain"
+                accessibilityLabel={legenda}
+                style={{ width: largura, height: altura }}
+              />
+            </Pressable>
+          </ScrollView>
+        </ScrollView>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel="Fechar a figura"
+          onPress={aoFechar}
+          style={{
+            position: 'absolute',
+            top: espaco.xxl,
+            right: espaco.l,
+            width: 44,
+            height: 44,
+            borderRadius: 22,
+            alignItems: 'center',
+            justifyContent: 'center',
+            backgroundColor: '#141414',
+          }}
+        >
+          <X size={22} color="#FFFFFF" />
+        </Pressable>
+      </View>
+    </Modal>
+  );
 }
 
 export function Ilustracao({ bloco }: { bloco: IlustracaoBloco }) {
   const { paleta, escala } = useTema();
-  const aspectRatio = useMemo(() => razaoDoViewBox(bloco.svg), [bloco.svg]);
-
-  // Paths marcados com id="anima-N" pedem o desenho temporal do traçado
-  // (TracadoAnimado); sem marcadores, a ilustração estática de sempre.
-  const temporal = bloco.svg.includes('id="anima-');
+  const [aberta, setAberta] = useState(false);
+  const { fonte: origem, razao } = ILUSTRACOES[bloco.imagem];
 
   return (
-    <View style={{ marginVertical: espaco.xl }} accessible accessibilityLabel={bloco.legenda}>
-      {temporal ? (
-        <TracadoAnimado svg={bloco.svg} cor={paleta.tinta} />
-      ) : (
-        <SvgXml xml={bloco.svg} width="100%" style={{ aspectRatio }} color={paleta.tinta} />
-      )}
+    <View style={{ marginVertical: espaco.xl }}>
+      <Pressable
+        accessibilityRole="button"
+        accessibilityLabel={`Ampliar a figura: ${bloco.legenda}`}
+        onPress={() => setAberta(true)}
+        style={{ backgroundColor: PAPEL, borderRadius: raio.m, overflow: 'hidden', padding: espaco.s }}
+      >
+        <Image source={origem} contentFit="contain" style={{ width: '100%', aspectRatio: razao }} />
+      </Pressable>
       <Text
         android_hyphenationFrequency="full"
         style={{
@@ -50,6 +92,7 @@ export function Ilustracao({ bloco }: { bloco: IlustracaoBloco }) {
       >
         {bloco.legenda}
       </Text>
+      {aberta ? <FiguraAmpliada {...bloco} aoFechar={() => setAberta(false)} /> : null}
     </View>
   );
 }

@@ -133,7 +133,7 @@ test('entendimento mostra a tag e o texto', async () => {
 test('ilustracao renderiza a legenda', async () => {
   const bloco: Bloco = {
     tipo: 'ilustracao',
-    svg: '<svg viewBox="0 0 100 50"><circle cx="50" cy="25" r="10" /></svg>',
+    imagem: 'fig-16-1',
     legenda: 'Corte transversal do átrio direito',
   };
   const { getByText } = await renderBloco(bloco);

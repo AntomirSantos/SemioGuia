@@ -286,47 +286,8 @@ texto: |
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="14" y="16">A · braços estendidos</text>
-      <text x="180" y="16">B · Mingazzini</text>
-    </g>
-    <path d="M 166 24 L 166 150" stroke-width="1" stroke-dasharray="3 3" />
-    <!-- A -->
-    <circle cx="34" cy="44" r="13" stroke-width="1.5" />
-    <path d="M 24 57 C 19 78, 19 102, 22 124" stroke-width="1.5" />
-    <path d="M 46 58 C 51 80, 51 104, 48 124" stroke-width="1.5" />
-    <path d="M 20 128 L 52 128" stroke-width="1.4" />
-    <path d="M 46 66 L 118 66" stroke-width="1.6" />
-    <path d="M 118 66 L 128 62 M 118 66 L 128 70" stroke-width="1.3" />
-    <path d="M 46 74 L 118 74" stroke-width="1" stroke-dasharray="3 3" />
-    <path d="M 47 74 L 100 84 L 118 100" stroke-width="1.6" />
-    <path d="M 118 100 L 128 98 M 118 100 L 126 106" stroke-width="1.3" />
-    <path d="M 106 80 Q 118 84, 118 94" stroke-width="1.2" />
-    <path d="M 114 89 L 118 95 L 123 91" stroke-width="1.2" />
-    <!-- B -->
-    <path d="M 176 146 L 312 146" stroke-width="1.5" />
-    <circle cx="190" cy="132" r="10" stroke-width="1.5" />
-    <path d="M 200 124 L 250 124" stroke-width="1.5" />
-    <path d="M 200 142 L 252 142" stroke-width="1.5" />
-    <path d="M 250 132 L 252 98" stroke-width="1.6" />
-    <path d="M 252 96 L 302 94" stroke-width="1.6" />
-    <path d="M 302 94 L 308 86" stroke-width="1.3" />
-    <path d="M 256 140 L 262 108" stroke-width="1.6" />
-    <path d="M 263 106 L 306 120" stroke-width="1.6" />
-    <path d="M 306 120 L 312 113" stroke-width="1.3" />
-    <path d="M 264 106 L 308 104" stroke-width="1" stroke-dasharray="3 3" />
-    <path d="M 292 104 L 292 116" stroke-width="1.2" />
-    <path d="M 288 112 L 292 117 L 296 112" stroke-width="1.2" />
-    <!-- legenda -->
-    <g font-family="sans-serif" font-size="8" fill="currentColor" stroke="none">
-      <text x="12" y="166">A · o membro parético prona e cai em relação ao outro</text>
-      <text x="12" y="178">B · quadris e joelhos a 90°: o membro fraco cai antes do outro</text>
-      <text x="12" y="190">Observação: 2 minutos · 45 segundos</text>
-    </g>
-  </svg>
-legenda: "As manobras deficitárias existem porque a força testada contra a mão do examinador tem um teto: um déficit discreto some quando o paciente empurra por dois segundos. Pedir que ele sustente a posição contra a gravidade transforma o tempo em instrumento de medida, e o lado fraco se denuncia sozinho, caindo ou pronando antes do outro."
+imagem: forca-tonus-e-reflexos-1
+legenda: "O tempo é que mede. O lado fraco desce antes do outro. No braço, repare na palma: ela vira para dentro enquanto cai. É o desvio em pronação. Nas pernas, a manobra é a de Mingazzini."
 :::
 
 ::: conceito
@@ -435,55 +396,8 @@ titulo: Reflexos profundos
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="24" y="16">Membro superior</text>
-      <text x="200" y="16">Membro inferior</text>
-    </g>
-    <path d="M 168 24 L 168 158" stroke-width="1" stroke-dasharray="3 3" />
-    <!-- MEMBRO SUPERIOR -->
-    <circle cx="48" cy="36" r="8" stroke-width="1.5" />
-    <path d="M 51 43 L 66 95" stroke-width="1.6" />
-    <circle cx="68" cy="100" r="7" stroke-width="1.5" />
-    <path d="M 64 106 L 42 148" stroke-width="1.6" />
-    <path d="M 42 148 L 32 158 M 42 148 L 46 162" stroke-width="1.3" />
-    <path d="M 96 94 L 86 94" stroke-width="1.2" />
-    <path d="M 90 90 L 86 94 L 90 98" stroke-width="1.2" />
-    <g fill="currentColor" stroke="none">
-      <circle cx="56" cy="98" r="3.4" />
-      <circle cx="80" cy="94" r="3.4" />
-      <circle cx="46" cy="139" r="3.4" />
-    </g>
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="40" y="88">1</text>
-      <text x="98" y="97">2</text>
-      <text x="54" y="138">3</text>
-    </g>
-    <!-- MEMBRO INFERIOR -->
-    <circle cx="208" cy="34" r="8" stroke-width="1.5" />
-    <path d="M 211 41 L 222 95" stroke-width="1.6" />
-    <circle cx="224" cy="100" r="7" stroke-width="1.5" />
-    <path d="M 223 107 L 217 150" stroke-width="1.6" />
-    <path d="M 217 150 L 246 157" stroke-width="1.6" />
-    <path d="M 250 110 L 240 110" stroke-width="1.2" />
-    <path d="M 244 106 L 240 110 L 244 114" stroke-width="1.2" />
-    <g fill="currentColor" stroke="none">
-      <circle cx="233" cy="110" r="3.4" />
-      <circle cx="208" cy="147" r="3.4" />
-    </g>
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="252" y="113">4</text>
-      <text x="192" y="150">5</text>
-    </g>
-    <!-- legenda -->
-    <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none">
-      <text x="12" y="174">1 bicipital · 2 tricipital · 3 estilorradial · 4 patelar · 5 aquileu</text>
-      <text x="12" y="186">Níveis medulares: 1 e 3 C5-C6 · 2 C7-C8 · 4 L2-L4 · 5 S1</text>
-      <text x="12" y="197">O aquileu também se descreve em L5-S1, e o tricipital em C6-C7-C8</text>
-    </g>
-  </svg>
-legenda: "Cinco pontos de percussão cobrem quatro níveis medulares diferentes, dos membros superiores aos inferiores. É essa distribuição em altura que dá aos reflexos seu valor topográfico: um reflexo apagado marca o nível da lesão, e reflexos exaltados abaixo dele marcam o que está solto do controle cortical."
+imagem: forca-tonus-e-reflexos-2
+legenda: "Cinco pontos, do braço ao pé. Eles estão em alturas diferentes da medula. Um reflexo apagado marca o nível da lesão. Os exaltados abaixo dele perderam o freio do neurônio motor superior."
 :::
 
 ::: conceito
@@ -498,6 +412,11 @@ texto: |
   **Quais pesquisar de rotina.** Há duas listas: uma investiga sete: bicipital, tricipital, supinador, pronador, flexor dos dedos, patelar e aquileu; outra lista, nos membros superiores, bicipital, tricipital, estilorradial e flexor dos dedos, e, nos inferiores, patelar, adutores da coxa e aquileu. Os cinco da ilustração (bicipital, tricipital, estilorradial, patelar e aquileu) são o núcleo comum das duas listas e cobrem quatro níveis medulares.
 
   Um esclarecimento de nomenclatura que confunde estudantes: o **reflexo supinador** e o **estilorradial** são nomes para o mesmo reflexo, o do braquiorradial, obtido percutindo o processo estiloide do rádio, e a equivalência vale também para o reflexo supinador invertido.
+:::
+
+::: ilustracao
+imagem: fig-46-1
+legenda: "O caminho de uma pancada. O aviso entra na medula por trás, e a ordem sai pela frente. O cérebro nem foi consultado."
 :::
 
 ::: tabela
@@ -610,6 +529,11 @@ causas:
   - "Falso-negativos: choque medular, paralisia do nervo fibular e doença piramidal que poupa o pé"
 :::
 
+::: ilustracao
+imagem: fig-46-3
+legenda: "Siga a linha vermelha: calcanhar, borda de fora, curva para dentro. Depois, olhe só o dedão. Desceu, é normal. Subiu, é Babinski."
+:::
+
 ::: conceito
 titulo: Os cutâneo-abdominais como moldura
 texto: |
@@ -674,6 +598,11 @@ linhas:
   - - "Achados sensitivos no membro fraco"
     - "Às vezes"
     - "Em geral presentes, no território da raiz ou do nervo"
+:::
+
+::: ilustracao
+imagem: fig-46-5
+legenda: "O neurônio motor superior é o fio vermelho: sai do córtex e desce até a medula. Ali ele passa a ordem ao inferior, o fio amarelo, que vai ao músculo. Repare que o vermelho troca de lado no caminho."
 :::
 
 ::: conceito

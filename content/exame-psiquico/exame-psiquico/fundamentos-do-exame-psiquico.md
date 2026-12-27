@@ -172,6 +172,11 @@ texto: |
   De todas essas observações se extrai o desfecho da impressão geral: ou tudo parece normal, com uma ou outra particularidade a registrar, ou nasce a **suspeita** de que algo se passa, e é essa suspeita que o restante do roteiro vai aprofundar.
 :::
 
+::: ilustracao
+imagem: fig-49-1
+legenda: "Cubra os nomes e olhe só a cadeira, o olhar e as mãos. Quanto você já sabe, antes da primeira pergunta?"
+:::
+
 ::: conceito
 titulo: "Consciência: a leitura psíquica"
 texto: |
@@ -206,59 +211,8 @@ texto: |
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="10" y="13">Roteiro do exame psíquico: as funções sucessivas</text>
-    </g>
-    <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none">
-      <text x="10" y="28">1º · funções de base: alteradas, indicam disfunção</text>
-      <text x="10" y="38">neurológica ou comprometem o resto do exame</text>
-    </g>
-    <path d="M 10 42 L 82 42 L 82 66 L 10 66 Z" stroke-width="1.2" />
-    <path d="M 88 42 L 160 42 L 160 66 L 88 66 Z" stroke-width="1.2" />
-    <path d="M 166 42 L 238 42 L 238 66 L 166 66 Z" stroke-width="1.2" />
-    <path d="M 244 42 L 316 42 L 316 66 L 244 66 Z" stroke-width="1.2" />
-    <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="46" y="52">impressão</text>
-      <text x="46" y="61">geral</text>
-      <text x="124" y="57">consciência*</text>
-      <text x="202" y="57">atenção</text>
-      <text x="280" y="57">orientação</text>
-    </g>
-    <g font-family="sans-serif" font-size="7" fill="currentColor" stroke="none">
-      <text x="10" y="76">* nível de consciência e Glasgow: tópico Consciência e estado mental</text>
-      <text x="10" y="86">Este guia inclui a memória neste primeiro grupo</text>
-    </g>
-    <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none">
-      <text x="10" y="97">2º · funções elaboradas: caixas divididas como os tópicos do guia</text>
-    </g>
-    <path d="M 10 102 L 106 102 L 106 126 L 10 126 Z" stroke-width="1.2" />
-    <path d="M 112 102 L 208 102 L 208 126 L 112 126 Z" stroke-width="1.2" />
-    <path d="M 214 102 L 310 102 L 310 126 L 214 126 Z" stroke-width="1.2" />
-    <path d="M 10 132 L 81 132 L 81 156 L 10 156 Z" stroke-width="1.2" />
-    <path d="M 87 132 L 158 132 L 158 156 L 87 156 Z" stroke-width="1.2" />
-    <path d="M 164 132 L 235 132 L 235 156 L 164 156 Z" stroke-width="1.2" />
-    <path d="M 241 132 L 312 132 L 312 156 L 241 156 Z" stroke-width="1.2" />
-    <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="58" y="117">memória</text>
-      <text x="160" y="117">sensopercepção</text>
-      <text x="262" y="112">pensamento</text>
-      <text x="262" y="121">e linguagem</text>
-      <text x="45" y="147">humor e afeto</text>
-      <text x="122" y="147">juízo e crítica</text>
-      <text x="199" y="147">inteligência</text>
-      <text x="276" y="142">psicomotricidade</text>
-      <text x="276" y="151">e vontade</text>
-    </g>
-    <path d="M 14 170 L 296 170" stroke-width="1.6" />
-    <path d="M 290 166 L 296 170 L 290 174" stroke-width="1.4" />
-    <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none">
-      <text x="14" y="183">a entrevista: o exame acontece enquanto ela corre,</text>
-      <text x="14" y="193">não como interrogatório à parte</text>
-    </g>
-  </svg>
-legenda: "O mapa das funções do roteiro. O princípio da ordem: primeiro as funções que, alteradas, indicam disfunção neurológica ou comprometem a avaliação das seguintes; depois as que revelam o estado mental de forma mais elaborada, com a memória incluída nesse primeiro grupo. A partição das caixas, porém, segue a divisão dos tópicos deste guia: a primeira fileira é deste tópico; as demais funções, memória incluída, ficam no seguinte. A linha de baixo é o método: nada disso é um questionário aplicado ao final, é observação que corre junto com a entrevista, do primeiro aperto de mão ao registro."
+imagem: fundamentos-do-exame-psiquico-1
+legenda: "O exame psíquico como um palco. Leia de cima para baixo: a luz é a consciência, o holofote é a atenção, e o cenário é a orientação. No palco estão as outras funções, que o próximo tópico explora uma a uma."
 :::
 
 ::: secao

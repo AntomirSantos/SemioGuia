@@ -190,49 +190,8 @@ texto: |
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <!-- contorno do abdome, deslocado para a direita: a margem esquerda fica livre para os rotulos -->
-    <g stroke="currentColor" stroke-width="2" fill="none">
-      <path d="M 118 32 C 115 80, 113 140, 119 194" />
-      <path d="M 248 32 C 251 80, 253 140, 247 194" />
-      <path d="M 119 194 C 140 202, 226 202, 247 194" />
-    </g>
-    <!-- rebordo costal -->
-    <g stroke="currentColor" stroke-width="2" fill="none">
-      <path d="M 118 76 C 138 60, 162 52, 182 52" />
-      <path d="M 182 52 C 202 52, 228 60, 248 76" />
-    </g>
-    <!-- borda hepatica, logo abaixo do rebordo direito do paciente -->
-    <path d="M 120 86 C 143 74, 165 66, 181 64" stroke-width="1.5" stroke-dasharray="5 4" />
-    <!-- umbigo -->
-    <circle cx="184" cy="140" r="3" stroke-width="1.5" />
-    <!-- linha hemiclavicular direita -->
-    <path d="M 137 60 L 137 194" stroke-width="1" stroke-dasharray="2 5" />
-    <!-- rota da palpacao: comeca embaixo e sobe por degraus a cada respiracao -->
-    <g stroke="currentColor" stroke-width="2" fill="none">
-      <circle cx="137" cy="182" r="4" fill="currentColor" fill-opacity="0.12" />
-      <path d="M 137 174 L 137 96" stroke-dasharray="7 5" />
-      <path d="M 131 102 L 137 94 L 143 102" />
-      <path d="M 130 161 L 144 161" stroke-width="1.5" />
-      <path d="M 130 141 L 144 141" stroke-width="1.5" />
-      <path d="M 130 121 L 144 121" stroke-width="1.5" />
-    </g>
-    <g font-family="sans-serif" font-size="11" fill="currentColor" stroke="none">
-      <text x="244" y="42" text-anchor="end">rebordo costal</text>
-      <text x="176" y="94">borda hepática</text>
-      <text x="104" y="136" text-anchor="end">1 a 2 cm por</text>
-      <text x="104" y="149" text-anchor="end">respiração</text>
-      <text x="142" y="213">início: quadrante inferior direito</text>
-    </g>
-    <g stroke="currentColor" stroke-width="1.5" fill="none">
-      <path d="M 176 90 L 162 72" />
-      <path d="M 169 76 L 162 72 L 165 80" />
-      <path d="M 148 206 L 139 188" />
-      <path d="M 146 194 L 139 188 L 140 197" />
-    </g>
-  </svg>
-legenda: "A rota da palpação hepática: em caso de dúvida, começa no quadrante inferior direito e sobe 1 a 2 cm a cada respiração, pela linha hemiclavicular, até a borda hepática vir ao encontro dos dedos na inspiração."
+imagem: palpacao-do-abdome-1
+legenda: "O caminho da mão, de baixo para cima. Quem começa colado nas costelas pode já estar em cima de um fígado enorme, sem perceber."
 :::
 ::: manobra
 titulo: Palpação da borda hepática
@@ -251,6 +210,11 @@ observar: |
   Nem toda borda palpável é hepatomegalia. Toda hepatomegalia é palpável, mas o fígado pode ser palpado a um centímetro do rebordo, em inspiração profunda, em pessoas magras, e também nos visceroptóticos, sem qualquer aumento de volume. É por isso que a borda palpável se interpreta junto com o limite superior percutido.
 
   Guarde uma ressalva sobre a metade da frase que mais tranquiliza. As referências divergem sobre a máxima "toda hepatomegalia é palpável": dados de uma delas a contestam, mostrando que cerca de metade dos fígados que descem abaixo do rebordo não são palpáveis, e que a borda palpável tem razão de verossimilhança de apenas 1,9 para hepatomegalia. Os números e a explicação estão no aprofundamento deste tópico. Na prática: **não ter palpado o fígado não autoriza a concluir que ele não está aumentado.**
+:::
+
+::: ilustracao
+imagem: fig-26-3
+legenda: "A técnica de Mathieu. Você olha para os pés do paciente, e os dedos, em gancho, esperam embaixo das costelas. Quem se mexe é o fígado."
 :::
 
 ::: tabela
@@ -314,6 +278,11 @@ passos:
   - "Procure a chanfradura esplênica e avalie a sensibilidade: a periesplenite torna a palpação dolorosa."
 observar: |
   Não existe uma posição superior às outras. Um estudo que comparou o decúbito dorsal, o decúbito dorsal com o punho esquerdo do paciente sob o dorso e o decúbito lateral direito encontrou desempenho equivalente nas três, de modo que a escolha depende sobretudo da preferência do examinador. O que não varia é a exigência de coordenar a manobra com a inspiração.
+:::
+
+::: ilustracao
+imagem: fig-26-2
+legenda: "De lado, o baço cai na direção da sua mão. Repare nas duas: uma empurra as costelas, e a outra espera, parada, embaixo do rebordo."
 :::
 
 ::: secao
@@ -425,6 +394,12 @@ causas:
   - "Câncer da própria vesícula, por alteração da consistência de suas paredes"
 :::
 
+::: ilustracao
+imagem: fig-26-5
+legenda: "O tumor fecha a saída, e a bile volta. Siga o caminho de trás para a frente: ducto colédoco, ductos do fígado e a vesícula, que estica lisa e sem dor."
+nivel: avancado
+:::
+
 ::: conceito
 titulo: A história e a fisiologia por trás de Courvoisier
 nivel: avancado
@@ -453,6 +428,12 @@ texto: |
   A causa mais comum de falso-positivo é a aorta anormalmente tortuosa; causas raras incluem rim em ferradura, tumor intra-abdominal e adenopatia paraórtica.
 
   Sobre a bexiga, um dado prático: a ausência de bexiga palpável na região suprapúbica reduz a probabilidade de haver 400 mℓ ou mais de urina retida (razão de verossimilhança 0,3).
+:::
+
+::: ilustracao
+imagem: fig-26-4
+legenda: "O que importa não é a força da batida, e sim a direção. No aneurisma, as mãos se afastam. Na massa apoiada na aorta, as duas só sobem."
+nivel: avancado
 :::
 
 ::: conceito

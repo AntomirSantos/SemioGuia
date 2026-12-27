@@ -238,43 +238,13 @@ texto: |
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <!-- núcleo -->
-    <rect x="126" y="86" width="68" height="30" rx="9" stroke-width="1.8" />
-    <g font-family="sans-serif" font-size="10" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="160" y="105">o sintoma</text>
-    </g>
-    <!-- raios -->
-    <g stroke-width="1.3">
-      <path d="M 160 86 L 160 40" />
-      <path d="M 132 89 L 74 58" />
-      <path d="M 126 101 L 70 101" />
-      <path d="M 132 113 L 74 144" />
-      <path d="M 188 89 L 246 58" />
-      <path d="M 194 101 L 250 101" />
-      <path d="M 188 113 L 246 144" />
-      <path d="M 148 116 L 112 164" />
-      <path d="M 172 116 L 208 164" />
-    </g>
-    <!-- rótulos -->
-    <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none">
-      <text x="160" y="34" text-anchor="middle">início</text>
-      <text x="70" y="54" text-anchor="end">localização</text>
-      <text x="66" y="104" text-anchor="end">irradiação</text>
-      <text x="70" y="150" text-anchor="end">qualidade</text>
-      <text x="250" y="54">intensidade</text>
-      <text x="254" y="104">duração</text>
-      <text x="250" y="150">evolução</text>
-      <text x="104" y="176" text-anchor="middle">melhora e piora</text>
-      <text x="216" y="176" text-anchor="middle">sintomas associados</text>
-    </g>
-    <!-- fecho -->
-    <g font-family="sans-serif" font-size="8" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="160" y="194">e, ao fim, a situação atual</text>
-    </g>
-  </svg>
-legenda: "Mapa da caracterização do sintoma. Nove atributos convergem para a mesma queixa; a descrição só se fecha com a situação atual, como o sintoma está no momento da entrevista. Quando o sintoma é dor, acrescentam-se a relação com funções orgânicas e a separação entre fatores desencadeantes e fatores atenuantes."
+imagem: fig-02-1
+legenda: "Três dores na mesma perna. A localizada mora onde dói. A irradiada desce pelo trajeto de um nervo. A referida engana: o joelho dói, e a doença está no quadril."
+:::
+
+::: ilustracao
+imagem: queixa-principal-e-hda-1
+legenda: "Os atributos convergem para o mesmo sintoma. Repare que a descrição só fecha com a situação atual."
 :::
 
 ::: entendimento
@@ -346,6 +316,12 @@ texto: |
   A evolução da intensidade também informa: redução progressiva sem qualquer alteração no tratamento sugere que o quadro entra em remissão; intensidade inalterada, progressiva ou em agravamento ao longo dos meses, apesar de tratamento adequado, sugere que a dor se cronificou.
 
   Há ainda um cuidado de registro recomendado para essas histórias longas: não transcrever a peregrinação por serviços e médicos, e sim resumi-la, procurou vários especialistas sem solução do quadro; após dois atendimentos, houve melhora parcial.
+:::
+
+::: ilustracao
+imagem: fig-02-2
+legenda: "A piora escrita em degraus: subia sem parar, agora para no meio, hoje dorme recostada. Repare que nenhum adjetivo foi preciso. O que mudou foi o que ela consegue fazer."
+nivel: avancado
 :::
 
 ::: conceito

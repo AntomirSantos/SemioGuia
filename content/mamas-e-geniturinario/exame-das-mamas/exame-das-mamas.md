@@ -175,6 +175,11 @@ texto: |
   **Uma nota de vocabulário que é uma divergência interna das referências.** Uma descrição chama as pequenas elevações da aréola de **tubérculos de Montgomery**. Outra as chama de **tubérculos de Morgagni** e reserva o nome de Montgomery para quando se tornam salientes **na gravidez e no aleitamento**. O guia registra as duas versões em vez de fundi-las; o que importa ao exame é saber que são estruturas normais, e não lesões.
 :::
 
+::: ilustracao
+imagem: fig-38-2
+legenda: "A pele em corte. A linfa não escoa, e a pele incha. Só os poros, presos no fundo, não sobem junto: são eles os furinhos da casca."
+:::
+
 ::: conceito
 titulo: "Inspeção dinâmica: três manobras e o que elas revelam"
 texto: |
@@ -185,6 +190,11 @@ texto: |
   - **Inclinação anterior do tronco.** Indicação precisa: mamas **grandes ou pêndulas**, cuja face inferior e sulco inframamário a posição ereta esconde. A mama pendendo desdobra o que estava encostado.
 
   O que as três procuram é o mesmo: **revelar ou acentuar retrações, abaulamentos e alterações da papila e da aréola**. A leitura de probabilidade: essas alterações dinâmicas ocorrem sobretudo nos tumores malignos **avançados**; a inspeção dinâmica negativa não tranquiliza, a positiva preocupa.
+:::
+
+::: ilustracao
+imagem: fig-38-1
+legenda: "Siga os fios que vão do músculo até a pele. À direita, o tumor encurtou um deles, e a pele afundou bem naquele ponto."
 :::
 
 ::: pense
@@ -213,39 +223,8 @@ texto: |
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <!-- mama direita vista de frente: a axila fica a direita de quem olha -->
-    <circle cx="140" cy="118" r="62" />
-    <!-- prolongamento axilar (cauda de Spence) rumo a axila -->
-    <path d="M 186 76 C 214 56, 240 42, 260 34" />
-    <path d="M 196 90 C 222 74, 246 60, 264 48" />
-    <path d="M 260 34 C 266 38, 266 42, 264 48" stroke-width="1.5" />
-    <!-- linhas vertical e horizontal tracadas pelo mamilo -->
-    <path d="M 140 46 L 140 190" stroke-width="1" stroke-dasharray="2 5" />
-    <path d="M 68 118 L 212 118" stroke-width="1" stroke-dasharray="2 5" />
-    <!-- areola e mamilo -->
-    <circle cx="140" cy="118" r="15" stroke-width="1.5" fill="currentColor" fill-opacity="0.12" />
-    <circle cx="140" cy="118" r="3" fill="currentColor" />
-    <g font-family="sans-serif" font-size="11" fill="currentColor" stroke="none">
-      <text x="252" y="22">axila</text>
-      <text x="234" y="86">cauda de</text>
-      <text x="234" y="99">Spence</text>
-      <text x="22" y="48">quatro</text>
-      <text x="22" y="61">quadrantes</text>
-      <text x="30" y="160">subareolar</text>
-      <text x="146" y="205">linha vertical do mamilo</text>
-    </g>
-    <g stroke="currentColor" stroke-width="1.5" fill="none">
-      <path d="M 56 70 L 92 88" />
-      <path d="M 84 84 L 92 88 L 85 92" />
-      <path d="M 76 152 L 122 128" />
-      <path d="M 113 128 L 122 128 L 117 135" />
-      <path d="M 236 90 L 221 83" />
-      <path d="M 230 82 L 221 83 L 226 90" />
-    </g>
-  </svg>
-legenda: "Os territórios que a palpação não deixa de fora: os quatro quadrantes traçados pelas linhas vertical e horizontal do mamilo, a região subareolar e o prolongamento axilar (cauda de Spence), que termina dentro da axila."
+imagem: exame-das-mamas-1
+legenda: "Quatro quadrantes, a aréola e a cauda axilar, a cauda de Spence. O dedo só termina dentro da axila."
 :::
 
 ::: conceito

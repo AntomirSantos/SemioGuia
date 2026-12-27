@@ -96,6 +96,11 @@ texto: |
   **B4** é um ruído débil, telediastólico ou pré-sistólico, atribuído à desaceleração brusca do sangue mobilizado pela contração atrial contra o volume já existente no ventrículo.
 :::
 
+::: ilustracao
+imagem: fig-17-3
+legenda: "Em cada bulha, duas valvas se fecham quase juntas: a mitral e a tricúspide em B1, a aórtica e a pulmonar em B2."
+:::
+
 ::: entendimento
 titulo: Onde cada bulha se avalia
 texto: |
@@ -109,54 +114,8 @@ titulo: Como auscultar
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <!-- contorno da parede toracica anterior -->
-    <path d="M 38 26 C 34 70, 40 126, 54 184 L 168 184 C 182 126, 188 70, 184 26" stroke-width="2" />
-    <!-- clavículas -->
-    <path d="M 44 36 L 100 44" />
-    <path d="M 122 44 L 178 36" />
-    <!-- esterno e apêndice xifoide -->
-    <path d="M 102 42 L 102 134" stroke-width="1.5" />
-    <path d="M 120 42 L 120 134" stroke-width="1.5" />
-    <path d="M 102 134 L 111 150 L 120 134" stroke-width="1.5" />
-    <!-- arcos costais do lado esquerdo do paciente -->
-    <g stroke-width="1.5">
-      <path d="M 120 56 C 142 58, 160 68, 172 82" />
-      <path d="M 120 74 C 142 76, 162 88, 174 104" />
-      <path d="M 120 92 C 142 95, 162 108, 174 126" />
-      <path d="M 120 110 C 140 114, 158 128, 168 146" />
-    </g>
-    <!-- focos de ausculta -->
-    <g>
-      <circle cx="92" cy="62" r="8" stroke-width="1.5" />
-      <circle cx="130" cy="62" r="8" stroke-width="1.5" />
-      <circle cx="132" cy="90" r="8" stroke-width="1.5" />
-      <circle cx="130" cy="146" r="8" stroke-width="1.5" />
-      <circle cx="156" cy="128" r="8" stroke-width="1.5" />
-    </g>
-    <g font-family="sans-serif" font-size="10" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="92" y="66">1</text>
-      <text x="130" y="66">2</text>
-      <text x="132" y="94">3</text>
-      <text x="130" y="150">4</text>
-      <text x="156" y="132">5</text>
-    </g>
-    <!-- legenda -->
-    <g font-family="sans-serif" font-size="10" fill="currentColor" stroke="none">
-      <text x="200" y="42">1 aórtico</text>
-      <text x="212" y="55">2º EIC direito</text>
-      <text x="200" y="73">2 pulmonar</text>
-      <text x="212" y="86">2º EIC esquerdo</text>
-      <text x="200" y="104">3 aórtico acessório</text>
-      <text x="212" y="117">3º a 4º EIC esquerdo</text>
-      <text x="200" y="135">4 tricúspide</text>
-      <text x="212" y="148">base do xifoide</text>
-      <text x="200" y="166">5 mitral</text>
-      <text x="212" y="179">ponta, 5º EIC, LHC</text>
-    </g>
-  </svg>
-legenda: "Os focos clássicos são pontos de referência, não a projeção anatômica das valvas, esta se concentra na metade inferior do esterno."
+imagem: ausculta-cardiaca-1
+legenda: "Os cinco focos no tórax. Procure primeiro o ictus: é ele que diz onde fica o foco mitral naquele paciente."
 :::
 
 ::: conceito
@@ -192,6 +151,11 @@ observar: |
   Dê ordens simples. Em vez de "faça uma expiração forçada", diga "esvazie o peito, soprando todo o ar que conseguir". Instrução clara é parte da técnica: respiração irregular ou apneia involuntária inutiliza qualquer manobra respiratória.
 :::
 
+::: ilustracao
+imagem: fig-17-2
+legenda: "As três posições, na ordem em que você vai usar. O que muda é a parte do coração que encosta na parede: de lado, a ponta; sentado, a base."
+:::
+
 ::: checklist
 titulo: "Ausculta cardíaca: roteiro de 10 pontos"
 itens:
@@ -215,6 +179,11 @@ texto: |
   A **campânula** é a peça dos graves: B3, B4 e o ruflar da estenose mitral só aparecem por ela. Apoie-a com a força mínima necessária para vedar o ar, e nada além disso.
 
   Esse detalhe de pressão é uma ferramenta diagnóstica, não um capricho. Comprimir a campânula estica a pele, que passa a funcionar como membrana e a transforma em diafragma. Daí uma manobra útil: se um som some quando você aumenta a pressão da campânula, ele é de baixa frequência. É assim que se confirma uma B3 e que se separa a dupla B4-B1 de um desdobramento de B1: a pressão firme funde a primeira e não altera a segunda.
+:::
+
+::: ilustracao
+imagem: fig-17-4
+legenda: "A mesma pele, duas forças. No diafragma, aperte até ela afundar. Na campânula, só encoste: se a pele estica, os graves somem."
 :::
 
 ::: pense
@@ -439,6 +408,11 @@ causas:
   - "Pericardite de qualquer etiologia: infecciosa, urêmica, neoplásica, actínica, por doença do tecido conjuntivo"
   - "Infarto agudo do miocárdio (surge em geral entre o 1º e o 3º dia)"
   - "Trauma torácico"
+:::
+
+::: ilustracao
+imagem: ausculta-cardiaca-2
+legenda: "O endereço de cada som a mais. O traço largo é grave: peça a campânula, bem leve. O traço fino é agudo: peça o diafragma. Compare sempre com a primeira linha."
 :::
 
 ::: som

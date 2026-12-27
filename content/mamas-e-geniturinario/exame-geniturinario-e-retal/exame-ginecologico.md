@@ -215,6 +215,16 @@ texto: |
   **Os fundos de saco**: livres ou ocupados, rasos ou **abaulados**, indolores ou dolorosos. O posterior, de Douglas, é a janela da pelve para o peritônio: abaulado e doloroso na doença inflamatória pélvica, ocupado na ascite e nas coleções. O toque retal o alcança por trás, e essa integração pertence ao tópico seguinte.
 :::
 
+::: ilustracao
+imagem: fig-41-1
+legenda: "A pelve cortada ao meio, vista de lado. O útero se deita sobre a bexiga. O fundo de saco de Douglas é o recuo entre ele e o reto."
+:::
+
+::: ilustracao
+imagem: fig-41-2
+legenda: "A pelve de frente, com o útero aberto. O dedo chega primeiro ao colo. As trompas são finas demais para sentir, e por isso uma trompa palpável já é achado."
+:::
+
 ::: sinal
 nome: Dor à mobilização do colo uterino
 descricao: "Dor desperta quando o examinador, no toque bidigital ou bimanual, desloca delicadamente o colo do útero. Em condições normais a mobilização é indolor; a **dor viva, que faz a paciente retrair-se**, é achado objetivo e reprodutível, e deve ser diferenciada do desconforto difuso do exame, razão pela qual o gesto é suave e anunciado."

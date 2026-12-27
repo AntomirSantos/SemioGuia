@@ -54,6 +54,11 @@ texto: |
   A variação circadiana é previsível: os valores mais baixos ocorrem por volta das 6 h e os mais altos no fim da tarde. Também elevam a temperatura as refeições, o exercício intenso, os estados emocionais, a gravidez e a ovulação. Na mulher hígida a curva térmica basal sobe na ovulação e cai 24 a 36 h antes da menstruação.
 :::
 
+::: ilustracao
+imagem: fig-07-3
+legenda: "A pele obedece ao termostato. Quando a febre sobe, os vasos se fecham, e a pele fica fria e arrepiada. Quando cede, eles se abrem, e vem o suor."
+:::
+
 ::: conceito
 titulo: Febre não é hipertermia
 texto: |
@@ -69,61 +74,8 @@ titulo: Como aferir a temperatura
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <!-- silhueta neutra: braco esquerdo elevado para expor a axila -->
-    <g stroke="currentColor" stroke-width="2" fill="none">
-      <ellipse cx="140" cy="42" rx="25" ry="27" />
-      <path d="M 116 38 C 107 38, 107 52, 116 50" stroke-width="1.5" />
-      <path d="M 164 38 C 173 38, 173 52, 164 50" stroke-width="1.5" />
-      <path d="M 128 66 L 126 80" />
-      <path d="M 152 66 L 154 80" />
-      <path d="M 126 80 C 114 82, 102 86, 90 86" />
-      <path d="M 90 86 C 76 78, 58 66, 44 56" />
-      <path d="M 44 56 C 33 50, 23 55, 25 64 C 27 73, 42 78, 54 72" />
-      <path d="M 54 72 C 68 84, 88 100, 102 110" />
-      <path d="M 102 110 C 96 124, 92 140, 94 158" />
-      <path d="M 154 80 C 172 84, 190 92, 196 108 C 204 126, 206 142, 206 158" />
-      <path d="M 173 102 C 176 120, 176 140, 177 158" />
-      <path d="M 184 158 C 184 132, 180 112, 173 102" />
-      <path d="M 184 158 L 206 158" />
-      <path d="M 94 158 L 177 158" />
-    </g>
-    <!-- seta para o local retal, fora da silhueta -->
-    <g stroke="currentColor" stroke-width="2" fill="none">
-      <path d="M 140 158 L 140 170" />
-      <path d="M 134 164 L 140 171 L 146 164" />
-    </g>
-    <!-- marcadores dos locais de afericao -->
-    <g stroke="currentColor" stroke-width="1.5" fill="currentColor" fill-opacity="0.12">
-      <circle cx="90" cy="116" r="8" />
-      <circle cx="140" cy="56" r="8" />
-      <circle cx="190" cy="44" r="8" />
-      <circle cx="140" cy="181" r="9" />
-    </g>
-    <g font-family="sans-serif" font-size="11" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="90" y="120">1</text>
-      <text x="140" y="60">2</text>
-      <text x="190" y="48">3</text>
-      <text x="140" y="185">4</text>
-    </g>
-    <!-- chamadas -->
-    <g stroke="currentColor" stroke-width="1.5" fill="none">
-      <path d="M 70 141 L 84 125" />
-      <path d="M 82 133 L 84 125 L 76 128" />
-      <path d="M 108 57 L 130 57" />
-      <path d="M 124 53 L 130 57 L 124 61" />
-      <path d="M 181 44 L 172 45" />
-      <path d="M 178 41 L 172 45 L 178 48" />
-    </g>
-    <g font-family="sans-serif" font-size="11" fill="currentColor" stroke="none">
-      <text x="34" y="146">axilar</text>
-      <text x="104" y="60" text-anchor="end">bucal</text>
-      <text x="202" y="48">timpânica</text>
-      <text x="154" y="185">retal</text>
-    </g>
-  </svg>
-legenda: "Os quatro locais de aferição: axilar, bucal, timpânica e retal."
+imagem: temperatura-e-frequencia-respiratoria-1
+legenda: "Os quatro locais. No Brasil, o padrão é a axila. Sempre anote onde mediu: o mesmo paciente tem números diferentes em cada ponto."
 :::
 
 ::: tabela
@@ -208,44 +160,8 @@ texto: |
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <!-- eixos das quatro miniaturas -->
-    <g stroke="currentColor" stroke-width="1.5" fill="none">
-      <path d="M 30 26 L 30 86 L 150 86" />
-      <path d="M 180 26 L 180 86 L 300 86" />
-      <path d="M 30 142 L 30 202 L 150 202" />
-      <path d="M 180 142 L 180 202 L 300 202" />
-    </g>
-    <!-- linha basal (temperatura normal) -->
-    <g stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4" fill="none">
-      <path d="M 30 74 L 150 74" />
-      <path d="M 180 74 L 300 74" />
-      <path d="M 30 190 L 150 190" />
-      <path d="M 180 190 L 300 190" />
-    </g>
-    <!-- curvas -->
-    <g stroke="currentColor" stroke-width="2" fill="none">
-      <path id="anima-1" d="M 30 74 L 40 40 L 52 36 L 64 40 L 76 36 L 88 40 L 100 36 L 112 40 L 124 36 L 136 40 L 150 38" />
-      <path id="anima-2" d="M 180 74 L 190 34 L 200 74 L 212 74 L 222 34 L 232 74 L 244 74 L 254 34 L 264 74 L 276 74 L 286 34 L 296 74 L 300 74" />
-      <path id="anima-3" d="M 30 190 L 40 152 L 52 178 L 64 150 L 76 178 L 88 152 L 100 180 L 112 150 L 124 178 L 136 154 L 148 178" />
-      <path id="anima-4" d="M 180 190 L 188 154 L 216 152 L 224 190 L 248 190 L 256 154 L 284 152 L 292 190 L 300 190" />
-    </g>
-    <!-- referencias de leitura, apenas na primeira miniatura -->
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="24" y="31" text-anchor="end">°C</text>
-      <text x="34" y="84">normal</text>
-      <text x="150" y="96" text-anchor="end">dias</text>
-    </g>
-    <!-- nomes dos padroes -->
-    <g font-family="sans-serif" font-size="11" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="90" y="106">Contínua</text>
-      <text x="240" y="106">Intermitente</text>
-      <text x="90" y="222">Remitente</text>
-      <text x="240" y="222">Recorrente</text>
-    </g>
-  </svg>
-legenda: "Quatro padrões de curva térmica; a linha tracejada marca a temperatura normal. O padrão recorrente e o irregular estão descritos em \"Aprofundar\"."
+imagem: temperatura-e-frequencia-respiratoria-2
+legenda: "A linha tracejada é a temperatura normal. Pergunte sempre: a curva encosta nela ou não?"
 :::
 
 ::: tabela
@@ -319,6 +235,11 @@ passos:
   - "Anote também a amplitude e a regularidade das incursões, não apenas o número."
 :::
 
+::: ilustracao
+imagem: fig-07-2
+legenda: "O disfarce que dá certo. Os dedos ficam no punho, como se contassem o pulso, e os olhos contam o tórax. Quem sabe que está sendo contado respira diferente."
+:::
+
 ::: conceito
 titulo: Onde fica o limiar que discrimina doença
 nivel: avancado
@@ -343,35 +264,8 @@ linhas:
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <!-- eixos das quatro miniaturas -->
-    <g stroke="currentColor" stroke-width="1.5" fill="none">
-      <path d="M 30 26 L 30 86 L 150 86" />
-      <path d="M 180 26 L 180 86 L 300 86" />
-      <path d="M 30 142 L 30 202 L 150 202" />
-      <path d="M 180 142 L 180 202 L 300 202" />
-    </g>
-    <!-- tracados: cada incursao respiratoria como uma onda -->
-    <g stroke="currentColor" stroke-width="2" fill="none">
-      <path id="anima-1" d="M 30 82 Q 40 48 50 82 Q 60 48 70 82 Q 80 48 90 82 Q 100 48 110 82 Q 120 48 130 82 Q 140 48 150 82" />
-      <path id="anima-2" d="M 180 82 L 190 82 Q 197 72 204 82 Q 211 58 218 82 Q 225 44 232 82 Q 239 58 246 82 Q 253 72 260 82 L 300 82" />
-      <path id="anima-3" d="M 30 198 Q 37 150 44 198 L 50 198 Q 57 150 64 198 L 70 198 Q 77 150 84 198 L 90 198 Q 97 150 104 198 L 110 198 Q 117 150 124 198 L 130 198 Q 137 150 144 198 L 150 198" />
-      <path id="anima-4" d="M 180 198 Q 185 176 190 198 L 202 198 Q 209 154 216 198 Q 221 186 226 198 L 246 198 Q 252 164 258 198 L 264 198 Q 272 156 280 198 L 300 198" />
-    </g>
-    <!-- referencia de apneia no Cheyne-Stokes -->
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="280" y="78">apneia</text>
-    </g>
-    <!-- nomes dos ritmos -->
-    <g font-family="sans-serif" font-size="11" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="90" y="106">Eupneia</text>
-      <text x="240" y="106">Cheyne-Stokes</text>
-      <text x="90" y="222">Kussmaul</text>
-      <text x="240" y="222">Biot</text>
-    </g>
-  </svg>
-legenda: "Os quatro ritmos como traçado, cada incursão como uma onda. Na eupneia, movimentos regulares e de amplitude semelhante. No Cheyne-Stokes, a amplitude cresce até um máximo e depois decresce, podendo chegar à apneia. No Kussmaul, inspirações amplas e rápidas separadas por curtos períodos de apneia. No Biot, amplitudes e intervalos irregulares, sem padrão: é o minuto inteiro de observação que revela esses desenhos, nunca os 15 segundos multiplicados por quatro."
+imagem: temperatura-e-frequencia-respiratoria-3
+legenda: "Cada onda é uma incursão. O traço vermelho é a apneia, a parada da respiração. Esses desenhos só aparecem para quem observa o minuto inteiro."
 :::
 
 ::: sinal

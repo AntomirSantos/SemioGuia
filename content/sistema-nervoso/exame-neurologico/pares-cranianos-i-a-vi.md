@@ -236,63 +236,8 @@ texto: |
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="10" y="14">A · a técnica</text>
-      <text x="182" y="14">B · o achado</text>
-    </g>
-    <!-- A: examinador -->
-    <circle cx="38" cy="62" r="16" stroke-width="1.5" />
-    <path d="M 54 57 L 61 62 L 54 67" stroke-width="1.4" />
-    <circle cx="46" cy="57" r="2.2" stroke-width="1.3" />
-    <!-- A: examinador oclui o proprio olho oposto -->
-    <path d="M 31 50 L 21 50 L 21 70 L 31 70 Z" stroke-width="1.3" />
-    <!-- A: paciente -->
-    <circle cx="126" cy="62" r="16" stroke-width="1.5" />
-    <path d="M 110 57 L 103 62 L 110 67" stroke-width="1.4" />
-    <circle cx="118" cy="57" r="2.2" stroke-width="1.3" />
-    <!-- A: paciente oclui um olho -->
-    <path d="M 133 50 L 143 50 L 143 70 L 133 70 Z" stroke-width="1.3" />
-    <!-- A: eixo de fixacao -->
-    <path d="M 50 57 L 114 57" stroke-width="1" stroke-dasharray="4 3" />
-    <!-- A: alvo entrando pela periferia -->
-    <circle cx="82" cy="24" r="4" stroke-width="1.4" />
-    <path d="M 82 30 L 82 46" stroke-width="1.4" />
-    <path d="M 78 41 L 82 47 L 86 41" stroke-width="1.4" />
-    <!-- A: distancia -->
-    <path d="M 56 90 L 108 90" stroke-width="1.2" />
-    <path d="M 61 86 L 55 90 L 61 94" stroke-width="1.2" />
-    <path d="M 103 86 L 109 90 L 103 94" stroke-width="1.2" />
-    <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="82" y="104">70 a 100 cm</text>
-    </g>
-    <!-- B: campos visuais -->
-    <circle cx="210" cy="60" r="26" stroke-width="1.5" />
-    <circle cx="278" cy="60" r="26" stroke-width="1.5" />
-    <path d="M 210 34 L 210 86" stroke-width="1.2" stroke-dasharray="3 2" />
-    <path d="M 278 34 L 278 86" stroke-width="1.2" stroke-dasharray="3 2" />
-    <!-- hachura do hemicampo esquerdo, olho direito -->
-    <path d="M 190 53 L 190 67" stroke-width="1" />
-    <path d="M 196 46 L 196 74" stroke-width="1" />
-    <path d="M 202 40 L 202 80" stroke-width="1" />
-    <!-- hachura do hemicampo esquerdo, olho esquerdo -->
-    <path d="M 258 53 L 258 67" stroke-width="1" />
-    <path d="M 264 46 L 264 74" stroke-width="1" />
-    <path d="M 270 40 L 270 80" stroke-width="1" />
-    <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="210" y="100">olho direito</text>
-      <text x="278" y="100">olho esquerdo</text>
-    </g>
-    <!-- legenda -->
-    <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none">
-      <text x="12" y="132">A · cada um cobre um olho e fixa o olho do outro</text>
-      <text x="12" y="146">o alvo entra pela periferia de cada quadrante até ser percebido</text>
-      <text x="12" y="164">B · defeito que respeita a linha vertical nos dois olhos:</text>
-      <text x="12" y="178">do quiasma para trás; se atravessa a linha, é anterior</text>
-    </g>
-  </svg>
-legenda: "A confrontação compara o campo do paciente com o do examinador, e por isso o examinador precisa ocluir o próprio olho correspondente. O que se procura não é o tamanho do defeito, e sim sua fronteira: um defeito que respeita a linha vertical em ambos os olhos é posterior ao quiasma; um defeito de um olho só, que atravessa essa linha, é da retina ou do nervo óptico."
+imagem: pares-cranianos-i-a-vi-1
+legenda: "Repare no olho do examinador: ele também está fechado. Embaixo, cada número da via tem a sua falha. O que decide não é o tamanho dela, e sim se ela respeita a linha vertical do meio."
 :::
 
 ::: conceito
@@ -317,6 +262,11 @@ texto: |
   Vale fixar a regra de nomenclatura: **o defeito se descreve pelo campo visual, nunca pela retina**. Dizer hemianopsia homônima direita é dizer, portanto, que os dois olhos deixaram de enxergar o hemicampo do lado direito.
 
   E vale fixar as três características dos defeitos posteriores, porque juntas formam um retrato reconhecível: **os dois olhos afetados, acuidade normal, pupilas normais**. Quando um paciente tem defeito de campo com pupilas normais e visão preservada, não adianta procurar a lesão no olho.
+:::
+
+::: ilustracao
+imagem: fig-44-2
+legenda: "Siga uma cor de cada vez. No quiasma, metade das fibras cruza. Por isso a lesão ali apaga os dois lados de fora, e a lesão atrás dele apaga o mesmo lado nos dois olhos."
 :::
 
 ::: conceito
@@ -364,6 +314,11 @@ causas:
   - "Inflamação do próprio nervo óptico"
 :::
 
+::: ilustracao
+imagem: fig-44-6
+legenda: "Contorne com os olhos a borda do disco claro. À esquerda, dá para seguir a volta inteira. À direita, ela se perde, as veias entortam e há sangue em volta."
+:::
+
 ::: secao
 titulo: "As pupilas: a camada neurológica"
 :::
@@ -385,53 +340,8 @@ texto: |
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <!-- olho iluminado, pupila antes da resposta -->
-    <path d="M 20 96 C 32 84, 56 84, 68 96 C 56 108, 32 108, 20 96 Z" stroke-width="1.6" />
-    <circle cx="44" cy="96" r="10" stroke-width="1.3" />
-    <circle cx="44" cy="96" r="5.5" stroke-width="1.6" />
-    <!-- feixe de luz -->
-    <path d="M 6 72 L 30 88" stroke-width="1.4" />
-    <path d="M 23 86 L 31 89 L 26 95" stroke-width="1.4" />
-    <path d="M 8 82 L 20 90" stroke-width="1" />
-    <!-- mesencefalo -->
-    <path d="M 124 76 L 200 76 L 200 116 L 124 116 Z" stroke-width="1.5" />
-    <!-- via aferente, unica: so o olho iluminado envia sinal -->
-    <path d="M 70 96 L 114 96" stroke-width="1.4" />
-    <path d="M 108 92 L 117 96 L 108 100" stroke-width="1.3" />
-    <!-- vias eferentes, para as duas iris -->
-    <path d="M 202 86 C 218 74, 232 62, 246 54" stroke-width="1.4" />
-    <path d="M 239 51 L 247 53 L 243 60" stroke-width="1.3" />
-    <path d="M 202 106 C 218 118, 232 130, 246 140" stroke-width="1.4" />
-    <path d="M 239 134 L 247 139 L 242 144" stroke-width="1.3" />
-    <!-- pupilas depois da resposta -->
-    <path d="M 248 52 C 260 40, 284 40, 296 52 C 284 64, 260 64, 248 52 Z" stroke-width="1.6" />
-    <circle cx="272" cy="52" r="10" stroke-width="1.3" />
-    <circle cx="272" cy="52" r="2.5" stroke-width="1.6" />
-    <path d="M 248 140 C 260 128, 284 128, 296 140 C 284 152, 260 152, 248 140 Z" stroke-width="1.6" />
-    <circle cx="272" cy="140" r="10" stroke-width="1.3" />
-    <circle cx="272" cy="140" r="2.5" stroke-width="1.6" />
-    <!-- rotulos -->
-    <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none">
-      <text x="12" y="60">luz</text>
-      <text x="12" y="128">olho iluminado</text>
-      <text x="68" y="88">II · aferente</text>
-      <text x="206" y="100">III · eferente</text>
-      <text x="224" y="34">pupila do mesmo olho</text>
-      <text x="258" y="80">contrai</text>
-      <text x="258" y="124">contrai</text>
-      <text x="222" y="168">pupila do olho oposto</text>
-    </g>
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="162" y="100">mesencéfalo</text>
-    </g>
-    <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none">
-      <text x="12" y="188">a luz que entra por um olho contrai as duas pupilas na mesma medida</text>
-      <text x="12" y="198">lesão aferente não produz anisocoria; lesão eferente assimétrica, sim</text>
-    </g>
-  </svg>
-legenda: "O reflexo entra por um nervo e sai por outro. A via aferente é o II par, que leva à sua ponte mesencefálica a soma da luz recebida pelos dois olhos; a via eferente é o III par, que devolve a cada íris o mesmo comando. É essa separação que explica por que a manobra da luz alternante existe: nenhuma comparação de tamanhos alcança o lado de entrada."
+imagem: pares-cranianos-i-a-vi-2
+legenda: "A luz entra pelo nervo II, o óptico. A ordem sai pelo III, o oculomotor, igual para os dois lados. O defeito da entrada só aparece quando você troca a luz de olho."
 :::
 
 ::: conceito
@@ -604,6 +514,11 @@ linhas:
     - "Para dentro e para baixo"
 :::
 
+::: ilustracao
+imagem: fig-44-5
+legenda: "Dois músculos têm nervo próprio: o reto lateral, do sexto, e o oblíquo superior, do quarto. Tudo o mais que você vê aqui é do terceiro."
+:::
+
 ::: conceito
 titulo: "Diplopia: as perguntas que vêm antes do nervo"
 texto: |
@@ -649,6 +564,11 @@ texto: |
   Duas ressalvas fecham o assunto. A primeira: o nistagmo pode ser **provocado pelo olhar extremo**, e **muitas pessoas normais** têm um pequeno abalo no olhar lateral extremo; um nistagmo só é patológico se aparecer antes disso. A segunda: o nistagmo é achado compartilhado por vias vestibulares e cerebelares, e sua interpretação continua no tópico de pares cranianos de VII a XII, onde o VIII par é examinado.
 :::
 
+::: ilustracao
+imagem: fig-44-4
+legenda: "Duas pálpebras caídas, duas histórias. Compare a pupila: pequena no Horner, grande neste terceiro par. E só erguendo a pálpebra você descobre para onde o olho foi."
+:::
+
 ::: secao
 titulo: "V: o nervo trigêmeo"
 :::
@@ -671,6 +591,11 @@ texto: |
   **A dor do trigêmeo.** Comprometida a raiz sensitiva, o paciente refere dor limitada ao território correspondente: é a **neuralgia do trigêmeo**, ou trigeminalgia. Descreve-se como dor extremamente intensa, em agulhada, choque ou faísca, estritamente unilateral, no território de um dos três ramos, desencadeada por estimulação de uma **zona-gatilho**, a comissura labial é o ponto mais comum, o que obriga o paciente a evitar sorrir, conversar e mastigar; é afecção quase exclusiva de pessoas idosas. A distinção que o exame precisa fazer é entre a forma **essencial**, em que não há alteração objetiva de sensibilidade da face, e a **secundária**, em que há. Encontrar déficit sensitivo em um paciente com dor facial muda a investigação.
 
   Um achado vizinho, de valor prático imediato, encerra o V: o **sinal de Hutchinson**. Cerca de metade dos pacientes com herpes-zóster do território oftálmico desenvolve complicações que ameaçam a visão (uveíte, ceratite) em uma a quatro semanas do início do exantema. Como a ponta do nariz, a córnea e a íris compartilham o mesmo ramo do trigêmeo, vesículas na ponta do nariz sinalizam risco ocular aumentado (razão de verossimilhança 3,3). A conduta, porém, fecha o assunto e torna o sinal quase supérfluo: **todos** os pacientes com herpes-zóster oftálmico, com ou sem o sinal, devem receber antivirais e ser examinados por um especialista.
+:::
+
+::: ilustracao
+imagem: fig-44-7
+legenda: "Três faixas, três ramos. Toque os mesmos pontos dos dois lados. Repare no ângulo da mandíbula: ele fica de fora, porque é do pescoço."
 :::
 
 ::: sinal

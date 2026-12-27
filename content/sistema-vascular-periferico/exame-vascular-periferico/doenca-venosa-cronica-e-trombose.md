@@ -91,6 +91,11 @@ texto: |
   **O que fica como moldura, nomeada e não ensinada:** a **classificação CEAP**, que estadia a doença venosa crônica por clínica, etiologia, anatomia e fisiopatologia, instrumento de estadiamento, não achado de exame; o **escore de Wells**, que é um escore de probabilidade pré-teste e não um sinal físico; o **ecodoppler colorido** e a **flebografia**; e o **Doppler portátil**, que aparece uma vez, como termo de comparação dos testes clínicos.
 :::
 
+::: ilustracao
+imagem: fig-30-1
+legenda: "As veias da perna e as suas válvulas. Siga a seta do sangue: ele sobe quando o músculo aperta, espera quando o músculo solta e cai quando as válvulas não se encontram."
+:::
+
 ::: perola
 texto: "Veia de perna se examina de pé. Deitado, o sistema venoso superficial esvazia e desaparece, e o examinador que insiste em procurar varizes com o paciente na maca vai encontrar bem menos do que existe."
 :::
@@ -159,6 +164,11 @@ texto: |
   - **Úlcera venosa.** O ponto final da progressão, tratado adiante.
 
   Dois achados completam o quadro e costumam ser esquecidos: as **hemorragias**, porque as varizes dérmicas rompem com relativa frequência, espontaneamente ou após traumatismo; e a **hiperidrose**, sudorese profusa no terço distal da perna, comum na insuficiência venosa crônica grave de longa duração.
+:::
+
+::: ilustracao
+imagem: fig-30-2
+legenda: "Cinco dos graus, em ordem. A linha que muda o nome fica entre a segunda e a terceira perna: do inchaço em diante, já é insuficiência venosa crônica."
 :::
 
 ::: sinal
@@ -259,54 +269,8 @@ titulo: Trombose venosa profunda
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="10" y="14">Medida comparativa do perímetro da panturrilha</text>
-    </g>
-    <!-- perna esquerda -->
-    <path d="M 66 30 L 60 60" stroke-width="1.5" />
-    <path d="M 96 30 L 102 60" stroke-width="1.5" />
-    <ellipse cx="81" cy="62" rx="21" ry="7" stroke-width="1.5" />
-    <path d="M 60 64 Q 52 100, 62 132" stroke-width="1.5" />
-    <path d="M 102 64 Q 110 100, 100 132" stroke-width="1.5" />
-    <path d="M 62 132 Q 66 152, 64 168" stroke-width="1.5" />
-    <path d="M 100 132 Q 96 152, 98 168" stroke-width="1.5" />
-    <path d="M 64 168 L 98 168" stroke-width="1.4" />
-    <circle cx="81" cy="70" r="2.6" stroke-width="1.4" />
-    <path d="M 55 96 Q 81 104, 107 96" stroke-width="1.3" stroke-dasharray="4 3" />
-    <path d="M 81 70 L 81 96" stroke-width="1" stroke-dasharray="2 3" />
-    <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none">
-      <text x="8" y="80">tuberosidade</text>
-      <text x="8" y="89">da tíbia</text>
-      <text x="112" y="94">10 cm</text>
-      <text x="112" y="103">abaixo</text>
-    </g>
-    <!-- perna direita -->
-    <path d="M 206 30 L 200 60" stroke-width="1.5" />
-    <path d="M 236 30 L 242 60" stroke-width="1.5" />
-    <ellipse cx="221" cy="62" rx="21" ry="7" stroke-width="1.5" />
-    <path d="M 200 64 Q 186 100, 200 134" stroke-width="1.5" />
-    <path d="M 242 64 Q 256 100, 242 134" stroke-width="1.5" />
-    <path d="M 200 134 Q 204 154, 202 168" stroke-width="1.5" />
-    <path d="M 242 134 Q 238 154, 240 168" stroke-width="1.5" />
-    <path d="M 202 168 L 240 168" stroke-width="1.4" />
-    <circle cx="221" cy="70" r="2.6" stroke-width="1.4" />
-    <path d="M 189 96 Q 221 106, 253 96" stroke-width="1.3" stroke-dasharray="4 3" />
-    <path d="M 221 70 L 221 96" stroke-width="1" stroke-dasharray="2 3" />
-    <g font-family="sans-serif" font-size="8" fill="currentColor" stroke="none">
-      <text x="120" y="120">mesmo</text>
-      <text x="120" y="130">nível</text>
-      <text x="120" y="140">nos dois</text>
-    </g>
-    <path d="M 111 122 L 118 122" stroke-width="1" />
-    <path d="M 152 122 L 186 122" stroke-width="1" />
-    <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none">
-      <text x="10" y="184">Diferença de 1,5 cm já é anormal; a partir de 2 cm, RV 2,1 para trombose.</text>
-      <text x="10" y="195">O escore de Wells pontua diferença acima de 3 cm medida 10 cm abaixo da tuberosidade.</text>
-    </g>
-  </svg>
-legenda: "O único achado deste tópico que produz um número. A fita passa no mesmo nível nos dois lados, tomando a tuberosidade da tíbia como referência fixa, e os dois valores vão para o prontuário, não a diferença. Repare que os limiares citados nas referências não coincidem: 1,5 cm já é considerado anormal, 2 cm é o corte do achado com razão de verossimilhança medida, e 3 cm é o que pontua no escore de Wells."
+imagem: doenca-venosa-cronica-e-trombose-1
+legenda: "A fita passa 10 cm abaixo da tuberosidade da tíbia, o osso saltado na frente do joelho. Meça nos dois lados. Anote os dois números, e não a diferença."
 :::
 
 ::: conceito
@@ -322,6 +286,11 @@ texto: |
   - **Ingurgitamento das veias superficiais.** Quando a trombose é profunda, o retorno passa a ser feito pelas veias superficiais, que ficam ingurgitadas.
 
   **A forma que não se vê.** Existe uma **forma indeterminada**, em que o paciente não apresenta nenhum sintoma indicativo, o que manda lembrar do diagnóstico diante do paciente acamado, por doença debilitante ou por cirurgia, que passe a ter febrícula, taquicardia, taquipneia e sensação de mal-estar. Dito de outro modo: **cerca de metade dos pacientes com trombose venosa profunda é assintomática.**
+:::
+
+::: ilustracao
+imagem: fig-30-4
+legenda: "O coágulo por dentro da veia. Repare na ponta solta, que balança no sangue: é ela que pode se desprender."
 :::
 
 ::: conceito
@@ -392,6 +361,11 @@ causas:
   - "Outras causas de dor da musculatura da panturrilha"
 :::
 
+::: ilustracao
+imagem: fig-30-5
+legenda: "As quatro manobras, para você reconhecer pelo nome. Olhe o que cada uma faz com a panturrilha: estica, balança ou aperta. A de Denecke-Payr vai ao pé."
+:::
+
 ::: conceito
 titulo: Tromboflebite superficial, flebite e as duas flegmasias
 texto: |
@@ -420,6 +394,11 @@ significado: |
 causas:
   - "Trombose venosa iliofemoral (alba dolens)"
   - "Trombose maciça dos sistemas profundo e superficial (cerulea dolens)"
+:::
+
+::: ilustracao
+imagem: fig-30-6
+legenda: "As duas pernas esquerdas incharam desde a raiz da coxa. A cor separa a pressa: azul e fria não pode esperar."
 :::
 
 ::: secao

@@ -118,67 +118,8 @@ observar: |
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="80" y="14">altura: cinco pontos de contato</text>
-      <text x="238" y="14">cintura: onde passa a fita</text>
-    </g>
-    <!-- painel A: perfil contra a parede -->
-    <path d="M 34 22 L 34 168" stroke-width="2" />
-    <path d="M 34 168 L 78 168" stroke-width="1.4" />
-    <!-- estadiômetro -->
-    <path d="M 40 40 L 74 40" stroke-width="1.4" />
-    <path d="M 40 36 L 40 44" stroke-width="1.4" />
-    <!-- silhueta de perfil -->
-    <path d="M 56 44 C 68 44, 72 54, 68 62 C 66 66, 62 68, 58 68" stroke-width="1.6" />
-    <path d="M 58 68 C 54 70, 46 74, 44 84 C 42 96, 44 108, 46 118" stroke-width="1.6" />
-    <path d="M 66 66 C 74 72, 78 84, 76 98 C 74 110, 68 116, 60 120" stroke-width="1.6" />
-    <path d="M 46 118 C 44 128, 42 140, 40 152 L 38 166" stroke-width="1.6" />
-    <path d="M 60 120 C 60 132, 56 146, 50 158 L 46 166" stroke-width="1.6" />
-    <path d="M 38 166 L 62 166" stroke-width="1.6" />
-    <!-- marcadores dos cinco pontos -->
-    <g stroke-width="1.4">
-      <circle cx="38" cy="164" r="3.2" />
-      <circle cx="38" cy="140" r="3.2" />
-      <circle cx="40" cy="112" r="3.2" />
-      <circle cx="42" cy="84" r="3.2" />
-      <circle cx="46" cy="70" r="3.2" />
-    </g>
-    <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none">
-      <text x="88" y="168">1 calcanhares</text>
-      <text x="88" y="143">2 panturrilhas</text>
-      <text x="88" y="115">3 glúteos</text>
-      <text x="88" y="87">4 escápulas</text>
-      <text x="88" y="72">5 ombros</text>
-    </g>
-    <!-- painel B: tronco de frente -->
-    <path d="M 208 30 C 202 60, 204 92, 210 124 C 214 146, 216 158, 216 166" stroke-width="1.8" />
-    <path d="M 268 30 C 274 60, 272 92, 266 124 C 262 146, 260 158, 260 166" stroke-width="1.8" />
-    <path d="M 208 30 L 268 30" stroke-width="1.4" />
-    <!-- última costela e crista ilíaca -->
-    <path d="M 206 74 C 216 82, 228 86, 238 86" stroke-width="1.3" />
-    <path d="M 270 74 C 260 82, 248 86, 238 86" stroke-width="1.3" />
-    <path d="M 210 122 C 220 116, 230 114, 238 114" stroke-width="1.3" />
-    <path d="M 266 122 C 256 116, 246 114, 238 114" stroke-width="1.3" />
-    <!-- linha média: fita -->
-    <path d="M 205 100 L 271 100" stroke-width="2.2" stroke-dasharray="6 4" />
-    <g stroke-width="1.2">
-      <path d="M 194 86 L 194 114" />
-      <path d="M 191 86 L 197 86" />
-      <path d="M 191 114 L 197 114" />
-      <path d="M 191 100 L 197 100" />
-    </g>
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="280" y="82">1</text>
-      <text x="280" y="104">2</text>
-      <text x="280" y="120">3</text>
-    </g>
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="14" y="186">1 última costela · 2 ponto médio, onde passa a fita · 3 crista ilíaca</text>
-    </g>
-  </svg>
-legenda: "À esquerda, os cinco pontos que devem tocar o estadiômetro ou a parede na aferição da altura. À direita, o reparo da circunferência da cintura: o meio da distância que separa a última costela da crista ilíaca, e não a cicatriz umbilical."
+imagem: antropometria-e-hidratacao-1
+legenda: "À esquerda, os cinco pontos que encostam na parede: calcanhares, panturrilhas, glúteos, escápulas e ombros. À direita, onde passa a fita da cintura: no meio entre a última costela e a crista ilíaca, e não no umbigo."
 :::
 
 ::: checklist
@@ -360,6 +301,12 @@ texto: |
   Quando o dinamômetro ou o percurso demarcado não estão disponíveis, há duas perguntas que servem de aproximação subjetiva: se o paciente se sentiu mais enfraquecido no último ano, e se acha que hoje caminha mais devagar do que há doze meses.
 :::
 
+::: ilustracao
+imagem: fig-09-4
+legenda: "A fita passa na parte mais larga da perna esquerda, com o joelho em ângulo reto. Ela encosta na pele, sem apertar."
+nivel: avancado
+:::
+
 ::: pense
 pergunta: Na avaliação de sarcopenia do idoso, por onde o fluxograma manda começar, pela massa, pela força ou pela função?
 resposta: Pela função, a velocidade habitual da marcha (4 metros cronometrados; normal até 5 segundos, ≈0,8 m/s). Só depois vêm a força de preensão palmar e, por último, a massa muscular estimada pela circunferência da panturrilha.
@@ -421,6 +368,11 @@ linhas:
     - "sem significância"
 :::
 
+::: ilustracao
+imagem: fig-09-3
+legenda: "O mesmo rosto, antes e depois. Compare três pontos: os olhos encovados, os lábios rachados e a língua seca e áspera."
+:::
+
 ::: entendimento
 titulo: Turgor, onde, como e por que envelhece mal
 texto: |
@@ -446,6 +398,11 @@ significado: |
 causas:
   - "Desidratação (perda de água e eletrólitos sem reposição adequada)"
   - "Envelhecimento cutâneo (falso-positivo no idoso)"
+:::
+
+::: ilustracao
+imagem: fig-09-2
+legenda: "Pinçar, soltar e contar. A prega que continua de pé por 3 segundos ou mais fala a favor de falta de água. Repare no lugar: abaixo da clavícula, e não no antebraço."
 :::
 
 ::: conceito

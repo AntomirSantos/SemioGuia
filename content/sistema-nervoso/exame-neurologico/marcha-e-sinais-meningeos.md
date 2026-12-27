@@ -172,65 +172,8 @@ texto: |
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="44" y="16">1</text>
-      <text x="122" y="16">2</text>
-      <text x="200" y="16">3</text>
-      <text x="278" y="16">4</text>
-    </g>
-    <path d="M 12 152 L 308 152" stroke-width="1" stroke-dasharray="4 3" />
-    <!-- 1 · ceifante -->
-    <circle cx="44" cy="38" r="9" stroke-width="1.5" />
-    <path d="M 44 47 L 44 94" stroke-width="1.6" />
-    <path d="M 44 56 L 33 68 L 43 76" stroke-width="1.5" />
-    <path d="M 44 58 L 55 82" stroke-width="1.5" />
-    <path d="M 44 94 L 37 146" stroke-width="1.6" />
-    <path d="M 37 146 L 29 150" stroke-width="1.3" />
-    <path d="M 44 94 L 61 144" stroke-width="1.6" />
-    <path d="M 61 144 L 70 149" stroke-width="1.3" />
-    <path d="M 34 156 Q 56 166, 68 152" stroke-width="1.1" stroke-dasharray="3 3" />
-    <!-- 2 · parkinsoniana -->
-    <circle cx="128" cy="40" r="9" stroke-width="1.5" />
-    <path d="M 125 48 C 121 64, 117 80, 117 94" stroke-width="1.6" />
-    <path d="M 122 58 L 115 74 L 122 82" stroke-width="1.5" />
-    <path d="M 125 59 L 132 74 L 126 82" stroke-width="1.5" />
-    <path d="M 117 94 L 111 148" stroke-width="1.6" />
-    <path d="M 111 148 L 104 151" stroke-width="1.3" />
-    <path d="M 117 94 L 126 148" stroke-width="1.6" />
-    <path d="M 126 148 L 133 151" stroke-width="1.3" />
-    <!-- 3 · escarvante -->
-    <circle cx="200" cy="38" r="9" stroke-width="1.5" />
-    <path d="M 200 47 L 200 94" stroke-width="1.6" />
-    <path d="M 200 56 L 189 80" stroke-width="1.5" />
-    <path d="M 200 56 L 211 78" stroke-width="1.5" />
-    <path d="M 200 94 L 193 148" stroke-width="1.6" />
-    <path d="M 193 148 L 185 151" stroke-width="1.3" />
-    <path d="M 200 94 L 218 114 L 212 138" stroke-width="1.6" />
-    <path d="M 212 138 L 216 150" stroke-width="1.3" />
-    <path d="M 226 112 L 226 100" stroke-width="1.2" />
-    <path d="M 222 105 L 226 99 L 230 105" stroke-width="1.2" />
-    <!-- 4 · anserina -->
-    <circle cx="276" cy="38" r="9" stroke-width="1.5" />
-    <path d="M 277 47 L 282 90" stroke-width="1.6" />
-    <path d="M 278 57 L 266 78" stroke-width="1.5" />
-    <path d="M 279 58 L 292 76" stroke-width="1.5" />
-    <path d="M 268 90 L 296 100" stroke-width="1.5" />
-    <path d="M 270 92 L 263 148" stroke-width="1.6" />
-    <path d="M 263 148 L 256 151" stroke-width="1.3" />
-    <path d="M 295 100 L 300 148" stroke-width="1.6" />
-    <path d="M 300 148 L 307 151" stroke-width="1.3" />
-    <path d="M 304 92 L 304 104" stroke-width="1.2" />
-    <path d="M 300 99 L 304 105 L 308 99" stroke-width="1.2" />
-    <!-- legenda -->
-    <g font-family="sans-serif" font-size="8" fill="currentColor" stroke="none">
-      <text x="12" y="168">1 ceifante · 2 parkinsoniana · 3 escarvante · 4 anserina</text>
-      <text x="12" y="180">1 o pé descreve um semicírculo · 2 em bloco, sem balanço dos braços</text>
-      <text x="12" y="192">3 o pé cai e o joelho sobe · 4 o quadril oposto cai a cada passo</text>
-    </g>
-  </svg>
-legenda: "Quatro marchas, quatro mecanismos diferentes. Repare que só a primeira é assimétrica por natureza: ela nasce de uma hemiplegia. A segunda vem da rigidez e é simétrica; a terceira, de um único grupo muscular fraco; a quarta, da fraqueza da cintura pélvica, que rouba do quadril o apoio do lado que está no ar."
+imagem: marcha-e-sinais-meningeos-1
+legenda: "Quatro marchas, quatro mecanismos. Compare os dois lados em cada desenho. Só na primeira eles são diferentes."
 :::
 
 ::: tabela
@@ -384,6 +327,11 @@ causas:
   - "Neuropatia periférica com perda proprioceptiva"
 :::
 
+::: ilustracao
+imagem: fig-48-2
+legenda: "Cinco marchas. Comece pelos pés: afastados, cruzados, ou um passo mais curto que o outro. Depois olhe a cabeça: quem perdeu a informação dos pés não tira os olhos do chão."
+:::
+
 ::: conceito
 titulo: Marcha em tandem
 texto: |
@@ -424,50 +372,8 @@ titulo: Sinais meníngeos
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="14" y="16">A · Kernig</text>
-      <text x="180" y="16">B · Brudzinski</text>
-    </g>
-    <path d="M 162 24 L 162 148" stroke-width="1" stroke-dasharray="3 3" />
-    <!-- A -->
-    <path d="M 14 134 L 152 134" stroke-width="1.5" />
-    <circle cx="28" cy="118" r="10" stroke-width="1.5" />
-    <path d="M 38 110 L 84 110" stroke-width="1.5" />
-    <path d="M 38 128 L 84 128" stroke-width="1.5" />
-    <path d="M 84 120 L 80 84" stroke-width="1.6" />
-    <circle cx="80" cy="79" r="5" stroke-width="1.4" />
-    <path d="M 83 76 L 116 88" stroke-width="1.6" />
-    <path d="M 116 88 L 142 98" stroke-width="1" stroke-dasharray="3 3" />
-    <path d="M 122 82 L 132 96 M 132 82 L 122 96" stroke-width="1.3" />
-    <path d="M 110 82 Q 116 78, 122 82" stroke-width="1.2" />
-    <!-- B -->
-    <path d="M 172 134 L 310 134" stroke-width="1.5" />
-    <circle cx="192" cy="102" r="10" stroke-width="1.5" />
-    <path d="M 199 109 L 208 118" stroke-width="1.5" />
-    <path d="M 180 94 Q 187 88, 195 91" stroke-width="1.2" />
-    <path d="M 204 88 Q 197 81, 188 84" stroke-width="1.2" />
-    <path d="M 193 80 L 188 84 L 192 89" stroke-width="1.2" />
-    <path d="M 208 118 L 250 118" stroke-width="1.5" />
-    <path d="M 206 128 L 250 128" stroke-width="1.5" />
-    <path d="M 250 122 L 230 90" stroke-width="1.6" />
-    <circle cx="228" cy="86" r="5" stroke-width="1.4" />
-    <path d="M 232 85 L 262 95" stroke-width="1.6" />
-    <path d="M 252 130 L 247 110" stroke-width="1.6" />
-    <circle cx="246" cy="106" r="4.5" stroke-width="1.4" />
-    <path d="M 250 105 L 280 116" stroke-width="1.6" />
-    <path d="M 252 126 L 302 126" stroke-width="1" stroke-dasharray="3 3" />
-    <path d="M 288 122 Q 272 116, 258 106" stroke-width="1.2" />
-    <path d="M 264 106 L 257 105 L 259 112" stroke-width="1.2" />
-    <!-- legenda -->
-    <g font-family="sans-serif" font-size="8" fill="currentColor" stroke="none">
-      <text x="12" y="164">A · com o quadril fletido, o joelho resiste à extensão</text>
-      <text x="12" y="176">B · fletir a nuca faz o paciente fletir quadris e joelhos</text>
-      <text x="12" y="188">Os dois nascem da mesma recusa: o movimento estira raízes irritadas</text>
-    </g>
-  </svg>
-legenda: "Os dois sinais parecem manobras arbitrárias e são a mesma coisa vista de dois ângulos. O paciente com meninge irritada recusa todo movimento que estique raízes nervosas, e, no caso de Brudzinski, ele não apenas recusa: ele executa espontaneamente o movimento que alivia a tração, dobrando quadris e joelhos assim que a nuca é fletida."
+imagem: marcha-e-sinais-meningeos-2
+legenda: "As duas manobras puxam a mesma corda, uma por cima e outra por baixo. Olhe os joelhos: em uma, dobram sozinhos. Na outra, não deixam esticar."
 :::
 
 ::: conceito

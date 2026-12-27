@@ -46,11 +46,11 @@ test('rejeita entendimento sem texto', () => {
   expect(() => blocoSchema.parse({ tipo: 'entendimento', titulo: 'Por que' })).toThrow();
 });
 
-test('rejeita ilustracao com svg sem <svg>', () => {
+test('rejeita ilustracao com nome de imagem inválido', () => {
   expect(() =>
     blocoSchema.parse({
       tipo: 'ilustracao',
-      svg: 'circle cx="10" cy="10" r="5"',
+      imagem: '../fig 1.webp',
       legenda: 'Um ponto',
     }),
   ).toThrow();

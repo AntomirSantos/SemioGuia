@@ -143,44 +143,8 @@ itens:
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="10" y="14">O arco doloroso do ombro</text>
-    </g>
-    <circle cx="96" cy="58" r="11" stroke-width="1.5" />
-    <path d="M 96 69 L 96 146" stroke-width="1.6" />
-    <path d="M 78 84 L 114 84" stroke-width="1.5" />
-    <path d="M 78 84 L 71 130" stroke-width="1.5" />
-    <path d="M 96 146 L 84 180" stroke-width="1.5" />
-    <path d="M 96 146 L 108 180" stroke-width="1.5" />
-    <path d="M 96 136 A 52 52 0 0 1 96 32" stroke-width="1" stroke-dasharray="4 3" />
-    <path d="M 144.9 101.8 A 52 52 0 0 1 147.2 75" stroke-width="5" />
-    <path d="M 96 84 L 136 117" stroke-width="1.8" />
-    <path d="M 136 117 L 144 122" stroke-width="1.4" />
-    <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none" text-anchor="end">
-      <text x="80" y="35">180°</text>
-      <text x="80" y="140">0°</text>
-    </g>
-    <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none">
-      <text x="152" y="110">70°</text>
-      <text x="152" y="70">100°</text>
-    </g>
-    <g font-family="sans-serif" font-size="8" fill="currentColor" stroke="none">
-      <text x="178" y="44">Dor que aparece entre 70°</text>
-      <text x="178" y="56">e 100° de elevação e cede</text>
-      <text x="178" y="68">acima disso: a faixa em</text>
-      <text x="178" y="80">que a compressão</text>
-      <text x="178" y="92">subacromial é maior.</text>
-      <text x="178" y="114">Presente: RV 2,9 para</text>
-      <text x="178" y="126">tendinite do manguito</text>
-      <text x="178" y="138">rotador.</text>
-    </g>
-    <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none">
-      <text x="10" y="196">Registre em que ângulo a dor começa e em que ângulo ela cessa.</text>
-    </g>
-  </svg>
-legenda: "O melhor achado isolado para tendinite do manguito rotador, e o único deste tópico que produz um número sem instrumento. A faixa entre 70 e 100 graus não é convenção: é o intervalo em que a compressão dos tecidos subacromiais é maior. Repare que o valor está em a dor aparecer e depois ceder: dor que começa e não passa mais até o alto do arco é outra coisa."
+imagem: ombro-e-cotovelo-1
+legenda: "O que vale é a dor que começa e passa: é o arco doloroso. Dor que começa e só piora até o alto conta outra história."
 :::
 
 ::: secao
@@ -261,6 +225,11 @@ causas:
   - "Dor no ombro de qualquer origem pode positivá-lo, e é isso que limita sua especificidade"
 :::
 
+::: ilustracao
+imagem: fig-34-3
+legenda: "Duas maneiras de comprimir o tendão do supraespinal. No Neer, o braço sobe. No Hawkins, ele já está à frente e gira. Nos dois, depressa."
+:::
+
 ::: conceito
 titulo: Testar cada músculo do manguito
 texto: |
@@ -274,6 +243,11 @@ texto: |
   - **Sinal de Yergason, e as referências descrevem gestos diferentes.** Este guia registra a divergência em vez de escolher em silêncio. Uma descrição: resiste-se à **supinação** do antebraço, com o cotovelo dobrado em ângulo reto, o bíceps sendo o principal supinador do antebraço, e é dela que vem a razão anatômica. Outra descrição: a dor aparece ao se resistir à **flexão do antebraço** do lado doente, mantido em supinação, com o cotovelo a 90 graus. Resistir a dobrar o cotovelo não é o mesmo gesto que resistir a girar a palma para cima, e os dois movimentos recrutam músculos diferentes, embora o bíceps participe dos dois. **Os números medidos, razão de verossimilhança 2,8, saíram da versão da supinação**, e é ela que este guia ensina; a outra versão fica registrada porque quem consultar as referências vai encontrá-la.
   - **Teste do braço caído.** O examinador abduz o braço o máximo possível, solta-o e pede ao paciente que o baixe lentamente. No teste positivo, o movimento é suave até cerca de **100 graus** e a partir daí torna-se irregular, podendo o braço **cair de repente**. A explicação mecânica não é a intuitiva: isso não acontece porque o supraespinal seja o abdutor mais potente nesse ângulo, e sim porque **o manguito precisa estar íntegro para puxar a cabeça umeral contra a glenoide**, criando o fulcro que permite ao deltoide baixar o braço suavemente. O supraespinal responde apenas pelos **30 graus iniciais** da abdução, e o deltoide, pelo restante.
   - **Adução cruzada, ou teste do cachecol.** Aduz-se ao máximo o braço do lado sintomático **cruzando o tórax**, o que comprime a articulação acromioclavicular ipsilateral. Dor nessa articulação é a resposta positiva.
+:::
+
+::: ilustracao
+imagem: fig-34-1
+legenda: "Os quatro músculos do manguito, em duas vistas. Três atrás, que se prendem juntos no úmero. Um na frente, o subescapular, escondido entre a escápula e as costelas."
 :::
 
 ::: sinal
@@ -319,6 +293,11 @@ causas:
   - "Doença avançada do manguito com exposição do tendão bicipital"
 :::
 
+::: ilustracao
+imagem: fig-34-5
+legenda: "Quatro testes, e uma pergunta em cada: onde dói? Na frente do ombro, é o bíceps. Na ponta, a acromioclavicular. No braço caído, o que conta é a queda."
+:::
+
 ::: sinal
 nome: Teste de Gerber (lift off)
 descricao: |
@@ -351,6 +330,11 @@ causas:
   - "Ruptura do manguito rotador envolvendo o supraespinal"
   - "Tendinite do supraespinal, em que costuma haver dor com força preservada"
   - "Dor subacromial de qualquer origem, que inibe a sustentação do braço"
+:::
+
+::: ilustracao
+imagem: fig-34-4
+legenda: "Um teste para cada músculo do manguito. No Jobe, olhe os polegares: eles apontam para o chão."
 :::
 
 ::: conceito
@@ -433,6 +417,11 @@ significado: |
 causas:
   - "Epicondilite lateral (cotovelo do tenista)"
   - "Entesopatia dos extensores comuns do antebraço"
+:::
+
+::: ilustracao
+imagem: fig-34-6
+legenda: "O músculo que levanta o punho nasce no osso de fora do cotovelo. Por isso a sua mão segura lá embaixo, e a dor aparece lá em cima."
 :::
 
 ::: secao

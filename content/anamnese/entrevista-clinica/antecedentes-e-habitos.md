@@ -198,6 +198,11 @@ texto: |
   Somam-se ainda ao bloco de antecedentes as consultas de rotina para rastreamento de doenças prevalentes e a data da última vez em que exames de acompanhamento foram feitos.
 :::
 
+::: ilustracao
+imagem: fig-04-1
+legenda: "Peça a sacola, e não a lista. Repare em duas coisas: as cartelas pela metade, que contam se ele toma mesmo, e o que quase ninguém chama de remédio, como colírio, bombinha e chá."
+:::
+
 ::: secao
 titulo: Antecedentes familiares
 :::
@@ -216,6 +221,11 @@ texto: |
   - **histórias alérgicas na família**: asma, rinite alérgica, dermatite seborreica.
 
   A mesma obra observa um efeito colateral bem-vindo: os antecedentes familiares aprofundam a relação médico-paciente, porque permitem compreender o impacto médico, social e emocional que uma doença teve naquela família.
+:::
+
+::: ilustracao
+imagem: antecedentes-e-habitos-1
+legenda: "Uma família inventada. Repare no lado do pai: duas mortes pelo coração, e cedo. “O pai morreu do coração” não contaria isso. Esse desenho se chama heredograma, e os símbolos são os usuais: quadrado, círculo e um risco para quem morreu."
 :::
 
 ::: secao

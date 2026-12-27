@@ -135,63 +135,8 @@ linhas:
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="86" y="14">cadeias acessíveis à palpação</text>
-    </g>
-    <!-- silhueta -->
-    <circle cx="86" cy="38" r="16" stroke-width="1.8" />
-    <path d="M 78 53 L 78 60" stroke-width="1.6" />
-    <path d="M 94 53 L 94 60" stroke-width="1.6" />
-    <path d="M 58 66 C 68 60, 104 60, 114 66" stroke-width="1.8" />
-    <path d="M 58 66 L 54 112" stroke-width="1.8" />
-    <path d="M 114 66 L 118 112" stroke-width="1.8" />
-    <path d="M 54 112 L 60 118 L 112 118 L 118 112" stroke-width="1.8" />
-    <!-- braços -->
-    <path d="M 58 68 C 46 78, 40 96, 38 116 C 37 128, 36 138, 36 146" stroke-width="1.6" />
-    <path d="M 114 68 C 126 78, 132 96, 134 116 C 135 128, 136 138, 136 146" stroke-width="1.6" />
-    <!-- pernas -->
-    <path d="M 72 118 L 70 152 L 68 186" stroke-width="1.6" />
-    <path d="M 100 118 L 102 152 L 104 186" stroke-width="1.6" />
-    <!-- marcadores -->
-    <g stroke-width="1.4">
-      <circle cx="70" cy="46" r="3.4" />
-      <circle cx="70" cy="34" r="3.4" />
-      <circle cx="86" cy="50" r="3.4" />
-      <circle cx="76" cy="58" r="3.4" />
-      <circle cx="66" cy="64" r="3.4" />
-      <circle cx="52" cy="76" r="3.4" />
-      <circle cx="39" cy="112" r="3.4" />
-      <circle cx="76" cy="124" r="3.4" />
-      <circle cx="70" cy="152" r="3.4" />
-    </g>
-    <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none">
-      <text x="58" y="49">1</text>
-      <text x="58" y="32">2</text>
-      <text x="94" y="49">3</text>
-      <text x="64" y="56">4</text>
-      <text x="52" y="62">5</text>
-      <text x="40" y="74">6</text>
-      <text x="26" y="112">7</text>
-      <text x="86" y="128">8</text>
-      <text x="58" y="152">9</text>
-    </g>
-    <!-- legenda -->
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="160" y="34">1 occipitais (cadeia posterior)</text>
-      <text x="160" y="50">2 pré e retroauriculares</text>
-      <text x="160" y="66">3 submentonianos e submandibulares</text>
-      <text x="160" y="82">4 cervicais (profundos e posteriores)</text>
-      <text x="160" y="98">5 supraclaviculares</text>
-      <text x="160" y="114">6 axilares</text>
-      <text x="160" y="130">7 epitrocleanos</text>
-      <text x="160" y="146">8 inguinais</text>
-      <text x="160" y="162">9 poplíteos</text>
-      <text x="160" y="184">Compare sempre os dois lados.</text>
-    </g>
-  </svg>
-legenda: "As nove regiões que a palpação alcança. Duas delas raramente são palpáveis em pessoas saudáveis: a supraclavicular (5) e a epitrocleana (7). Em qualquer cadeia, o que soa alarme é o linfonodo endurecido e aderido aos planos profundos."
+imagem: linfonodos-1
+legenda: "As treze cadeias que a sua mão alcança, cada uma pelo nome. Olhe duas em especial, a supraclavicular (8) e a epitrocleana (11): em gente saudável, raramente se palpa algo ali."
 :::
 
 ::: secao
@@ -232,6 +177,16 @@ observar: |
   O exame dos linfonodos leva as mãos ao pescoço, à axila e à virilha: três regiões que quase ninguém gosta de ter tocadas. Peça licença antes de cada uma, explique o que está procurando, exponha só o necessário e comente o que encontra. Em pacientes que já sabem estar investigando uma neoplasia, esse exame é vivido com apreensão: diga o que vai fazer e, ao terminar, diga o que encontrou.
 :::
 
+::: ilustracao
+imagem: fig-11-3
+legenda: "Atrás do paciente, com o pescoço levemente fletido, o músculo relaxa, e os dedos afundam. As duas mãos trabalham juntas para você comparar os lados."
+:::
+
+::: ilustracao
+imagem: fig-11-4
+legenda: "Uma mão segura o braço, a outra sobe em garra até o ápice da axila. Se ele sustenta o próprio braço, o músculo endurece e esconde tudo."
+:::
+
 ::: checklist
 titulo: Exame dos linfonodos em 10 passos
 itens:
@@ -269,6 +224,11 @@ texto: |
   **Coalescência.** É a junção de dois ou mais linfonodos em uma massa de limites imprecisos, produzida por comprometimento inflamatório ou neoplásico da cápsula. Ela informa **tempo**: indica doença com alguma duração de evolução.
 
   **Alterações da pele.** Edema, calor, rubor e dor sobre o linfonodo apontam processo inflamatório; a presença de **fístula** sugere micose profunda ou tuberculose, e a secreção que flui por ela deve ser descrita.
+:::
+
+::: ilustracao
+imagem: fig-11-6
+legenda: "O mesmo gesto, duas respostas. À esquerda, o linfonodo desliza. À direita, ele está grudado no que há embaixo e não sai do lugar."
 :::
 
 ::: entendimento
@@ -444,6 +404,11 @@ causas:
   - "Imitadores locais: cisto sinovial do ombro, costela cervical"
 :::
 
+::: ilustracao
+imagem: fig-11-5
+legenda: "Siga o ducto torácico, o tubo amarelo. Ele sobe do abdome e da pelve e deságua à esquerda. Por isso um problema lá de baixo pode aparecer primeiro ali."
+:::
+
 ::: conceito
 titulo: "Localizada × generalizada: duas definições em uso"
 nivel: avancado
@@ -501,6 +466,11 @@ significado: |
   É o edema **linfático**, e as características o separam ponto a ponto do venoso (vespertino, mole, que o repouso desfaz) e do lipedema (que poupa os pés). Raramente ulcera; a forma extrema é a elefantíase.
 causas:
   - "Obstrução ou insuficiência dos linfáticos do membro (linfedema)"
+:::
+
+::: ilustracao
+imagem: fig-11-7
+legenda: "Tente pinçar a pele do segundo dedo do pé. Se ela sobe em prega, o sinal é negativo. Se não se deixa pinçar, é positivo, e fala a favor de linfedema."
 :::
 
 ::: secao

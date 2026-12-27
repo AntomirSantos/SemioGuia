@@ -75,60 +75,8 @@ titulo: Como examinar
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <!-- parede torácica posterior -->
-    <path d="M 62 24 C 56 66, 64 124, 78 176 L 162 176 C 176 124, 184 66, 178 24" stroke-width="2" />
-    <!-- coluna vertebral -->
-    <path d="M 120 26 L 120 174" stroke-width="1.2" stroke-dasharray="3 4" />
-    <!-- escápulas -->
-    <g stroke-width="1.2">
-      <path d="M 74 46 L 92 52 L 84 92 Z" />
-      <path d="M 166 46 L 148 52 L 156 92 Z" />
-    </g>
-    <!-- caminho da comparação: trechos entre os pontos homólogos -->
-    <g stroke-width="1.2" stroke-dasharray="4 3">
-      <path d="M 110 50 L 130 50" />
-      <path d="M 132 58 L 108 72" />
-      <path d="M 110 80 L 130 80" />
-      <path d="M 132 88 L 108 102" />
-      <path d="M 110 110 L 130 110" />
-      <path d="M 132 118 L 108 132" />
-      <path d="M 110 140 L 130 140" />
-    </g>
-    <!-- pontos homólogos -->
-    <g stroke-width="1.5">
-      <circle cx="102" cy="50" r="8" />
-      <circle cx="138" cy="50" r="8" />
-      <circle cx="102" cy="80" r="8" />
-      <circle cx="138" cy="80" r="8" />
-      <circle cx="102" cy="110" r="8" />
-      <circle cx="138" cy="110" r="8" />
-      <circle cx="102" cy="140" r="8" />
-      <circle cx="138" cy="140" r="8" />
-    </g>
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="102" y="53">1</text>
-      <text x="138" y="53">2</text>
-      <text x="102" y="83">3</text>
-      <text x="138" y="83">4</text>
-      <text x="102" y="113">5</text>
-      <text x="138" y="113">6</text>
-      <text x="102" y="143">7</text>
-      <text x="138" y="143">8</text>
-    </g>
-    <!-- nota -->
-    <g font-family="sans-serif" font-size="9.5" fill="currentColor" stroke="none">
-      <text x="198" y="58">Compare regiões</text>
-      <text x="198" y="72">homólogas, alternando</text>
-      <text x="198" y="86">os lados, do ápice</text>
-      <text x="198" y="100">para as bases.</text>
-      <text x="198" y="126">A mesma escada serve</text>
-      <text x="198" y="140">à palpação, à percussão</text>
-      <text x="198" y="154">e à ausculta.</text>
-    </g>
-  </svg>
-legenda: "A escada comparativa da face posterior. O mesmo trajeto se repete nas faces laterais e anterior, e serve igualmente para o frêmito, para a percussão e para a ausculta."
+imagem: palpacao-do-torax-1
+legenda: "A escada das costas. O mesmo caminho serve para o frêmito, para a percussão e para a ausculta. Compare cada degrau com o do outro lado antes de descer."
 :::
 
 ::: manobra
@@ -176,6 +124,11 @@ texto: |
   A mão precisa estar aderida à parede, e não apenas pousada. Se os dedos escorregam sobre a pele, o deslocamento se perde e a manobra não mostra nada. A posição dos polegares junto à linha média serve de régua: quando o paciente inspira, os polegares se afastam da coluna, e a comparação entre as duas distâncias é o resultado do teste.
 
   Vale avaliar as bases duas vezes: primeiro na respiração tranquila, depois após algumas incursões profundas. Reduções discretas só se revelam na respiração ampla.
+:::
+
+::: ilustracao
+imagem: fig-21-1
+legenda: "As mãos abraçam o tórax, e os polegares marcam a linha do meio. Olhe só para eles: os dois andaram o mesmo tanto?"
 :::
 
 ::: tabela
@@ -238,6 +191,11 @@ texto: |
   Por isso a única alteração que conta como anormal é a **assimetria** entre regiões homólogas, e o exame se faz sempre com a mesma mão, para que a diferença esteja no paciente e não na sensibilidade das duas palmas.
 :::
 
+::: ilustracao
+imagem: fig-21-2
+legenda: "O caminho da voz até a sua mão: laringe, brônquios, pulmão, parede. O que atrapalha ou ajuda esse caminho muda o que você sente."
+:::
+
 ::: entendimento
 titulo: Por que a pleura apaga o frêmito e a consolidação o reforça
 texto: |
@@ -263,6 +221,11 @@ significado: |
 causas:
   - "Aumentado: consolidação pneumônica com brônquio pérvio"
   - "Reduzido ou abolido: derrame pleural, pneumotórax, espessamento pleural, atelectasia por oclusão brônquica"
+:::
+
+::: ilustracao
+imagem: fig-21-3
+legenda: "Pergunte o que há entre o pulmão e a parede. No normal, nada. No derrame, líquido. No pneumotórax, ar. Na pneumonia, quem mudou foi o próprio pulmão."
 :::
 
 ::: tabela

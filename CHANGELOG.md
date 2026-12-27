@@ -3,6 +3,13 @@
 Uma entrada por publicação em gh-pages, a mais recente primeiro.
 Gerado de `src/versao/changelog.ts` por `npm run changelog`: edite lá.
 
+## 1.3.0 (2026-12-27)
+
+- Ilustrações novas no guia inteiro: 217 figuras pintadas, as mesmas do Guia de Semiologia em PDF, no lugar dos desenhos antigos
+- Toque em qualquer figura para abrir em tela cheia; outro toque amplia, para ler os nomes no celular
+- Testículo que não desceu: encaminhar aos 6 meses de idade corrigida
+- Soma da escala de Glasgow corrigida em um cartão relâmpago, e textos da criança mais claros
+
 ## 1.2.37 (2026-09-07)
 
 - Anamnese e Exame físico geral abrem sozinhos; cada outro sistema abre com um anúncio, por aba e até você fechar o aplicativo

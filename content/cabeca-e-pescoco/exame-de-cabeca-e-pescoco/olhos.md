@@ -181,6 +181,11 @@ causas:
   - "Diferenciais do edema palpebral inflamatório unilateral: blefarite, celulite periorbitária"
 :::
 
+::: ilustracao
+imagem: fig-13-5
+legenda: "Compare os dois lados. Um olho quase fechado de tão inchado, e o outro normal. É essa diferença que faz pensar na entrada do parasita pela conjuntiva."
+:::
+
 ::: conceito
 titulo: A fenda, e o globo por trás dela
 texto: |
@@ -206,6 +211,11 @@ causas:
   - "Doença de Graves-Basedow (bilateral)"
   - "Tumores oculares e retro-oculares (unilateral)"
   - "Hematoma de órbita e trombose de seio cavernoso (unilateral)"
+:::
+
+::: ilustracao
+imagem: fig-13-2
+legenda: "De frente, o branco aparece acima e abaixo da íris. De perfil, você vê quem empurra: a gordura e os músculos inchados atrás do olho."
 :::
 
 ::: secao
@@ -234,62 +244,18 @@ texto: |
   **Na córnea e atrás dela**, o exame com boa iluminação alcança o que é grosseiro: o **arco senil**, o **anel de Kayser-Fleischer** da degeneração hepatolenticular e as **cataratas**, que opacificam o cristalino e, a olho nu, surgem como áreas esbranquiçadas dentro da pupila. Soma-se ao redor da córnea um terceiro anel: o depósito de cálcio, branco e opaco, que acompanha as hipercalcemias graves. O exame detalhado dessas estruturas é do oftalmologista, com a lâmpada de fenda.
 :::
 
+::: ilustracao
+imagem: fig-13-6
+legenda: "Três tempos: puxar, dobrar, olhar. O que interessa é o avesso da pálpebra, que a lanterna sozinha não alcança."
+:::
+
 ::: secao
 titulo: Pupilas
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="14" y="16">A · ambiente escurecido, sem estímulo</text>
-      <text x="14" y="106">B · luz oblíqua sobre um dos olhos</text>
-    </g>
-    <!-- A: olho direito -->
-    <path d="M 40 44 C 54 30, 82 30, 96 44 C 82 58, 54 58, 40 44 Z" stroke-width="1.6" />
-    <circle cx="68" cy="44" r="11" stroke-width="1.4" />
-    <circle cx="68" cy="44" r="6.5" stroke-width="1.6" />
-    <!-- A: olho esquerdo -->
-    <path d="M 120 44 C 134 30, 162 30, 176 44 C 162 58, 134 58, 120 44 Z" stroke-width="1.6" />
-    <circle cx="148" cy="44" r="11" stroke-width="1.4" />
-    <circle cx="148" cy="44" r="6.5" stroke-width="1.6" />
-    <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="68" y="76">pupilas iguais e dilatadas</text>
-      <text x="148" y="76">nos dois olhos</text>
-    </g>
-    <!-- B: olho direito, iluminado -->
-    <path d="M 40 134 C 54 120, 82 120, 96 134 C 82 148, 54 148, 40 134 Z" stroke-width="1.6" />
-    <circle cx="68" cy="134" r="11" stroke-width="1.4" />
-    <circle cx="68" cy="134" r="3.2" stroke-width="1.6" />
-    <!-- feixe de luz oblíquo -->
-    <path d="M 16 162 L 52 140" stroke-width="1.4" />
-    <path d="M 45 137 L 53 139 L 48 145" stroke-width="1.4" />
-    <path d="M 20 152 L 34 144" stroke-width="1" />
-    <path d="M 22 170 L 36 162" stroke-width="1" />
-    <!-- B: olho esquerdo, nao iluminado -->
-    <path d="M 120 134 C 134 120, 162 120, 176 134 C 162 148, 134 148, 120 134 Z" stroke-width="1.6" />
-    <circle cx="148" cy="134" r="11" stroke-width="1.4" />
-    <circle cx="148" cy="134" r="3.2" stroke-width="1.6" />
-    <!-- marcadores -->
-    <g font-family="sans-serif" font-size="10" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="96" y="122">1</text>
-      <text x="176" y="122">2</text>
-    </g>
-    <!-- legenda -->
-    <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none">
-      <text x="196" y="42">1 reflexo fotomotor direto</text>
-      <text x="204" y="54">a pupila iluminada contrai</text>
-      <text x="196" y="76">2 reflexo consensual</text>
-      <text x="204" y="88">a outra contrai ao mesmo</text>
-      <text x="204" y="100">tempo e na mesma medida</text>
-      <text x="196" y="124">a luz entra obliquamente,</text>
-      <text x="196" y="136">nunca apontada para</text>
-      <text x="196" y="148">dentro do olho</text>
-      <text x="196" y="170">as duas respostas se</text>
-      <text x="196" y="182">observam de uma só vez</text>
-    </g>
-  </svg>
-legenda: "As duas pupilas recebem o mesmo comando, venha a luz de um olho ou dos dois. É por isso que o reflexo consensual existe, e por isso que uma diferença de tamanho entre as pupilas nunca se explica pelo que está antes da retina."
+imagem: olhos-1
+legenda: "A luz entra por um olho só, e as duas pupilas contraem (miose). No escuro, as duas dilatam (midríase). Siga o caminho: a informação chega a uma central, e a ordem sai igual para os dois lados."
 :::
 
 ::: conceito
@@ -428,6 +394,12 @@ linhas:
     - "0,3 (reduz a probabilidade)"
 :::
 
+::: ilustracao
+imagem: fig-13-4
+legenda: "Pergunte onde o vermelho é mais forte. Longe da íris, quem sofre é a conjuntiva. Em anel, colado nela, o problema está na córnea ou mais fundo."
+nivel: avancado
+:::
+
 ::: conceito
 titulo: Lendo a tabela do olho vermelho
 nivel: avancado
@@ -483,6 +455,11 @@ significado: |
   É o sinal físico de **maior peso no hipertireoidismo** entre os estudados, à frente do lid lag, do tremor fino, da pele quente e úmida e da taquicardia. Alta especificidade e baixa sensibilidade: **quando está, decide; quando falta, não afasta**. Associa-se ao hipertireoidismo de qualquer causa, ao contrário da oftalmopatia de Graves, exclusiva da doença de Graves.
 causas:
   - "Hipertireoidismo de qualquer causa"
+:::
+
+::: ilustracao
+imagem: fig-13-1
+legenda: "Três pares de olhos, uma pergunta: há branco acima da íris? No normal, não. No Dalrymple, há, mesmo com o olhar parado à frente. No von Graefe, ele surge quando o olhar desce."
 :::
 
 ::: conceito

@@ -161,43 +161,8 @@ itens:
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="10" y="16">O mesmo estresse em dois ângulos de flexão</text>
-    </g>
-    <path d="M 12 132 L 308 132" stroke-width="1" stroke-dasharray="4 3" />
-    <path d="M 22 132 L 74 87" stroke-width="2.4" />
-    <path d="M 74 87 L 112 132" stroke-width="2.4" />
-    <circle cx="74" cy="87" r="5" stroke-width="1.5" />
-    <path d="M 96 100 L 120 86" stroke-width="1.6" />
-    <path d="M 120 86 L 113 87 M 120 86 L 116 92" stroke-width="1.6" />
-    <path d="M 186 132 L 244 132" stroke-width="2.4" />
-    <path d="M 244 132 L 296 113" stroke-width="2.4" />
-    <circle cx="244" cy="132" r="5" stroke-width="1.5" />
-    <path d="M 268 124 L 264 102" stroke-width="1.6" />
-    <path d="M 264 102 L 262 109 M 264 102 L 268 108" stroke-width="1.6" />
-    <g font-family="sans-serif" font-size="7" fill="currentColor" stroke="none">
-      <text x="126" y="84">tíbia puxada para a frente</text>
-    </g>
-    <g font-family="sans-serif" font-size="7" fill="currentColor" stroke="none" text-anchor="end">
-      <text x="258" y="98">tíbia puxada para a frente</text>
-    </g>
-    <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="67" y="156">gaveta anterior</text>
-      <text x="241" y="156">Lachman</text>
-    </g>
-    <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="67" y="169">joelho a 90°, quadril fletido</text>
-      <text x="67" y="180">RV 13,6 · ausente 0,4</text>
-      <text x="241" y="169">joelho a 20°, quadril estendido</text>
-      <text x="241" y="180">RV 19,5 · ausente 0,2</text>
-    </g>
-    <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none">
-      <text x="10" y="196">A linha tracejada é a maca; a força aplicada é a mesma nos dois.</text>
-    </g>
-  </svg>
-legenda: "Os dois testes do cruzado anterior aplicam a mesma força, puxar a tíbia para a frente, e diferem apenas no ângulo em que o joelho é mantido. Há três razões pelas quais Lachman, a 20 graus, é mais sensível que a gaveta a 90 graus: a hemartrose da lesão aguda impede a flexão necessária à gaveta; os isquiotibiais contraídos pela dor se opõem diretamente à translação anterior a 90 graus, mas não a 20; e a borda posterior espessa do menisco medial funciona como calço contra a translação com o joelho a 90 graus. Os números compilados seguem a mesma direção, e a diferença maior está no lado negativo: só a ausência do sinal de Lachman reduz de forma significativa a probabilidade de lesão."
+imagem: quadril-e-joelho-1
+legenda: "Lachman a 20° e gaveta anterior a 90°. A força é a mesma, só muda o ângulo. A 20°, nem o inchaço, nem o músculo, nem o menisco seguram a perna."
 :::
 
 ::: secao
@@ -271,6 +236,11 @@ causas:
   - "Falso-positivo por deformidade acentuada do membro, como o genu varum grave"
 :::
 
+::: ilustracao
+imagem: fig-36-5
+legenda: "Siga a linha tracejada da bacia. No normal, o lado do pé erguido sobe. No positivo, ele cai, e quem falhou foi o glúteo da perna que ficou no chão."
+:::
+
 ::: conceito
 titulo: A bursite trocantérica que talvez não seja bursite
 texto: |
@@ -336,6 +306,11 @@ causas:
   - "Derrame articular volumoso do joelho (sinovite, trauma, artrite)"
 :::
 
+::: ilustracao
+imagem: fig-36-3
+legenda: "O joelho cortado de lado. A patela boia no líquido: o dedo a leva até o osso, e ela sobe quando você solta."
+:::
+
 ::: conceito
 titulo: Os quatro ligamentos, e o gesto que cada um exige
 texto: |
@@ -354,6 +329,11 @@ texto: |
   **Cruzado posterior.** É a **estrutura interna do joelho menos sujeita a lesão**, e o mecanismo característico é a **desaceleração do joelho fletido contra superfície dura**: o joelho batendo no painel do carro. O teste convencional é a **gaveta posterior**: mesma posição da gaveta anterior, empurrando a panturrilha alta para **trás**.
 
   **Duas notas de mecanismo que valem o parágrafo.** A torção do joelho com o pé plantado se associa à lesão do **cruzado anterior**, e o mecanismo da lesão **meniscal é o mesmo**. O que separa os dois na história é o **tempo do inchaço**: a lesão do cruzado anterior produz tumefação **imediata**, e a meniscal produz tumefação que só aparece **após algumas horas**, porque os meniscos são relativamente avasculares. É uma pergunta de anamnese que vale por uma manobra.
+:::
+
+::: ilustracao
+imagem: fig-36-1
+legenda: "O joelho dobrado, com a patela virada para baixo. Ache os quatro ligamentos: os dois cruzados, no meio, e os dois colaterais, nos lados. As meias-luas entre os ossos são os meniscos."
 :::
 
 ::: sinal
@@ -469,6 +449,11 @@ significado: |
 causas:
   - "Ruptura da metade posterior do menisco medial (rotação externa)"
   - "Ruptura da metade posterior do menisco lateral (rotação interna)"
+:::
+
+::: ilustracao
+imagem: fig-36-4
+legenda: "Três jeitos de prender e girar o menisco: de costas, de bruços e sentado. O giro segue a mesma regra nos três: o pé aponta para o lado oposto ao do menisco testado."
 :::
 
 ::: secao

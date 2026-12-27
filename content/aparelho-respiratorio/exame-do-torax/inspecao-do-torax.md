@@ -123,70 +123,8 @@ texto: |
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <!-- títulos dos dois painéis -->
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="85" y="16">face anterior</text>
-      <text x="240" y="16">face posterior</text>
-    </g>
-    <!-- painel A: parede torácica anterior -->
-    <path d="M 45 26 C 41 62, 47 112, 58 158 L 112 158 C 123 112, 129 62, 125 26" stroke-width="2" />
-    <path d="M 50 34 L 80 41" stroke-width="1.5" />
-    <path d="M 90 41 L 120 34" stroke-width="1.5" />
-    <path d="M 80.5 43 L 89.5 43 L 89.5 108 L 85 120 L 80.5 108 Z" stroke-width="1.2" />
-    <g stroke-width="1.2">
-      <path d="M 90 54 C 104 56, 114 62, 121 72" />
-      <path d="M 90 70 C 104 72, 115 80, 122 92" />
-      <path d="M 90 86 C 104 89, 115 98, 121 112" />
-      <path d="M 90 102 C 103 106, 112 116, 117 130" />
-    </g>
-    <!-- linhas verticais anteriores -->
-    <g stroke-width="1.5" stroke-dasharray="5 4">
-      <path d="M 85 24 L 85 162" />
-      <path d="M 105 36 L 105 160" />
-      <path d="M 119 44 L 119 152" />
-    </g>
-    <g font-family="sans-serif" font-size="9.5" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="85" y="172">1</text>
-      <text x="105" y="172">2</text>
-      <text x="121" y="172">3</text>
-    </g>
-    <!-- painel B: parede torácica posterior -->
-    <path d="M 200 26 C 196 62, 202 112, 213 158 L 267 158 C 278 112, 284 62, 280 26" stroke-width="2" />
-    <!-- escápulas -->
-    <g stroke-width="1.2">
-      <path d="M 212 46 L 234 50 L 226 88 Z" />
-      <path d="M 268 46 L 246 50 L 254 88 Z" />
-    </g>
-    <!-- processos espinhosos -->
-    <g stroke-width="1.2">
-      <path d="M 236 36 L 244 36" />
-      <path d="M 236 54 L 244 54" />
-      <path d="M 236 72 L 244 72" />
-      <path d="M 236 90 L 244 90" />
-      <path d="M 236 108 L 244 108" />
-      <path d="M 236 126 L 244 126" />
-    </g>
-    <!-- linhas verticais posteriores -->
-    <g stroke-width="1.5" stroke-dasharray="5 4">
-      <path d="M 240 24 L 240 162" />
-      <path d="M 254 42 L 254 160" />
-    </g>
-    <g font-family="sans-serif" font-size="9.5" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="240" y="172">4</text>
-      <text x="256" y="172">5</text>
-    </g>
-    <!-- legenda -->
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="16" y="188">1 medioesternal</text>
-      <text x="102" y="188">2 hemiclavicular</text>
-      <text x="196" y="188">3 axilar anterior</text>
-      <text x="16" y="198">4 vertebral</text>
-      <text x="102" y="198">5 escapular</text>
-    </g>
-  </svg>
-legenda: "As linhas verticais de referência. Na face anterior ficam ainda a esternal lateral e a paraesternal, entre 1 e 2; na face lateral, as axilares média e posterior, atrás de 3."
+imagem: inspecao-do-torax-1
+legenda: "As linhas que dão endereço. Repare que o pulmão passa acima da clavícula e desce muito mais nas costas do que na frente."
 :::
 
 ::: entendimento
@@ -280,6 +218,11 @@ linhas:
     - "Formas leves são comuns e sem significado; formas acentuadas restringem a expansão torácica"
 :::
 
+::: ilustracao
+imagem: fig-20-2
+legenda: "Olhe o corte ao lado de cada tórax, como se você o visse de cima. O normal é mais largo do que fundo. O tonel é quase redondo."
+:::
+
 ::: conceito
 titulo: "Tórax em tonel: o que a evidência sustenta"
 nivel: avancado
@@ -320,6 +263,11 @@ causas:
   - "Tiragem bilateral por obstáculo acima da bifurcação traqueal: crupe diftérico, laringite estridulosa, corpo estranho, compressão por tumor de mediastino"
   - "Tiragem bilateral por estreitamento difuso dos pequenos brônquios: crise de asma, enfisema"
   - "Tiragem localizada: atelectasia do território subjacente"
+:::
+
+::: ilustracao
+imagem: fig-20-3
+legenda: "Na lente, três lugares para conferir: a fúrcula, acima das clavículas e entre as costelas. Agora olhe o homem inteiro: os braços apoiados contam o mesmo esforço."
 :::
 
 ::: conceito
@@ -374,6 +322,11 @@ causas:
   - "Doença pulmonar obstrutiva com hiperinsuflação (enfisema avançado)"
 :::
 
+::: ilustracao
+imagem: fig-20-5
+legenda: "Basta olhar os polegares. No normal, a inspiração os afasta. No Hoover, ela os aproxima."
+:::
+
 ::: sinal
 nome: Movimento abdominal paradoxal
 descricao: |
@@ -382,6 +335,11 @@ significado: |
   Sinal de **fraqueza diafragmática bilateral**, quase sempre com ortopneia intensa. O imitador: no **tetraplégico** a parede torácica paralisada também sai de fase, mas o abdome se move **para fora** na inspiração, o oposto.
 causas:
   - "Fraqueza diafragmática bilateral (doença neuromuscular)"
+:::
+
+::: ilustracao
+imagem: fig-20-6
+legenda: "A linha tracejada é o contorno antes de inspirar. No normal, tórax e barriga passam dela juntos. No paradoxal, a barriga vai ao contrário."
 :::
 
 ::: conceito
@@ -473,6 +431,11 @@ causas:
   - "Endocardite infecciosa: em pacientes investigados por endocardite, razão de verossimilhança 5,1"
   - "Cirrose hepática, pela síndrome hepatopulmonar: razão de verossimilhança 4,0"
   - "Baqueteamento hereditário, sem doença de base"
+:::
+
+::: ilustracao
+imagem: fig-20-4
+legenda: "Dois testes para a mesma dúvida. De perfil, procure o degrau entre a pele e a unha. Com as unhas encostadas, procure o losango de luz."
 :::
 
 ::: conceito

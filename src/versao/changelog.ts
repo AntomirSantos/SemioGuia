@@ -13,6 +13,16 @@ export interface EntradaChangelog {
 
 export const CHANGELOG: EntradaChangelog[] = [
   {
+    versao: '1.3.0',
+    data: '2026-12-27',
+    linhas: [
+      'Ilustrações novas no guia inteiro: 217 figuras pintadas, as mesmas do Guia de Semiologia em PDF, no lugar dos desenhos antigos',
+      'Toque em qualquer figura para abrir em tela cheia; outro toque amplia, para ler os nomes no celular',
+      'Testículo que não desceu: encaminhar aos 6 meses de idade corrigida',
+      'Soma da escala de Glasgow corrigida em um cartão relâmpago, e textos da criança mais claros',
+    ],
+  },
+  {
     versao: '1.2.37',
     data: '2026-09-07',
     linhas: [

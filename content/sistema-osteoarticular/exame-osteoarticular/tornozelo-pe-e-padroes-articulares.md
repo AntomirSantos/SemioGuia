@@ -163,35 +163,8 @@ itens:
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="10" y="14">O arco longitudinal medial, visto em carga</text>
-    </g>
-    <path d="M 10 130 L 312 130" stroke-width="1" stroke-dasharray="4 3" />
-    <path d="M 22 66 L 17 111 Q 15 127, 24 130 Q 51 108, 78 130 L 95 127 Q 68 110, 41 92 L 38 66" stroke-width="1.9" />
-    <path d="M 125 66 L 120 111 Q 118 127, 127 130 Q 154 126, 181 130 L 198 127 Q 171 110, 144 92 L 141 66" stroke-width="1.9" />
-    <path d="M 228 66 L 223 111 Q 221 127, 230 130 Q 257 86, 284 130 L 301 127 Q 274 110, 247 92 L 244 66" stroke-width="1.9" />
-    <path d="M 51 119 L 51 130" stroke-width="1.2" />
-    <path d="M 154 128 L 154 130" stroke-width="1.2" />
-    <path d="M 257 108 L 257 130" stroke-width="1.2" />
-    <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="55" y="150">normal</text>
-      <text x="158" y="150">pé plano</text>
-      <text x="261" y="150">pé cavo</text>
-    </g>
-    <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="55" y="163">arco de referência</text>
-      <text x="158" y="163">arco quase encostado</text>
-      <text x="158" y="173">no chão</text>
-      <text x="261" y="163">arco cerca de duas vezes</text>
-      <text x="261" y="173">mais alto que o normal</text>
-    </g>
-    <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none">
-      <text x="10" y="193">O traço vertical mede a altura do arco sobre a linha de apoio.</text>
-    </g>
-  </svg>
-legenda: "Os dois desvios do mesmo arco, e são o par que a inspeção em carga resolve. O pé plano se define pelo rebaixamento do arco longitudinal interno, com o calcanhar em valgo, e o pé cavo pela curvatura exagerada do mesmo arco; os dois se descrevem como achatamento do arco longitudinal e elevação anormal do arco longitudinal medial. No desenho, os traços verticais medem a altura do arco sobre a linha de apoio: o pé plano fica a menos de um quinto da altura do normal, e o cavo, ao dobro dela. Nenhum dos dois é examinado deitado."
+imagem: tornozelo-pe-e-padroes-articulares-1
+legenda: "Olhe o vão entre o arco e o chão. No pé plano ele quase some. No cavo, dobra. Nenhum dos dois aparece com o paciente deitado."
 :::
 
 ::: secao
@@ -337,6 +310,11 @@ causas:
   - "Falso-positivo possível quando a compressão da panturrilha é feita fora do terço médio ou com força insuficiente"
 :::
 
+::: ilustracao
+imagem: fig-37-2
+legenda: "A mão aperta o músculo, e o pé dá a resposta. Com o tendão inteiro, ele desce sozinho. Com o tendão roto, o puxão se perde no caminho."
+:::
+
 ::: pense
 pergunta: |
   Por que a inspeção do pé precisa ser feita com o paciente deitado e também de pé?
@@ -372,6 +350,11 @@ linhas:
     - "Esqueleto axial e sacroilíacas; artrite periférica assimétrica com predomínio nos membros inferiores; ênteses, nomeadas como grupo sem especificar os sítios"
     - "Sacroileíte, demonstrável pela palpação direta e pelas manobras de Patrick e de Gaenslen; limitação da mobilidade da coluna; entesite; achados extra-articulares: olho, pele, intestino e trato geniturinário, com a psoríase, inclusive a ungueal, perguntada ativamente"
     - "Lombalgia de padrão inflamatório, com dor que melhora ao movimento e piora à noite; conforme a coluna enrijece, a dor cede e a incapacidade cresce"
+:::
+
+::: ilustracao
+imagem: fig-37-4
+legenda: "A mesma junta por dentro. Na osteoartrite, a cartilagem gastou, e o osso cresceu na borda. Na artrite reumatoide, quem cresceu foi a sinóvia. Por isso o dedo sente osso em uma e borracha na outra."
 :::
 
 ::: conceito
@@ -493,6 +476,12 @@ texto: |
   **E a concordância entre observadores, que aqui é excelente.** Na tabulação de concordância entre observadores: dor na **base do quinto metatarsal** **0,94**; dor no **navicular** **0,91**; **maléolo medial** **0,82**; **maléolo lateral** **0,80**; incapacidade de andar quatro passos **0,71 a 0,97**; **regra do médio-pé** **0,77**; **regra do tornozelo** **0,41**.
 
   Repare no contraste que fecha o bloco: **os componentes concordam muito melhor do que a regra do tornozelo inteira**. A explicação provável é aritmética: uma regra composta erra sempre que qualquer um dos seus itens diverge, e o desacordo se acumula. A lição prática não é abandonar a regra: é **registrar os itens**, um a um, com o nome do ponto anatômico. "Sem dor óssea nos 6 cm distais de nenhum dos maléolos, andou quatro passos na sala" é uma frase que o próximo examinador confere; "Ottawa negativo" é uma frase em que ele precisa acreditar.
+:::
+
+::: ilustracao
+imagem: fig-37-3
+legenda: "Os lugares para apertar: os 6 cm finais da fíbula e da tíbia, o navicular e a base do quinto metatarso. A dor em outro ponto não entra na regra."
+nivel: avancado
 :::
 
 ::: tabela

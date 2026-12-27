@@ -14,7 +14,14 @@ import { listarChecklists, type ChecklistDeExame } from '../checklists/listas';
 import { useDesbloqueio } from '../anuncios/DesbloqueioContext';
 import { ParedeOffline } from '../anuncios/PecasDeAnuncio';
 import { ItemMarcavel } from '../checklists/ItemMarcavel';
+import { Ilustracao } from '../blocos/Ilustracao';
 import { track } from '../analytics/analytics';
+
+const POSICOES_DO_EXAME = {
+  imagem: 'o-exame-completo-1',
+  legenda:
+    'Oito posições, na ordem. Entre a 2 e a 3, quem se move é você. O médico de jaleco mostra onde você fica.',
+};
 
 // Exame completo (pedido do autor, 2026-09): os checklists do guia
 // costurados num único roteiro da cabeça aos pés. O aluno percorre um
@@ -264,6 +271,7 @@ export default function ExameCompleto() {
             O exame da cabeça aos pés, checklist a checklist, na ordem do guia. Marque o que fez; ao encerrar, o
             relatório mostra o que ficou de fora.
           </Text>
+          {indice === 0 ? <Ilustracao bloco={POSICOES_DO_EXAME} /> : null}
           <Rotulo
             texto={`Checklist ${indice + 1} de ${listas.length} · ${feitos} de ${totalItens} itens`}
             cor={paleta.tinta2}

@@ -81,8 +81,7 @@ esquemas são desenhados em código, em SVG, com as cores da marca. Cada um é u
 - `mapas.py`, `rostos.py`, `membros.py` e `posturas.py`: os mapas do corpo.
 - `desenhar.py`: junta os módulos e grava os `.svg`. Módulo novo entra ali.
 
-O lado direito do paciente fica à esquerda da página, como no exame. Se existe um
-SVG com o nome da figura em `figuras/`, ele vale no lugar do desenho de `content/`.
+O lado direito do paciente fica à esquerda da página, como no exame.
 O desenho repete a legenda e o texto do capítulo: mudou um, confira os outros.
 
 ## Pranchas pintadas
@@ -110,6 +109,12 @@ Blender Studio, CC0. Os corpos de bebê e de criança partem da malha do MakeHum
 Os rostos dos personagens também ficam de fora, com o autor:
 saíram de fotos particulares. Sem eles, `atlas/` serve de registro do método.
 `desenhar.py` não apaga prancha pintada.
+
+## No aplicativo
+
+O app usa as mesmas figuras. Mudou uma, rode `python3 livro/para-o-app.py`: ele grava os WebP em
+`assets/ilustracoes/` e o mapa em `src/content/ilustracoes.ts`. No tópico, a figura entra com
+`::: ilustracao`, `imagem:` (o nome) e `legenda:`.
 
 ## Imagens
 

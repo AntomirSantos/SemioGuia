@@ -27,6 +27,9 @@ import { IMAGENS_DO_GUIA } from '../../config/analogias';
 import { router } from 'expo-router';
 
 const AVISO_LEGAL = 'Material educacional. Não substitui o julgamento clínico.';
+// A licença CC BY 4.0 do BodyParts3D exige o crédito visível.
+const CREDITO_ILUSTRACOES =
+  'As ilustrações de ossos e músculos partem do BodyParts3D, © The Database Center for Life Science, licença CC Atribuição 4.0, redesenhadas.';
 
 function RotuloSecao({ children }: { children: string }) {
   return <RotuloDeSecao texto={children} />;
@@ -495,6 +498,16 @@ export function TelaPerfil() {
       </Text>
       <Text style={{ fontFamily: fonte.corpo, fontSize: Math.round(tipo.small * escala), color: paleta.tinta2 }}>
         {AVISO_LEGAL}
+      </Text>
+      <Text
+        style={{
+          fontFamily: fonte.corpo,
+          fontSize: Math.round(tipo.small * escala),
+          color: paleta.tinta2,
+          marginTop: espaco.xs,
+        }}
+      >
+        {CREDITO_ILUSTRACOES}
       </Text>
       {/* A loja exige a política acessível de dentro do app, e não só na ficha. */}
       <Pressable

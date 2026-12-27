@@ -147,54 +147,8 @@ itens:
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="10" y="16">Região inguinal direita, vista de frente</text>
-    </g>
-    <path d="M 36 58 L 196 138" stroke-width="2.2" />
-    <path d="M 30 44 L 36 58" stroke-width="1.4" />
-    <path d="M 196 138 L 208 144" stroke-width="1.4" />
-    <circle cx="104" cy="88" r="7" stroke-width="1.6" />
-    <circle cx="176" cy="120" r="7" stroke-width="1.6" />
-    <path d="M 110 92 L 170 117" stroke-width="1" stroke-dasharray="3 3" />
-    <path d="M 120 94 L 150 30" stroke-width="1.2" stroke-dasharray="5 3" />
-    <path d="M 88 56 Q 97 74 104 88 L 176 120 Q 188 152 179 180" stroke-width="2.4" />
-    <path d="M 175 172 L 179 180 L 183 173" stroke-width="1.6" />
-    <path d="M 146 96 L 146 106" stroke-width="2.4" />
-    <path d="M 142 102 L 146 106 L 150 102" stroke-width="1.6" />
-    <circle cx="172" cy="148" r="6" stroke-width="1.4" stroke-dasharray="2 2" />
-    <path d="M 160 172 Q 179 198 198 172" stroke-width="1.2" />
-    <path d="M 72 100 L 96 90" stroke-width="0.8" />
-    <path d="M 158 134 L 170 125" stroke-width="0.8" />
-    <g font-family="sans-serif" font-size="7" fill="currentColor" stroke="none">
-      <text x="8" y="31">espinha ilíaca</text>
-      <text x="8" y="40">anterossuperior</text>
-      <text x="206" y="156">púbis</text>
-      <text x="22" y="97">anel inguinal</text>
-      <text x="22" y="106">profundo</text>
-      <text x="118" y="140">anel inguinal</text>
-      <text x="118" y="149">superficial</text>
-      <text x="155" y="40">vasos epigástricos</text>
-      <text x="155" y="49">inferiores</text>
-      <text x="84" y="54" text-anchor="end">indireta</text>
-      <text x="152" y="90">direta</text>
-      <text x="186" y="168">femoral</text>
-      <text x="164" y="194">escroto</text>
-      <text x="52" y="126">ligamento inguinal</text>
-    </g>
-    <g font-family="sans-serif" font-size="7" fill="currentColor" stroke="none">
-      <text x="228" y="60">indireta: entra pelo anel</text>
-      <text x="228" y="69">profundo, lateral aos vasos,</text>
-      <text x="228" y="78">percorre o canal e pode</text>
-      <text x="228" y="87">descer ao escroto</text>
-      <text x="228" y="102">direta: abaúla a parede</text>
-      <text x="228" y="111">medialmente aos vasos</text>
-      <text x="228" y="126">femoral: abaixo do</text>
-      <text x="228" y="135">ligamento inguinal</text>
-    </g>
-  </svg>
-legenda: "Esquema do canal inguinal e dos trajetos das hérnias, na região inguinal direita, vista de frente. O ligamento inguinal corre da espinha ilíaca anterossuperior ao púbis; acima dele ficam os dois anéis (o profundo, a meio caminho, e o superficial, junto ao púbis) ligados pelo canal (tracejado fino). A seta grossa é o trajeto da hérnia indireta: entra pelo anel profundo, lateral aos vasos epigástricos inferiores, percorre o canal, sai pelo anel superficial e pode descer até o escroto, é a hérnia inguinoescrotal. A seta curta é a hérnia direta, que abaúla a parede medialmente aos vasos, sem percorrer o canal. O círculo pontilhado marca a femoral (crural), abaixo do ligamento: a que mais encarcera. O esforço (tosse ou Valsalva) é o que torna qualquer delas visível. O divisor desenhado, os vasos epigástricos inferiores separando a direta da indireta, é anatomia consolidada, além das referências deste guia: os tipos são nomeados no roteiro do exame, a indireta é descrita à parte, e nenhuma referência promete separá-los com o dedo ao exame físico."
+imagem: genitalia-masculina-e-hernias-1
+legenda: "Região inguinal direita, vista de frente. A seta escura percorre o canal: hérnia indireta. A verde empurra a parede: direta. Entre as duas passam os vasos epigástricos inferiores, e o dedo não as separa bem. O círculo amarelo, embaixo do ligamento, é a femoral."
 :::
 
 ::: secao
@@ -269,6 +223,11 @@ texto: |
   **A hematocele** (sangue na vaginal, quase sempre traumática) imita a hidrocele em tudo, menos na luz: é opaca. E a crônica, organizada, vira nódulo endurecido que o exame físico não separa de neoplasia.
 
   A transiluminação decide muito, mas não decide tudo: vale lembrar que a **ultrassonografia** é o exame que mostra em detalhe o líquido e o conteúdo herniário, e há um caso-limite em que nem a luz salva, descrito no bloco das hérnias.
+:::
+
+::: ilustracao
+imagem: fig-40-2
+legenda: "Compare com o primeiro, que é o normal. A água fica em volta do testículo, as veias ficam acima, e o tumor cresce dentro."
 :::
 
 ::: tabela

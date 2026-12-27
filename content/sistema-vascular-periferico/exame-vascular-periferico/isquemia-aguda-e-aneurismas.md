@@ -153,6 +153,11 @@ texto: |
   **E o tempo tem número.** Uma isquemia grave já pode deixar lesões irreversíveis, com contratura muscular, depois de **4 a 6 horas** de evolução.
 :::
 
+::: ilustracao
+imagem: fig-31-2
+legenda: "O mesmo entupimento, duas histórias. Olhe a parede: lisa na embolia, em que o coágulo caiu ali de repente; cheia de placas na trombose, em que o caminho já era ruim."
+:::
+
 ::: conceito
 titulo: "A lista dos P: o que este guia faz com ela"
 texto: |
@@ -208,61 +213,8 @@ texto: |
 :::
 
 ::: ilustracao
-legenda: "O relógio da isquemia aguda em dois quadros. No membro sob ameaça imediata, a perda sensitiva sobe dos dedos para diante e já há déficit motor, mas o tornozelo ainda se move, ele se recupera se a revascularização for rápida. No membro inviável, a hipoestesia toma toda a perna (hachura), a musculatura acima do pé está paralisada ou em contratura, e a pele mostra cianose fixa com aspecto marmóreo."
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g font-family="sans-serif" font-size="9.5" fill="currentColor" stroke="none">
-      <text x="10" y="14">Membro ameaçado × membro inviável</text>
-    </g>
-    <!-- divisória central -->
-    <path d="M 160 24 L 160 172" stroke-width="1" stroke-dasharray="3 5" />
-    <!-- perna esquerda: sob ameaça imediata -->
-    <g stroke-width="1.5">
-      <path d="M 74 34 L 71 138 L 71 144 C 71 152 77 156 85 157 L 107 159 C 110 159 111 162 108 164 L 77 166 C 67 166 61 158 60 148 L 59 140 L 57 34" />
-    </g>
-    <!-- perda sensitiva até o antepé (tracejado) -->
-    <path d="M 82 146 C 80 152 82 162 90 166 L 108 167 C 115 165 116 154 111 149 C 104 143 88 141 82 146 Z" stroke-dasharray="4 3" stroke-width="1.5" />
-    <!-- dorsiflexão ainda presente: seta no tornozelo -->
-    <path d="M 104 142 C 108 136 107 130 102 126" stroke-width="1.5" />
-    <path d="M 102 126 L 108 127" stroke-width="1.5" />
-    <path d="M 102 126 L 103 132" stroke-width="1.5" />
-    <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none">
-      <text x="10" y="56">perda</text>
-      <text x="10" y="67">sensitiva</text>
-      <text x="10" y="78">dos dedos</text>
-      <text x="10" y="89">para diante</text>
-      <text x="114" y="112">movimento</text>
-      <text x="114" y="123">ainda presente</text>
-    </g>
-    <path d="M 44 94 C 58 106 70 126 84 146" stroke-width="1" stroke-dasharray="2 3" />
-    <!-- perna direita: inviável -->
-    <g stroke-width="1.5">
-      <path d="M 224 34 L 221 138 L 221 144 C 221 152 227 156 235 157 L 257 159 C 260 159 261 162 258 164 L 227 166 C 217 166 211 158 210 148 L 209 140 L 207 34" />
-    </g>
-    <!-- hipoestesia de toda a perna: hachura -->
-    <g stroke-width="1">
-      <path d="M 211 46 l 10 10" /><path d="M 210 86 l 11 11" />
-      <path d="M 209 126 l 11 11" /><path d="M 215 146 l 10 10" />
-      <path d="M 232 152 l 8 8" /><path d="M 246 155 l 7 7" />
-    </g>
-    <!-- mosqueamento (pele marmórea): manchas tracejadas -->
-    <path d="M 212 68 C 217 64 223 67 222 72 C 221 77 213 77 212 68 Z" stroke-dasharray="3 2" stroke-width="1" />
-    <path d="M 213 104 C 218 100 224 103 223 108 C 222 113 214 113 213 104 Z" stroke-dasharray="3 2" stroke-width="1" />
-    <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none">
-      <text x="258" y="60">anestesia e</text>
-      <text x="258" y="71">paralisia</text>
-      <text x="258" y="82">acima do pé</text>
-      <text x="258" y="110">cianose fixa,</text>
-      <text x="258" y="121">pele marmórea</text>
-    </g>
-    <!-- legendas -->
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="86" y="184">sob ameaça imediata</text>
-      <text x="86" y="195">ainda recuperável</text>
-      <text x="234" y="184">inviável</text>
-      <text x="234" y="195">não espera</text>
-    </g>
-  </svg>
+imagem: isquemia-aguda-e-aneurismas-1
+legenda: "À esquerda, a perna que ainda se salva: perdeu a sensibilidade além dos dedos, mas o tornozelo se move. À direita, a que não volta: a isquemia já é irreversível."
 :::
 
 ::: entendimento
@@ -335,6 +287,11 @@ causas:
   - "Aneurisma da aorta abdominal com embolização distal"
   - "Placas ateromatosas ulceradas em qualquer ponto proximal do eixo arterial"
   - "Microembolizações, achado que se manda procurar no exame do membro"
+:::
+
+::: ilustracao
+imagem: fig-31-3
+legenda: "Comece pelo dedo azul e suba. O defeito está na artéria larga, atrás do joelho, que solta pedaços de coágulo rio abaixo."
 :::
 
 ::: secao

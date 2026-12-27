@@ -155,34 +155,8 @@ itens:
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="10" y="14">Aumento de volume articular e periarticular</text>
-    </g>
-    <rect x="70" y="26" width="26" height="52" rx="7" stroke-width="1.5" />
-    <rect x="70" y="100" width="26" height="52" rx="7" stroke-width="1.5" />
-    <path d="M 60 89 L 106 89" stroke-width="1" stroke-dasharray="3 3" />
-    <ellipse cx="83" cy="89" rx="29" ry="22" stroke-width="1.7" />
-    <rect x="215" y="26" width="26" height="52" rx="7" stroke-width="1.5" />
-    <rect x="215" y="100" width="26" height="52" rx="7" stroke-width="1.5" />
-    <path d="M 205 89 L 251 89" stroke-width="1" stroke-dasharray="3 3" />
-    <path d="M 244 58 Q 276 74, 275 104 Q 274 134, 250 144 Q 239 148, 239 134 L 239 70 Q 239 58 244 58 Z" stroke-width="1.7" />
-    <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="83" y="166">articular</text>
-      <text x="228" y="166">periarticular</text>
-    </g>
-    <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="83" y="177">contorna a junta inteira,</text>
-      <text x="83" y="187">de limites bem definidos</text>
-      <text x="228" y="177">ultrapassa as margens</text>
-      <text x="228" y="187">e some nas partes moles</text>
-    </g>
-    <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none">
-      <text x="10" y="198">A lesão fora da junta limita mais o movimento ativo que o passivo.</text>
-    </g>
-  </svg>
-legenda: "A pergunta que a palpação responde antes de qualquer manobra especial. O critério de limites é este: quando o aumento vem de derrame ou de proliferação sinovial, ele é localizado e tem contorno bem definido; quando a lesão é periarticular, o volume estende-se além das margens da junta e se perde nas partes moles. Reconhecer isso muda o que se procura em seguida, e muda também a lista de doenças."
+imagem: principios-do-exame-osteoarticular-1
+legenda: "Siga a borda do inchaço com o dedo. Se ela acompanha a junta, há líquido ou membrana inflamada dentro: doença intra-articular. Se passa da margem, o problema é ao redor: periarticular."
 :::
 
 ::: secao
@@ -289,6 +263,11 @@ texto: |
   - **Estalido**: separam-se dos anteriores os estalos que nascem do **deslizar de tendões e ligamentos sobre o osso**, que **não têm significado patológico**.
 
   E a ressalva que impede o excesso de zelo: a crepitação **pode ocorrer em articulações normais**, e só se torna significativa quando associada a outros sinais e sintomas, como dor e limitação de movimentos.
+:::
+
+::: ilustracao
+imagem: fig-32-2
+legenda: "Use o dorso da mão. Comece longe da junta, passe por ela e termine na outra. O que conta é a diferença entre as duas."
 :::
 
 ::: conceito

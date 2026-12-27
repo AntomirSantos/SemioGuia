@@ -158,54 +158,8 @@ titulo: "VII: o nervo facial"
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="46" y="16">A · periférica</text>
-      <text x="204" y="16">B · central</text>
-    </g>
-    <!-- FACE A -->
-    <path d="M 45 82 C 45 53, 63 30, 85 30 C 107 30, 125 53, 125 82 C 125 111, 107 134, 85 134 C 63 134, 45 111, 45 82 Z" stroke-width="1.5" />
-    <path d="M 90 42 Q 104 38, 118 42" stroke-width="1.1" />
-    <path d="M 92 50 Q 104 46, 116 50" stroke-width="1.1" />
-    <path d="M 58 58 L 78 58" stroke-width="1.4" />
-    <path d="M 92 58 Q 104 52, 116 58" stroke-width="1.4" />
-    <path d="M 46 66 L 124 66" stroke-width="1" stroke-dasharray="3 2" />
-    <path d="M 54 84 C 60 76, 76 76, 82 84 C 76 92, 60 92, 54 84 Z" stroke-width="1.4" />
-    <circle cx="68" cy="84" r="3" stroke-width="1.3" />
-    <path d="M 90 82 Q 102 89, 114 82" stroke-width="1.4" />
-    <path d="M 46 98 L 124 98" stroke-width="1" stroke-dasharray="3 2" />
-    <path d="M 85 84 L 81 96 L 89 96" stroke-width="1.3" />
-    <path d="M 97 102 Q 101 111, 99 118" stroke-width="1.2" />
-    <path d="M 60 118 Q 85 127, 110 110" stroke-width="1.5" />
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="34" y="48">1</text>
-      <text x="34" y="88">2</text>
-      <text x="34" y="120">3</text>
-      <text x="296" y="119">3</text>
-    </g>
-    <!-- FACE B -->
-    <path d="M 195 82 C 195 53, 213 30, 235 30 C 257 30, 275 53, 275 82 C 275 111, 257 134, 235 134 C 213 134, 195 111, 195 82 Z" stroke-width="1.5" />
-    <path d="M 206 42 Q 220 38, 232 42" stroke-width="1.1" />
-    <path d="M 240 42 Q 254 38, 266 42" stroke-width="1.1" />
-    <path d="M 208 58 Q 220 52, 232 58" stroke-width="1.4" />
-    <path d="M 240 58 Q 252 52, 264 58" stroke-width="1.4" />
-    <path d="M 196 66 L 274 66" stroke-width="1" stroke-dasharray="3 2" />
-    <path d="M 206 82 Q 218 89, 230 82" stroke-width="1.4" />
-    <path d="M 240 82 Q 252 89, 264 82" stroke-width="1.4" />
-    <path d="M 196 98 L 274 98" stroke-width="1" stroke-dasharray="3 2" />
-    <path d="M 235 84 L 231 96 L 239 96" stroke-width="1.3" />
-    <path d="M 247 102 Q 251 111, 249 118" stroke-width="1.2" />
-    <path d="M 210 118 Q 235 127, 260 110" stroke-width="1.5" />
-    <path d="M 282 98 L 287 98 L 287 134 L 282 134" stroke-width="1.3" />
-    <!-- legenda -->
-    <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none">
-      <text x="12" y="152">A · periférica: os três andares do mesmo lado, a testa não enruga</text>
-      <text x="12" y="166">B · central: só o andar inferior, do lado oposto à lesão</text>
-      <text x="12" y="180">1 testa e supercílio · 2 oclusão palpebral · 3 boca e sulco nasolabial</text>
-    </g>
-  </svg>
-legenda: "As duas faces estão tentando fechar os olhos. Examinar a mímica por andares transforma uma impressão de assimetria em um achado com endereço: se o andar de cima participa do déficit (a testa que não enruga, o olho que não fecha) a lesão é do nervo ou do seu núcleo; se ele é poupado, a lesão está acima, e do lado oposto ao da face comprometida."
+imagem: pares-cranianos-vii-a-xii-1
+legenda: "As duas pessoas tentam fechar os olhos com força. Olhe de cima para baixo: testa, olho, boca. O andar de cima é que decide entre periférica e central."
 :::
 
 ::: conceito
@@ -342,6 +296,11 @@ causas:
   - "Teste normal com vertigem aguda persistente: suspeitar de causa central (acidente vascular)"
 :::
 
+::: ilustracao
+imagem: fig-45-4
+legenda: "Não olhe a cabeça, olhe os olhos. No quadro do meio, eles ficaram no seu nariz. No último, foram embora com a cabeça."
+:::
+
 ::: sinal
 nome: Manobra de Fukuda
 descricao: |
@@ -431,6 +390,11 @@ texto: |
   As causas de lesão do hipoglosso são praticamente as mesmas já citadas para o IX, o X e o XI, o que faz sentido anatômico: são nervos vizinhos na saída do crânio.
 :::
 
+::: ilustracao
+imagem: fig-45-3
+legenda: "Os dois músculos do décimo primeiro. No segundo teste, olhe o pescoço: ele vira o rosto para um lado, e a corda que salta é a do outro."
+:::
+
 ::: sinal
 nome: Desvio da língua na protrusão
 descricao: |
@@ -441,6 +405,11 @@ causas:
   - "Acidente vascular hemisférico (desvio para o lado hemiparético)"
   - "Síndrome bulbar medial (desvio oposto à hemiparesia)"
   - "Câncer metastático de base de crânio e traumatismo ou cirurgia cervical (nervo periférico)"
+:::
+
+::: ilustracao
+imagem: fig-45-2
+legenda: "Os dois desvios, na mesma boca. A úvula é puxada para o lado bom. A língua é empurrada para o lado fraco."
 :::
 
 ::: secao

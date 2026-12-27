@@ -140,6 +140,11 @@ texto: |
   As duas cobrem a mesma superfície. **Escolha uma e não mude**, porque a segurança do interrogatório vem da repetição da ordem, não da elegância da classificação.
 :::
 
+::: ilustracao
+imagem: fig-03-1
+legenda: "Os dois jeitos de organizar, na mesma figura: de cima para baixo, os segmentos; nos nomes, os sistemas. Escolha um e repita sempre na mesma ordem."
+:::
+
 ::: tabela
 titulo: Roteiro de varredura por segmento e sistema
 colunas:

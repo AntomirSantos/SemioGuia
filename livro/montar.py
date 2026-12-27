@@ -79,23 +79,12 @@ def colorir(nome: str, v: str) -> str:
 
 
 def exportar_figuras():
-    """Figura k do tópico vira gerado/fig/<slug-do-topico>-<k>.svg."""
+    """Leva as figuras para gerado/fig/, na nitidez do papel. O app usa as mesmas (ver para-o-app.py)."""
     os.makedirs(os.path.join(GER, 'fig'), exist_ok=True)
-    nomes = set()
-    for _, _, t in topicos():
-        slug, k = t['id'].split('/')[-1], 0
-        for b in t['blocos']:
-            if b['tipo'] != 'ilustracao':
-                continue
-            k += 1
-            nome = f'{slug}-{k}'
-            open(os.path.join(GER, 'fig', nome + '.svg'), 'w', encoding='utf-8').write(colorir(nome, b['svg']))
-            nomes.add(nome)
-    fs = glob.glob(os.path.join(AQUI, 'figuras/*.svg'))  # as do livro, já coloridas, tomam o lugar das do app
+    fs = glob.glob(os.path.join(AQUI, 'figuras/*.svg'))
     with ProcessPoolExecutor(4) as ex:
         list(ex.map(poe_figura, fs, chunksize=8))
-    nomes |= {os.path.basename(f)[:-4] for f in fs}
-    return len(nomes)
+    return len(fs)
 
 
 def poe_figura(orig):

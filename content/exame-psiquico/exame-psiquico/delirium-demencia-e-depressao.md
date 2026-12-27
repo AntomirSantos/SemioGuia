@@ -76,32 +76,8 @@ texto: |
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 250" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <!-- tres paineis, um por sindrome; cada eixo do tempo tem a sua propria escala -->
-    <g stroke="currentColor" stroke-width="1" fill="none">
-      <path d="M 55 70 L 305 70" />
-      <path d="M 55 70 L 55 32" />
-      <path d="M 55 150 L 305 150" />
-      <path d="M 55 150 L 55 112" />
-      <path d="M 55 230 L 305 230" />
-      <path d="M 55 230 L 55 192" />
-    </g>
-    <g stroke="currentColor" stroke-width="2" fill="none">
-      <path id="anima-1" d="M 55 70 L 62 40 L 72 52 L 82 38 L 92 54 L 102 40 L 112 55 L 122 38 L 132 52 L 142 40 L 152 55 L 162 38 L 172 52 L 182 40 L 192 55 L 202 38 L 212 52 L 222 40 L 232 55 L 242 38 L 252 52 L 262 40 L 272 55 L 282 38 L 292 52 L 300 44" />
-      <path id="anima-3" d="M 55 228 C 130 224, 210 206, 300 186" />
-      <path id="anima-2" d="M 55 148 C 95 146, 115 130, 140 120 C 165 110, 190 108, 215 108 L 300 108" />
-    </g>
-    <g font-family="sans-serif" font-size="11" fill="currentColor" stroke="none">
-      <text x="57" y="30">delirium</text>
-      <text x="57" y="110">depressão</text>
-      <text x="57" y="190">demência</text>
-      <text x="180" y="84" text-anchor="middle">horas a dias, e flutua</text>
-      <text x="180" y="164" text-anchor="middle">semanas</text>
-      <text x="180" y="244" text-anchor="middle">meses a anos</text>
-    </g>
-  </svg>
-legenda: "O eixo da instalação, uma curva por síndrome: o delirium é agudo, em horas a dias, e flutua ao longo do dia; a depressão instala-se em semanas; a demência é crônica e progressiva, em meses a anos."
+imagem: delirium-demencia-e-depressao-1
+legenda: "A altura é a intensidade do quadro. Compare a pressa de cada curva: o delirium sobe em horas e oscila, a depressão sobe em semanas, a demência sobe devagar, por anos."
 :::
 
 ::: perola
@@ -162,6 +138,11 @@ texto: |
   Os números que calibram a suspeita: o delirium acomete **10 a 20% dos idosos hospitalizados** por problemas clínicos e chega a **50% no pós-operatório de fratura do colo do fêmur**. É, ao mesmo tempo, **frequentemente não diagnosticado**, isso já se afirma na abertura do tema. A conta não fecha por acaso: o subtipo que domina a estatística do esquecimento é o hipoativo, dono de um bloco adiante.
 
   Duas fisionomias, um diagnóstico: os dois tipos clínicos, **com agitação** e **com apatia e prostração**, correspondem à classificação em hiperativo, hipoativo e misto que o capítulo neurológico já carrega. O diagnóstico instrumental é o **CAM**, remetido ao tópico de escalas: início agudo e flutuante, desatenção, e pensamento desorganizado ou nível de consciência alterado.
+:::
+
+::: ilustracao
+imagem: fig-52-1
+legenda: "As duas formas do delirium. O agitado chama a atenção de todos. No hipoativo, olhe a bandeja intocada: ninguém reclamou, nem ela."
 :::
 
 ::: pense

@@ -121,52 +121,8 @@ texto: |
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <!-- a ordem do exame que se curva ao choro, tres tempos -->
-    <rect x="10" y="34" width="94" height="112" rx="8" stroke-width="1.5" />
-    <rect x="118" y="34" width="84" height="112" rx="8" stroke-width="1.5" />
-    <rect x="216" y="34" width="94" height="112" rx="8" stroke-width="1.5" />
-    <g stroke="currentColor" stroke-width="2" fill="none">
-      <path d="M 106 90 L 115 90" />
-      <path d="M 111 86 L 116 90 L 111 94" />
-      <path d="M 204 90 L 213 90" />
-      <path d="M 209 86 L 214 90 L 209 94" />
-      <path d="M 10 168 L 302 168" stroke-width="1" />
-      <path d="M 297 164 L 304 168 L 297 172" stroke-width="1" />
-    </g>
-    <g stroke="currentColor" stroke-width="1.5" fill="currentColor" fill-opacity="0.12">
-      <circle cx="57" cy="24" r="9" />
-      <circle cx="160" cy="24" r="9" />
-      <circle cx="263" cy="24" r="9" />
-    </g>
-    <g font-family="sans-serif" font-size="11" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="57" y="28">1</text>
-      <text x="160" y="28">2</text>
-      <text x="263" y="28">3</text>
-      <text x="57" y="54">o que o choro</text>
-      <text x="57" y="67">estraga</text>
-      <text x="160" y="54">o restante,</text>
-      <text x="160" y="67">por inteiro</text>
-      <text x="263" y="54">o temido ou</text>
-      <text x="263" y="67">doloroso</text>
-      <text x="156" y="184">a consulta</text>
-    </g>
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="57" y="88">ausculta cardíaca</text>
-      <text x="57" y="101">FR e FC</text>
-      <text x="57" y="114">tensão do abdome</text>
-      <text x="57" y="127">fontanelas</text>
-      <text x="57" y="140">pressão arterial</text>
-      <text x="160" y="94">todos os</text>
-      <text x="160" y="107">sistemas, no</text>
-      <text x="160" y="120">melhor momento</text>
-      <text x="263" y="94">por último</text>
-      <text x="263" y="107">e sempre</text>
-      <text x="263" y="120">anunciado</text>
-    </g>
-  </svg>
-legenda: "A ordem que se curva ao choro: com a criança ainda calma, primeiro o que o choro estraga; os procedimentos temidos ou dolorosos ficam para o fim, previamente informados."
+imagem: abordagem-e-anamnese-da-crianca-1
+legenda: "O sorvete é a calma da criança, e ela derrete. O que o choro estraga vem primeiro. O que incomoda vem por último."
 :::
 
 ::: manobra
@@ -184,6 +140,11 @@ passos:
   - "Deixe o desagradável para o fim, anuncie antes o que vai fazer e conclua o exame completo, sem suprimir etapa por vontade dos pais ou da criança."
 observar: |
   Há respaldo de literatura ao "olho clínico" da porta: na revisão sistemática de Van den Bruel et al. (2010), a impressão inicial do estado geral, o instinto clínico sobre a gravidade, foi um dos alertas vermelhos mais importantes para prever evolução grave em crianças. A observação do primeiro minuto não é preâmbulo do exame; é exame.
+:::
+
+::: ilustracao
+imagem: fig-53-1
+legenda: "Olhe a altura dos olhos: o médico está sentado, e o bebê não saiu do colo. Calmo, ele deixa ouvir o coração. O que incomoda fica para o fim."
 :::
 
 ::: checklist

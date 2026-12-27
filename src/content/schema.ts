@@ -86,10 +86,8 @@ export const blocoSchema = z.discriminatedUnion('tipo', [
   z.object({ tipo: z.literal('quiz'), perguntas: z.array(quizPerguntaSchema).min(1), ...nivelCommon }),
   z.object({ tipo: z.literal('secao'), titulo: z.string().min(1), ...nivelCommon }),
   z.object({ tipo: z.literal('entendimento'), titulo: z.string().optional(), texto: z.string().min(1), ...nivelCommon }),
-  z.object({ tipo: z.literal('ilustracao'), svg: z.string().min(20), legenda: z.string().min(1), ...nivelCommon }).refine((obj) => obj.svg.includes('<svg'), {
-    message: 'svg deve conter "<svg"',
-    path: ['svg'],
-  }),
+  // `imagem` é o nome da figura em assets/ilustracoes/ (gerada por livro/para-o-app.py).
+  z.object({ tipo: z.literal('ilustracao'), imagem: z.string().regex(/^[a-z0-9-]+$/), legenda: z.string().min(1), ...nivelCommon }),
 ]);
 
 export const topicoSchema = z.object({

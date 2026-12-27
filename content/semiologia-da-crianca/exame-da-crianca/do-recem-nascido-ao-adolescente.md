@@ -95,6 +95,11 @@ texto: |
   Nada disso se improvisa depois: é no primeiro exame que essas perguntas têm resposta fácil, e é por isso que a obra o chama de fundamental.
 :::
 
+::: ilustracao
+imagem: fig-55-2
+legenda: "O coto cortado, visto de frente. Conte os furos: um grande, de parede fina, e dois pequenos, de parede grossa."
+:::
+
 ::: conceito
 titulo: "Coração, pulmões e abdome: as referências que migram"
 texto: |
@@ -112,6 +117,11 @@ linhas:
   - ["Recém-nascido", "Lateralmente à linha hemiclavicular esquerda, no 3º espaço intercostal esquerdo"]
   - ["Lactente", "Intersecção da linha hemiclavicular esquerda com o 4º espaço intercostal esquerdo"]
   - ["Pré-escolar e escolar", "Medialmente à linha hemiclavicular esquerda, no 5º espaço intercostal esquerdo"]
+:::
+
+::: ilustracao
+imagem: fig-55-3
+legenda: "Siga o círculo vermelho de um tórax para o outro. Ele desce um espaço de cada vez e vai para dentro da linha."
 :::
 
 ::: conceito
@@ -146,6 +156,11 @@ significado: |
 causas:
   - "Ausente ou pobre no recém-nascido: avaliar o conjunto neurológico (tônus, postura, demais reflexos primitivos)"
   - "Ausente após os 5 a 6 meses: involução fisiológica esperada"
+:::
+
+::: ilustracao
+imagem: fig-55-1
+legenda: "Três reflexos de fábrica. Olhe os braços, a mão e os pés. O que se cobra deles é o prazo: estão lá ao nascer e vão embora."
 :::
 
 ::: perola
@@ -201,6 +216,11 @@ texto: |
   O restante do exame da criança que anda e fala é o exame que este guia inteiro ensina, com as réguas etárias do tópico anterior e a paciência do primeiro.
 :::
 
+::: ilustracao
+imagem: fig-54-3
+legenda: "A moleira é um vão entre os ossos, que ainda não se soldaram. Palpe com o bebê sentado e calmo. Funda, falta água. Cheia demais, a pressão está alta lá dentro."
+:::
+
 ::: pense
 pergunta: |
   Do lactente ao escolar, quanto muda a propedêutica geral, cardiorrespiratória e abdominal em relação ao adulto?
@@ -225,53 +245,8 @@ texto: |
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 208" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="10" y="13">Linha do tempo da puberdade: idades em anos</text>
-    </g>
-    <path d="M 36 168.0 L 308 168.0" stroke-width="1.4" />
-    <path d="M 302 164.0 L 308 168.0 L 302 172.0" stroke-width="1.2" />
-    <path d="M 36 168.0 L 36 172.0 M 68.5 168.0 L 68.5 172.0 M 101 168.0 L 101 172.0 M 133.5 168.0 L 133.5 172.0 M 166 168.0 L 166 172.0 M 198.5 168.0 L 198.5 172.0 M 231 168.0 L 231 172.0 M 263.5 168.0 L 263.5 172.0 M 296 168.0 L 296 172.0" stroke-width="1" />
-    <g font-family="sans-serif" font-size="7" fill="currentColor" stroke="none">
-      <text x="36" y="181.0" text-anchor="middle">8</text>
-      <text x="68.5" y="181.0" text-anchor="middle">9</text>
-      <text x="101" y="181.0" text-anchor="middle">10</text>
-      <text x="133.5" y="181.0" text-anchor="middle">11</text>
-      <text x="166" y="181.0" text-anchor="middle">12</text>
-      <text x="198.5" y="181.0" text-anchor="middle">13</text>
-      <text x="231" y="181.0" text-anchor="middle">14</text>
-      <text x="263.5" y="181.0" text-anchor="middle">15</text>
-      <text x="296" y="181.0" text-anchor="middle">16</text>
-    </g>
-    <g font-family="sans-serif" font-size="8" fill="currentColor" stroke="none">
-      <text x="10" y="40">Meninas</text>
-      <text x="10" y="108">Meninos</text>
-    </g>
-    <path d="M 36 60.0 L 198.5 60.0" stroke-width="3" />
-    <circle cx="91.25" cy="60.0" r="3.5" fill="currentColor" stroke="none" />
-    <path d="M 68.5 84.0 L 296 84.0" stroke-width="1.2" stroke-dasharray="4 3" />
-    <circle cx="172.5" cy="84.0" r="3.5" fill="currentColor" stroke="none" />
-    <path d="M 68.5 122.0 L 231 122.0" stroke-width="3" />
-    <circle cx="130.25" cy="122.0" r="3.5" fill="currentColor" stroke="none" />
-    <path d="M 162.75 146.0 L 247.25 146.0" stroke-width="1" stroke-dasharray="1.5 3.5" />
-    <circle cx="162.75" cy="146.0" r="3" fill="currentColor" stroke="none" />
-    <circle cx="195.25" cy="146.0" r="3" fill="currentColor" stroke="none" />
-    <circle cx="247.25" cy="146.0" r="3" fill="currentColor" stroke="none" />
-    <g font-family="sans-serif" font-size="7" fill="currentColor" stroke="none">
-      <text x="36" y="54.0">broto mamário · janela 8 a 13 (média 9,7)</text>
-      <text x="68.5" y="78.0">menarca · 9 a 16 (média 12,2)</text>
-      <text x="68.5" y="116.0">aumento testicular · janela 9 a 14 (média 10,9)</text>
-      <text x="162.75" y="140.0" text-anchor="middle">pelos pubianos</text>
-      <text x="195.25" y="158.0" text-anchor="middle">axilares</text>
-      <text x="247.25" y="140.0" text-anchor="middle">faciais</text>
-    </g>
-    <g font-family="sans-serif" font-size="7" fill="currentColor" stroke="none">
-      <text x="10" y="195">barra · janela normal de início (antes: puberdade precoce; depois: atrasada)</text>
-      <text x="10" y="204">círculo · idade média do evento, pela referência principal</text>
-    </g>
-  </svg>
-legenda: "Esquema conceitual da sequência puberal, com as janelas e médias de referência em eixo etário linear. Nas meninas, a barra cheia é a janela normal de início do broto mamário (8 a 13 anos; média 9,7) e a linha tracejada o intervalo possível da menarca (9 a 16; média 12,2). Nos meninos, a barra é a janela do aumento testicular (9 a 14; média 10,9) e os três círculos marcam as idades médias dos pelos pubianos (11,9), axilares (12,9) e faciais (14,5). Início antes da janela caracteriza puberdade precoce; depois dela, atrasada. A mesma referência, em outra seção, dá 9,5 a 13,5 anos para o marco testicular: divergência registrada no texto."
+imagem: do-recem-nascido-ao-adolescente-1
+legenda: "A barra verde é a janela do primeiro sinal: telarca, o broto da mama, na menina; aumento do testículo no menino. Fora dela, investigue. Os pontos amarelos são médias, e não prazos."
 :::
 
 ::: conceito

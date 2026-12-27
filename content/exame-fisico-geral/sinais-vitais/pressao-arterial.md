@@ -72,62 +72,8 @@ titulo: Como aferir
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <!-- chao -->
-    <path d="M 14 190 L 300 190" stroke="currentColor" stroke-width="1.5" />
-    <!-- cadeira -->
-    <g stroke="currentColor" stroke-width="1.5" fill="none">
-      <path d="M 50 154 L 124 154" />
-      <path d="M 54 154 L 54 76" />
-      <path d="M 56 154 L 56 190" />
-    </g>
-    <!-- mesa de apoio -->
-    <g stroke="currentColor" stroke-width="1.5" fill="none">
-      <path d="M 140 104 L 296 104" />
-      <path d="M 140 109 L 296 109" />
-      <path d="M 284 109 L 284 190" />
-    </g>
-    <!-- paciente sentado, de perfil -->
-    <g stroke="currentColor" stroke-width="2" fill="none">
-      <circle cx="72" cy="40" r="13" />
-      <path d="M 67 51 L 66 62" />
-      <path d="M 79 50 L 82 62" />
-      <path d="M 82 62 C 89 64, 92 72, 92 88 C 93 108, 92 120, 92 132 C 106 129, 122 130, 134 133 C 139 137, 139 146, 134 150 L 74 152 C 64 152, 60 144, 62 134 C 60 104, 60 72, 66 62" />
-      <path d="M 137 146 L 140 184" />
-      <path d="M 128 152 L 131 184" />
-      <path d="M 131 184 L 130 190 L 154 190 C 159 190, 159 183, 152 183 L 140 184" />
-    </g>
-    <!-- coracao: referencia de altura -->
-    <path d="M 76 95 C 67 88, 67 81, 72 81 C 74.5 81, 76 83, 76 84.5 C 76 83, 77.5 81, 80 81 C 85 81, 85 88, 76 95 Z" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.5" />
-    <!-- braco apoiado na mesa, cotovelo levemente fletido; o contorno e interrompido sob o manguito -->
-    <g stroke="currentColor" stroke-width="2" fill="none">
-      <path d="M 92 74 L 105 79" />
-      <path d="M 124 86 L 135 90" />
-      <path d="M 92 87 L 101 90" />
-      <path d="M 120 97 L 131 102" />
-      <path d="M 135 90 L 176 90" />
-      <path d="M 131 102 L 176 102" />
-      <path d="M 176 90 L 187 90 A 6 6 0 0 1 187 102 L 176 102" />
-    </g>
-    <!-- manguito: faixa que envolve a circunferencia do braco -->
-    <g stroke="currentColor" fill="none">
-      <path d="M 107 76 L 124 83 Q 126 93 118 100 L 101 93 Q 99 83 107 76 Z" stroke-width="2" />
-      <path d="M 112 78 L 113 73 L 120 76 L 118 81" stroke-width="1.5" />
-      <path d="M 112 98 C 112 101, 111 104, 111 107" stroke-width="2" />
-      <path d="M 111 107 C 105 108, 101 113, 103 118 C 105 122, 112 122, 114 116 C 115 112, 114 108, 111 107 Z" stroke-width="2" />
-    </g>
-    <!-- estetoscopio na fossa cubital -->
-    <g stroke="currentColor" fill="none">
-      <circle cx="146" cy="96" r="6" stroke-width="2" />
-      <circle cx="146" cy="96" r="2.5" stroke-width="1.5" />
-      <path d="M 150 92 C 146 72, 152 40, 168 0" stroke-width="1.5" />
-    </g>
-    <!-- linha da altura do coracao -->
-    <path d="M 85 88 L 296 88" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4" fill="none" />
-    <text x="200" y="81" font-family="sans-serif" font-size="11" fill="currentColor" stroke="none">altura do coração</text>
-  </svg>
-legenda: "Paciente sentado, braço apoiado na altura do coração e estetoscópio na fossa cubital."
+imagem: pressao-arterial-1
+legenda: "Três detalhes decidem o número: braço apoiado, manguito na altura do coração e estetoscópio na fossa cubital, a dobra do cotovelo, fora do manguito."
 :::
 
 ::: manobra
@@ -153,55 +99,13 @@ observar: |
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <!-- eixo de pressao, descendo -->
-    <g stroke="currentColor" stroke-width="2" fill="none">
-      <path d="M 46 22 L 46 190" />
-      <path d="M 39 181 L 46 190 L 53 181" />
-    </g>
-    <text transform="rotate(-90 20 106)" x="20" y="106" text-anchor="middle" font-family="sans-serif" font-size="11" fill="currentColor" stroke="none">pressão do manguito</text>
-    <text x="169" y="17" text-anchor="middle" font-family="sans-serif" font-size="10" fill="currentColor" stroke="none">sons de Korotkoff</text>
-    <!-- quadro das fases -->
-    <g stroke="currentColor" stroke-width="1.5" fill="none">
-      <path d="M 68 24 L 246 24" />
-      <path d="M 68 186 L 246 186" />
-      <path d="M 68 24 L 68 186" />
-      <path d="M 246 24 L 246 186" />
-      <path d="M 68 74 L 246 74" />
-      <path d="M 68 102 L 246 102" />
-      <path d="M 68 130 L 246 130" />
-    </g>
-    <!-- numerais das fases -->
-    <g font-family="sans-serif" font-size="12" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="84" y="64">I</text>
-      <text x="84" y="92">II</text>
-      <text x="84" y="120">III</text>
-      <text x="84" y="148">IV</text>
-      <text x="84" y="176">V</text>
-    </g>
-    <!-- traçado dos sons -->
-    <g stroke="currentColor" stroke-width="2" fill="none">
-      <path d="M 100 35 L 238 35" />
-      <path d="M 100 60 L 114 60 L 118 51 L 122 60 L 142 60 L 146 51 L 150 60 L 170 60 L 174 51 L 178 60 L 198 60 L 202 51 L 206 60 L 226 60 L 230 51 L 234 60 L 238 60" />
-      <path d="M 100 88 L 112 88 L 116 80 L 120 88 l 4 -3 l 4 3 l 4 -3 l 4 3 L 144 88 L 148 80 L 152 88 l 4 -3 l 4 3 l 4 -3 l 4 3 L 176 88 L 180 80 L 184 88 l 4 -3 l 4 3 l 4 -3 l 4 3 L 208 88 L 212 80 L 216 88 l 4 -3 l 4 3 l 4 -3 l 4 3 L 238 88" />
-      <path d="M 100 116 L 114 116 L 118 103 L 122 116 L 142 116 L 146 103 L 150 116 L 170 116 L 174 103 L 178 116 L 198 116 L 202 103 L 206 116 L 226 116 L 230 103 L 234 116 L 238 116" />
-      <path d="M 100 144 L 112 144 Q 118 136 124 144 L 140 144 Q 146 136 152 144 L 168 144 Q 174 136 180 144 L 196 144 Q 202 136 208 144 L 224 144 Q 230 136 236 144 L 238 144" />
-      <path d="M 100 172 L 238 172" />
-    </g>
-    <!-- leituras -->
-    <g stroke="currentColor" fill="none">
-      <path d="M 46 46 L 286 46" stroke-width="1.5" stroke-dasharray="5 4" />
-      <path d="M 46 158 L 286 158" stroke-width="1.5" stroke-dasharray="5 4" />
-      <path d="M 40 46 L 52 46" stroke-width="2" />
-      <path d="M 40 158 L 52 158" stroke-width="2" />
-    </g>
-    <g font-family="sans-serif" font-size="12" fill="currentColor" stroke="none">
-      <text x="290" y="50">PAS</text>
-      <text x="290" y="162">PAD</text>
-    </g>
-  </svg>
-legenda: "As cinco fases de Korotkoff. A PAS é lida na fase I e a PAD, na fase V."
+imagem: fig-05-3
+legenda: "Olhe a proporção entre a faixa e o braço. O manguito estreito não aperta bem a artéria. Você precisa de mais pressão para fechá-la, e o número sai alto."
+:::
+
+::: ilustracao
+imagem: pressao-arterial-2
+legenda: "As cinco fases. A máxima é o primeiro som (fase I). A mínima é o silêncio (fase V). As fases do meio só confirmam que você está no caminho."
 :::
 
 ::: conceito
@@ -215,6 +119,12 @@ texto: |
   - **V**: silêncio. É a PAD.
 
   Se os sons persistirem até zero, use a fase IV como diastólica e registre os três números, por exemplo, 150 × 70 × 0 mmHg. Isso é comum em gestantes, anemia grave e estados hipercinéticos.
+:::
+
+::: ilustracao
+imagem: fig-05-2
+legenda: "O braço por dentro. O som não é do coração: é do sangue que passa apertado. Com a artéria fechada ou toda aberta, há silêncio."
+nivel: avancado
 :::
 
 ::: conceito
@@ -298,6 +208,12 @@ texto: |
   Quem não o ultrapassa registra sistólica falsamente baixa ou diastólica falsamente alta.
 :::
 
+::: ilustracao
+imagem: fig-05-4
+legenda: "Primeiro os dedos, depois o estetoscópio. O pulso some quando o manguito fecha a artéria e volta quando o sangue passa. Anote esse número. Depois, insufle 20 a 30 mmHg acima dele."
+nivel: avancado
+:::
+
 ::: conceito
 titulo: Hipotensão ortostática no idoso
 texto: |
@@ -313,6 +229,11 @@ significado: |
 causas:
   - "Hipovolemia e efeito de fármacos anti-hipertensivos"
   - "Disautonomia do idoso"
+:::
+
+::: ilustracao
+imagem: fig-05-5
+legenda: "Ao levantar, o sangue desce. Repare nas veias das pernas: o que fica parado ali falta no coração, e a pressão cai."
 :::
 
 ::: conceito

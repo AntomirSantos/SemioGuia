@@ -126,52 +126,8 @@ itens:
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <!-- contorno da parede abdominal -->
-    <path d="M 100 26 C 89 38, 71 56, 45 68 L 47 130 C 49 148, 57 166, 79 176 L 121 176 C 143 166, 151 148, 153 130 L 155 68 C 129 56, 111 38, 100 26 Z" />
-    <!-- bordas externas dos músculos retos -->
-    <path d="M 80 40 L 84 168" stroke-width="1" stroke-dasharray="4 4" />
-    <path d="M 120 40 L 116 168" stroke-width="1" stroke-dasharray="4 4" />
-    <!-- cicatriz umbilical -->
-    <circle cx="100" cy="100" r="3.5" stroke-width="1.4" />
-    <!-- espinhas ilíacas anterossuperiores -->
-    <circle cx="60" cy="142" r="2.5" stroke-width="1.4" />
-    <circle cx="140" cy="142" r="2.5" stroke-width="1.4" />
-    <!-- linha espinha ilíaca direita - umbigo, com o ponto de McBurney no terço externo -->
-    <path d="M 60 142 L 100 100" stroke-width="1.1" stroke-dasharray="4 3" />
-    <circle cx="73" cy="128" r="4" stroke-width="1.6" />
-    <!-- ponto cístico: ângulo do rebordo costal com a borda do reto -->
-    <circle cx="79" cy="52" r="4" stroke-width="1.6" />
-    <!-- Rovsing: pressão na fossa ilíaca esquerda, dor na direita -->
-    <circle cx="128" cy="127" r="4" stroke-width="1.6" />
-    <path d="M 121 127 L 92 127" stroke-width="1.2" />
-    <path d="M 99 123 L 91 127 L 99 131" stroke-width="1.2" />
-    <!-- números -->
-    <g font-family="sans-serif" font-size="10" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="91" y="49">1</text>
-      <text x="62" y="118">2</text>
-      <text x="140" y="118">3</text>
-      <text x="72" y="150">4</text>
-    </g>
-    <!-- legenda -->
-    <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none">
-      <text x="176" y="46">1 ponto cístico</text>
-      <text x="184" y="59">sinal de Murphy</text>
-      <text x="176" y="80">2 ponto de McBurney</text>
-      <text x="184" y="93">terço externo da linha</text>
-      <text x="176" y="114">3 fossa ilíaca esquerda</text>
-      <text x="184" y="127">sinal de Rovsing</text>
-      <text x="176" y="148">4 espinha ilíaca</text>
-      <text x="184" y="161">anterossuperior</text>
-    </g>
-    <!-- lado do paciente -->
-    <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="62" y="192">direita do paciente</text>
-      <text x="140" y="192">esquerda</text>
-    </g>
-  </svg>
-legenda: "Os endereços dos sinais dirigidos. A seta indica o raciocínio do sinal de Rovsing: comprime-se de um lado e pergunta-se pela dor do outro."
+imagem: abdome-agudo-e-sinais-peritoneais-1
+legenda: "Os endereços dos sinais. Siga a seta do sinal de Rovsing: a mão aperta de um lado, e a dor responde do outro."
 :::
 
 ::: secao
@@ -233,6 +189,11 @@ passos:
   - "Considere positivo apenas quando houver nítida exacerbação da dor no momento da descompressão."
 observar: |
   Muitos cirurgiões experientes desencorajam essa manobra, qualificando-a de desnecessária, cruel, ou como uma maneira popular e pouco gentil de enfatizar o que a palpação suave já deixou óbvio. O sentido dessa crítica está nos números: a descompressão dolorosa acrescenta pouco ao que a palpação cuidadosa já informou. Use-a quando o resultado ainda puder mudar a conduta, e não como item automático de roteiro.
+:::
+
+::: ilustracao
+imagem: fig-27-1
+legenda: "O que dói é a volta. Enquanto a mão afunda, o peritônio desce junto, devagar. Quando ela sai de uma vez, ele é puxado de repente."
 :::
 
 ::: conceito
@@ -317,6 +278,11 @@ observar: |
   Os dois sinais têm desempenhos diferentes, e isso importa na hora de escolher o que pesquisar. O sinal do psoas eleva modestamente a probabilidade de apendicite (razão de verossimilhança 2,0), enquanto o sinal do obturador, nos estudos disponíveis, não se mostrou útil. Ausentes, nenhum dos dois reduz a probabilidade.
 :::
 
+::: ilustracao
+imagem: fig-27-3
+legenda: "Nos dois testes, você estica um músculo vizinho do apêndice. Para o psoas, a perna vai para trás. Para o obturador, a coxa gira para dentro."
+:::
+
 ::: secao
 titulo: Vesícula e loja renal
 :::
@@ -329,6 +295,11 @@ causas:
   - "Colecistite aguda, com ou sem cálculo"
   - "Colelitíase e colecistite crônica, em que o sinal aparece com frequência ainda que a vesícula não seja palpável"
   - "Abscesso hepático piogênico: em que a presença do sinal aumenta a probabilidade de sepse associada às vias biliares"
+:::
+
+::: ilustracao
+imagem: fig-27-4
+legenda: "O polegar fica parado. Quem vem até ele, na inspiração, é a vesícula. O sinal está no fôlego: ela para de inspirar no meio."
 :::
 
 ::: conceito
@@ -368,6 +339,11 @@ causas:
   - "Pielonefrite aguda"
   - "Litíase renal com cólica nefrética"
   - "Contratura muscular lombar (falso-positivo)"
+:::
+
+::: ilustracao
+imagem: fig-27-5
+legenda: "O alvo é pequeno: o ângulo entre a última costela e a coluna. O rim está logo atrás dele."
 :::
 
 ::: secao

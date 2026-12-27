@@ -263,71 +263,6 @@ texto: |
   A segunda: **mudança lenta não é percebida por quem convive**. Diante da suspeita de uma fácies adquirida, pergunte se o paciente ou os acompanhantes notaram alteração no rosto nos últimos meses ou anos, peça para ver uma fotografia antiga de documento e, se possível, olhe pais, irmãos e filhos: um traço familiar não é achado de doença.
 :::
 
-::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="160" y="14">quatro fácies em esquema</text>
-    </g>
-    <!-- A: atípica -->
-    <ellipse cx="46" cy="72" rx="27" ry="35" stroke-width="2" />
-    <g stroke-width="1.4">
-      <path d="M 30 63 C 34 59, 40 59, 44 63" />
-      <path d="M 48 63 C 52 59, 58 59, 62 63" />
-      <circle cx="37" cy="65" r="2.2" />
-      <circle cx="55" cy="65" r="2.2" />
-      <path d="M 46 70 L 44 84 L 49 84" />
-      <path d="M 36 94 C 42 97, 50 97, 56 94" />
-    </g>
-    <!-- B: hipocrática -->
-    <path d="M 126 38 C 143 38, 152 54, 150 76 C 148 96, 138 108, 126 108 C 114 108, 104 96, 102 76 C 100 54, 109 38, 126 38 Z" stroke-width="2" />
-    <g stroke-width="1.4">
-      <path d="M 110 62 C 114 66, 120 67, 124 64" />
-      <path d="M 128 64 C 132 67, 138 66, 142 62" />
-      <circle cx="117" cy="66" r="1.6" />
-      <circle cx="135" cy="66" r="1.6" />
-      <path d="M 126 70 L 125 85 L 128 85" />
-      <path d="M 117 95 L 135 95" />
-    </g>
-    <!-- C: cushingoide -->
-    <circle cx="206" cy="72" r="35" stroke-width="2" />
-    <g stroke-width="1.4">
-      <path d="M 188 63 C 192 60, 198 60, 202 63" />
-      <path d="M 210 63 C 214 60, 220 60, 224 63" />
-      <circle cx="195" cy="66" r="2.2" />
-      <circle cx="217" cy="66" r="2.2" />
-      <path d="M 206 71 L 204 83 L 209 83" />
-      <path d="M 195 93 C 201 97, 211 97, 217 93" />
-    </g>
-    <!-- D: basedowiana -->
-    <path d="M 286 38 C 302 38, 310 54, 308 76 C 306 96, 297 108, 286 108 C 275 108, 266 96, 264 76 C 262 54, 270 38, 286 38 Z" stroke-width="2" />
-    <g stroke-width="1.4">
-      <circle cx="277" cy="65" r="5" />
-      <circle cx="295" cy="65" r="5" />
-      <circle cx="277" cy="65" r="2" />
-      <circle cx="295" cy="65" r="2" />
-      <path d="M 269 57 C 273 54, 281 54, 285 57" />
-      <path d="M 287 57 C 291 54, 299 54, 303 57" />
-      <path d="M 286 72 L 285 85 L 288 85" />
-      <path d="M 277 95 C 282 98, 290 98, 295 95" />
-    </g>
-    <!-- rótulos -->
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="46" y="126">A</text>
-      <text x="126" y="126">B</text>
-      <text x="206" y="126">C</text>
-      <text x="286" y="126">D</text>
-    </g>
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="14" y="146">A atípica: nenhum padrão reconhecível</text>
-      <text x="14" y="160">B hipocrática: olhos fundos, nariz afilado, lábios finos</text>
-      <text x="14" y="174">C cushingoide: rosto arredondado, traços atenuados</text>
-      <text x="14" y="188">D basedowiana: olhos salientes, fenda palpebral aberta</text>
-    </g>
-  </svg>
-legenda: "Esquemas propositalmente simplificados: o que identifica cada fácies é a combinação dos traços, não um detalhe isolado. Diante de traços que não formam padrão, registre fácies atípica."
-:::
-
 ::: tabela
 titulo: Fácies típicas
 colunas:
@@ -432,6 +367,11 @@ causas:
   - "Parkinsonismos de outras causas"
 :::
 
+::: ilustracao
+imagem: fig-08-2
+legenda: "Olhe o que aconteceu com os traços. Na cushingoide, somem na lua cheia. Na acromegálica, crescem. Na parkinsoniana, param. Na esclerodérmica, ficam presos na pele dura."
+:::
+
 ::: sinal
 nome: Fácies adenoidiana
 descricao: |
@@ -450,6 +390,11 @@ significado: |
   É a fácies da **hanseníase virchowiana**. A **queda dos supercílios** e os nódulos de predomínio frontal são os traços que a separam de outras faces infiltradas.
 causas:
   - "Hanseníase virchowiana"
+:::
+
+::: ilustracao
+imagem: fig-08-3
+legenda: "Três rostos, três detalhes: as sobrancelhas que caem na leonina, a boca sempre entreaberta na adenoidiana e os cantos da boca caídos na de depressão."
 :::
 
 ::: sinal
@@ -473,6 +418,11 @@ significado: |
 causas:
   - "Doenças graves em fase avançada"
   - "Estados agônicos"
+:::
+
+::: ilustracao
+imagem: fig-08-1
+legenda: "Nos dois rostos de cima, olhe os olhos: fundos na hipocrática, inchados na renal. Os dois de baixo são opostos: hormônio da tireoide de mais e de menos."
 :::
 
 ::: conceito
@@ -558,6 +508,12 @@ texto: |
   - **Torcicolo e mão pêndula da paralisia radial**: atitudes involuntárias restritas a um segmento.
 :::
 
+::: ilustracao
+imagem: fig-08-4
+legenda: "Quatro posições com motivo. As três primeiras são escolha, porque aliviam. No opistótono não há escolha: ele é involuntário, e é urgência."
+nivel: avancado
+:::
+
 ::: conceito
 titulo: Postura de pé e curvaturas da coluna
 texto: |
@@ -598,6 +554,11 @@ linhas:
   - - "Longilíneo"
     - "Pescoço delgado e longo; tórax chato e afilado"
     - "Membros alongados que predominam nitidamente sobre o tronco; musculatura delgada, panículo adiposo pouco desenvolvido; tendência a estatura elevada"
+:::
+
+::: ilustracao
+imagem: fig-08-5
+legenda: "O mesmo coração em três corpos. Siga a inclinação dele: mais deitado no brevilíneo, mais em pé no longilíneo. O ictus muda de lugar junto."
 :::
 
 ::: perola

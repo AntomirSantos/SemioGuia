@@ -147,42 +147,8 @@ itens:
 :::
 
 ::: ilustracao
-svg: |
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g font-family="sans-serif" font-size="9" fill="currentColor" stroke="none">
-      <text x="10" y="14">Curvaturas no perfil e a inclinação anterior vista por trás</text>
-    </g>
-    <path d="M 104 28 L 104 166" stroke-width="1" stroke-dasharray="3 3" />
-    <path d="M 110 30 Q 95 48, 108 68 Q 128 94, 110 120 Q 97 142, 108 164" stroke-width="2" />
-    <path d="M 78 44 L 98 48" stroke-width="1" />
-    <path d="M 78 92 L 120 95" stroke-width="1" />
-    <path d="M 78 138 L 100 136" stroke-width="1" />
-    <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none" text-anchor="end">
-      <text x="74" y="42">lordose cervical</text>
-      <text x="74" y="90">cifose torácica</text>
-      <text x="74" y="136">lordose lombar</text>
-    </g>
-    <path d="M 212 95 L 262 95" stroke-width="0.9" stroke-dasharray="2 3" />
-    <path d="M 186 134 Q 212 126, 244 122 Q 256 120, 264 100 Q 270 90, 278 100 Q 288 112, 298 134" stroke-width="1.8" />
-    <path d="M 242 100 L 242 140" stroke-width="1" stroke-dasharray="3 3" />
-    <circle cx="242" cy="154" r="10" stroke-width="1.5" />
-    <path d="M 192 136 L 187 168" stroke-width="1.5" />
-    <path d="M 292 136 L 297 168" stroke-width="1.5" />
-    <path d="M 270 78 L 270 90" stroke-width="1" />
-    <path d="M 266 86 L 270 90 L 274 86" stroke-width="1" />
-    <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="270" y="72">gibosidade</text>
-      <text x="214" y="112">lado côncavo</text>
-    </g>
-    <g font-family="sans-serif" font-size="8.5" fill="currentColor" stroke="none" text-anchor="middle">
-      <text x="100" y="182">perfil, com fio de prumo</text>
-      <text x="242" y="182">inclinação anterior</text>
-    </g>
-    <g font-family="sans-serif" font-size="7.5" fill="currentColor" stroke="none">
-      <text x="10" y="196">A gibosidade fica na convexidade e só aparece com o tronco fletido.</text>
-    </g>
-  </svg>
-legenda: "Duas vistas que respondem a perguntas diferentes. No perfil, com o fio de prumo como linha de gravidade, avaliam-se as três curvaturas e a posição da pelve. Na inclinação anterior, vista por trás e tangencialmente, aparece a rotação dos corpos vertebrais e das costelas: a gibosidade, sempre do lado da convexidade. É essa manobra que separa a escoliose estruturada, que a flexão revela, da escoliose postural, que a flexão corrige."
+imagem: coluna-vertebral-1
+legenda: "À esquerda, as curvas de perfil. À direita, o teste de Adams: a coluna que roda levanta uma gibosidade, a corcova de um lado só."
 :::
 
 ::: secao
@@ -303,6 +269,11 @@ texto: |
   E há o teste que faz o contrário: o **teste de distração de Apley**, em que a tração da região cervical **alarga** os forames intervertebrais e **alivia** a dor, alívio que se explica pela redução da compressão radicular. Compressão que dói e tração que alivia respondem à mesma pergunta por caminhos opostos.
 :::
 
+::: ilustracao
+imagem: fig-33-3
+legenda: "A coluna em corte. O miolo do disco escapou para trás e para o lado, bem onde a raiz passa. Do outro lado, a raiz segue livre. É por isso que a dor costuma descer por uma perna só."
+:::
+
 ::: sinal
 nome: Sinal das pontas
 descricao: |
@@ -334,6 +305,11 @@ causas:
   - "Radiculopatia cervical por compressão foraminal"
 :::
 
+::: ilustracao
+imagem: fig-33-4
+legenda: "Olhe a lente: com a cabeça inclinada e apertada, a janela se fecha sobre a raiz. A dor que vale é a que corre para o braço, e não a do pescoço."
+:::
+
 ::: sinal
 nome: Sinal de Lasègue e elevação da perna estendida
 descricao: "Com o paciente em decúbito dorsal e as pernas estendidas, o examinador eleva um dos membros inferiores sobre a bacia **sem deixar que o joelho dobre**, manobra que **estira o nervo ciático**. O sinal é considerado positivo quando a dor surge até 60 graus, ângulo formado entre o membro elevado e a mesa de exame, e bloqueio e dor até 30 graus sugerem hérnia discal. Há uma versão descrita em duas etapas: primeiro a flexão do quadril com o joelho fletido a 90 graus, que tensiona a coxofemoral, e depois a extensão do joelho, que tensiona o nervo."
@@ -343,6 +319,11 @@ causas:
   - "Outras causas de compressão da raiz, como neoplasia e espondilolistese"
   - "Irritação meníngea, situação em que a mesma manobra corresponde ao sinal de Kernig"
   - "Contratura dos músculos posteriores da coxa, que produz dor limitada à face posterior e não é radicular"
+:::
+
+::: ilustracao
+imagem: fig-33-2
+legenda: "Lasègue e Bragard, em sequência. Primeiro, repare na altura em que dói: antes de 60°. Depois, com a perna um pouco mais baixa, só o pé se mexe. Se a dor volta, não era músculo."
 :::
 
 ::: conceito
@@ -370,6 +351,11 @@ significado: |
 causas:
   - "Sacroileíte (espondiloartrites)"
   - "Doença coxofemoral (dor ipsilateral e anterior)"
+:::
+
+::: ilustracao
+imagem: fig-33-5
+legenda: "O teste de Patrick, visto de cima. Uma mão empurra o joelho, e a outra prende a bacia. Se ela escapa, gira junto e rouba o movimento."
 :::
 
 ::: secao
