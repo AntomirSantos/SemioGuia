@@ -214,6 +214,9 @@ function AulaAberta({ aula, topico, rever }: { aula: Aula; topico: Topico; rever
           accessible
           accessibilityRole="progressbar"
           accessibilityLabel={`Passo ${pos + 1} de ${fila.length}`}
+          aria-valuemin={1}
+          aria-valuemax={fila.length}
+          aria-valuenow={pos + 1}
           style={{ flex: 1, flexDirection: 'row', gap: 3 }}
         >
           {fila.map((_, i) => (

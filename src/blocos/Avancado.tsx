@@ -29,7 +29,7 @@ export function Avancado({ rotulo, children }: { rotulo: string; children: React
     >
       <Pressable
         accessibilityRole="button"
-        accessibilityState={{ expanded: aberto }}
+        aria-expanded={aberto}
         onPress={() => setAberto((v) => !v)}
         style={{
           flexDirection: 'row',

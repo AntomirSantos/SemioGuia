@@ -31,7 +31,7 @@ export function ChecklistBloco({ bloco, topicoId }: { bloco: ChecklistBlocoTipo;
           <Pressable
             key={i}
             accessibilityRole="checkbox"
-            accessibilityState={{ checked }}
+            aria-checked={checked}
             onPress={() => alternar(i)}
             style={{
               flexDirection: 'row',

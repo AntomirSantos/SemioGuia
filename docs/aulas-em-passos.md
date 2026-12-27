@@ -46,7 +46,10 @@ gavetas**. Assim, nenhum texto revisado some da ficha.
    o que a separa da certa.
 5. O caso termina em significado e conduta, não só no nome do achado.
 6. Os nomes das marcas ficam embaixo da figura, nunca sobre o desenho.
-7. A aula nasce com `revisao: pendente` e mostra "Em revisão pelo autor". Depois
+7. Aba ativa, gaveta aberta e item marcado vão em `aria-selected`,
+   `aria-expanded` e `aria-checked`: na web, `accessibilityState` não chega ao
+   leitor de tela.
+8. A aula nasce com `revisao: pendente` e mostra "Em revisão pelo autor". Depois
    da leitura do autor, troque por `revisao: ok`.
 
 ## Como testar com alunos

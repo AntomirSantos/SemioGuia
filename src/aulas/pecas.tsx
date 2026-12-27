@@ -68,7 +68,6 @@ export function BotaoGrande({
   return (
     <Pressionavel
       accessibilityRole="button"
-      accessibilityState={{ disabled: desligado }}
       disabled={desligado}
       onPress={onPress}
       style={{
@@ -181,7 +180,7 @@ export function Abas({
             key={nome}
             accessibilityRole="tab"
             accessibilityLabel={lidos?.[i]}
-            accessibilityState={{ selected: sim }}
+            aria-selected={sim}
             onPress={() => aoEscolher(i)}
             containerStyle={emLinha ? { flex: 1 } : undefined}
             style={{

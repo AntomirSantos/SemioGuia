@@ -102,8 +102,7 @@ export function TopicoComAula({ aula, topico, ancora }: { aula: Aula; topico: To
           </View>
           <Pressionavel
             accessibilityRole="button"
-            accessibilityLabel="Favoritar"
-            accessibilityState={{ selected: favorito }}
+            accessibilityLabel={favorito ? 'Remover dos favoritos' : 'Favoritar'}
             onPress={alternarFavorito}
             hitSlop={8}
             style={{ width: 44, height: 44, borderRadius: raio.m, alignItems: 'center', justifyContent: 'center', backgroundColor: paleta.superficie2 }}

@@ -145,7 +145,7 @@ function Pergunta({ passo, aoResponder }: PropsDoPasso<PassoDe<'pergunta'>>) {
             <View key={i} style={{ gap: espaco.s }}>
               <Pressionavel
                 accessibilityRole="button"
-                accessibilityState={{ disabled: resolvida || errada, selected: verde || errada }}
+                accessibilityLabel={verde ? `${opcao.texto}. Resposta certa.` : errada ? `${opcao.texto}. Você já tentou esta.` : undefined}
                 disabled={resolvida || errada}
                 onPress={() => escolher(i)}
                 style={{
@@ -363,7 +363,9 @@ function Procura({ passo, aoResponder }: PropsDoPasso<PassoDe<'procura'>>) {
             accessible
             accessibilityRole="progressbar"
             accessibilityLabel={passo.medidor}
-            accessibilityValue={{ min: 0, max: 100, now: Math.round(forca * 100) }}
+            aria-valuemin={0}
+            aria-valuemax={100}
+            aria-valuenow={Math.round(forca * 100)}
             style={{ height: 14, borderRadius: 7, backgroundColor: paleta.superficie2, overflow: 'hidden' }}
           >
             <Animated.View

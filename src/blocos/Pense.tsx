@@ -57,7 +57,7 @@ export function Pense({ bloco }: { bloco: PenseBloco }) {
       ) : (
         <Pressable
           accessibilityRole="button"
-          accessibilityState={{ expanded: false }}
+          aria-expanded={false}
           onPress={() => setRevelada(true)}
           style={{ minHeight: 44, justifyContent: 'center', alignSelf: 'flex-start' }}
         >

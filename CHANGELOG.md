@@ -3,6 +3,13 @@
 Uma entrada por publicação em gh-pages, a mais recente primeiro.
 Gerado de `src/versao/changelog.ts` por `npm run changelog`: edite lá.
 
+## 1.4.1 (2026-12-27)
+
+- Exame do coração em um jeito novo de estudar: os 4 tópicos ganham aula em passos, com um paciente, uma ideia por tela e perguntas no caminho
+- Consultar: o essencial em três linhas, o resto em gavetas com nome, e o texto completo a um toque
+- Leitor de tela: as aulas agora dizem qual aba está ativa, qual gaveta está aberta e qual resposta é a certa
+- As aulas novas ainda estão em revisão pelo autor: conte no fim de cada uma onde ela travou
+
 ## 1.4.0 (2026-12-27)
 
 - Exame do coração em um jeito novo de estudar: os 4 tópicos ganham aula em passos, com um paciente, uma ideia por tela e perguntas no caminho

@@ -64,7 +64,7 @@ function GavetaView({
     <View style={{ borderTopWidth: 1, borderTopColor: paleta.linha }}>
       <Pressionavel
         accessibilityRole="button"
-        accessibilityState={{ expanded: aberta }}
+        aria-expanded={aberta}
         onPress={aoAlternar}
         style={{ flexDirection: 'row', alignItems: 'center', gap: espaco.m, minHeight: 60, paddingVertical: espaco.m }}
       >
