@@ -113,7 +113,7 @@ saíram de fotos particulares. Sem eles, `atlas/` serve de registro do método.
 ## No aplicativo
 
 O app usa as mesmas figuras. Mudou uma, rode `python3 livro/para-o-app.py`: ele grava os WebP em
-`assets/ilustracoes/`, com a marca d'água Diagno por baixo dos nomes, e o mapa em `src/content/ilustracoes.ts`. No tópico, a figura entra com
+`assets/ilustracoes/`, com a marca d'água SemioGuia por baixo dos nomes, e o mapa em `src/content/ilustracoes.ts`. No tópico, a figura entra com
 `::: ilustracao`, `imagem:` (o nome) e `legenda:`.
 
 ## Imagens

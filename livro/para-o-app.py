@@ -13,9 +13,9 @@ sys.path.insert(0, AQUI)
 SO_DO_LIVRO = re.compile(r'^(capa|abertura-|fig-00-|antes-de|da-queixa|ectoscopia-1)')
 # O site é aberto a todos: a figura do app leva a marca por cima. As do livro ficam limpas.
 MARCA = '''<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;inset:0;width:100%;height:100%"><defs>
-<pattern id="marca" width="290" height="190" patternUnits="userSpaceOnUse" patternTransform="rotate(-28)">
+<pattern id="marca" width="370" height="190" patternUnits="userSpaceOnUse" patternTransform="rotate(-28)">
 <g font-family="Nunito" font-weight="800" font-size="30" fill="#0F4C5C" fill-opacity=".16" stroke="#fff" stroke-opacity=".22" stroke-width=".8">
-<text x="15" y="55">Diagno</text><text x="160" y="150">Diagno</text></g></pattern></defs>
+<text x="15" y="55">SemioGuia</text><text x="200" y="150">SemioGuia</text></g></pattern></defs>
 <rect width="100%" height="100%" fill="url(#marca)"/></svg>'''
 JS = r"""
 const { chromium } = require('playwright'); const fs = require('fs');

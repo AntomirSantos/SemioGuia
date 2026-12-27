@@ -13,6 +13,15 @@ export interface EntradaChangelog {
 
 export const CHANGELOG: EntradaChangelog[] = [
   {
+    versao: '1.3.2',
+    data: '2026-12-27',
+    linhas: [
+      'A marca nas figuras do guia passa a ser SemioGuia, clara e sempre por baixo dos nomes',
+      'Todos os tópicos têm figuras novas, junto do trecho que explicam',
+      'Toque em uma figura para ver em tela cheia, e toque de novo para ampliar',
+    ],
+  },
+  {
     versao: '1.3.1',
     data: '2026-12-27',
     linhas: [
