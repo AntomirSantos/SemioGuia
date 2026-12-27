@@ -3,6 +3,12 @@
 Uma entrada por publicação em gh-pages, a mais recente primeiro.
 Gerado de `src/versao/changelog.ts` por `npm run changelog`: edite lá.
 
+## 1.3.1 (2026-12-27)
+
+- As figuras do guia passam a levar a marca Diagno, clara e sempre por baixo dos nomes
+- Todos os tópicos têm figuras novas, junto do trecho que explicam
+- Toque em uma figura para ver em tela cheia, e toque de novo para ampliar
+
 ## 1.3.0 (2026-12-27)
 
 - Ilustrações novas no guia inteiro: 217 figuras pintadas, as mesmas do Guia de Semiologia em PDF, no lugar dos desenhos antigos
