@@ -57,7 +57,8 @@ gavetas**. Assim, nenhum texto revisado some da ficha.
 Cinco alunos bastam para achar os maiores problemas. Cerca de 20 minutos cada.
 
 1. Peça duas perguntas de aquecimento, sem consulta, e anote as respostas:
-   "Onde fica o ictus normal?" e "O que faz você pensar em sopro da tricúspide?".
+   "Onde fica o ictus normal?" e "O que quer dizer um ictus baixo, para fora e
+   largo?".
 2. O aluno faz a aula de **Inspeção e palpação do precórdio** no próprio
    celular, pensando em voz alta. Não ajude. Anote onde ele hesita.
 3. Depois, uma tarefa de consulta, com relógio: "Você está no leito e precisa
