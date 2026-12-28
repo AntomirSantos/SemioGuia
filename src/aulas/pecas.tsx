@@ -10,6 +10,7 @@ import { Pressionavel } from '../design/movimento';
 import { useTema } from '../design/ThemeContext';
 import { espaco, fonte, tipo } from '../design/tokens';
 import { Ciclos } from './Ciclo';
+import { Tracados } from './Tracado';
 import { FiguraAula } from './FiguraAula';
 
 // Peças das aulas em passos. Voz de interface (Public Sans), corpo maior que
@@ -211,7 +212,8 @@ export function Abas({
   );
 }
 
-export function BotaoDeSom({ arquivo, nome }: { arquivo: ChaveDeSom; nome?: string }) {
+/** `aviso` desligado: a origem do som sai uma vez só, embaixo do último da lista. */
+export function BotaoDeSom({ arquivo, nome, aviso = true }: { arquivo: ChaveDeSom; nome?: string; aviso?: boolean }) {
   const { paleta, escala } = useTema();
   const { tocando, fracao, alternar } = useAusculta(arquivo);
   return (
@@ -236,7 +238,9 @@ export function BotaoDeSom({ arquivo, nome }: { arquivo: ChaveDeSom; nome?: stri
           </View>
         </View>
       </View>
-      <Text style={{ fontFamily: fonte.corpo, fontSize: tipo.tag + 1, lineHeight: 17, color: paleta.tinta2, marginTop: espaco.s }}>{avisoDoSom(arquivo)}</Text>
+      {aviso ? (
+        <Text style={{ fontFamily: fonte.corpo, fontSize: tipo.tag + 1, lineHeight: 17, color: paleta.tinta2, marginTop: espaco.s }}>{avisoDoSom(arquivo)}</Text>
+      ) : null}
     </View>
   );
 }
@@ -265,7 +269,7 @@ export function AreaDeToque({ w, h, rotulo, aoTocar }: { w: number; h: number; r
   );
 }
 
-/** Figura, ciclo e som de um passo, na mesma ordem em toda a aula. */
+/** Figura, ciclo, traçado e som de um passo, na mesma ordem em toda a aula. */
 export function VisualDoPasso({
   visual,
   largura,
@@ -284,15 +288,18 @@ export function VisualDoPasso({
   /** Pinta a sístole nos ciclos (padrão: sim). */
   sombra?: boolean;
 }) {
-  if (!visual.figura && visual.ciclos.length === 0 && !visual.som) return null;
+  if (!visual.figura && visual.ciclos.length === 0 && visual.tracados.length === 0 && !visual.som) return null;
+  // Figura, desenho e som juntos: a figura cede altura para o texto caber na tela.
+  const cheio = visual.som !== undefined && visual.ciclos.length + visual.tracados.length > 0;
   return (
     <View style={{ gap: espaco.m }}>
       {visual.figura ? (
-        <FiguraAula figura={visual.figura} marcas={visual.marcas} apagadas={apagadas} largura={largura} alturaMax={alturaMax}>
+        <FiguraAula figura={visual.figura} marcas={visual.marcas} apagadas={apagadas} largura={largura} alturaMax={cheio ? alturaMax * 0.7 : alturaMax}>
           {sobre}
         </FiguraAula>
       ) : null}
       <Ciclos ciclos={visual.ciclos} largura={largura} sobre={visual.figura ? undefined : sobre} sombra={sombra} />
+      <Tracados tracados={visual.tracados} largura={largura} sobre={visual.figura ? undefined : sobre} />
       {visual.som ? <BotaoDeSom key={visual.som} arquivo={visual.som} nome={nomeDoSom} /> : null}
     </View>
   );

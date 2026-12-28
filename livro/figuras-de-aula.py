@@ -42,6 +42,42 @@ FIGURAS = {
     'pescoco-frente': ('fig-19-3', 0, 'Pescoço de frente, com a veia jugular interna direita, a carótida e o átrio direito'),
     'cacifo-aperta': ('fig-19-4', 1, 'De perto: o polegar aperta a pele da perna'),
     'cacifo-solta': ('fig-19-4', 3, 'De perto: o buraco que ficou na pele depois de tirar o dedo'),
+    # Aparelho respiratório
+    'torax-frente': ('inspecao-do-torax-1', 0, 'Tórax de frente, com as costelas, os pulmões e o coração'),
+    'torax-costas': ('inspecao-do-torax-1', 1, 'Tórax de costas, com as costelas, as escápulas e os pulmões'),
+    'forma-normal': ('fig-20-2', 0, 'Tórax de forma normal, mais largo do que fundo'),
+    'forma-tonel': ('fig-20-2', 1, 'Tórax em tonel, quase tão fundo quanto largo, com as costelas na horizontal'),
+    'forma-escavada': ('fig-20-2', 2, 'Tórax com a parte de baixo do esterno afundada'),
+    'forma-pombo': ('fig-20-2', 3, 'Tórax com o esterno projetado para a frente'),
+    'forma-escoliose': ('fig-20-2', 4, 'Tórax de costas, com a coluna curvada para o lado'),
+    'esforco-sentado': ('fig-20-3', 0, 'Homem sentado, inclinado para a frente, com as mãos apoiadas nos joelhos e a pele afundando no pescoço e entre as costelas'),
+    'tiragem': ('fig-20-3', 1, 'De perto: a pele afunda na fúrcula, acima das clavículas e entre as costelas'),
+    'dedo-normal': ('fig-20-4', 0, 'Dedo de perfil, com um degrau entre a pele e a unha'),
+    'dedo-baqueta': ('fig-20-4', 1, 'Dedo de perfil com a ponta engrossada, sem degrau entre a pele e a unha'),
+    'unhas-janela': ('fig-20-4', 2, 'Duas unhas encostadas, com um losango de luz entre elas'),
+    'unhas-sem-janela': ('fig-20-4', 3, 'Duas unhas encostadas de dedos engrossados, sem losango de luz'),
+    'diafragma-cupula': ('fig-20-5', 0, 'Mãos nos rebordos costais, com o diafragma em forma de cúpula'),
+    'diafragma-achatado': ('fig-20-5', 1, 'Mãos nos rebordos costais, com o diafragma achatado'),
+    'abdome-sobe': ('fig-20-6', 0, 'Paciente deitado de costas, com o abdome subindo na inspiração'),
+    'abdome-afunda': ('fig-20-6', 1, 'Paciente deitado de costas, com o abdome afundando na inspiração'),
+    'costas': ('palpacao-do-torax-1', 0, 'Costas do paciente, com as escápulas e as costelas por transparência'),
+    'maos-juntas': ('fig-21-1', 0, 'Mãos do examinador abraçando a base do tórax por trás, com os polegares juntos na linha da coluna'),
+    'maos-abertas': ('fig-21-1', 1, 'As mesmas mãos na inspiração: os dois polegares se afastaram da coluna por igual'),
+    'maos-desiguais': ('fig-21-1', (1, 0, 0.4925), 'As mesmas mãos na inspiração: o polegar esquerdo se afastou da coluna e o direito ficou parado'),
+    'voz-caminho': ('fig-21-2', 0, 'A laringe, os brônquios e o pulmão por transparência, e a mão do examinador nas costas do paciente'),
+    'pleura-normal': ('fig-21-3', 0, 'Corte do tórax: o pulmão cheio de ar encosta na parede'),
+    'pleura-pneumonia': ('fig-21-3', 1, 'Corte do tórax: a base do pulmão está sólida, com os brônquios abertos'),
+    'pleura-derrame': ('fig-21-3', 2, 'Corte do tórax: líquido entre o pulmão e a parede, na base'),
+    'pleura-pneumotorax': ('fig-21-3', 3, 'Corte do tórax: ar entre a parede e o pulmão, que murchou'),
+    'dedo-percute': ('fig-22-1', 0, 'Um dedo encostado na pele e a ponta de um dedo da outra mão batendo sobre ele'),
+    'torax-visceras': ('percussao-do-torax-1', 0, 'Tórax de frente, com os pulmões, o coração, o fígado e o estômago'),
+    'ausculta-costas': ('fig-23-1', 0, 'O receptor do estetoscópio nas costas do paciente, logo abaixo da ponta da escápula'),
+    'alveolos-colados': ('fig-23-2', 0, 'Alvéolos com um pouco de líquido e vias pequenas fechadas'),
+    'bronquio-catarro': ('fig-23-2', 1, 'Brônquio com catarro e bolhas de ar'),
+    'bronquio-estreito': ('fig-23-2', 2, 'Brônquio cortado ao meio, com a passagem muito estreita'),
+    'pleura-aspera': ('fig-23-2', 3, 'As duas folhas da pleura, ásperas, uma contra a outra'),
+    'laringe-estreita': ('fig-23-3', 0, 'Homem de perfil, com a via aérea por transparência e um aperto na laringe'),
+    'bronquios-estreitos': ('fig-23-3', 2, 'Homem de perfil, com a via aérea por transparência e os brônquios apertados'),
 }
 JS = r"""
 const { chromium } = require('playwright'); const fs = require('fs');
@@ -64,7 +100,14 @@ const { chromium } = require('playwright'); const fs = require('fs');
 
 def quadro(figura, i, largura=860):
     s = open(f'{AQUI}/figuras/{figura}.svg', encoding='utf-8').read()
-    im = Image.open(io.BytesIO(base64.b64decode(re.findall(r'xlink:href="data:image/\w+;base64,([^"]+)"', s)[i]))).convert('RGB')
+    abrir = lambda k: Image.open(io.BytesIO(base64.b64decode(re.findall(r'xlink:href="data:image/\w+;base64,([^"]+)"', s)[k]))).convert('RGB')
+    if isinstance(i, tuple):
+        # (esquerda, direita, x): metade de cada quadro, emendadas em x (fração da largura).
+        esq, dir_, x = i
+        im, outra = abrir(esq), abrir(dir_)
+        im.paste(outra.crop((round(x * im.width), 0, im.width, im.height)), (round(x * im.width), 0))
+    else:
+        im = abrir(i)
     if im.width > largura:
         im = im.resize((largura, round(im.height * largura / im.width)), Image.LANCZOS)
     m = io.BytesIO()

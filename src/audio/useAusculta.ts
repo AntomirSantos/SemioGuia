@@ -51,5 +51,22 @@ export function useAusculta(arquivo: ChaveDeSom) {
     }, DURACAO_MAX_DE_SOM_MS);
   }
 
-  return { tocando, fracao: status.duration > 0 ? (status.currentTime ?? 0) / status.duration : 0, alternar };
+  /** Toca desde o começo, mesmo se já estiver tocando: a percussão responde a cada toque. */
+  function tocarDoInicio(emCiclos: boolean) {
+    assumirReproducao(paradorRef);
+    player.loop = emCiclos;
+    try {
+      Promise.resolve(player.seekTo(0)).catch(() => {});
+      player.play();
+    } catch {
+      // Sem áudio, o desenho e o texto do ponto dizem o mesmo.
+    }
+    if (timerRef.current) clearTimeout(timerRef.current);
+    timerRef.current = setTimeout(() => {
+      paradorRef.current();
+      encerrarReproducao(paradorRef);
+    }, DURACAO_MAX_DE_SOM_MS);
+  }
+
+  return { tocando, fracao: status.duration > 0 ? (status.currentTime ?? 0) / status.duration : 0, alternar, tocarDoInicio };
 }

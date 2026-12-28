@@ -48,3 +48,13 @@ test('separa os passos da ficha, na ordem do arquivo', () => {
 test('sem o bloco resumo não há ficha: erro com o caminho', () => {
   expect(() => parseAula(doc.replace(/::: resumo[\s\S]*?:::\n/, ''), 'aulas/x.md')).toThrow(/aulas\/x\.md.*resumo/);
 });
+
+test('texto com vírgula sem aspas dentro de chaves é erro, e não some da tela', () => {
+  const ruim = doc.replace('texto: Texto.\n', 'texto: Texto.\nmarcas:\n  - { forma: ponto, x: 0.5, y: 0.5, rotulo: Diferente, e normal }\n');
+  expect(() => parseAula(ruim, 'aulas/x.md')).toThrow(/bloco 1 \(mostra\).*"e normal" ficou vazio/);
+});
+
+test('a dobra de linha do arquivo vira espaço; a linha em branco separa parágrafos', () => {
+  const aula = parseAula(doc.replace('texto: Texto.\n', 'texto: |\n  Uma frase que\n  dobrou.\n\n  Outra.\n'), 'aulas/x.md') as any;
+  expect(aula.passos[0].texto).toBe('Uma frase que dobrou.\n\nOutra.');
+});

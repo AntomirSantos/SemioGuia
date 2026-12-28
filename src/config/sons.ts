@@ -25,6 +25,11 @@ export const FONTES_DE_SOM = {
   'estertores-finos': require('../../assets/sons/estertores-finos.wav'),
   'estertores-grossos': require('../../assets/sons/estertores-grossos.wav'),
   'atrito-pleural': require('../../assets/sons/atrito-pleural.wav'),
+  'percussao-clara': require('../../assets/sons/percussao-clara.wav'),
+  'percussao-hipersonora': require('../../assets/sons/percussao-hipersonora.wav'),
+  'percussao-timpanica': require('../../assets/sons/percussao-timpanica.wav'),
+  'percussao-submacica': require('../../assets/sons/percussao-submacica.wav'),
+  'percussao-macica': require('../../assets/sons/percussao-macica.wav'),
 } as const;
 
 export type ChaveDeSom = keyof typeof FONTES_DE_SOM;
@@ -71,6 +76,11 @@ export const ORIGEM_DE_SOM: Record<ChaveDeSom, 'sintetizado' | 'gravacao'> = {
   'estertores-finos': 'gravacao',
   'estertores-grossos': 'gravacao',
   'atrito-pleural': 'sintetizado',
+  'percussao-clara': 'sintetizado',
+  'percussao-hipersonora': 'sintetizado',
+  'percussao-timpanica': 'sintetizado',
+  'percussao-submacica': 'sintetizado',
+  'percussao-macica': 'sintetizado',
 };
 
 /** O aviso de origem que acompanha todo som na tela. */

@@ -34,10 +34,10 @@ o uso offline.
 | Verbetes do modo plantão | **186** blocos `sinal`, também usados como flashcards na revisão |
 | Camada didática | **220** textos: uma `cena`, um `pense`, um `resumo` e um caso-relâmpago por tópico |
 | Ilustrações | **217** pranchas pintadas, em WebP com a marca SemioGuia (cobertura em `npm run relatorio:ilustracoes`) |
-| Sons de ausculta | **20** (10 sintetizados por script e 10 gravações clínicas reais: HF_Lung_V1 CC BY 4.0 e CirCor DigiScope ODC-BY 1.0), com fonocardiograma sincronizado |
+| Sons do exame | **25** (15 sintetizados por script, entre eles as 5 notas da percussão, e 10 gravações clínicas reais: HF_Lung_V1 CC BY 4.0 e CirCor DigiScope ODC-BY 1.0), com fonocardiograma sincronizado |
 | Acesso | Anamnese e Exame físico geral abertos; os outros dez abrem com um anúncio, por aba e por sessão. R$ 24,90 uma vez tiram os anúncios e liberam o uso offline |
-| Aulas em passos | **4**, do exame do coração (piloto; em revisão pelo autor): `docs/aulas-em-passos.md` |
-| Testes | **81 suítes / 567 testes** verdes |
+| Aulas em passos | **8**, do exame do coração e do tórax (em revisão pelo autor): `docs/aulas-em-passos.md` |
+| Testes | **82 suítes / 584 testes** verdes |
 
 ## Como o app se sustenta
 
@@ -250,7 +250,7 @@ Documentos que vale abrir primeiro:
 | `docs/monetizacao.md` | anúncios, compra única, preço e o que a loja exige |
 | `docs/publicar-na-loja.md` | ficha da loja e build assinado |
 | `docs/casos-para-revisao.md` | fila de endosso dos 67 casos |
-| `docs/aulas-em-passos.md` | o piloto das aulas do coração: formato, regras de escrita e teste com alunos |
+| `docs/aulas-em-passos.md` | as aulas em passos: formato, regras de escrita e teste com alunos |
 | `docs/firebase-setup.md` | ligar a sincronização de progresso |
 | `docs/baralho-anki.md` | o baralho do Anki gerado do conteúdo |
 | `docs/deploy-gh-pages.md` | publicar a versão web |

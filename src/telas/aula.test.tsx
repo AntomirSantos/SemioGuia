@@ -5,6 +5,7 @@ import { TelaAula } from '../aulas/Aula';
 import { chaveDaAula, lerEstado } from '../aulas/estado';
 import { aulaSchema, ehPassoDeResposta, type Aula, type Passo } from '../content/aulaSchema';
 import { MemoryProgressStore } from '../progress/memoryStore';
+import { __mockPlayer } from '../testes/expo-audio-mock';
 import { Provedores } from '../testes/provedores';
 
 jest.mock('expo-router', () => {
@@ -27,6 +28,10 @@ const aulas = (conteudo as unknown as { aulas: unknown[] }).aulas.map((a) => aul
 const achar = (fim: string) => aulas.find((a) => a.topicoId.endsWith(fim))!;
 const PRECORDIO = achar('inspecao-e-palpacao-do-precordio');
 const JUGULAR = achar('pulso-venoso-jugular-e-turgencia');
+const PERCUSSAO = achar('percussao-do-torax');
+const PALPACAO = achar('palpacao-do-torax');
+
+const rotuloDoPonto = { percutir: 'Percutir', sentir: 'Sentir', auscultar: 'Auscultar', apertar: 'Apertar', tocar: 'Testar', olhar: 'Olhar' };
 
 async function abrir(aula: Aula, opcoes: { store?: MemoryProgressStore; rever?: boolean } = {}) {
   const store = opcoes.store ?? new MemoryProgressStore();
@@ -49,6 +54,12 @@ async function vencer(tela: Tela, p: Passo, errar = false) {
     await fireEvent.press(tela.getByText(p.opcoes.find((o) => o.certa)!.texto));
   } else if (p.tipo === 'toque') {
     await fireEvent.press(tela.getByText('Mostrar onde fica'));
+  } else if (p.tipo === 'examina') {
+    // Examina os errados primeiro e deixa um ponto certo por último.
+    const certo = p.pontos.find((x) => x.certa)!;
+    const caminho = [...p.pontos.filter((x) => x !== certo).slice(0, Math.max(1, p.minimo - 1)), certo];
+    for (const x of caminho) await fireEvent.press(tela.getByLabelText(`${rotuloDoPonto[p.gesto]}: ${x.nome}`));
+    await fireEvent.press(tela.getByText(p.botao));
   } else if (p.tipo === 'procura') {
     await fireEvent.press(tela.getByText('Mostrar onde bate'));
   } else if (p.tipo === 'simula') {
@@ -133,6 +144,50 @@ test('a palpação reconhece o dedo parado sobre a batida', async () => {
   }
   expect(tela.getByText('É aqui.')).toBeTruthy();
   expect(tela.getByText('Continuar')).toBeTruthy();
+});
+
+test('percutir: cada ponto toca o próprio som na hora, e só se responde depois de comparar', async () => {
+  const p = PERCUSSAO.passos[0];
+  if (p.tipo !== 'examina') throw new Error();
+  const { tela } = await abrir(PERCUSSAO);
+  const ponto = (i: number) => tela.getByLabelText(new RegExp(`^Percutir: ${p.pontos[i].nome}`));
+  const certo = p.pontos.findIndex((x) => x.certa);
+  const errado = p.pontos.findIndex((x) => !x.certa);
+  (__mockPlayer.play as jest.Mock).mockClear();
+
+  expect(tela.getByText(`Examine mais ${p.minimo} pontos`)).toBeTruthy();
+  await fireEvent.press(ponto(certo));
+  expect(__mockPlayer.seekTo).toHaveBeenCalledWith(0);
+  expect(__mockPlayer.play).toHaveBeenCalledTimes(1);
+  expect(tela.getByText(p.pontos[certo].resposta)).toBeTruthy();
+  // Achar o ponto certo no primeiro toque não basta: falta comparar.
+  await fireEvent.press(tela.getByText(`Examine mais ${p.minimo - 1} pontos`));
+  expect(tela.queryByText('Isso, de primeira.')).toBeNull();
+
+  const outros = p.pontos.map((_, i) => i).filter((i) => i !== certo && i !== errado).slice(0, p.minimo - 2);
+  for (const i of [...outros, errado]) await fireEvent.press(ponto(i));
+  await fireEvent.press(tela.getByText(p.botao));
+  expect(tela.getByText('Ainda não')).toBeTruthy();
+  expect(tela.getByText('Toque em outro ponto')).toBeTruthy();
+
+  await fireEvent.press(ponto(certo));
+  await fireEvent.press(tela.getByText(p.botao));
+  expect(tela.getByText('É aqui.')).toBeTruthy();
+  expect(tela.getByText('Continuar')).toBeTruthy();
+});
+
+test('sentir o frêmito: a mão vibra na força do ponto, e "Mostrar onde fica" destrava', async () => {
+  const i = PALPACAO.passos.findIndex((p) => p.tipo === 'examina' && p.gesto === 'sentir');
+  const p = PALPACAO.passos[i];
+  if (p.tipo !== 'examina') throw new Error();
+  const store = new MemoryProgressStore();
+  await store.definirPreferencia(chaveDaAula(PALPACAO.topicoId), `${i}||`);
+  const { tela } = await abrir(PALPACAO, { store });
+  for (const x of p.pontos.filter((y) => !y.certa).slice(0, p.minimo)) await fireEvent.press(tela.getByLabelText(`Sentir: ${x.nome}`));
+  await fireEvent.press(tela.getByText(p.botao));
+  await fireEvent.press(tela.getByText('Mostrar onde fica'));
+  expect(tela.getByText('É aqui.')).toBeTruthy();
+  await waitFor(async () => expect((await estadoGuardado(store, PALPACAO)).erros).toEqual([i]));
 });
 
 test('retoma do passo guardado, e voltar não prende quem já respondeu', async () => {

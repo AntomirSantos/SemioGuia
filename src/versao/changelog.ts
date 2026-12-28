@@ -13,6 +13,17 @@ export interface EntradaChangelog {
 
 export const CHANGELOG: EntradaChangelog[] = [
   {
+    versao: '1.5.0',
+    data: '2026-12-28',
+    linhas: [
+      'Exame do tórax em aulas: inspeção, palpação, percussão e ausculta, cada uma com um paciente do começo ao fim',
+      'Percuta batendo o dedo na tela: cada ponto das costas tem o próprio som, e você diz onde ele morre',
+      'Sinta o frêmito e ausculte ponto por ponto, sempre comparando os dois lados antes de responder',
+      'Cinco notas da percussão para ouvir e ver em desenho, do timpânico ao maciço',
+      'As aulas novas ainda estão em revisão pelo autor: conte no fim de cada uma onde ela travou',
+    ],
+  },
+  {
     versao: '1.4.1',
     data: '2026-12-27',
     linhas: [

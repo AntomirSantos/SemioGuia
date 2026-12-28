@@ -3,6 +3,14 @@
 Uma entrada por publicação em gh-pages, a mais recente primeiro.
 Gerado de `src/versao/changelog.ts` por `npm run changelog`: edite lá.
 
+## 1.5.0 (2026-12-28)
+
+- Exame do tórax em aulas: inspeção, palpação, percussão e ausculta, cada uma com um paciente do começo ao fim
+- Percuta batendo o dedo na tela: cada ponto das costas tem o próprio som, e você diz onde ele morre
+- Sinta o frêmito e ausculte ponto por ponto, sempre comparando os dois lados antes de responder
+- Cinco notas da percussão para ouvir e ver em desenho, do timpânico ao maciço
+- As aulas novas ainda estão em revisão pelo autor: conte no fim de cada uma onde ela travou
+
 ## 1.4.1 (2026-12-27)
 
 - Exame do coração em um jeito novo de estudar: os 4 tópicos ganham aula em passos, com um paciente, uma ideia por tela e perguntas no caminho

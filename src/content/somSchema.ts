@@ -23,4 +23,9 @@ export const arquivoDeSomSchema = z.enum([
   'estertores-finos',
   'estertores-grossos',
   'atrito-pleural',
+  'percussao-clara',
+  'percussao-hipersonora',
+  'percussao-timpanica',
+  'percussao-submacica',
+  'percussao-macica',
 ]);

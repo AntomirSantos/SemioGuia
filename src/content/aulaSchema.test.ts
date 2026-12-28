@@ -76,6 +76,29 @@ test('lista a figura que a palpação mostra depois de achar', () => {
   expect(figurasDaAula(r.data as Aula)).toEqual(expect.arrayContaining(['antes', 'depois']));
 });
 
+const exame = (mudanca: (p: any) => void = () => {}) =>
+  com((a) => {
+    a.passos[0] = {
+      tipo: 'examina', titulo: 'Bata', texto: 'T.', figura: 'costas', figuraDepois: 'orgaos', gesto: 'percutir',
+      pontos: [
+        { nome: 'A', x: 0.2, y: 0.2, resposta: 'Cheio.', som: 'percussao-clara' },
+        { nome: 'B', x: 0.8, y: 0.2, resposta: 'Seco.', som: 'percussao-macica', certa: true },
+      ],
+      minimo: 2, botao: 'É aqui', perto: 'Desça.', explica: 'E.',
+    };
+    mudanca(a.passos[0]);
+  });
+
+test('o exame com o dedo precisa de contraste: um ponto certo, um errado e o mínimo possível de cumprir', () => {
+  const r = exame();
+  expect(r.success).toBe(true);
+  expect(figurasDaAula(r.data as Aula)).toEqual(expect.arrayContaining(['costas', 'orgaos']));
+  expect(exame((p) => { p.pontos[0].certa = true; }).success).toBe(false);
+  expect(exame((p) => { p.pontos[1].certa = false; }).success).toBe(false);
+  expect(exame((p) => { p.minimo = 3; }).success).toBe(false);
+  expect(exame((p) => { p.pontos[0].som = 'som-que-nao-existe'; }).success).toBe(false);
+});
+
 const blocos = [
   { tipo: 'secao', titulo: 'Começo' },
   { tipo: 'conceito' },

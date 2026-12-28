@@ -114,10 +114,10 @@ test('a lista do sistema avisa quais tópicos têm aula', async () => {
       <TelaSistema />
     </Provedores>,
   );
-  await waitFor(() => expect(tela.getAllByText(/^Aula em \d+ passos$/)).toHaveLength(guia.aulas.length));
+  await waitFor(() => expect(tela.getAllByText(/^Aula em \d+ passos$/)).toHaveLength(guia.aulas.filter((a) => a.topicoId.startsWith('aparelho-cardiovascular/')).length));
 });
 
-test('todo sinal e todo checklist dos tópicos do piloto têm gaveta: nenhum link direto fica órfão', () => {
+test('todo sinal e todo checklist dos tópicos com aula têm gaveta: nenhum link direto fica órfão', () => {
   for (const a of guia.aulas) {
     const guardados = new Set(a.ficha.gavetas.flatMap((g) => g.blocos));
     for (const b of obterTopico(guia, a.topicoId)!.blocos) {

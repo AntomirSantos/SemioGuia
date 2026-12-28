@@ -1,15 +1,22 @@
-# Aulas em passos e ficha de consulta (piloto)
+# Aulas em passos e ficha de consulta
 
-Piloto de dezembro de 2026, com os 4 tópicos do exame do coração. O mesmo
-tópico abre em dois modos:
+O formato nasceu em dezembro de 2026, com os 4 tópicos do exame do coração, e
+vai sendo levado ao guia inteiro, um sistema por vez. O mesmo tópico abre em
+dois modos:
 
 - **Aprender:** uma aula em passos, aberta por um paciente, com uma ideia por
   tela. O aluno responde, toca na figura, ouve e palpa antes de ver a resposta.
 - **Consultar:** o essencial em três linhas e uma figura, e o resto em gavetas
   com nome. "Completo" abre o texto revisado do guia inteiro dentro delas.
 
-Os outros 51 tópicos seguem na leitura por seções. Um tópico passa para o novo
-formato assim que existe um arquivo dele em `content/aulas/`.
+| Sistema | Aulas |
+|---|---|
+| Aparelho cardiovascular | 4 de 4 |
+| Aparelho respiratório | 4 de 4 |
+| Os outros dez | seguem na leitura por seções |
+
+Um tópico passa para o novo formato assim que existe um arquivo dele em
+`content/aulas/`.
 
 ## Onde fica cada coisa
 
@@ -19,6 +26,7 @@ formato assim que existe um arquivo dele em `content/aulas/`.
 | `src/content/aulaSchema.ts` | o formato: tipos de passo, marcas da figura, gavetas |
 | `assets/aulas/*.webp` | figuras sem nomes escritos, com a marca SemioGuia |
 | `livro/figuras-de-aula.py` | gera as figuras das aulas a partir das pranchas do livro |
+| `src/content/tracados.ts` | os desenhos de linha com nome: nota da percussão e fôlego |
 | `src/aulas/` | as telas: capa, passos, ficha |
 
 `npm run build:content` recusa a aula se faltar uma figura, se uma pergunta não
@@ -31,11 +39,29 @@ gavetas**. Assim, nenhum texto revisado some da ficha.
 |---|---|
 | `pergunta` | três opções; cada opção errada explica o próprio equívoco |
 | `toque` | tocar no lugar certo da figura ou do desenho do ciclo cardíaco |
+| `examina` | examinar tocando nos pontos da figura: cada um responde com som, vibração ou o que se percebe, e o aluno diz onde está a alteração |
 | `procura` | arrastar o dedo até sentir a batida mais forte |
 | `simula` | um achado que só aparece com o tempo (a coluna da jugular) |
 | `compara` | alternar entre estados na mesma figura |
 | `mostra` | uma figura e duas frases |
 | `fim` | o desfecho do caso e três frases para levar |
+
+### O passo `examina`
+
+Serve para tudo o que se faz ponto a ponto: percutir, pôr a mão, auscultar,
+apertar, testar a sensibilidade, olhar de perto (`gesto`).
+
+- Cada ponto tem `nome`, lugar (`x`, `y`) e `resposta`: **o que se percebe ali,
+  nunca o diagnóstico**. Pode ter `som` e `forca` (0 a 1, vira vibração e barra).
+- O aluno só responde depois de examinar `minimo` pontos: achar no primeiro
+  toque não basta, porque o exame vive de comparação.
+- Ponha pelo menos um ponto **diferente e normal** (frêmito mais forte em cima, à
+  direita; som broncovesicular entre as escápulas) com `retorno` próprio.
+- Todo som usado aqui precisa de desenho em `TRACADO_DO_SOM`: quem está sem
+  áudio acompanha pelo traçado.
+
+Texto com vírgula dentro de `{ }` precisa de aspas. Sem elas o fim da frase
+sumiria da tela; agora o `build:content` recusa o arquivo e aponta o trecho.
 
 ## Regras de escrita
 

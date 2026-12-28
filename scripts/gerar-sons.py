@@ -4,6 +4,7 @@
 # nenhum direito autoral envolvido. São representações didáticas canônicas
 # (fonocardiograma sintético), não gravações clínicas: o aviso no app diz
 # isso ao estudante. Rodar: python3 scripts/gerar-sons.py  → assets/sons/*.wav
+# (com um prefixo, gera só esses: python3 scripts/gerar-sons.py percussao)
 #
 # Decisões de engenharia:
 # - 16 kHz mono 16-bit: os fenômenos auscultatórios vivem abaixo de ~2 kHz;
@@ -485,6 +486,57 @@ def som_atrito_pleural():
     return normalizar(y)
 
 
+# ------------------------------------------------------- percussão (2026-12)
+
+GOLPES = (0.02, 0.42)  # dois golpes secos e iguais, como manda a técnica
+DUR_PERCUSSAO = 1.1
+
+
+def _percussao(modos, estalo, pico):
+    """Dois golpes. `modos`: (frequência, duração da queda, peso) de cada vibração da parede.
+
+    O golpe e as vibrações acima de 300 Hz existem para o som chegar ao
+    alto-falante do celular, que quase não reproduz os graves. O pico é
+    absoluto, e não normalizado: o maciço precisa soar mais fraco que o claro.
+    """
+    golpe = np.zeros(int(0.38 * SR))
+    for freq, tau, peso in modos:
+        som = peso * damped_sine(freq, 0.38, tau, ataque=0.002)
+        golpe[: len(som)] += som[: len(golpe)]
+    golpe = golpe / np.max(np.abs(golpe))
+    n = int(0.012 * SR)
+    golpe[:n] += estalo * ruido_banda(0.012, 700, 2400, semente=5) * np.exp(-np.linspace(0, 5, n))
+    y = np.zeros(int(DUR_PERCUSSAO * SR))
+    for t0 in GOLPES:
+        colocar(y, golpe, t0)
+    return normalizar(y, pico)
+
+
+def som_percussao_clara():
+    # Claro pulmonar: aberto, grave, de várias frequências ao mesmo tempo (não musical).
+    return _percussao(((128, 0.055, 0.8), (211, 0.045, 0.7), (337, 0.036, 0.8), (498, 0.028, 0.6), (690, 0.018, 0.3)), 0.15, 0.55)
+
+
+def som_percussao_hipersonora():
+    # O mesmo som, mais alto, mais grave e mais longo.
+    return _percussao(((96, 0.1, 0.7), (163, 0.085, 0.7), (262, 0.07, 0.9), (395, 0.056, 1.0), (560, 0.038, 0.65), (720, 0.022, 0.35)), 0.12, 0.92)
+
+
+def som_percussao_timpanica():
+    # Musical: uma nota só, com harmônicos, que dá para cantar.
+    return _percussao(((330, 0.15, 1.0), (660, 0.085, 0.32), (990, 0.05, 0.12)), 0.08, 0.62)
+
+
+def som_percussao_submacica():
+    # Abafado: mais curto e mais fraco que o claro.
+    return _percussao(((172, 0.022, 1.0), (289, 0.018, 0.75), (431, 0.013, 0.45)), 0.15, 0.32)
+
+
+def som_percussao_macica():
+    # Morto: um toque curto, sem ressonância.
+    return _percussao(((236, 0.009, 1.0), (371, 0.0075, 0.6), (560, 0.006, 0.25)), 0.18, 0.2)
+
+
 SONS = {
     'bulhas-normais.wav': som_bulhas_normais,
     'galope-b3.wav': som_galope_b3,
@@ -506,6 +558,11 @@ SONS = {
     'estertores-finos.wav': som_estertores_finos,
     'estertores-grossos.wav': som_estertores_grossos,
     'atrito-pleural.wav': som_atrito_pleural,
+    'percussao-clara.wav': som_percussao_clara,
+    'percussao-hipersonora.wav': som_percussao_hipersonora,
+    'percussao-timpanica.wav': som_percussao_timpanica,
+    'percussao-submacica.wav': som_percussao_submacica,
+    'percussao-macica.wav': som_percussao_macica,
 }
 
 # Chaves cujo arquivo em assets/sons é uma GRAVAÇÃO REAL (ver
@@ -522,7 +579,10 @@ if __name__ == '__main__':
     import sys
 
     forcar = '--force' in sys.argv
+    so = [a for a in sys.argv[1:] if not a.startswith('--')]  # ex.: percussao gera só esses
     for nome, fabrica in SONS.items():
+        if so and not nome.startswith(tuple(so)):
+            continue
         if nome in GRAVACOES_REAIS and not forcar:
             print(f'{nome}: gravação real preservada (use --force para sobrescrever)')
             continue

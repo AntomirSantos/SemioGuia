@@ -10,8 +10,10 @@ import { useTema } from '../design/ThemeContext';
 import { espaco, fonte } from '../design/tokens';
 import { PAPEL } from '../blocos/Ilustracao';
 import { LinhaDoCiclo } from './Ciclo';
+import { Examina } from './Examina';
 import { COR_DA_MARCA, DesenhoDaColuna, FiguraAula } from './FiguraAula';
 import { nivelEm } from './jugular';
+import { LinhaDoTracado } from './Tracado';
 import { useMedidas } from './medidas';
 import { Abas, AreaDeToque, BotaoGrande, LinkDeTexto, Prosa, Retorno, TituloDoPasso, VisualDoPasso, abasEmLinha } from './pecas';
 
@@ -97,10 +99,20 @@ function Barras({ barras }: { barras: PassoDe<'pergunta'>['barras'] }) {
         <View key={b.nome}>
           <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 3 }}>
             <Text style={{ fontFamily: fonte.corpoMedio, fontSize: Math.round(14 * escala), color: paleta.tinta }}>{b.nome}</Text>
-            <Text style={{ fontFamily: fonte.corpoBold, fontSize: Math.round(14 * escala), color: paleta.tinta }}>{`${b.de} a ${b.ate}%`}</Text>
+            <Text style={{ fontFamily: fonte.corpoBold, fontSize: Math.round(14 * escala), color: paleta.tinta }}>{b.de === b.ate ? `${b.ate}%` : `${b.de} a ${b.ate}%`}</Text>
           </View>
           <View style={{ height: 10, borderRadius: 5, backgroundColor: paleta.superficie, overflow: 'hidden' }}>
-            <View style={{ position: 'absolute', left: `${b.de}%`, width: `${b.ate - b.de}%`, height: 10, borderRadius: 5, backgroundColor: paleta.ok }} />
+            <View
+              style={{
+                position: 'absolute',
+                // Valor único enche desde o zero; faixa mostra só o trecho.
+                left: b.de === b.ate ? 0 : `${b.de}%`,
+                width: b.de === b.ate ? `${b.ate}%` : `${b.ate - b.de}%`,
+                height: 10,
+                borderRadius: 5,
+                backgroundColor: paleta.ok,
+              }}
+            />
           </View>
         </View>
       ))}
@@ -173,6 +185,11 @@ function Pergunta({ passo, aoResponder }: PropsDoPasso<PassoDe<'pergunta'>>) {
                   </Text>
                   {verde ? <Check size={20} color={paleta.ok} strokeWidth={3} /> : null}
                 </View>
+                {opcao.tracado ? (
+                  <View style={{ backgroundColor: PAPEL, borderRadius: 10, padding: 8, alignSelf: 'flex-start' }}>
+                    <LinhaDoTracado tracado={opcao.tracado} largura={Math.min(largura, 440) - 52} />
+                  </View>
+                ) : null}
                 {opcao.ciclo ? (
                   <View style={{ backgroundColor: PAPEL, borderRadius: 10, padding: 8, alignSelf: 'flex-start' }}>
                     <LinhaDoCiclo ciclo={opcao.ciclo} largura={Math.min(largura, 440) - 52} />
@@ -483,6 +500,8 @@ export function PassoView({ passo, aoResponder, jaVencido, registrarInicio }: Pr
       return <Toque passo={passo} aoResponder={aoResponder} />;
     case 'procura':
       return <Procura passo={passo} aoResponder={aoResponder} />;
+    case 'examina':
+      return <Examina passo={passo} aoResponder={aoResponder} />;
     case 'simula':
       return <Simula passo={passo} aoResponder={aoResponder} jaVencido={jaVencido} registrarInicio={registrarInicio} />;
     case 'fim':

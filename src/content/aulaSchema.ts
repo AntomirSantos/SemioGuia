@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import { arquivoDeSomSchema } from './somSchema';
+import { NOMES_DOS_TRACADOS } from './tracados';
 
 // Aula em passos + ficha de consulta de um tópico (piloto 2026-12).
 // Fonte: content/aulas/*.md, no mesmo formato de blocos dos tópicos.
@@ -30,10 +31,19 @@ export const cicloSchema = z.object({
   fases: z.boolean().default(false),
 });
 
+// Desenho de linha com nome pronto (ver tracados.ts): nota da percussão, fôlego.
+export const tracadoSchema = z.object({
+  curva: z.enum(NOMES_DOS_TRACADOS),
+  rotulo: frase.optional(),
+  // Escreve "Inspira" e "Expira" embaixo do fôlego.
+  fases: z.boolean().default(true),
+});
+
 const visual = {
   figura: nomeDeFigura.optional(),
   marcas: z.array(marcaSchema).default([]),
   ciclos: z.array(cicloSchema).max(3).default([]),
+  tracados: z.array(tracadoSchema).max(3).default([]),
   som: arquivoDeSomSchema.optional(),
 };
 
@@ -60,7 +70,7 @@ const pergunta = z
     texto: frase.optional(),
     ...visual,
     opcoes: z
-      .array(z.object({ texto: frase, retorno: frase, certa: z.boolean().default(false), ciclo: cicloSchema.optional() }))
+      .array(z.object({ texto: frase, retorno: frase, certa: z.boolean().default(false), ciclo: cicloSchema.optional(), tracado: tracadoSchema.optional() }))
       .min(2)
       .max(4),
     explica: frase,
@@ -99,6 +109,44 @@ const procura = z.object({
   depois: z.array(marcaSchema).default([]),
 });
 
+// Exame com o dedo: cada ponto da figura responde quando é tocado (som,
+// vibração, fala do paciente). O aluno examina, compara e diz onde está a
+// alteração. A `resposta` descreve o que se percebe, nunca o diagnóstico.
+const examina = z
+  .object({
+    tipo: z.literal('examina'),
+    titulo: frase,
+    texto: frase,
+    figura: nomeDeFigura,
+    figuraDepois: nomeDeFigura.optional(),
+    gesto: z.enum(['percutir', 'sentir', 'auscultar', 'apertar', 'tocar', 'olhar']),
+    pontos: z
+      .array(
+        z.object({
+          nome: frase,
+          x: frac,
+          y: frac,
+          resposta: frase,
+          som: arquivoDeSomSchema.optional(),
+          // Vibração que chega à mão, de 0 a 1.
+          forca: z.number().min(0).max(1).optional(),
+          certa: z.boolean().default(false),
+          retorno: frase.optional(),
+        }),
+      )
+      .min(2)
+      .max(12),
+    // Quantos pontos examinar antes de poder responder.
+    minimo: z.number().int().min(2).max(12).default(3),
+    // O botão que responde com o último ponto tocado.
+    botao: frase,
+    perto: frase,
+    explica: frase,
+    depois: z.array(marcaSchema).default([]),
+  })
+  .refine((p) => p.pontos.some((x) => x.certa) && p.pontos.some((x) => !x.certa), { message: 'o exame precisa de ao menos um ponto certo e um errado' })
+  .refine((p) => p.minimo <= p.pontos.length, { message: 'o mínimo de pontos passa do total' });
+
 // Um achado que só aparece com o tempo: a coluna da jugular sobe e desce.
 const simula = z.object({
   tipo: z.literal('simula'),
@@ -117,7 +165,7 @@ const simula = z.object({
 
 const fim = z.object({ tipo: z.literal('fim'), titulo: frase, desfecho: frase, linhas: z.array(frase).length(3) });
 
-export const passoSchema = z.discriminatedUnion('tipo', [mostra, compara, pergunta, toque, procura, simula, fim]);
+export const passoSchema = z.discriminatedUnion('tipo', [mostra, compara, pergunta, toque, procura, examina, simula, fim]);
 
 export const gavetaSchema = z.object({
   titulo: frase,
@@ -156,6 +204,7 @@ export type AlvoDeToque = z.infer<typeof toque>['alvo'];
 export type Marca = z.infer<typeof marcaSchema>;
 export type CorDeMarca = z.infer<typeof cor>;
 export type CicloDesenho = z.infer<typeof cicloSchema>;
+export type TracadoDesenho = z.infer<typeof tracadoSchema>;
 export type Visual = z.infer<typeof visualSchema>;
 export type Passo = z.infer<typeof passoSchema>;
 export type PassoDe<T extends Passo['tipo']> = Extract<Passo, { tipo: T }>;
@@ -165,7 +214,7 @@ export type Aula = z.infer<typeof aulaSchema>;
 
 /** Os passos em que o aluno responde (contam no placar). */
 export function ehPassoDeResposta(p: Passo): boolean {
-  return p.tipo === 'pergunta' || p.tipo === 'toque';
+  return p.tipo === 'pergunta' || p.tipo === 'toque' || p.tipo === 'examina';
 }
 
 /** Nomes de todas as figuras de aula que a aula usa. */
@@ -177,7 +226,7 @@ export function figurasDaAula(aula: Aula): string[] {
     else {
       if (p.figura) nomes.add(p.figura);
       if (p.tipo === 'pergunta' && p.depois?.figura) nomes.add(p.depois.figura);
-      if (p.tipo === 'procura' && p.figuraDepois) nomes.add(p.figuraDepois);
+      if ((p.tipo === 'procura' || p.tipo === 'examina') && p.figuraDepois) nomes.add(p.figuraDepois);
     }
   }
   return [...nomes];

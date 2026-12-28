@@ -6,6 +6,7 @@ import { track } from '../analytics/analytics';
 import { ConteudoDoBloco } from '../blocos/Bloco';
 import { FiguraQueAmplia } from '../blocos/Ilustracao';
 import { LeituraDeFicha } from '../blocos/leitura';
+import { avisoDoSom } from '../config/sons';
 import { chavesDosBlocos, type Aula, type Gaveta } from '../content/aulaSchema';
 import type { Bloco, Topico } from '../content/schema';
 import { EntradaAnimada } from '../design/EntradaAnimada';
@@ -84,7 +85,9 @@ function GavetaView({
             {gaveta.pontos.length > 0 ? <Itens itens={gaveta.pontos} numerados={false} /> : null}
             {/* No texto completo a figura já vem no lugar dela, com a legenda. */}
             {gaveta.imagem && !mostraTexto ? <FiguraQueAmplia imagem={gaveta.imagem} legenda={legendas.get(gaveta.imagem) ?? gaveta.titulo} /> : null}
-            {mostraTexto ? null : gaveta.sons.map((s) => <BotaoDeSom key={s.arquivo} arquivo={s.arquivo} nome={s.nome} />)}
+            {mostraTexto ? null : gaveta.sons.map((s, i, todos) => (
+              <BotaoDeSom key={s.arquivo} arquivo={s.arquivo} nome={s.nome} aviso={!todos[i + 1] || avisoDoSom(todos[i + 1].arquivo) !== avisoDoSom(s.arquivo)} />
+            ))}
             {mostraTexto ? (
               <LeituraDeFicha>
                 <View style={{ borderTopWidth: 1, borderTopColor: paleta.linha, paddingTop: espaco.m }}>

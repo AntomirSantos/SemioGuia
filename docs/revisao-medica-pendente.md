@@ -150,3 +150,30 @@ que pedem o seu olhar:
     força da batida no dedo foram desenhadas para mostrar o sentido do achado,
     não para medir.
 27. **Comunicação com a família** no caso do sopro inocente: conferir o tom.
+
+## Aulas em passos do exame do tórax (dezembro de 2026)
+
+Mesma regra: resumem o texto já aprovado, foram escritas agora e aparecem como
+"Em revisão pelo autor". Depois de ler, troque `revisao: pendente` por
+`revisao: ok` em `content/aulas/{inspecao,palpacao,percussao}-do-torax.md` e
+`content/aulas/ausculta-pulmonar.md`. Pontos que pedem o seu olhar:
+
+28. **Condutas dos casos:** falta de ar com sonolência depois de esforço
+    ("chame ajuda agora e prepare suporte para respirar"); pneumotórax (pulso,
+    pressão e jugulares antes de tudo, oxigênio, radiografia com alguém ao lado,
+    descompressão sem esperar a radiografia se for hipertensivo); derrame no
+    décimo dia de antibiótico (imagem hoje, puncionar e analisar, drenar se for
+    pus); tórax silencioso na asma (oxigênio, broncodilatador contínuo, corticoide
+    e material de via aérea ao lado do leito); estridor (não sair do lado e
+    chamar ajuda); sibilo em um lugar só em fumante (pedir imagem do tórax).
+29. **Casos curtos inventados para as perguntas:** mulher com anemia grave,
+    saturação de 85% e língua rosada; homem com fígado muito aumentado e base
+    direita que se move pouco; fumante de 61 anos com sibilo localizado; base
+    direita surda, sem frêmito nem murmúrio, com costelas encolhidas e traqueia
+    desviada para a direita (atelectasia).
+30. **Desenhos do som e barras são ilustrativos:** a altura da nota da percussão,
+    o morro da inspiração e da expiração e a barra do frêmito mostram o sentido
+    do achado, não uma medida.
+31. **Notas da percussão sintetizadas:** cinco sons feitos por computador, com a
+    ordem conferida por medida (o timpânico é o mais longo, o maciço o mais
+    curto). Vale ouvir no celular e dizer se parecem com o que você percute.
