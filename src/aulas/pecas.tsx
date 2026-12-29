@@ -4,14 +4,10 @@ import { Pause, Play } from 'lucide-react-native';
 import { useAusculta } from '../audio/useAusculta';
 import { Fonocardiograma } from '../blocos/Som';
 import { avisoDoSom, type ChaveDeSom } from '../config/sons';
-import type { Marca, Visual } from '../content/aulaSchema';
 import { EntradaAnimada } from '../design/EntradaAnimada';
 import { Pressionavel } from '../design/movimento';
 import { useTema } from '../design/ThemeContext';
 import { espaco, fonte, tipo } from '../design/tokens';
-import { Ciclos } from './Ciclo';
-import { Tracados } from './Tracado';
-import { FiguraAula } from './FiguraAula';
 
 // Peças das aulas em passos. Voz de interface (Public Sans), corpo maior que
 // o do texto corrido: a tela tem uma ideia só.
@@ -58,9 +54,14 @@ export function BotaoGrande({
   onPress,
   desligado = false,
   secundario = false,
+  onPressIn,
+  onPressOut,
 }: {
   rotulo: string;
   onPress: () => void;
+  /** Botão de segurar (insuflar o manguito). */
+  onPressIn?: () => void;
+  onPressOut?: () => void;
   desligado?: boolean;
   secundario?: boolean;
 }) {
@@ -71,6 +72,8 @@ export function BotaoGrande({
       accessibilityRole="button"
       disabled={desligado}
       onPress={onPress}
+      onPressIn={onPressIn}
+      onPressOut={onPressOut}
       style={{
         minHeight: 50,
         borderRadius: 14,
@@ -266,41 +269,5 @@ export function AreaDeToque({ w, h, rotulo, aoTocar }: { w: number; h: number; r
       }}
       style={[StyleSheet.absoluteFill, { cursor: 'pointer' }]}
     />
-  );
-}
-
-/** Figura, ciclo, traçado e som de um passo, na mesma ordem em toda a aula. */
-export function VisualDoPasso({
-  visual,
-  largura,
-  alturaMax,
-  apagadas,
-  sobre,
-  nomeDoSom,
-  sombra,
-}: {
-  visual: Visual;
-  largura: number;
-  alturaMax: number;
-  apagadas?: readonly Marca[];
-  sobre?: (medida: { w: number; h: number }) => ReactNode;
-  nomeDoSom?: string;
-  /** Pinta a sístole nos ciclos (padrão: sim). */
-  sombra?: boolean;
-}) {
-  if (!visual.figura && visual.ciclos.length === 0 && visual.tracados.length === 0 && !visual.som) return null;
-  // Figura, desenho e som juntos: a figura cede altura para o texto caber na tela.
-  const cheio = visual.som !== undefined && visual.ciclos.length + visual.tracados.length > 0;
-  return (
-    <View style={{ gap: espaco.m }}>
-      {visual.figura ? (
-        <FiguraAula figura={visual.figura} marcas={visual.marcas} apagadas={apagadas} largura={largura} alturaMax={cheio ? alturaMax * 0.7 : alturaMax}>
-          {sobre}
-        </FiguraAula>
-      ) : null}
-      <Ciclos ciclos={visual.ciclos} largura={largura} sobre={visual.figura ? undefined : sobre} sombra={sombra} />
-      <Tracados tracados={visual.tracados} largura={largura} sobre={visual.figura ? undefined : sobre} />
-      {visual.som ? <BotaoDeSom key={visual.som} arquivo={visual.som} nome={nomeDoSom} /> : null}
-    </View>
   );
 }

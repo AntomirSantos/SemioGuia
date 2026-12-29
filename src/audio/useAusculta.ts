@@ -56,6 +56,7 @@ export function useAusculta(arquivo: ChaveDeSom) {
     assumirReproducao(paradorRef);
     player.loop = emCiclos;
     try {
+      player.muted = false;
       Promise.resolve(player.seekTo(0)).catch(() => {});
       player.play();
     } catch {
@@ -68,5 +69,16 @@ export function useAusculta(arquivo: ChaveDeSom) {
     }, DURACAO_MAX_DE_SOM_MS);
   }
 
-  return { tocando, fracao: status.duration > 0 ? (status.currentTime ?? 0) / status.duration : 0, alternar, tocarDoInicio };
+  /** Dentro de um toque: toca mudo uma vez, e o navegador do celular passa a aceitar este som fora de toques. */
+  function destravar() {
+    try {
+      player.muted = true;
+      player.loop = false;
+      player.play();
+    } catch {
+      // Sem áudio, a tela mostra cada batida.
+    }
+  }
+
+  return { tocando, destravar, fracao: status.duration > 0 ? (status.currentTime ?? 0) / status.duration : 0, alternar, tocarDoInicio };
 }

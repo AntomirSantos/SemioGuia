@@ -99,6 +99,36 @@ test('o exame com o dedo precisa de contraste: um ponto certo, um errado e o mí
   expect(exame((p) => { p.pontos[0].som = 'som-que-nao-existe'; }).success).toBe(false);
 });
 
+test('opções em figura: todas ou nenhuma, e cada figura entra na lista da aula', () => {
+  const r = com((a) => { a.passos[2].opcoes.forEach((o: any, i: number) => { o.figura = `rosto-${i}`; }); });
+  expect(figurasDaAula(r.data as Aula)).toEqual(expect.arrayContaining(['rosto-0', 'rosto-1']));
+  expect(com((a) => { a.passos[2].opcoes[0].figura = 'rosto-0'; }).success).toBe(false);
+});
+
+test('a figura que aparece ao apertar e a que troca depois do toque também entram na lista', () => {
+  const r = com((a) => {
+    a.passos[0].aperta = { figura: 'com-vidro', texto: 'Aperte.' };
+    a.passos.splice(1, 0, { tipo: 'toque', titulo: 'T', texto: 'T.', figura: 'sem-fita', figuraDepois: 'com-fita', alvo: { x: 0.5, y: 0.5, raio: 0.1 }, perto: 'P.', explica: 'E.' });
+  });
+  expect(figurasDaAula(r.data as Aula)).toEqual(expect.arrayContaining(['com-vidro', 'sem-fita', 'com-fita']));
+});
+
+test('em ordem: todo item depois do primeiro explica por que ainda é cedo', () => {
+  const ordena = (itens: unknown[]) => com((a) => { a.passos[0] = { tipo: 'ordena', titulo: 'T', itens, explica: 'E.' }; }).success;
+  expect(ordena([{ texto: 'A' }, { texto: 'B', cedo: 'Cedo.' }, { texto: 'C', cedo: 'Cedo.' }])).toBe(true);
+  expect(ordena([{ texto: 'A' }, { texto: 'B' }, { texto: 'C', cedo: 'Cedo.' }])).toBe(false);
+  expect(ordena([{ texto: 'A' }, { texto: 'B', cedo: 'Cedo.' }])).toBe(false);
+});
+
+test('a medida da pressão precisa ser possível: máxima acima da mínima e hiato entre as duas', () => {
+  const pressao = (extra: object) => com((a) => { a.passos[0] = { tipo: 'pressao', titulo: 'T', texto: 'T.', sistolica: 170, diastolica: 90, explica: 'E.', ...extra }; }).success;
+  expect(pressao({})).toBe(true);
+  expect(pressao({ hiato: { de: 150, ate: 120 } })).toBe(true);
+  expect(pressao({ hiato: { de: 120, ate: 150 } })).toBe(false);
+  expect(pressao({ hiato: { de: 180, ate: 150 } })).toBe(false);
+  expect(pressao({ diastolica: 130, sistolica: 140 })).toBe(false);
+});
+
 const blocos = [
   { tipo: 'secao', titulo: 'Começo' },
   { tipo: 'conceito' },

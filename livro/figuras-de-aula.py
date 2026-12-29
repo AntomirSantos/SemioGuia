@@ -1,11 +1,12 @@
 """Gera as figuras das aulas em passos: o desenho limpo de cada quadro do livro, sem nomes, com a marca SemioGuia.
 
-Uso: python3 livro/figuras-de-aula.py   (precisa do node com o Playwright e das fontes em livro/fontes/)
+Uso: python3 livro/figuras-de-aula.py [nome ...]   (sem nome, refaz todas; precisa do node com o Playwright e das fontes em livro/fontes/)
 Os nomes das estruturas saem na legenda da tela, nunca sobre o desenho. Escreve
 assets/aulas/*.webp e src/content/figurasDeAula.ts.
 """
-import base64, importlib.util, io, json, os, re, subprocess, tempfile
-from PIL import Image
+import base64, importlib.util, io, json, os, re, subprocess, sys, tempfile
+import numpy as np
+from PIL import Image, ImageDraw
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(AQUI)
@@ -13,7 +14,9 @@ spec = importlib.util.spec_from_file_location('para_o_app', AQUI + '/para-o-app.
 app = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(app)
 
-# nome da figura na aula: (figura do livro, número do quadro, texto para o leitor de tela)
+# nome da figura na aula: (figura do livro, número do quadro, texto para o leitor de tela).
+# No lugar do número: [a, b] põe dois quadros lado a lado; None usa livro/quadros-de-aula/<nome>.webp,
+# um quadro que só a aula tem (feito em livro/atlas/).
 FIGURAS = {
     'precordio-normal': ('inspecao-e-palpacao-do-precordio-1', 0, 'Tórax de frente, com as costelas e o coração de tamanho normal'),
     'precordio-dilatado': ('inspecao-e-palpacao-do-precordio-1', 1, 'Tórax de frente, com o ventrículo esquerdo dilatado: a ponta do coração fica mais baixa e mais para fora'),
@@ -44,7 +47,6 @@ FIGURAS = {
     'cacifo-solta': ('fig-19-4', 3, 'De perto: o buraco que ficou na pele depois de tirar o dedo'),
     # Aparelho respiratório
     'torax-frente': ('inspecao-do-torax-1', 0, 'Tórax de frente, com as costelas, os pulmões e o coração'),
-    'torax-costas': ('inspecao-do-torax-1', 1, 'Tórax de costas, com as costelas, as escápulas e os pulmões'),
     'forma-normal': ('fig-20-2', 0, 'Tórax de forma normal, mais largo do que fundo'),
     'forma-tonel': ('fig-20-2', 1, 'Tórax em tonel, quase tão fundo quanto largo, com as costelas na horizontal'),
     'forma-escavada': ('fig-20-2', 2, 'Tórax com a parte de baixo do esterno afundada'),
@@ -52,19 +54,14 @@ FIGURAS = {
     'forma-escoliose': ('fig-20-2', 4, 'Tórax de costas, com a coluna curvada para o lado'),
     'esforco-sentado': ('fig-20-3', 0, 'Homem sentado, inclinado para a frente, com as mãos apoiadas nos joelhos e a pele afundando no pescoço e entre as costelas'),
     'tiragem': ('fig-20-3', 1, 'De perto: a pele afunda na fúrcula, acima das clavículas e entre as costelas'),
-    'dedo-normal': ('fig-20-4', 0, 'Dedo de perfil, com um degrau entre a pele e a unha'),
-    'dedo-baqueta': ('fig-20-4', 1, 'Dedo de perfil com a ponta engrossada, sem degrau entre a pele e a unha'),
     'unhas-janela': ('fig-20-4', 2, 'Duas unhas encostadas, com um losango de luz entre elas'),
     'unhas-sem-janela': ('fig-20-4', 3, 'Duas unhas encostadas de dedos engrossados, sem losango de luz'),
-    'diafragma-cupula': ('fig-20-5', 0, 'Mãos nos rebordos costais, com o diafragma em forma de cúpula'),
     'diafragma-achatado': ('fig-20-5', 1, 'Mãos nos rebordos costais, com o diafragma achatado'),
-    'abdome-sobe': ('fig-20-6', 0, 'Paciente deitado de costas, com o abdome subindo na inspiração'),
     'abdome-afunda': ('fig-20-6', 1, 'Paciente deitado de costas, com o abdome afundando na inspiração'),
     'costas': ('palpacao-do-torax-1', 0, 'Costas do paciente, com as escápulas e as costelas por transparência'),
     'maos-juntas': ('fig-21-1', 0, 'Mãos do examinador abraçando a base do tórax por trás, com os polegares juntos na linha da coluna'),
     'maos-abertas': ('fig-21-1', 1, 'As mesmas mãos na inspiração: os dois polegares se afastaram da coluna por igual'),
     'maos-desiguais': ('fig-21-1', (1, 0, 0.4925), 'As mesmas mãos na inspiração: o polegar esquerdo se afastou da coluna e o direito ficou parado'),
-    'voz-caminho': ('fig-21-2', 0, 'A laringe, os brônquios e o pulmão por transparência, e a mão do examinador nas costas do paciente'),
     'pleura-normal': ('fig-21-3', 0, 'Corte do tórax: o pulmão cheio de ar encosta na parede'),
     'pleura-pneumonia': ('fig-21-3', 1, 'Corte do tórax: a base do pulmão está sólida, com os brônquios abertos'),
     'pleura-derrame': ('fig-21-3', 2, 'Corte do tórax: líquido entre o pulmão e a parede, na base'),
@@ -75,9 +72,77 @@ FIGURAS = {
     'alveolos-colados': ('fig-23-2', 0, 'Alvéolos com um pouco de líquido e vias pequenas fechadas'),
     'bronquio-catarro': ('fig-23-2', 1, 'Brônquio com catarro e bolhas de ar'),
     'bronquio-estreito': ('fig-23-2', 2, 'Brônquio cortado ao meio, com a passagem muito estreita'),
-    'pleura-aspera': ('fig-23-2', 3, 'As duas folhas da pleura, ásperas, uma contra a outra'),
     'laringe-estreita': ('fig-23-3', 0, 'Homem de perfil, com a via aérea por transparência e um aperto na laringe'),
-    'bronquios-estreitos': ('fig-23-3', 2, 'Homem de perfil, com a via aérea por transparência e os brônquios apertados'),
+    # Exame físico geral: sinais vitais
+    'medir-palpando': ('fig-05-4', 0, 'Uma mão palpa o pulso do paciente enquanto a outra insufla o manguito do braço'),
+    'arteria-fechada': ('fig-05-2', 0, 'Corte do braço: o manguito aperta e a artéria está fechada'),
+    'arteria-jato': ('fig-05-2', 1, 'Corte do braço: a artéria está meio aberta e o sangue passa em jatos, com redemoinhos'),
+    'arteria-aberta': ('fig-05-2', 2, 'Corte do braço: a artéria está aberta e o sangue corre liso'),
+    'manguito-estreito': ('fig-05-3', 0, 'Braço grosso com um manguito estreito, que cobre só uma faixa'),
+    'manguito-certo': ('fig-05-3', 1, 'Braço grosso com um manguito largo, que cobre quase todo o braço'),
+    'corpo-em-pe': ('fig-05-5', 1, 'Homem de pé, com o coração e as veias das pernas por transparência'),
+    'pulso-radial': ('frequencia-cardiaca-e-pulso-1', 0, 'Dois dedos do examinador sobre a artéria radial, no punho, do lado do polegar'),
+    'contar-no-peito': ('fig-06-2', 0, 'Paciente deitado: o médico ausculta o tórax com uma mão e palpa o punho com a outra'),
+    'contar-respiracao': ('fig-07-2', 0, 'Paciente recostado no leito, sem camisa: o médico segura o punho dele e olha para o tórax'),
+    'pele-arrepiada': ('fig-07-3', 0, 'Bloco de pele com os pelos em pé e os vasos finos'),
+    'pele-suando': ('fig-07-3', 1, 'Bloco de pele com gotas de suor e os vasos largos'),
+    # Exame físico geral: avaliação geral
+    'rosto-normal': ('ectoscopia-1', 0, 'Rosto sem alterações'),
+    'rosto-hipocratico': ('fig-08-1', 0, 'Rosto de pele acinzentada, com os olhos fundos e as maçãs e as têmporas afundadas'),
+    'rosto-renal': ('fig-08-1', 1, 'Rosto pálido, com as pálpebras inchadas'),
+    'rosto-basedow': ('fig-08-1', 2, 'Rosto magro, com os olhos arregalados e saltados'),
+    'rosto-mixedema': ('fig-08-1', 3, 'Rosto arredondado e amarelado, com pálpebras inchadas e sobrancelhas falhadas nas pontas'),
+    'rosto-cushing': ('fig-08-2', 0, 'Rosto redondo, com as bochechas vermelhas e cheias'),
+    'rosto-acromegalia': ('fig-08-2', 1, 'Rosto com a testa, o nariz, os lábios e o queixo grandes'),
+    'rosto-parkinson': ('fig-08-2', 2, 'Rosto parado, de olhos fixos e testa enrugada'),
+    'rosto-esclerodermia': ('fig-08-2', 3, 'Rosto de pele esticada, com o nariz fino e a boca pequena, cercada de riscos'),
+    'rosto-leonino': ('fig-08-3', 0, 'Rosto com caroços na testa e nas bochechas e sobrancelhas falhadas'),
+    'rosto-adenoide': ('fig-08-3', 1, 'Rosto de criança com a boca aberta'),
+    'atitude-sentada': ('fig-08-4', 0, 'Mulher sentada na beira do leito, com o tronco inclinado para a frente e as mãos nos joelhos'),
+    'atitude-joelhos': ('fig-08-4', 1, 'Pessoa de joelhos no leito, com o tronco dobrado para a frente e o peito quase no colchão'),
+    'atitude-cocoras': ('fig-08-4', 2, 'Criança de cócoras, abraçando os joelhos, com a pele azulada'),
+    'atitude-arco': ('fig-08-4', 3, 'Pessoa deitada com o corpo em arco, apoiada na cabeça e nos calcanhares'),
+    'biotipo-largo': ('fig-08-5', 0, 'Homem baixo e largo, com o coração deitado'),
+    'biotipo-medio': ('fig-08-5', 1, 'Homem de proporções médias, com o coração inclinado'),
+    'biotipo-longo': ('fig-08-5', 2, 'Homem alto e estreito, com o coração na vertical'),
+    'prega-clavicula': ('fig-09-2', 0, 'Homem idoso: os dedos do examinador pinçam a pele logo abaixo da clavícula'),
+    'rosto-hidratado': ('fig-09-3', 0, 'Rosto com olhos cheios e a língua rosada e úmida'),
+    'rosto-seco': ('fig-09-3', 1, 'Rosto com olhos fundos, lábios rachados e a língua seca, com sulcos'),
+    'cintura': ('cintura-sem-fita', None, 'Abdome de frente, com as últimas costelas e os ossos do quadril por transparência'),
+    'cintura-fita': ('antropometria-e-hidratacao-1', 1, 'Abdome de frente, com a fita métrica entre a última costela e o osso do quadril'),
+    'panturrilha-fita': ('fig-09-4', 1, 'De perto: a fita métrica na parte mais larga da panturrilha'),
+    'manchas-claras': ('manchas-claras', None, 'Pele com pontos vermelhos espalhados'),
+    'manchas-claras-vidro': ('fig-10-7', 0, 'Um vidro aperta a pele, e embaixo dele os pontos sumiram'),
+    'manchas-escuras': ('manchas-escuras', None, 'Pele com pontos arroxeados espalhados'),
+    'manchas-escuras-vidro': ('fig-10-7', 1, 'Um vidro aperta a pele, e embaixo dele os pontos continuam'),
+    'petequias': ('fig-10-8', 0, 'Pele com muitos pontos vermelhos escuros, do tamanho de uma cabeça de alfinete'),
+    'vibices': ('fig-10-8', 1, 'Pele com quatro riscos arroxeados'),
+    'equimose': ('fig-10-8', 2, 'Pele com uma placa roxa de borda amarelada'),
+    'olho-normal': ('pele-mucosas-e-faneros-1', 0, 'Pálpebra puxada para baixo: a conjuntiva está bem vermelha na borda'),
+    'olho-palido': ('pele-mucosas-e-faneros-1', 1, 'Pálpebra puxada para baixo: a conjuntiva está clara, sem a faixa vermelha na borda'),
+    'olho-amarelo': ('fig-10-4', 0, 'Olho com a parte branca toda amarela'),
+    'freio-amarelo': ('fig-10-4', 1, 'Boca aberta, com a língua levantada: o freio está amarelo'),
+    'palato-amarelo': ('fig-10-4', 2, 'Céu da boca visto de baixo, amarelo'),
+    'lingua-azul': ('fig-10-5', 0, 'Rosto azulado, com a língua e os lábios azuis'),
+    'lingua-rosa': ('fig-10-5', 2, 'Rosto corado, com a língua e os lábios rosados'),
+    'mao-azul': ('fig-10-5', 3, 'Mão com as pontas dos dedos azuis'),
+    'lesao-papula': ('fig-10-1', 1, 'Bloco de pele com uma elevação sólida pequena na superfície'),
+    'lesao-vesicula': ('fig-10-1', 3, 'Bloco de pele com uma bolsa pequena de líquido claro na superfície'),
+    'lesao-bolha': ('fig-10-1', 4, 'Bloco de pele com uma bolsa grande de líquido claro na superfície'),
+    'lesao-pustula': ('fig-10-1', 5, 'Bloco de pele com uma bolsa pequena de líquido amarelo na superfície'),
+    'unha-vidro': ('fig-10-6', [2, 3], 'Unha muito curva, na ponta de um dedo engrossado, de cima e de lado'),
+    'unha-colher': ('fig-10-6', [4, 5], 'Unha afundada no meio, como uma colher, de cima e de lado'),
+    'unha-sulco': ('fig-10-6', [6, 7], 'Unha com dois sulcos que a atravessam, de cima e de lado'),
+    'unha-descolada': ('fig-10-6', [8, 9], 'Unha descolada e amarelada na ponta, de cima e de lado'),
+    'pescoco-linfonodos': ('linfonodos-1', 0, 'Mulher de perfil, com os linfonodos acima da clavícula em destaque'),
+    'pescoco-examinar': ('linfonodos-1', 0, 'Mulher de perfil, com os grupos de linfonodos da cabeça e do pescoço marcados'),
+    'tronco-examinar': ('linfonodos-1', 1, 'Homem de frente, da cabeça aos quadris, com os linfonodos do pescoço, das axilas, dos cotovelos e das virilhas marcados'),
+    'tronco-linfonodos': ('linfonodos-1', 1, 'Homem de frente, da cabeça aos quadris, com os linfonodos dos cotovelos em destaque'),
+    'palpar-pescoco': ('fig-11-3', 1, 'De perto: os dedos do examinador, por trás, palpam os dois lados do pescoço'),
+    'palpar-axila': ('fig-11-4', 0, 'O médico sustenta o braço do paciente sentado e palpa a axila'),
+    'ducto-toracico': ('fig-11-5', 0, 'Base do pescoço de frente, com o ducto torácico subindo até a veia do lado esquerdo e um linfonodo acima da clavícula esquerda'),
+    'linfonodo-movel': ('fig-11-6', 0, 'Corte da pele: um linfonodo pequeno e solto entre dois dedos'),
+    'linfonodo-fixo': ('fig-11-6', 1, 'Corte da pele: um linfonodo grande, irregular e preso ao músculo'),
 }
 JS = r"""
 const { chromium } = require('playwright'); const fs = require('fs');
@@ -98,16 +163,62 @@ const { chromium } = require('playwright'); const fs = require('fs');
 """
 
 
-def quadro(figura, i, largura=860):
-    s = open(f'{AQUI}/figuras/{figura}.svg', encoding='utf-8').read()
+# Ajustes do quadro original: a parte que fica (`corte`, em frações), lado trocado
+# (`espelho`) e linfonodos vermelhos repintados de verde (`verde`), para a figura
+# da pergunta não entregar a resposta.
+AJUSTES = {
+    'rosto-normal': {'corte': (0, 0, 1, 0.842)},
+    'biotipo-longo': {'corte': (0.13, 0.03, 0.87, 0.57)},
+    'biotipo-medio': {'corte': (0.13, 0.03, 0.87, 0.57)},
+    'biotipo-largo': {'corte': (0.13, 0.03, 0.87, 0.57)},
+    'pescoco-examinar': {'espelho': True, 'verde': (0.42, 0.75, 0.60, 0.84)},
+    'pescoco-linfonodos': {'espelho': True},
+    'tronco-examinar': {'corte': (0, 0, 1, 0.56), 'verde': (0.18, 0.31, 0.82, 0.39)},
+    'tronco-linfonodos': {'corte': (0, 0, 1, 0.56)},
+}
+
+
+def esverdear(im, caixa):
+    a = np.asarray(im.convert('HSV'), dtype=float)
+    h, w = a.shape[:2]
+    x0, y0, x1, y1 = (round(v * t) for v, t in zip(caixa, (w, h, w, h)))
+    r = a[y0:y1, x0:x1]
+    longe = np.minimum(r[..., 0], 256 - r[..., 0])  # distância do vermelho, em 256 passos
+    m = np.clip((r[..., 1] - 95) / 30, 0, 1) * np.clip((13 - longe) / 3, 0, 1)
+    # O brilho rosado do meio fica cercado pelo vermelho: tudo o que não se alcança de fora entra também.
+    fora = Image.fromarray((np.pad(m, 1) > 0.12).astype('uint8') * 255).copy()
+    ImageDraw.floodfill(fora, (0, 0), 128)
+    m = np.where(np.asarray(fora)[1:-1, 1:-1] != 128, 1, m)
+    verde = np.stack([np.full(m.shape, 63), np.clip(r[..., 1] * 0.66, 45, 150), r[..., 2] * 0.89], -1)
+    verde = np.asarray(Image.fromarray(verde.astype('uint8'), 'HSV').convert('RGB'), dtype=float)
+    rgb = np.array(im, dtype=float)
+    rgb[y0:y1, x0:x1] = rgb[y0:y1, x0:x1] * (1 - m[..., None]) + verde * m[..., None]
+    return Image.fromarray(rgb.round().astype('uint8'))
+
+
+def quadro(figura, i, corte=None, espelho=False, verde=None, largura=860):
+    s = '' if i is None else open(f'{AQUI}/figuras/{figura}.svg', encoding='utf-8').read()
     abrir = lambda k: Image.open(io.BytesIO(base64.b64decode(re.findall(r'xlink:href="data:image/\w+;base64,([^"]+)"', s)[k]))).convert('RGB')
     if isinstance(i, tuple):
         # (esquerda, direita, x): metade de cada quadro, emendadas em x (fração da largura).
         esq, dir_, x = i
         im, outra = abrir(esq), abrir(dir_)
         im.paste(outra.crop((round(x * im.width), 0, im.width, im.height)), (round(x * im.width), 0))
+    elif isinstance(i, list):
+        a, b = (abrir(k) for k in i)
+        im = Image.new('RGB', (a.width + b.width, min(a.height, b.height)))
+        im.paste(a, (0, 0))
+        im.paste(b, (a.width, 0))
+    elif i is None:
+        im = Image.open(f'{AQUI}/quadros-de-aula/{figura}.webp').convert('RGB')
     else:
         im = abrir(i)
+    if verde:
+        im = esverdear(im, verde)
+    if corte:
+        im = im.crop(tuple(round(v * t) for v, t in zip(corte, (im.width, im.height) * 2)))
+    if espelho:
+        im = im.transpose(Image.FLIP_LEFT_RIGHT)
     if im.width > largura:
         im = im.resize((largura, round(im.height * largura / im.width)), Image.LANCZOS)
     m = io.BytesIO()
@@ -120,15 +231,18 @@ if __name__ == '__main__':
     os.makedirs(sai, exist_ok=True)
     nunito = next(f for f in os.listdir(AQUI + '/fontes') if re.match(r'Nunito_800\w*\.ttf', f) and 'Italic' not in f)
     with tempfile.TemporaryDirectory() as t:
-        itens = [[n, *quadro(f, i)] for n, (f, i, _) in FIGURAS.items()]
-        json.dump({'itens': itens, 'sai': t, 'marca': app.MARCA, 'fonte': base64.b64encode(open(f'{AQUI}/fontes/{nunito}', 'rb').read()).decode()}, open(t + '/a.json', 'w'))
+        itens = [[n, *quadro(f, i, **AJUSTES.get(n, {}))] for n, (f, i, _) in FIGURAS.items()]
+        # Com nomes na linha de comando, só essas imagens são refeitas (o índice sai sempre inteiro).
+        refazer = [x for x in itens if not sys.argv[1:] or x[0] in sys.argv[1:]]
+        json.dump({'itens': refazer, 'sai': t, 'marca': app.MARCA, 'fonte': base64.b64encode(open(f'{AQUI}/fontes/{nunito}', 'rb').read()).decode()}, open(t + '/a.json', 'w'))
         open(t + '/a.js', 'w').write(JS)
         subprocess.run(['node', t + '/a.js', t + '/a.json'], check=True)
         with open(os.path.join(RAIZ, 'src/content/figurasDeAula.ts'), 'w', encoding='utf-8') as g:
             g.write('// Gerado por livro/figuras-de-aula.py: não edite à mão.\n// Quadros do livro sem nomes, para as aulas em passos, com a proporção largura/altura.\n')
             g.write('export const FIGURAS_DE_AULA: Record<string, { fonte: number; razao: number; descricao: string }> = {\n')
             for n, w, h, _ in itens:
-                Image.open(f'{t}/{n}.png').convert('RGB').save(f'{sai}/{n}.webp', 'WEBP', quality=80, method=5)
+                if os.path.exists(f'{t}/{n}.png'):
+                    Image.open(f'{t}/{n}.png').convert('RGB').save(f'{sai}/{n}.webp', 'WEBP', quality=80, method=5)
                 g.write(f"  '{n}': {{ fonte: require('../../assets/aulas/{n}.webp'), razao: {w / h:.4f}, descricao: '{FIGURAS[n][2]}' }},\n")
             g.write('};\n')
-    print(len(FIGURAS), 'figuras')
+    print(len(FIGURAS), 'figuras no índice,', len(refazer), 'refeitas')

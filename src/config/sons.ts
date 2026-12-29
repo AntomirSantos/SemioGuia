@@ -1,8 +1,7 @@
-// Registro dos sons de ausculta (didática 2026-09). Todos os arquivos são
-// SINTETIZADOS por scripts/gerar-sons.py: nenhuma gravação de terceiros,
-// nenhum direito autoral envolvido. As chaves aqui devem espelhar o enum
-// `arquivo` do bloco `som` no schema (src/content/schema.ts); o teste
-// sons.test.ts vigia esse espelhamento.
+// Registro dos sons do exame. Uns são sintetizados (scripts/gerar-sons.py),
+// outros são gravações clínicas de licença aberta (assets/sons/LICENCAS.md):
+// ver ORIGEM_DE_SOM. As chaves devem espelhar o enum de src/content/somSchema.ts;
+// o teste sons.test.ts vigia esse espelhamento.
 
 export const FONTES_DE_SOM = {
   'bulhas-normais': require('../../assets/sons/bulhas-normais.wav'),
@@ -30,6 +29,8 @@ export const FONTES_DE_SOM = {
   'percussao-timpanica': require('../../assets/sons/percussao-timpanica.wav'),
   'percussao-submacica': require('../../assets/sons/percussao-submacica.wav'),
   'percussao-macica': require('../../assets/sons/percussao-macica.wav'),
+  korotkoff: require('../../assets/sons/korotkoff.wav'),
+  'korotkoff-abafado': require('../../assets/sons/korotkoff-abafado.wav'),
 } as const;
 
 export type ChaveDeSom = keyof typeof FONTES_DE_SOM;
@@ -81,6 +82,8 @@ export const ORIGEM_DE_SOM: Record<ChaveDeSom, 'sintetizado' | 'gravacao'> = {
   'percussao-timpanica': 'sintetizado',
   'percussao-submacica': 'sintetizado',
   'percussao-macica': 'sintetizado',
+  korotkoff: 'sintetizado',
+  'korotkoff-abafado': 'sintetizado',
 };
 
 /** O aviso de origem que acompanha todo som na tela. */

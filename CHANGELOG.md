@@ -3,6 +3,14 @@
 Uma entrada por publicação em gh-pages, a mais recente primeiro.
 Gerado de `src/versao/changelog.ts` por `npm run changelog`: edite lá.
 
+## 1.6.0 (2026-12-29)
+
+- Exame físico geral em aulas: pressão, pulso, temperatura e respiração, ectoscopia, peso e hidratação, pele e linfonodos
+- Meça a pressão no celular: segure para insuflar, solte o ar devagar, ouça os sons e marque a máxima e a mínima
+- Ponha o dedo no pulso e sinta o ritmo, conte a respiração por 30 segundos e aperte a mancha com o vidro
+- Perguntas com figuras: qual rosto, qual unha, qual olho
+- São 15 aulas agora, todas ainda em revisão pelo autor: conte no fim de cada uma onde ela travou
+
 ## 1.5.0 (2026-12-28)
 
 - Exame do tórax em aulas: inspeção, palpação, percussão e ausculta, cada uma com um paciente do começo ao fim

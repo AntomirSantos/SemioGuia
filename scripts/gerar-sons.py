@@ -537,6 +537,28 @@ def som_percussao_macica():
     return _percussao(((236, 0.009, 1.0), (371, 0.0075, 0.6), (560, 0.006, 0.25)), 0.18, 0.2)
 
 
+# ------------------------------------------------ sons de Korotkoff (2026-12)
+
+def _korotkoff(modos, ataque, estalo, pico):
+    """Uma batida por arquivo (0,8 s): em ciclo, 75 por minuto; no medidor de pressão, uma por vez."""
+    y = np.zeros(int(0.8 * SR))
+    batida = sum(peso * damped_sine(f, 0.22, tau, ataque=ataque) for f, tau, peso in modos)
+    n = int(0.014 * SR)
+    batida[:n] += estalo * ruido_banda(0.014, 500, 1500, semente=9) * np.exp(-np.linspace(0, 5, n))
+    colocar(y, batida / np.max(np.abs(batida)), 0.03)
+    return normalizar(y, pico)
+
+
+def som_korotkoff():
+    # Pancada clara: tem de passar de 200 Hz para o alto-falante do celular a reproduzir.
+    return _korotkoff(((95, 0.034, 0.9), (188, 0.026, 0.9), (305, 0.018, 0.7), (450, 0.011, 0.35)), 0.003, 0.2, 0.8)
+
+
+def som_korotkoff_abafado():
+    # Fase IV: a mesma batida, sem o estalo e sem os agudos.
+    return _korotkoff(((82, 0.05, 1.0), (150, 0.04, 0.8), (235, 0.026, 0.4)), 0.016, 0.0, 0.42)
+
+
 SONS = {
     'bulhas-normais.wav': som_bulhas_normais,
     'galope-b3.wav': som_galope_b3,
@@ -563,6 +585,8 @@ SONS = {
     'percussao-timpanica.wav': som_percussao_timpanica,
     'percussao-submacica.wav': som_percussao_submacica,
     'percussao-macica.wav': som_percussao_macica,
+    'korotkoff.wav': som_korotkoff,
+    'korotkoff-abafado.wav': som_korotkoff_abafado,
 }
 
 # Chaves cujo arquivo em assets/sons é uma GRAVAÇÃO REAL (ver

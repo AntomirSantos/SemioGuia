@@ -28,4 +28,6 @@ export const arquivoDeSomSchema = z.enum([
   'percussao-timpanica',
   'percussao-submacica',
   'percussao-macica',
+  'korotkoff',
+  'korotkoff-abafado',
 ]);

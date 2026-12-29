@@ -53,6 +53,12 @@ elif qual=='cintura':
     def marcas(c,T): u=A[...,0]; h=A[...,2]-zm; d=np.abs((u+5)%10-5); g=np.abs((u+25)%50-25); k=np.maximum(P.sobe(.75-d,0,.5)*(h>2),P.sobe(1.-g,0,.6)*(h>-5))*.8; return c*(1-k[...,None]*(1-P.hexa('#3B2C08')))
     P.CORES['fita']=['#FFE9A6','#FFD766','#F0B92E','#B98612','#7A5607']; pinta(t.F,t.vi,Z,N,I,['fita'],'fita',corfun=marcas,lapis=.05,hachura=.08,linha=.9); t.fim('../pl/cintura.png',900); json.dump(dict(costela=pl.tolist(),crista=float(CRISTA),meio=zm),open('../pl/cintura-pts.json','w'))
 
+elif qual=='cintura0':  # a mesma cintura, sem a fita (aula)
+    lc=[malha(k)[0] for k in costelas(10,10)+[CARTIL[q] for q in CARTIL if q[1]==10]]; w=np.vstack(lc); w=w[np.abs(w[:,0])>92]; zc=float(w[:,2].min()); pl=w[np.argmin(w[:,2])]; zm=(zc+CRISTA)/2; print('ultima costela',pl,'crista',CRISTA,'meio',zm)
+    t=Tronco(PX,int(PX*1.02),(0,-100,1010),372); t.pele(z0=846,z1=1192,corte_braco=1180,bracos=False); sf=(P.sobe(1178-t.zz-10*t.ch,0,8)*P.sobe(t.zz-858-10*t.ch,0,8)).astype(np.float32)
+    no=costelas(10)+list(NC)+ach('xiphoid')+['FJ3178']; lu=Camada().junta('d',*malha('FJ3131'),0).fecha(); Zl,_,_=t.vi.raios(lu); t.ossos(no,alfa=.50,some=sf,atras=np.fmax(np.nan_to_num(Zl,nan=-40.),-40.),linha=.75,lapis=.12); t.ossos(PELVE[:2],alfa=.56,some=sf,linha=.8,lapis=.12)
+    t.fim('../pl/cintura0.png',900)
+
 elif qual=='palpfig':
     from elenco import *
     t=Tronco(PX,int(PX*1.28),(-6,-100,959.7),372); t.pele(z0=836,z1=1192,corte_braco=1204,bracos=False); sf=(P.sobe(1178-t.zz-10*t.ch,0,8)*P.sobe(t.zz-848-10*t.ch,0,8)).astype(np.float32)

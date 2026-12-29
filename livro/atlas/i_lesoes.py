@@ -1,4 +1,4 @@
-"""Pele vista de cima e boca em close: 38 (teste do vidro), 39 (petéquias, víbices, equimose), 35 (freio da língua, palato, olho). uso: i_lesoes.py l38a l38b l39a l39b l39c b35a b35b b35c"""
+"""Pele vista de cima e boca em close: 38 (teste do vidro), 39 (petéquias, víbices, equimose), 35 (freio da língua, palato, olho). uso: i_lesoes.py l38a l38b l38a0 l38b0 l39a l39b l39c b35a b35b b35c"""
 import sys; from fatia import *
 P.CORES.update({'parda': ['#EED0AE', '#DCB189', '#BF8D63', '#8E6040', '#5A3924'], 'labio_p': ['#E8B39C', '#D08F7A', '#AE6A59', '#7C4439', '#4C2822'], 'mucosa_i': ['#FCEDB6', '#F5DB93', '#E6BD7A', '#BE8A57', '#7E5138'], 'goela_e': ['#A9544A', '#7F3632', '#562120', '#331112', '#1C0808']})
 RG = np.random.default_rng
@@ -53,6 +53,13 @@ def l38(q):
     pur = q == 'l38b'; L = pontos(78, .6, 1.6, 33, 8, 1.9); s0 = Fatia(420, 420, 72, (0, 0), 5); m, qv = vidro(s0, (-2, -5), 14., 22., -14); mm = campo(s0, L, .3); d = P.borra(m.astype(np.float32), 1.2 / s0.mm)
     def cor(C, T): C = tinta(C, np.float32(.16 * (1 - (0 * d if pur else d))), '#E59A86'); C = C * (1 - (.62 * d)[..., None]) + P.hexa('#FBEBD9') * (.62 * d)[..., None]; return tinta(C, .88 * mm * (1 if pur else 1 - .94 * d), '#8E2C4C' if pur else '#CF3B34')
     s = pele_plana(larg=72, cor=cor); acaba_vidro(s, m, qv); dedo_sobre(s, (1.5, 1.5), -104, 1.0); s.salva(q, moldura='cbed')
+
+
+def l38_0(q):
+    """as mesmas manchas, antes de encostar o vidro (aula)"""
+    L = pontos(78, .6, 1.6, 33, 8, 1.9); s0 = Fatia(420, 420, 72, (0, 0), 5); mm = campo(s0, L, .3)
+    def cor(C, T): return tinta(tinta(C, np.full(mm.shape, .16, np.float32), '#E59A86'), .88 * mm, '#8E2C4C' if q == 'l38b0' else '#CF3B34')
+    s = pele_plana(larg=72, cor=cor); s.salva(q, moldura='cbed')
 
 
 def l39(q):
@@ -110,4 +117,4 @@ def b35a():
 
 
 if __name__ == '__main__':
-    for z in sys.argv[1:]: {'l38': l38, 'l39': l39}[z[:3]](z) if z[:3] in ('l38', 'l39') else globals()[z]()
+    for z in sys.argv[1:]: {'l38': l38_0 if z[-1] == '0' else l38, 'l39': l39}[z[:3]](z) if z[:3] in ('l38', 'l39') else globals()[z]()

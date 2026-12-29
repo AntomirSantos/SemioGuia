@@ -37340,6 +37340,563 @@
  ],
  "aulas": [
   {
+   "topicoId": "exame-fisico-geral/avaliacao-geral/antropometria-e-hidratacao",
+   "revisao": "pendente",
+   "minutos": 7,
+   "caso": {
+    "titulo": "\"Ele está muito caidinho\"",
+    "texto": "Homem de 78 anos, com vômitos há dois dias. A filha está preocupada. Você pinça a pele dele, solta, e a prega demora a voltar.",
+    "figura": "prega-clavicula"
+   },
+   "passos": [
+    {
+     "tipo": "pergunta",
+     "titulo": "A prega demorou. Ele está desidratado?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Sim. Prega lenta é falta de água",
+       "retorno": "Aos 78 anos, a prega demora até em quem bebeu bem. Sozinha, ela não decide.",
+       "certa": false
+      },
+      {
+       "texto": "Ainda não dá para dizer",
+       "retorno": "Isso. Nesta idade a pele engana, e outras pistas pesam mais.",
+       "certa": true
+      },
+      {
+       "texto": "Não. É só a idade",
+       "retorno": "Pode ser a idade. Mas ele vomita há dois dias, então a falta de água continua na lista.",
+       "certa": false
+      }
+     ],
+     "explica": "Quem puxa a pele de volta é uma fibra elástica, a elastina. Ela se gasta com os anos. No idoso, duas respostas valem mais que a prega: **quanto pesava** e **quantas vezes urinou**.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Por que pinçar aqui, e não no antebraço?",
+     "figura": "prega-clavicula",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Porque no antebraço dói mais",
+       "retorno": "A pinça certa quase não dói em nenhum dos dois. O motivo é outro.",
+       "certa": false
+      },
+      {
+       "texto": "Porque aqui a pele é mais fina",
+       "retorno": "Pele fina não ajuda. A prega precisa pegar também a gordura que está embaixo.",
+       "certa": false
+      },
+      {
+       "texto": "Porque no antebraço a prega engana mais",
+       "retorno": "Isso. É onde quase todo mundo pinça, e um dos lugares que mais falham.",
+       "certa": true
+      }
+     ],
+     "explica": "Servem a pele **abaixo da clavícula**, a do **esterno** e a da **coxa**. Segure 3 segundos e solte. Se a prega continua de pé por **3 segundos ou mais**, está alterada.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Qual pergunta ajuda mais agora?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "\"O senhor sente a pele seca?\"",
+       "retorno": "Aos 78 anos, quase todo mundo sente. A resposta não separa quem perdeu água.",
+       "certa": false
+      },
+      {
+       "texto": "\"Quanto pesava na última consulta?\"",
+       "retorno": "Isso. O peso de antes transforma uma impressão em número.",
+       "certa": true
+      },
+      {
+       "texto": "\"Costuma beber bastante água?\"",
+       "retorno": "O hábito conta pouco. O que importa são os dois dias de vômito, sem repor.",
+       "certa": false
+      }
+     ],
+     "explica": "Quem perde peso em **dois dias** perdeu água, e não gordura. Cada quilo que sumiu é mais ou menos **um litro**.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Pesava 60 kg e hoje pesa 56. De que tamanho é a perda?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Leve",
+       "retorno": "Leve vai até 5% do peso. Para ele, seriam 3 kg, e ele perdeu 4.",
+       "certa": false
+      },
+      {
+       "texto": "Moderada",
+       "retorno": "Isso. São 4 de 60, quase 7% do peso.",
+       "certa": true
+      },
+      {
+       "texto": "Grave",
+       "retorno": "Grave é mais de 10%. Para ele, seriam mais de 6 kg.",
+       "certa": false
+      }
+     ],
+     "explica": "Até **5%** é leve. De **5 a 10%**, moderada. **Mais de 10%**, grave. Nenhum sinal da pele consegue dizer isso: só o peso dá o tamanho da perda.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "O mesmo rosto, com água e sem água",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Com água",
+       "texto": "Olhos no lugar. Lábios lisos. Língua úmida, com brilho.",
+       "figura": "rosto-hidratado",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Sem água",
+       "texto": "Olhos **fundos**. Lábios rachados. Língua seca, com **sulcos**.",
+       "figura": "rosto-seco",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Qual destes achados mais fala a favor de falta de água?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Fraqueza",
+       "retorno": "Fraqueza aparece em quase toda doença. Nos estudos, ela não separou quem tinha pouca água.",
+       "certa": false
+      },
+      {
+       "texto": "Olhos fundos",
+       "retorno": "Isso. É um dos sinais que mais aumentam a suspeita.",
+       "certa": true
+      },
+      {
+       "texto": "Enchimento capilar lento",
+       "retorno": "Parece lógico. Mas, no estudo que o testou, ele não ajudou a achar quem tinha pouca água.",
+       "certa": false
+      }
+     ],
+     "explica": "**A favor:** olhos fundos, boca e nariz secos, axila seca, prega lenta. **Contra:** língua sem sulcos e prega que volta rápido. Junte os sinais, porque nenhum decide sozinho.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Outra paciente foi de 62 para 54 kg em três meses. Bebe e urina bem. O que ela perdeu?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Água",
+       "retorno": "Água se perde em dias, e ela bebe e urina bem.",
+       "certa": false
+      },
+      {
+       "texto": "Músculo e gordura",
+       "retorno": "Isso. O tempo diz do que é feito o peso que sumiu.",
+       "certa": true
+      },
+      {
+       "texto": "Nada demais, é da idade",
+       "retorno": "Emagrecer sem querer não é da idade. Cerca de 2 em cada 3 dessas pessoas têm uma doença que explica.",
+       "certa": false
+      }
+     ],
+     "explica": "**Em dias, é água. Em meses, é músculo e gordura.** Quem emagrece sem dieta precisa de investigação. A causa costuma aparecer já na conversa, no exame e nos primeiros exames de sangue.",
+     "barras": []
+    },
+    {
+     "tipo": "toque",
+     "titulo": "Onde passa a fita da cintura?",
+     "texto": "Toque na altura certa.",
+     "figura": "cintura",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "figuraDepois": "cintura-fita",
+     "alvo": {
+      "x0": 0.02,
+      "y0": 0.5,
+      "x1": 0.98,
+      "y1": 0.625
+     },
+     "zonas": [
+      {
+       "x0": 0.3,
+       "y0": 0.625,
+       "x1": 0.7,
+       "y1": 0.75,
+       "texto": "O umbigo parece um bom guia, mas muda de lugar quando a barriga cresce. Suba um pouco."
+      },
+      {
+       "x0": 0,
+       "y0": 0,
+       "x1": 1,
+       "y1": 0.5,
+       "texto": "Aqui ainda há costela. Desça até a parte mole."
+      },
+      {
+       "x0": 0,
+       "y0": 0.625,
+       "x1": 1,
+       "y1": 1,
+       "texto": "Aqui já é o osso da bacia. Suba até a parte mole."
+      }
+     ],
+     "perto": "Procure a parte mole, entre a última costela e o osso da bacia.",
+     "explica": "A fita passa **no meio do caminho** entre a última costela e a crista ilíaca. Reta, encostada na pele, sem apertar.",
+     "depois": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Altura 1,70 m, cintura 98 cm e IMC 24,8. O que você diz a ele?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "\"IMC normal. Está tudo certo\"",
+       "retorno": "O IMC não sabe onde está a gordura. A dele está na barriga, a que mais faz mal.",
+       "certa": false
+      },
+      {
+       "texto": "\"A cintura passou da metade da altura. Há risco\"",
+       "retorno": "Isso. Metade de 170 é 85, e ele tem 98.",
+       "certa": true
+      },
+      {
+       "texto": "\"Só um exame de composição corporal responde\"",
+       "retorno": "A fita já respondeu. Ela prevê o risco melhor que o IMC, em qualquer consultório.",
+       "certa": false
+      }
+     ],
+     "explica": "A cintura deve medir **menos da metade da altura**. No homem, o risco sobe a partir de **94 cm** e muito acima de 102. Na mulher, **80** e 88.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Mulher de 80 anos, IMC 26. Está acima do peso?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Sim. Passou de 25",
+       "retorno": "25 é o corte do adulto. Aos 80 anos, a tabela é outra.",
+       "certa": false
+      },
+      {
+       "texto": "Não. Está na faixa da idade dela",
+       "retorno": "Isso. No idoso, a faixa vai de 22 a 27.",
+       "certa": true
+      },
+      {
+       "texto": "Sim. Já é obesidade",
+       "retorno": "No adulto, obesidade começa em 30. Ela está longe disso.",
+       "certa": false
+      }
+     ],
+     "explica": "Abaixo de **22**, é baixo peso. Acima de **27**, excesso. Escreva sempre **qual tabela usou**, para o próximo não ler com a régua errada.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Num idoso, qual é o primeiro sinal de músculo indo embora?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "O peso cai na balança",
+       "retorno": "O peso pode nem mudar, porque a gordura ocupa o lugar do músculo.",
+       "certa": false
+      },
+      {
+       "texto": "A panturrilha afina",
+       "retorno": "Ela afina, mas isso vem depois. Antes, o músculo já trabalha pior.",
+       "certa": false
+      },
+      {
+       "texto": "O passo fica lento",
+       "retorno": "Isso. A função cai antes da massa.",
+       "certa": true
+      }
+     ],
+     "explica": "É a **sarcopenia**. Cronometre 4 metros de caminhada: até **5 segundos** é o esperado. Depois teste o aperto da mão. Por último, a fita na panturrilha: abaixo de **31 cm**, investigue.",
+     "barras": [],
+     "depois": {
+      "figura": "panturrilha-fita",
+      "marcas": [],
+      "ciclos": [],
+      "tracados": []
+     }
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Volte ao primeiro paciente: 4 kg a menos, boca seca, urinou uma vez hoje. E agora?",
+     "figura": "prega-clavicula",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Repor líquido, achar a causa e pesar de novo amanhã",
+       "retorno": "Isso. O peso de amanhã vai dizer se você acertou.",
+       "certa": true
+      },
+      {
+       "texto": "Esperar o exame de sangue para começar",
+       "retorno": "O sódio e a creatinina ajudam a ajustar. Mas o peso e a urina já mandam começar.",
+       "certa": false
+      },
+      {
+       "texto": "Dar um remédio para enjoo e liberar",
+       "retorno": "O vômito para, e os 4 litros continuam faltando. Isso derruba a pressão e o rim dele.",
+       "certa": false
+      }
+     ],
+     "explica": "Meça a pressão **deitado e de pé**. Colha sódio, potássio e creatinina. Reponha com calma e reavalie sempre, porque o coração de 78 anos também sofre com excesso.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "Quem respondeu foi a balança",
+     "desfecho": "Era uma virose que passou pela casa inteira. Dois dias depois, ele pesava 59,5 kg e reclamava do café. A prega continuava lenta.",
+     "linhas": [
+      "**No idoso, a pele engana.** Pergunte o peso de antes e quantas vezes urinou.",
+      "**Até 5% é leve, até 10% é moderada, mais que isso é grave.**",
+      "**Cintura:** no meio, entre a costela e a bacia. Menos da metade da altura."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Falta de água:** quanto pesava, quanto pesa, quantas vezes urinou.",
+     "**Prega:** abaixo da clavícula, esterno ou coxa. No idoso, vale menos.",
+     "**Cintura:** no meio, entre a última costela e a crista ilíaca. Menos da metade da altura."
+    ],
+    "imagem": "antropometria-e-hidratacao-1",
+    "gavetas": [
+     {
+      "titulo": "Falta de água",
+      "resumo": "Os sinais e o tamanho da perda",
+      "nivel": "essencial",
+      "passos": [
+       "Pergunte o que perdeu: vômito, diarreia, febre, suor.",
+       "Compare o peso de hoje com o último registrado.",
+       "Pergunte quantas vezes urinou desde ontem.",
+       "Olhe os olhos, a boca, a língua e a axila.",
+       "Faça a prega abaixo da clavícula, no esterno ou na coxa.",
+       "Na criança pequena, sinta a fontanela."
+      ],
+      "pontos": [
+       "**Leve:** até 5% do peso.",
+       "**Moderada:** de 5 a 10%.",
+       "**Grave:** mais de 10%."
+      ],
+      "imagem": "fig-09-3",
+      "sons": [],
+      "blocos": [
+       "conceito:Seis parâmetros e um número",
+       "ilustracao:fig-09-3",
+       "conceito:Graus e tipos de desidratação",
+       "tabela:Sinais de hipovolemia e o que cada um acrescenta",
+       "perola:2"
+      ]
+     },
+     {
+      "titulo": "Prega da pele",
+      "resumo": "Onde pinçar e quanto esperar",
+      "nivel": "essencial",
+      "passos": [
+       "Pegue a pele com a gordura de baixo, entre o polegar e o indicador.",
+       "Segure por 3 segundos e solte.",
+       "Conte. De 3 segundos em diante, está alterada."
+      ],
+      "pontos": [
+       "**Prefira:** abaixo da clavícula, esterno, coxa.",
+       "**Evite:** antebraço.",
+       "**No idoso:** pode ser lenta só pela idade."
+      ],
+      "imagem": "fig-09-2",
+      "sons": [],
+      "blocos": [
+       "entendimento:Turgor, onde, como e por que envelhece mal",
+       "sinal:Turgor cutâneo diminuído (prega lenta)",
+       "ilustracao:fig-09-2"
+      ]
+     },
+     {
+      "titulo": "Peso, altura e fitas",
+      "resumo": "Como medir sem erro",
+      "nivel": "essencial",
+      "passos": [
+       "**Peso:** descalço, pouca roupa, no centro da balança calibrada.",
+       "**Altura:** cinco pontos na parede, cabeça reta, olhar para a frente.",
+       "**Cintura:** fita reta, no meio entre a última costela e a crista ilíaca.",
+       "**Panturrilha:** sentado, joelho em ângulo reto, na parte mais larga.",
+       "Anote a data, a hora e como mediu."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Os números que o exame geral produz",
+       "manobra:Peso, altura e circunferências",
+       "ilustracao:antropometria-e-hidratacao-1",
+       "checklist:Antropometria e hidratação em 10 passos",
+       "perola:1"
+      ]
+     },
+     {
+      "titulo": "IMC",
+      "resumo": "Peso dividido pela altura duas vezes",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Baixo peso:** menos de 18,5.",
+       "**Normal:** 18,5 a 24,9.",
+       "**Sobrepeso:** 25 a 29,9.",
+       "**Obesidade:** 30 ou mais. Grau II a partir de 35, grau III a partir de 40.",
+       "**No idoso:** a faixa normal vai de 22 a 27.",
+       "**Não mostra:** onde está a gordura, nem o que é músculo."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O que o IMC mede e o que não mede",
+       "tabela:Classificação do IMC no adulto (OMS 2000)"
+      ]
+     },
+     {
+      "titulo": "Cintura e risco",
+      "resumo": "A gordura que mais faz mal",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Regra fácil:** cintura menor que metade da altura.",
+       "**Homem:** risco a partir de 94 cm, muito alto acima de 102.",
+       "**Mulher:** risco a partir de 80 cm, muito alto acima de 88."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Circunferência da cintura, não circunferência abdominal",
+       "tabela:Risco de morbidade cardiovascular segundo a circunferência da cintura (OMS 1998)",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "Nutrição",
+      "resumo": "Peso, músculo, gordura e história",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Olhe:** músculo, gordura, pele, cabelo e olhos.",
+       "**Pergunte:** quanto pesava há três meses? Fez dieta?",
+       "**Emagreceu sem querer:** cerca de 2 em cada 3 têm uma doença que explica."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:A avaliação nutricional é do paciente, não da balança",
+       "conceito:Graduação da desnutrição pelo déficit de peso, e por que ela não basta"
+      ]
+     },
+     {
+      "titulo": "O que costuma enganar",
+      "resumo": "Seis erros de medida",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Medir no umbigo** e chamar de cintura.",
+       "**Usar a tabela do adulto** no idoso.",
+       "**Copiar o peso** sem saber como foi medido."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Seis erros que distorcem a medida"
+      ]
+     },
+     {
+      "titulo": "Músculo do idoso",
+      "resumo": "Sarcopenia: função, força e massa",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Passo:** 4 metros em até 5 segundos.",
+       "**Aperto de mão:** homem abaixo de 30 kg, mulher abaixo de 20 kg, é pouca força.",
+       "**Panturrilha:** abaixo de 34 cm na mulher e de 33 no homem é pouca massa. Abaixo de 31, investigue."
+      ],
+      "imagem": "fig-09-4",
+      "sons": [],
+      "blocos": [
+       "conceito:Sarcopenia",
+       "ilustracao:fig-09-4",
+       "pense:1"
+      ]
+     },
+     {
+      "titulo": "O idoso e as tabelas",
+      "resumo": "Altura, IMC e água depois dos 60",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Antropometria na pessoa idosa",
+       "conceito:Hidratação na pessoa idosa"
+      ]
+     },
+     {
+      "titulo": "Além do IMC",
+      "resumo": "O que os estudos acrescentam",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Limitações do IMC e as medidas que o complementam",
+       "conceito:O que a evidência acrescenta à avaliação nutricional"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "conceito:Onde este tópico encontra os outros",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "topicoId": "aparelho-respiratorio/exame-do-torax/ausculta-pulmonar",
    "revisao": "pendente",
    "minutos": 9,
@@ -38994,6 +39551,1325 @@
    }
   },
   {
+   "topicoId": "exame-fisico-geral/avaliacao-geral/ectoscopia",
+   "revisao": "pendente",
+   "minutos": 8,
+   "caso": {
+    "titulo": "\"Atitude ortopneica\"",
+    "texto": "Leito 9. A paciente está sentada na beira da cama, com o tronco para a frente. O interno olhou da porta e já escreveu: \"atitude ortopneica, sugere causa cardíaca\".",
+    "figura": "atitude-sentada"
+   },
+   "passos": [
+    {
+     "tipo": "pergunta",
+     "titulo": "O registro dele está pronto?",
+     "figura": "atitude-sentada",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Sim. A posição fala por si",
+       "retorno": "A posição só fala quando tem um motivo. Sem perguntar, ele está adivinhando.",
+       "certa": false
+      },
+      {
+       "texto": "Não. Falta perguntar por que ela está assim",
+       "retorno": "Isso. Cinco segundos de pergunta separam um sinal de um costume.",
+       "certa": true
+      },
+      {
+       "texto": "Quase. Falta contar a frequência cardíaca",
+       "retorno": "A frequência ajuda depois. Antes, é preciso saber se a posição alivia alguma coisa.",
+       "certa": false
+      }
+     ],
+     "explica": "Uma posição só vale como sinal se **alivia** algo, ou se a pessoa **não a escolheu**. A pergunta certa é: \"melhora alguma coisa quando fica assim?\"",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Dez segundos na porta. Quem você atende primeiro?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Rosto inchado e apático",
+       "retorno": "Este rosto muda em meses. Precisa de exame, mas não corre risco nos próximos minutos.",
+       "certa": false,
+       "figura": "rosto-mixedema"
+      },
+      {
+       "texto": "Olhos fundos e parados",
+       "retorno": "Isso. Olhos fundos e parados, nariz fino, pele cinzenta. Este rosto muda o ritmo do exame.",
+       "certa": true,
+       "figura": "rosto-hipocratico"
+      },
+      {
+       "texto": "Rosto redondo e corado",
+       "retorno": "Rosto redondo e corado se forma em semanas. Ele tem uma história a contar, sem pressa.",
+       "certa": false,
+       "figura": "rosto-cushing"
+      },
+      {
+       "texto": "Rosto sem alterações",
+       "retorno": "Aqui não há nada fora do comum. Ele pode esperar a sua vez.",
+       "certa": false,
+       "figura": "rosto-normal"
+      }
+     ],
+     "explica": "É a **fácies hipocrática**, o rosto da doença grave avançada. Chame ajuda e veja **primeiro o que está piorando**. O resto do exame fica para depois.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Qual anotação ajuda mais o próximo médico?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "\"Mau estado geral\"",
+       "retorno": "O adjetivo sozinho não basta. Dois médicos diante do mesmo paciente muitas vezes discordam dele.",
+       "certa": false
+      },
+      {
+       "texto": "\"Paciente caída, com cara de doente\"",
+       "retorno": "Dá uma ideia, mas cada um imagina uma coisa. Falta dizer o que você viu.",
+       "certa": false
+      },
+      {
+       "texto": "\"Mau estado geral: emagrecida, suando, não senta sem ajuda\"",
+       "retorno": "Isso. O adjetivo comunica, e a descrição sustenta.",
+       "certa": true
+      }
+     ],
+     "explica": "Bom, regular ou mau estado geral, **sempre com a prova ao lado**. Assim, amanhã alguém consegue dizer se ela melhorou ou piorou.",
+     "barras": []
+    },
+    {
+     "tipo": "ordena",
+     "titulo": "A escada da consciência. Qual vem primeiro?",
+     "texto": "Toque na ordem, do mais acordado ao mais profundo.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "itens": [
+      {
+       "texto": "Acordado, mas meio desligado"
+      },
+      {
+       "texto": "Dorme, acorda fácil e volta a dormir",
+       "cedo": "Este já dorme. Existe um degrau antes, em que a pessoa ainda está acordada."
+      },
+      {
+       "texto": "Só acorda com estímulo forte",
+       "cedo": "Aqui chamar já não adianta. Procure antes quem ainda responde à sua voz."
+      },
+      {
+       "texto": "Não acorda com nada",
+       "cedo": "Este é o último degrau. Procure alguém que ainda responde a algum estímulo."
+      }
+     ],
+     "explica": "São **obnubilação, sonolência, torpor e coma**. Na **confusão**, a pessoa está desatenta, lenta e perdida no tempo. O que mais importa é o rumo: descer um degrau entre duas visitas é urgência."
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Você chama, e nada. Aperta a unha, e ele geme. Sozinho, mexe o braço. Que degrau é?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Sonolência",
+       "retorno": "Quem está sonolento acorda quando você chama. Ele só respondeu ao aperto.",
+       "certa": false
+      },
+      {
+       "texto": "Torpor",
+       "retorno": "Isso. Precisa de estímulo forte, mas ainda se mexe sozinho.",
+       "certa": true
+      },
+      {
+       "texto": "Coma",
+       "retorno": "No coma, não há resposta ao estímulo forte nem movimento próprio. Ele ainda tem os dois.",
+       "certa": false
+      }
+     ],
+     "explica": "Fale. Fale alto. Toque. Só no fim use um estímulo doloroso leve. Registre o **menor estímulo que funcionou**.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "\"Como muito e emagreci 8 quilos.\" Qual destes rostos é o dela?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Mixedematosa",
+       "retorno": "Aqui as pálpebras pesam e o ar é apático. É o oposto: a tireoide trabalha de menos.",
+       "certa": false,
+       "figura": "rosto-mixedema"
+      },
+      {
+       "texto": "Acromegálica",
+       "retorno": "Aqui cresceram o nariz, os lábios e o queixo. É excesso de hormônio do crescimento.",
+       "certa": false,
+       "figura": "rosto-acromegalia"
+      },
+      {
+       "texto": "Basedowiana",
+       "retorno": "Isso. Olhos salientes, pálpebras muito abertas, ar de espanto.",
+       "certa": true,
+       "figura": "rosto-basedow"
+      },
+      {
+       "texto": "Cushingoide",
+       "retorno": "Rosto redondo e corado é excesso de cortisol. Nele, a pessoa costuma ganhar peso.",
+       "certa": false,
+       "figura": "rosto-cushing"
+      }
+     ],
+     "explica": "É o rosto do **hipertireoidismo**. O espanto vem da pálpebra, que fica puxada para cima. Agora procure tremor fino, pele quente e úmida e pulso rápido.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "\"De manhã acordo assim. À tarde, desincha.\" Que órgão você investiga?",
+     "figura": "rosto-renal",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "O coração",
+       "retorno": "O inchaço do coração desce com o peso. Ele aparece nos pés e piora no fim do dia.",
+       "certa": false
+      },
+      {
+       "texto": "O rim",
+       "retorno": "Isso. Inchaço que amanhece no rosto fala de rim.",
+       "certa": true
+      },
+      {
+       "texto": "A tireoide",
+       "retorno": "A tireoide lenta também engrossa as pálpebras. Mas o rosto não melhora à tarde.",
+       "certa": false
+      }
+     ],
+     "explica": "É a **fácies renal**: pálpebras inchadas e palidez, piores de manhã. Meça a pressão, procure edema nas pernas e peça um exame de urina.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Rosto de lua cheia. Qual é a primeira pergunta?",
+     "figura": "rosto-cushing",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "\"Usa ou usou corticoide?\"",
+       "retorno": "Isso. A causa mais comum está na caixa de remédios.",
+       "certa": true
+      },
+      {
+       "texto": "\"Alguém na família é assim?\"",
+       "retorno": "A família explica um traço de nascença. Este rosto apareceu depois, com as bochechas vermelhas.",
+       "certa": false
+      },
+      {
+       "texto": "\"Comeu muito sal ontem?\"",
+       "retorno": "O inchaço do sal passa em um ou dois dias. Este rosto leva semanas para se formar.",
+       "certa": false
+      }
+     ],
+     "explica": "Rosto redondo e corado aponta **excesso de cortisol**. Pergunte por comprimido, injeção, pomada e bombinha. Só depois pense em exame de hormônio.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Cinco rostos que se reconhecem da porta",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Acromegalia",
+       "texto": "Nariz, lábios e queixo **crescem** aos poucos. É excesso de hormônio do crescimento no adulto.",
+       "figura": "rosto-acromegalia",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Parkinson",
+       "texto": "O rosto **para**. Olhar fixo, testa enrugada. Veja também se os braços balançam quando ele anda.",
+       "figura": "rosto-parkinson",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Esclerodermia",
+       "texto": "A pele fica **dura e presa**, e os lábios, repuxados. É a esclerose sistêmica.",
+       "figura": "rosto-esclerodermia",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Hanseníase",
+       "texto": "Pele grossa, com nódulos. A **sobrancelha cai**. É a fácies leonina.",
+       "figura": "rosto-leonino",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Adenoide",
+       "texto": "**Boca sempre aberta.** O nariz está entupido há muito tempo. Olhe a garganta e os ouvidos.",
+       "figura": "rosto-adenoide",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "\"Ele sempre foi assim\", diz a esposa. O que você pede?",
+     "figura": "rosto-acromegalia",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Uma foto antiga de documento",
+       "retorno": "Isso. A foto mostra em um minuto o que a convivência escondeu.",
+       "certa": true
+      },
+      {
+       "texto": "Uma ressonância da cabeça",
+       "retorno": "Pode chegar a hora dela. Antes, confirme que o rosto mudou de verdade.",
+       "certa": false
+      },
+      {
+       "texto": "Nada. Se é de família, é normal",
+       "retorno": "Pode ser. Mas quem convive não percebe a mudança lenta. Vale conferir.",
+       "certa": false
+      }
+     ],
+     "explica": "Compare a foto e olhe pais e irmãos. E se nenhum padrão servir, escreva **fácies atípica**. A maioria das pessoas não tem fácies nenhuma.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Posições que têm motivo",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Sentada",
+       "texto": "**Ortopneica.** Deitada, falta o ar. Pense em coração, asma ou barriga cheia de líquido.",
+       "figura": "atitude-sentada",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "De joelhos",
+       "texto": "**Genupeitoral.** Assim o coração enche melhor. Pense em líquido em volta dele, o derrame pericárdico.",
+       "figura": "atitude-joelhos",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "De cócoras",
+       "texto": "A criança **para de brincar, se agacha e melhora**. Pense em doença do coração de nascença, com lábios azuis.",
+       "figura": "atitude-cocoras",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Em arco",
+       "texto": "**Opistótono.** Aqui não há escolha: os músculos travaram. Pense em tétano e em meningite.",
+       "figura": "atitude-arco",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Em qual destes corpos o coração fica mais deitado?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Longilíneo",
+       "retorno": "No corpo comprido é o contrário: o coração fica em pé, perto do meio.",
+       "certa": false,
+       "figura": "biotipo-longo"
+      },
+      {
+       "texto": "Mediolíneo",
+       "retorno": "Aqui ele fica inclinado, no meio do caminho entre os outros dois.",
+       "certa": false,
+       "figura": "biotipo-medio"
+      },
+      {
+       "texto": "Brevilíneo",
+       "retorno": "Isso. No corpo curto e largo, o coração deita.",
+       "certa": true,
+       "figura": "biotipo-largo"
+      }
+     ],
+     "explica": "O **biotipo** serve para você saber onde pôr a mão. No brevilíneo, a ponta do coração vai para cima e para fora. No longilíneo, para baixo e para dentro.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Passos curtos, corpo para a frente, braços parados. E ele acelera sem querer. O que você escreve?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "\"Marcha senil\"",
+       "retorno": "Muita gente bem idosa anda sem nada disso. Esse nome só vale depois de afastar doença.",
+       "certa": false
+      },
+      {
+       "texto": "\"Marcha propulsiva, sugere Parkinson\"",
+       "retorno": "Isso. Você descreveu primeiro, e o nome veio depois.",
+       "certa": true
+      },
+      {
+       "texto": "\"Marcha ceifante, sugere AVC\"",
+       "retorno": "Na ceifante, uma perna só desenha um semicírculo no chão. Aqui os dois lados fazem igual.",
+       "certa": false
+      }
+     ],
+     "explica": "Peça **5 metros**, ida e volta, com as pernas à mostra. Olhe a largura da base, o tamanho do passo, os braços e a diferença entre os lados.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Volte ao leito 9. Se ela disser \"deitada, me falta o ar\", o que você faz?",
+     "figura": "atitude-sentada",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Peço que ela deite para eu confirmar",
+       "retorno": "Deitar pode piorar muito a falta de ar. Dá para examinar tudo com ela sentada.",
+       "certa": false
+      },
+      {
+       "texto": "Olho a jugular e ouço o coração e as bases dos pulmões",
+       "retorno": "Isso. A posição levantou a suspeita, e o exame agora confirma.",
+       "certa": true
+      },
+      {
+       "texto": "Anoto e volto na visita da tarde",
+       "retorno": "Falta de ar que não deixa deitar não espera até a tarde.",
+       "certa": false
+      }
+     ],
+     "explica": "Aí é **ortopneia** de verdade. Jugular cheia, terceira bulha e estertores nas bases apontam insuficiência cardíaca. Meça a saturação e comece a tratar ali mesmo, com ela sentada.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "A pergunta de cinco segundos",
+     "desfecho": "\"Não, doutor. É que assim eu vejo melhor o celular.\" O interno riscou a frase. No leito 4, a mesma pergunta teve outra resposta, e ali havia mesmo um coração falhando.",
+     "linhas": [
+      "**Dez segundos na porta:** respiração, cor, expressão, posição, mãos.",
+      "**Adjetivo com prova.** \"Mau estado geral\" sozinho não diz nada.",
+      "**Posição só é sinal** quando alivia algo ou quando a pessoa não a escolheu."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Da porta:** estado geral, consciência, rosto, posição, corpo, marcha.",
+     "**Rosto:** a maioria é atípica. Na dúvida, peça uma foto antiga.",
+     "**Posição:** pergunte se alivia alguma coisa. Se não alivia, é costume."
+    ],
+    "imagem": "fig-08-4",
+    "gavetas": [
+     {
+      "titulo": "O exame da porta",
+      "resumo": "O que olhar antes de encostar",
+      "nivel": "essencial",
+      "passos": [
+       "Olhe por dez segundos: respiração, cor, expressão, posição, mãos.",
+       "Escreva o estado geral com a prova ao lado.",
+       "Fale com ele e avalie a consciência e a fala.",
+       "Olhe o rosto de frente e de lado.",
+       "Pergunte se a posição alivia alguma coisa.",
+       "De pé: postura e tipo de corpo.",
+       "Andando: 5 metros, ida e volta."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:O exame que começa antes da primeira manobra",
+       "tabela:Os blocos da ectoscopia",
+       "manobra:Ectoscopia sistematizada",
+       "checklist:Ectoscopia em 10 passos",
+       "perola:3"
+      ]
+     },
+     {
+      "titulo": "Estado geral",
+      "resumo": "Bom, regular ou mau, com a prova",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Escreva o que viu:** emagrecido, suando, não senta sem ajuda.",
+       "**Serve de alerta:** estado geral ruim sem explicação pede investigação.",
+       "**Bom estado geral** em doença grave indica boa reserva."
+      ],
+      "sons": [],
+      "blocos": [
+       "entendimento:Bom, regular ou mau estado geral"
+      ]
+     },
+     {
+      "titulo": "Nível de consciência",
+      "resumo": "Do acordado ao coma",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Obnubilação:** acordado, com o alerta um pouco baixo.",
+       "**Sonolência:** acorda fácil e volta a dormir.",
+       "**Confusão:** desatento, lento, perdido no tempo e no espaço.",
+       "**Torpor:** só acorda com estímulo forte. Ainda se mexe sozinho.",
+       "**Coma:** não acorda e não se mexe sozinho."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Uma escada entre a vigília e o coma",
+       "tabela:Graus de comprometimento do nível de consciência",
+       "pense:1",
+       "perola:1"
+      ]
+     },
+     {
+      "titulo": "A fala",
+      "resumo": "Garganta, músculo ou cérebro",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Disfonia:** voz rouca ou sumida. O problema está na garganta.",
+       "**Disartria:** voz arrastada ou monótona. Está nos músculos da fala ou no comando deles.",
+       "**Disfasia:** não entende ou não acha as palavras. Está no cérebro."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:A fala entra no exame sem manobra"
+      ]
+     },
+     {
+      "titulo": "Rostos: rim, tireoide e gravidade",
+      "resumo": "Hipocrática, renal, basedowiana, mixedematosa",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Hipocrática:** olhos fundos e parados, nariz fino. Aja primeiro.",
+       "**Renal:** pálpebras inchadas e palidez, piores de manhã.",
+       "**Basedowiana:** olhos salientes, ar de espanto. Tireoide demais.",
+       "**Mixedematosa:** pálpebras pesadas, ar apático. Tireoide de menos."
+      ],
+      "imagem": "fig-08-1",
+      "sons": [],
+      "blocos": [
+       "conceito:Quando o rosto adianta o diagnóstico",
+       "tabela:Fácies típicas",
+       "ilustracao:fig-08-1",
+       "sinal:Fácies hipocrática",
+       "sinal:Fácies renal (nefrótica)",
+       "sinal:Fácies basedowiana",
+       "sinal:Fácies mixedematosa"
+      ]
+     },
+     {
+      "titulo": "Rostos: hormônio, nervo e pele",
+      "resumo": "Cushingoide, acromegálica, parkinsoniana, esclerodérmica",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Cushingoide:** redondo e corado. Pergunte por corticoide.",
+       "**Acromegálica:** nariz, lábios e queixo crescidos. Peça foto antiga.",
+       "**Parkinsoniana:** rosto parado, olhar fixo.",
+       "**Esclerodérmica:** pele dura, lábios repuxados."
+      ],
+      "imagem": "fig-08-2",
+      "sons": [],
+      "blocos": [
+       "ilustracao:fig-08-2",
+       "sinal:Fácies cushingoide (lua cheia)",
+       "sinal:Fácies acromegálica",
+       "sinal:Fácies parkinsoniana",
+       "sinal:Fácies esclerodérmica"
+      ]
+     },
+     {
+      "titulo": "Rostos: criança e hanseníase",
+      "resumo": "Adenoidiana e leonina",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Adenoidiana:** boca sempre aberta, nariz fino.",
+       "**Leonina:** pele grossa com nódulos, sobrancelhas caídas."
+      ],
+      "imagem": "fig-08-3",
+      "sons": [],
+      "blocos": [
+       "ilustracao:fig-08-3",
+       "sinal:Fácies adenoidiana",
+       "sinal:Fácies leonina"
+      ]
+     },
+     {
+      "titulo": "Posição no leito",
+      "resumo": "Pergunte: melhora alguma coisa assim?",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Sentada:** insuficiência cardíaca, asma, ascite volumosa.",
+       "**De joelhos:** derrame pericárdico.",
+       "**De cócoras:** tetralogia de Fallot.",
+       "**Sobre o lado que dói:** dor da pleura.",
+       "**Em arco:** tétano, meningite. Não é escolha."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:A posição que o paciente escolhe",
+       "tabela:Atitudes voluntárias e o que sugerem",
+       "conceito:Atitudes involuntárias",
+       "ilustracao:fig-08-4"
+      ]
+     },
+     {
+      "titulo": "Tipo de corpo",
+      "resumo": "O biotipo mostra onde pôr a mão",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Brevilíneo:** curto e largo. Coração deitado, ponta mais para cima e para fora.",
+       "**Mediolíneo:** proporções do meio.",
+       "**Longilíneo:** comprido e fino. Coração em pé, ponta mais para baixo e para dentro."
+      ],
+      "imagem": "fig-08-5",
+      "sons": [],
+      "blocos": [
+       "conceito:Três formas de corpo, três anatomias",
+       "tabela:Os três biotipos",
+       "ilustracao:fig-08-5",
+       "perola:2"
+      ]
+     },
+     {
+      "titulo": "Marcha",
+      "resumo": "Descreva antes de dar nome",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Peça:** 5 metros, ida e volta, com as pernas à mostra.",
+       "**Olhe:** largura da base, tamanho do passo, braços, lados.",
+       "**Marcha senil:** só depois de afastar doença."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:A marcha como moldura",
+       "tabela:Marchas com nome",
+       "conceito:Marcha senil: um rótulo que exige exclusão"
+      ]
+     },
+     {
+      "titulo": "O que costuma enganar",
+      "resumo": "Cinco erros e um caso rápido",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Adjetivo sem descrição.** Ninguém sabe o que você viu.",
+       "**Inventar uma fácies.** \"Atípica\" é uma resposta boa.",
+       "**Dar valor a um costume.** Pergunte por que está assim."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Cinco erros que esvaziam a ectoscopia",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "Postura e movimentos",
+      "resumo": "Coluna, tremores e outros movimentos",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Cifose:** coluna curvada para a frente. **Escoliose:** para o lado.",
+       "**Movimento involuntário:** aparece em repouso ou na ação? É rítmico?"
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Postura de pé e curvaturas da coluna",
+       "conceito:Movimentos involuntários"
+      ]
+     },
+     {
+      "titulo": "Rostos menos comuns",
+      "resumo": "Miastenia, paralisia facial e outros",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Fácies menos frequentes"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "conceito:Onde este tópico encontra os outros",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "topicoId": "exame-fisico-geral/sinais-vitais/frequencia-cardiaca-e-pulso",
+   "revisao": "pendente",
+   "minutos": 7,
+   "caso": {
+    "titulo": "\"FC 78\", diz a prancheta",
+    "texto": "O número veio do oxímetro, no dedo do paciente. A técnica anotou e seguiu para o próximo leito. Você resolve sentir o pulso.",
+    "figura": "pulso-radial"
+   },
+   "passos": [
+    {
+     "tipo": "pergunta",
+     "titulo": "Ponha o dedo no pulso dele. O que você sente?",
+     "figura": "pulso-radial",
+     "ritmo": {
+      "curva": "pulso-fibrilacao",
+      "x": 0.7,
+      "y": 0.66,
+      "conta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Um pulso regular",
+       "retorno": "Sinta de novo e tente adivinhar a próxima batida. Ela chega antes ou depois do que você espera.",
+       "certa": false
+      },
+      {
+       "texto": "Um pulso irregular, sem nenhum padrão",
+       "retorno": "Isso. Os intervalos mudam sempre, e a força também.",
+       "certa": true
+      },
+      {
+       "texto": "Um pulso regular com uma falha de vez em quando",
+       "retorno": "Aí haveria um compasso firme entre as falhas. Aqui, não há dois intervalos iguais seguidos.",
+       "certa": false
+      }
+     ],
+     "explica": "O oxímetro deu um número. Seu dedo achou o que ele não mostra: o **ritmo**.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Sinta a diferença entre três ritmos",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Regular",
+       "texto": "Intervalos iguais, ondas iguais. Você consegue marcar com o pé.",
+       "figura": "pulso-radial",
+       "ritmo": {
+        "curva": "pulso-normal",
+        "x": 0.7,
+        "y": 0.66,
+        "conta": false
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Com padrão",
+       "texto": "Duas batidas juntas e uma pausa, sempre assim. Pense em **extrassístole**, uma batida que se adianta.",
+       "figura": "pulso-radial",
+       "ritmo": {
+        "curva": "pulso-bigeminado",
+        "x": 0.7,
+        "y": 0.66,
+        "conta": false
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Sem padrão",
+       "texto": "Nada se repete. É **fibrilação atrial** até prova em contrário.",
+       "figura": "pulso-radial",
+       "ritmo": {
+        "curva": "pulso-fibrilacao",
+        "x": 0.7,
+        "y": 0.66,
+        "conta": false
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "No peito você conta 96. No punho, 78. Por quê?",
+     "figura": "contar-no-peito",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [
+      {
+       "curva": "peito-fibrilacao",
+       "rotulo": "O que você ouve no peito",
+       "fases": true
+      },
+      {
+       "curva": "pulso-fibrilacao",
+       "rotulo": "O que chega ao punho",
+       "fases": true
+      }
+     ],
+     "opcoes": [
+      {
+       "texto": "O oxímetro está com defeito",
+       "retorno": "O oxímetro contou certo o que chega ao dedo. O seu próprio dedo também conta 78.",
+       "certa": false
+      },
+      {
+       "texto": "Algumas batidas não chegam ao punho",
+       "retorno": "Isso. São os círculos vazios: o coração bateu, e a onda morreu no caminho.",
+       "certa": true
+      },
+      {
+       "texto": "No peito, cada batida faz dois sons",
+       "retorno": "São dois sons, mas contam como uma batida só. E o dobro de 78 seria 156.",
+       "certa": false
+      }
+     ],
+     "explica": "Na batida que vem cedo demais, o coração ainda está quase vazio. O empurrão sai fraco e a onda não chega. A diferença, aqui de **18**, se chama **déficit de pulso**.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Como contar direito um pulso irregular?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "15 segundos no punho e multiplico por 4",
+       "retorno": "Num pulso irregular, cada trecho de 15 segundos dá um número. Multiplicar por 4 multiplica o erro.",
+       "certa": false
+      },
+      {
+       "texto": "60 segundos no punho",
+       "retorno": "O tempo está certo, mas no punho faltam as batidas que não chegaram.",
+       "certa": false
+      },
+      {
+       "texto": "60 segundos no peito, e depois compare com o punho",
+       "retorno": "Isso. O peito dá a frequência do coração, e a comparação mostra o déficit.",
+       "certa": true
+      }
+     ],
+     "explica": "Melhor ainda com duas pessoas, no mesmo minuto. O normal em repouso é **60 a 100** por minuto. Atleta pode ter 50 a 60 sem doença.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Com quais dedos você sente o pulso?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Indicador e médio",
+       "retorno": "Isso. As polpas desses dois dedos sentem bem e não atrapalham.",
+       "certa": true
+      },
+      {
+       "texto": "Polegar",
+       "retorno": "O polegar tem pulso próprio. Você pode acabar contando o seu coração.",
+       "certa": false
+      },
+      {
+       "texto": "Polegar e indicador, em pinça",
+       "retorno": "A pinça aperta demais e pode apagar a onda. E o polegar tem pulso próprio.",
+       "certa": false
+      }
+     ],
+     "explica": "Procure o sulco entre o tendão e o osso, do lado do polegar do paciente. O **seu polegar** só apoia, atrás do punho.",
+     "barras": [],
+     "depois": {
+      "figura": "pulso-radial",
+      "marcas": [
+       {
+        "forma": "ponto",
+        "x": 0.7,
+        "y": 0.62,
+        "cor": "ok",
+        "rotulo": "Artéria radial, do lado do polegar"
+       }
+      ],
+      "ciclos": [],
+      "tracados": []
+     }
+    },
+    {
+     "tipo": "compara",
+     "titulo": "A forma da onda também fala",
+     "texto": "Ponha o dedo em cada uma.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Salta e some",
+       "texto": "É o pulso **célere**. Sobe alto e despenca, porque o sangue volta pela valva aórtica que não fecha.",
+       "figura": "pulso-radial",
+       "ritmo": {
+        "curva": "pulso-celere",
+        "x": 0.7,
+        "y": 0.66,
+        "conta": false
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Pequena e lenta",
+       "texto": "É o pulso **parvus**. A valva aórtica estreita segura o jato, e a onda sobe devagar.",
+       "figura": "pulso-radial",
+       "ritmo": {
+        "curva": "pulso-parvus",
+        "x": 0.7,
+        "y": 0.66,
+        "conta": false
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Quase apagada",
+       "texto": "É o pulso **filiforme**. Rápido, fino e mole: o paciente está em **choque**.",
+       "figura": "pulso-radial",
+       "ritmo": {
+        "curva": "pulso-filiforme",
+        "x": 0.7,
+        "y": 0.66,
+        "conta": false
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Homem de 74 anos que desmaiou subindo a ladeira. O que este pulso sugere?",
+     "figura": "pulso-radial",
+     "ritmo": {
+      "curva": "pulso-parvus",
+      "x": 0.7,
+      "y": 0.66,
+      "conta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Valva aórtica que não fecha",
+       "retorno": "Essa dá uma onda alta, que salta e some. A dele é pequena e demora a subir.",
+       "certa": false
+      },
+      {
+       "texto": "Valva aórtica estreita",
+       "retorno": "Isso. O jato passa espremido, e a onda sobe devagar.",
+       "certa": true
+      },
+      {
+       "texto": "Choque",
+       "retorno": "No choque a onda também é fraca, mas é rápida. A dele tem frequência normal.",
+       "certa": false
+      }
+     ],
+     "explica": "Onda pequena e lenta sugere **estenose aórtica grave**. Leve o estetoscópio ao 2º espaço, à direita do esterno, e procure o sopro.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Forte, fraca, forte, fraca: há dois motivos",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Alternante",
+       "texto": "Os intervalos são **iguais**. Só a força muda. É o ventrículo esquerdo que está falhando.",
+       "figura": "pulso-radial",
+       "ritmo": {
+        "curva": "pulso-alternante",
+        "x": 0.7,
+        "y": 0.66,
+        "conta": false
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Bigeminado",
+       "texto": "A fraca chega **cedo demais**, e depois vem uma pausa. É uma extrassístole.",
+       "figura": "pulso-radial",
+       "ritmo": {
+        "curva": "pulso-bigeminado",
+        "x": 0.7,
+        "y": 0.66,
+        "conta": false
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Sinta e decida. Qual é este?",
+     "figura": "pulso-radial",
+     "ritmo": {
+      "curva": "pulso-alternante",
+      "x": 0.7,
+      "y": 0.66,
+      "conta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Bigeminado, por extrassístole",
+       "retorno": "Marque o compasso com o pé. A onda fraca chega na hora certa, sem se adiantar.",
+       "certa": false
+      },
+      {
+       "texto": "Alternante, por falência do ventrículo esquerdo",
+       "retorno": "Isso. O compasso é firme, e só a força muda.",
+       "certa": true
+      },
+      {
+       "texto": "Fibrilação atrial",
+       "retorno": "Na fibrilação, nada se repete. Aqui, forte e fraca se revezam sem errar.",
+       "certa": false
+      }
+     ],
+     "explica": "Quem decide é o **intervalo**. Igual: alternante. Fraca adiantada: bigeminado. O alternante aparece ainda melhor com o manguito, nos primeiros sons.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Este pulso murcha sempre que o paciente inspira. Como confirmar?",
+     "ritmo": {
+      "curva": "pulso-paradoxal",
+      "conta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Com o manguito, soltando o ar bem devagar",
+       "retorno": "Isso. O manguito mede quanto a pressão cai a cada inspiração.",
+       "certa": true
+      },
+      {
+       "texto": "Com os dedos, sem aparelho",
+       "retorno": "O dedo só percebe quedas grandes, de 15 a 20. A queda que já importa é a de 10.",
+       "certa": false
+      },
+      {
+       "texto": "Com o oxímetro, contando a frequência",
+       "retorno": "O oxímetro conta batidas. Aqui a frequência não muda, só a força.",
+       "certa": false
+      }
+     ],
+     "explica": "É o **pulso paradoxal**. Primeiro os sons só aparecem quando ele expira. Depois, o tempo todo. A distância entre os dois momentos, se passar de **10**, é anormal.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "A queda foi de 22. A jugular está cheia, e o coração, rápido. E agora?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "É crise de asma: nebulização",
+       "retorno": "Asma grave também dá pulso paradoxal, mas com chiado e esforço para soltar o ar. A jugular cheia aponta para o coração.",
+       "certa": false
+      },
+      {
+       "texto": "É ansiedade: observar por uma hora",
+       "retorno": "A ansiedade acelera o coração. Ela não derruba a pressão a cada inspiração.",
+       "certa": false
+      },
+      {
+       "texto": "Pode ser tamponamento: emergência",
+       "retorno": "Isso. O líquido em volta aperta o coração, e ele não consegue encher.",
+       "certa": true
+      }
+     ],
+     "explica": "O pulso paradoxal aparece em cerca de **98%** dos tamponamentos. Com jugular cheia e coração rápido, chame ajuda e peça o ultrassom do coração **agora**.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Volte ao primeiro paciente: 96 no peito, 78 no punho, sem compasso. O que fazer?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Anotar 78 e reavaliar amanhã",
+       "retorno": "O 78 sozinho encerra o assunto errado. Quem ler a prancheta vai achar que está tudo bem.",
+       "certa": false
+      },
+      {
+       "texto": "Fazer um eletrocardiograma e ver se ele está estável",
+       "retorno": "Isso. O dedo levanta a suspeita, e o traçado confirma.",
+       "certa": true
+      },
+      {
+       "texto": "Dar um remédio para baixar a frequência",
+       "retorno": "96 em repouso não é urgência. Antes de frear, confirme o ritmo e procure a causa.",
+       "certa": false
+      }
+     ],
+     "explica": "Anote os **dois números**. Pressão baixa, falta de ar, dor no peito ou desmaio mudam a pressa. Na fibrilação, o sangue parado no átrio forma coágulo, e o **risco de AVC** entra na conversa.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "O número escondia o ritmo",
+     "desfecho": "O eletrocardiograma mostrou fibrilação atrial. A prancheta passou a ter dois números, e ele saiu do hospital com um plano para evitar o AVC.",
+     "linhas": [
+      "**Conte 60 segundos.** Se for irregular, conte no peito e compare com o punho.",
+      "**Sem padrão nenhum** é fibrilação atrial até prova em contrário.",
+      "**Murcha na inspiração?** Meça com o manguito. Mais de 10 é paradoxal."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Contar:** 60 segundos. Normal em repouso: 60 a 100.",
+     "**Ritmo:** sem padrão nenhum é fibrilação atrial até prova em contrário. Compare peito e punho.",
+     "**Onda:** alta que some, pequena e lenta, ou que murcha na inspiração. Cada uma aponta uma causa."
+    ],
+    "imagem": "frequencia-cardiaca-e-pulso-1",
+    "gavetas": [
+     {
+      "titulo": "Como sentir o pulso",
+      "resumo": "Dois dedos, um minuto",
+      "nivel": "essencial",
+      "passos": [
+       "Braço do paciente apoiado e relaxado.",
+       "Ache o sulco entre o tendão e o osso, do lado do polegar.",
+       "Apoie as polpas do indicador e do médio. O seu polegar fica atrás do punho.",
+       "Aperte até a onda ficar mais nítida, sem fechar a artéria.",
+       "Conte por 60 segundos completos.",
+       "Compare com o outro braço e, se for irregular, com o peito."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "ilustracao:frequencia-cardiaca-e-pulso-1",
+       "manobra:Palpação do pulso radial",
+       "checklist:Avaliação do pulso em 60 segundos"
+      ]
+     },
+     {
+      "titulo": "O que observar",
+      "resumo": "Sete informações no mesmo toque",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Parede:** lisa ou dura e tortuosa.",
+       "**Frequência:** 60 a 100 em repouso.",
+       "**Ritmo:** intervalos iguais ou não.",
+       "**Amplitude:** cheia, média ou pequena.",
+       "**Tensão:** quanto é preciso apertar para apagar a onda.",
+       "**Tipo de onda:** normal, alternante, célere, parvus, filiforme.",
+       "**Outro lado:** deve ser igual. Diferente sugere obstrução no caminho."
+      ],
+      "imagem": "fig-06-3",
+      "sons": [],
+      "blocos": [
+       "conceito:Sete informações, não um número",
+       "ilustracao:fig-06-3"
+      ]
+     },
+     {
+      "titulo": "Rápido ou lento",
+      "resumo": "Procure o motivo antes de tratar o número",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Acima de 100:** exercício, dor, febre, pouco volume, tireoide, insuficiência cardíaca, arritmia.",
+       "**Abaixo de 60:** treino intenso, bloqueio do coração, pressão alta dentro do crânio."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Quando a frequência sai da faixa"
+      ]
+     },
+     {
+      "titulo": "Déficit de pulso",
+      "resumo": "O peito conta mais que o punho",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**O que é:** a diferença entre as batidas do peito e as do punho, no mesmo minuto.",
+       "**Por que ocorre:** a batida adiantada pega o coração quase vazio, e a onda não chega.",
+       "**Pense em:** fibrilação atrial. Também em muitas extrassístoles."
+      ],
+      "imagem": "fig-06-2",
+      "sons": [],
+      "blocos": [
+       "entendimento:Frequência cardíaca não é frequência de pulso",
+       "sinal:Déficit de pulso",
+       "ilustracao:fig-06-2"
+      ]
+     },
+     {
+      "titulo": "Formas da onda",
+      "resumo": "O que cada uma sugere",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Célere (salta e some):** insuficiência aórtica. Também anemia grave e tireoide.",
+       "**Parvus (pequena e lenta):** estenose aórtica grave.",
+       "**Filiforme (quase apagada):** colapso circulatório.",
+       "**Alternante (forte e fraca, na hora certa):** ventrículo esquerdo em falência.",
+       "**Bigeminado (a fraca vem cedo):** extrassístole."
+      ],
+      "imagem": "frequencia-cardiaca-e-pulso-2",
+      "sons": [],
+      "blocos": [
+       "ilustracao:frequencia-cardiaca-e-pulso-2",
+       "sinal:Pulso alternante",
+       "conceito:Alternante ou bigeminado?"
+      ]
+     },
+     {
+      "titulo": "Pulso paradoxal",
+      "resumo": "A pressão que cai na inspiração",
+      "nivel": "essencial",
+      "passos": [
+       "Peça que ele respire com calma. Fôlego forçado engana.",
+       "Solte o ar bem devagar até ouvir os sons só na expiração. Anote.",
+       "Continue até ouvir em toda a respiração. Anote de novo.",
+       "Subtraia. Mais de 10 é anormal."
+      ],
+      "pontos": [
+       "**Pense em:** tamponamento cardíaco. Também em asma grave.",
+       "**Com jugular cheia e coração rápido:** emergência."
+      ],
+      "sons": [],
+      "blocos": [
+       "sinal:Pulso paradoxal (pulso paradoxal de Kussmaul)",
+       "conceito:Pulso paradoxal, como aferir e quanto vale"
+      ]
+     },
+     {
+      "titulo": "Os três Kussmaul",
+      "resumo": "Pulso, jugular e respiração",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Pulso de Kussmaul:** a pressão cai demais na inspiração.",
+       "**Sinal de Kussmaul:** a jugular enche na inspiração, quando deveria esvaziar.",
+       "**Respiração de Kussmaul:** funda e rápida, da acidose."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Os três Kussmaul"
+      ]
+     },
+     {
+      "titulo": "Artéria endurecida",
+      "resumo": "O punho que explica uma pressão falsa",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Parede arterial endurecida",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "Ondas que escapam aos dedos",
+      "resumo": "Dois truques para achar as difíceis",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Célere:** levante o braço dele acima da cabeça e envolva o punho com a mão.",
+       "**Alternante e paradoxal:** solte o manguito devagar e ouça os primeiros sons."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Ondas que escapam aos dedos",
+       "pense:1"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "topicoId": "aparelho-respiratorio/exame-do-torax/inspecao-do-torax",
    "revisao": "pendente",
    "minutos": 9,
@@ -40471,6 +42347,566 @@
    }
   },
   {
+   "topicoId": "exame-fisico-geral/avaliacao-geral/linfonodos",
+   "revisao": "pendente",
+   "minutos": 7,
+   "caso": {
+    "titulo": "\"É só uma íngua\"",
+    "texto": "Mulher de 46 anos. Há dois meses, sentiu um caroço no pescoço. \"Não dói, doutor, é só uma íngua.\" Nesse tempo, emagreceu 6 quilos sem fazer dieta.",
+    "figura": "palpar-pescoco"
+   },
+   "passos": [
+    {
+     "tipo": "examina",
+     "titulo": "Sinta o pescoço dela. Onde está o que preocupa?",
+     "texto": "Toque nos pontos e compare. Depois, responda com o último que tocou.",
+     "figura": "pescoco-examinar",
+     "figuraDepois": "pescoco-linfonodos",
+     "gesto": "sentir",
+     "pontos": [
+      {
+       "nome": "Atrás da cabeça",
+       "x": 0.64,
+       "y": 0.5,
+       "resposta": "Nada. A pele desliza lisa sobre o osso.",
+       "certa": false,
+       "retorno": "Aqui não há nada para sentir. Continue descendo pelo pescoço."
+      },
+      {
+       "nome": "Na frente da orelha",
+       "x": 0.39,
+       "y": 0.45,
+       "resposta": "Nada. Só o osso da mandíbula, que se mexe quando ela abre a boca.",
+       "certa": false,
+       "retorno": "Aqui há só a articulação da mandíbula. Continue procurando."
+      },
+      {
+       "nome": "Embaixo da mandíbula",
+       "x": 0.3,
+       "y": 0.655,
+       "resposta": "Dois carocinhos de meio centímetro, elásticos como borracha. Escorregam debaixo do dedo.",
+       "certa": false,
+       "retorno": "Pequenos, elásticos e soltos são comuns em gente sadia, ainda mais perto da boca."
+      },
+      {
+       "nome": "No meio do pescoço",
+       "x": 0.48,
+       "y": 0.605,
+       "resposta": "Um carocinho de meio centímetro, elástico e solto.",
+       "certa": false,
+       "retorno": "Este é pequeno e escorrega. Há outro, mais embaixo, que não se mexe."
+      },
+      {
+       "nome": "Acima da clavícula",
+       "x": 0.485,
+       "y": 0.79,
+       "resposta": "Um caroço de 3 cm, duro como pedra. Você empurra, e ele não sai do lugar.",
+       "certa": true
+      }
+     ],
+     "minimo": 4,
+     "botao": "É este que preocupa",
+     "perto": "Compare três coisas: o tamanho, a dureza e se ele se mexe.",
+     "explica": "Grande, duro e preso, **acima da clavícula**. Para sentir melhor ali, peça que ela faça força com a boca fechada: o espaço sobe em direção ao seu dedo.",
+     "depois": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "É do lado esquerdo. De onde vem a linfa que passa ali?",
+     "figura": "ducto-toracico",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Só do braço esquerdo",
+       "retorno": "O braço também passa por ali. Mas siga o tubo amarelo: ele vem de bem mais longe.",
+       "certa": false
+      },
+      {
+       "texto": "Só da garganta",
+       "retorno": "A garganta drena para linfonodos mais acima, ao longo do pescoço.",
+       "certa": false
+      },
+      {
+       "texto": "Também da barriga e da pelve",
+       "retorno": "Isso. O tubo amarelo sobe de lá e deságua bem ali.",
+       "certa": true
+      }
+     ],
+     "explica": "O tubo é o **ducto torácico**. Um tumor do estômago ou do ovário pode aparecer **primeiro no pescoço**. Do lado direito, pense em tórax. Mas não feche: quando o tumor vem da barriga, 1 em cada 4 vezes o caroço está à direita.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "O mesmo gesto, duas respostas",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Solto",
+       "texto": "Você empurra, e ele **escorrega**. É o esperado: separado, elástico, sem dor, de até 1 cm.",
+       "figura": "linfonodo-movel",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Preso",
+       "texto": "Você empurra, e ele **não sai do lugar**. A doença rompeu a cápsula e grudou nos vizinhos.",
+       "figura": "linfonodo-fixo",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Qual destes achados mais aumenta a suspeita de câncer?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Estar preso",
+       "retorno": "Isso. É o achado de maior peso no exame.",
+       "certa": true
+      },
+      {
+       "texto": "Doer ao toque",
+       "retorno": "A dor fala contra, mas só um pouco. Um tumor que sangra por dentro também dói.",
+       "certa": false
+      },
+      {
+       "texto": "Haver linfonodos em vários lugares",
+       "retorno": "Parece grave, mas a mononucleose faz igual. Nos estudos, isso não separou os casos.",
+       "certa": false
+      }
+     ],
+     "explica": "**Preso**, duro, com 3 cm ou mais, acima da clavícula. Some a idade acima de 40 anos e a perda de peso. Ela tem **tudo isso**.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Estudante de 20 anos, garganta inflamada há três dias e uma íngua de 1,5 cm, solta e dolorida. A mãe quer biópsia. E você?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Encaminho para biópsia sem demora",
+       "retorno": "Três dias é tempo de infecção. E a causa está logo ao lado: a garganta.",
+       "certa": false
+      },
+      {
+       "texto": "Trato a garganta e examino de novo em algumas semanas",
+       "retorno": "Isso. O tempo vai confirmar o que o toque já sugere.",
+       "certa": true
+      },
+      {
+       "texto": "Digo que não é nada e que não precisa voltar",
+       "retorno": "Provavelmente não é nada mesmo. Mas, se ela crescer ou não sumir, a história muda. Marque o retorno.",
+       "certa": false
+      }
+     ],
+     "explica": "Três perguntas resolvem quase tudo: **há quanto tempo, de onde vem e como é ao toque**. Dias a semanas falam de infecção. Semanas a meses pedem investigação.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "No posto de saúde, de cada 100 pessoas com íngua, quantas têm câncer?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Cerca de 1",
+       "retorno": "Isso. Quase todas somem sozinhas ou têm uma infecção por perto.",
+       "certa": true
+      },
+      {
+       "texto": "Cerca de 20",
+       "retorno": "Esse é o número do ambulatório especializado, para onde vão as que não melhoraram.",
+       "certa": false
+      },
+      {
+       "texto": "Cerca de 50",
+       "retorno": "É bem menos. Se fosse assim, toda dor de garganta pediria biópsia.",
+       "certa": false
+      }
+     ],
+     "explica": "O mesmo caroço vale diferente conforme **onde você atende**. No posto, cerca de 1 em 100. No ambulatório de casos que não melhoram, cerca de 1 em 5.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Como os dedos se movem para achar um linfonodo pequeno?",
+     "figura": "palpar-pescoco",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Apertam em pinça, como num músculo",
+       "retorno": "Na pinça, o pequeno escapa, e a barriga do músculo parece um caroço.",
+       "certa": false
+      },
+      {
+       "texto": "Batem de leve, como na percussão",
+       "retorno": "Bater serve para ouvir. Aqui você quer sentir o relevo.",
+       "certa": false
+      },
+      {
+       "texto": "Deslizam a pele sobre algo firme",
+       "retorno": "Isso. Entre o dedo e o fundo firme, o linfonodo aparece.",
+       "certa": true
+      }
+     ],
+     "explica": "Use a polpa de três dedos, em **círculos curtos**, contra um osso ou um músculo. No pescoço, fique **atrás** da pessoa, com a cabeça dela um pouco para a frente, e compare os dois lados.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Por que o médico segura o braço dele?",
+     "figura": "palpar-axila",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Para contar o pulso ao mesmo tempo",
+       "retorno": "Uma coisa de cada vez. A mão que segura tem outro motivo.",
+       "certa": false
+      },
+      {
+       "texto": "Para o músculo relaxar",
+       "retorno": "Isso. Com o braço apoiado, o peitoral amolece e os dedos entram.",
+       "certa": true
+      },
+      {
+       "texto": "Para esticar a pele da axila",
+       "retorno": "Pele esticada fecha o caminho. Aqui você quer tudo frouxo.",
+       "certa": false
+      }
+     ],
+     "explica": "Se ele sustenta o próprio braço, o músculo endurece e **esconde tudo**. Com a outra mão em garra, suba até o fundo da axila e desça deslizando contra as costelas.",
+     "barras": []
+    },
+    {
+     "tipo": "toque",
+     "titulo": "Ferida no dedo mínimo direito dele. Que linfonodo recebe essa linfa primeiro?",
+     "texto": "Toque nele.",
+     "figura": "tronco-examinar",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "figuraDepois": "tronco-linfonodos",
+     "alvo": {
+      "x": 0.25,
+      "y": 0.625,
+      "raio": 0.09
+     },
+     "zonas": [
+      {
+       "x0": 0.64,
+       "y0": 0.55,
+       "x1": 0.88,
+       "y1": 0.72,
+       "texto": "O lugar é esse, mas do lado esquerdo dele. A ferida está no direito, que fica à sua esquerda."
+      },
+      {
+       "x0": 0.2,
+       "y0": 0.45,
+       "x1": 0.8,
+       "y1": 0.56,
+       "texto": "A axila recebe depois. Há uma parada antes, mais perto da mão."
+      },
+      {
+       "x0": 0.2,
+       "y0": 0.3,
+       "x1": 0.8,
+       "y1": 0.45,
+       "texto": "Aqui é o fim do caminho. Comece pela parada mais perto da ferida."
+      },
+      {
+       "x0": 0.25,
+       "y0": 0.8,
+       "x1": 0.75,
+       "y1": 1,
+       "texto": "A virilha recebe a linfa da perna. A ferida está na mão."
+      }
+     ],
+     "perto": "Siga o braço a partir da mão, até encontrar o primeiro linfonodo.",
+     "explica": "São os **epitrocleanos**, 2 a 3 cm acima da ponta de dentro do cotovelo. Em gente sadia, quase nunca se sente algo ali. Aumentados dos **dois lados**, pense em mononucleose, sarcoidose e linfoma.",
+     "depois": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Caroço na virilha. O que conferir antes de chamar de linfonodo?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Se ele pulsa e se muda com a tosse",
+       "retorno": "Isso. Você precisa afastar um vaso e uma alça de intestino.",
+       "certa": true
+      },
+      {
+       "texto": "Se existe outro igual do outro lado",
+       "retorno": "Comparar ajuda sempre. Só que não evita o engano perigoso deste lugar.",
+       "certa": false
+      },
+      {
+       "texto": "Se a pele por cima está vermelha",
+       "retorno": "Pele vermelha sugere inflamação. Falta saber se aquilo é mesmo um linfonodo.",
+       "certa": false
+      }
+     ],
+     "explica": "**Pulsa?** Pode ser aneurisma. **Cresce com a tosse?** É hérnia. Já um linfonodo pequeno e solto na virilha é comum em gente sadia, pelas feridas repetidas do pé e da perna.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Volte à primeira paciente: 3 cm, duro, preso, acima da clavícula. O que fazer?",
+     "figura": "palpar-pescoco",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Antibiótico por dez dias e reavaliar",
+       "retorno": "Dois meses e um caroço preso não combinam com infecção comum. O antibiótico só atrasa.",
+       "certa": false
+      },
+      {
+       "texto": "Esperar três meses para ver se cresce",
+       "retorno": "Ele já é grande, duro e preso. Esperar aqui rouba tempo de tratamento.",
+       "certa": false
+      },
+      {
+       "texto": "Procurar a origem agora e encaminhar para biópsia",
+       "retorno": "Isso. Um linfonodo assim se investiga sem demora, doa ou não.",
+       "certa": true
+      }
+     ],
+     "explica": "Examine **mamas, tórax, barriga e pelve**, peça imagem e marque a **biópsia**. Conte a ela o que você procura e por quê, sem prometer e sem assustar.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "Não era só uma íngua",
+     "desfecho": "A biópsia mostrou uma doença que tinha começado no ovário. Ela não sentia nada na barriga. O tratamento começou no mesmo mês, porque alguém examinou acima da clavícula.",
+     "linhas": [
+      "**Três perguntas:** há quanto tempo, de onde vem, como é ao toque.",
+      "**Alarme:** preso, duro, grande ou acima da clavícula.",
+      "**Dias a semanas:** trate a causa e reavalie. **Semanas a meses:** investigue."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Pergunte:** há quanto tempo, de onde vem a linfa, como é ao toque.",
+     "**Normal:** separado, solto, elástico, sem dor, de até 1 cm.",
+     "**Alarme:** preso, duro, 3 cm ou mais, acima da clavícula."
+    ],
+    "imagem": "linfonodos-1",
+    "gavetas": [
+     {
+      "titulo": "Como palpar",
+      "resumo": "Deslizar contra algo firme",
+      "nivel": "essencial",
+      "passos": [
+       "**Pescoço:** fique atrás da pessoa. Polpa dos dedos em círculos curtos, dos dois lados.",
+       "**Acima da clavícula:** peça que faça força com a boca fechada.",
+       "**Axila:** segure o braço dela. Suba com a mão em garra e deslize contra as costelas.",
+       "**Cotovelo:** 2 a 3 cm acima da ponta de dentro, em pinça.",
+       "**Virilha:** deitada, coxa um pouco aberta. Veja se pulsa e se muda com a tosse.",
+       "Meça em centímetros, nas duas direções."
+      ],
+      "pontos": [],
+      "imagem": "fig-11-3",
+      "sons": [],
+      "blocos": [
+       "conceito:O princípio que rege toda a palpação",
+       "manobra:Palpação das cadeias linfonodais",
+       "ilustracao:fig-11-3",
+       "ilustracao:fig-11-4",
+       "checklist:Exame dos linfonodos em 10 passos"
+      ]
+     },
+     {
+      "titulo": "O que cada grupo drena",
+      "resumo": "Do lugar para a origem",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Atrás da cabeça e da orelha:** couro cabeludo.",
+       "**Embaixo da mandíbula:** boca, lábios, face.",
+       "**Ao longo do pescoço:** garganta, laringe, tireoide.",
+       "**Acima da clavícula:** tórax. À esquerda, também barriga e pelve.",
+       "**Axila:** braço, mama, parede do tórax.",
+       "**Cotovelo:** mão e antebraço, do lado do dedo mínimo.",
+       "**Virilha:** perna, genitais, ânus."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Um filtro que denuncia o território que drena",
+       "tabela:Cadeias acessíveis e o que drenam",
+       "ilustracao:linfonodos-1"
+      ]
+     },
+     {
+      "titulo": "Como descrever",
+      "resumo": "Lugar, tamanho, dureza e se ele se mexe",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Onde está** e quantos são.",
+       "**Tamanho:** em centímetros, nas duas direções.",
+       "**Consistência:** elástico, mole ou duro.",
+       "**Mobilidade:** solto ou preso.",
+       "**Dor**, união entre eles e a pele por cima."
+      ],
+      "imagem": "fig-11-6",
+      "sons": [],
+      "blocos": [
+       "conceito:Sete características e um linfonodo normal",
+       "ilustracao:fig-11-6",
+       "entendimento:Tamanho: quatro referências que não coincidem",
+       "perola:1"
+      ]
+     },
+     {
+      "titulo": "Grave ou não?",
+      "resumo": "O que aumenta e o que diminui a suspeita",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Aumentam muito:** estar preso, ter 3 cm ou mais.",
+       "**Aumentam:** coceira no corpo todo, perda de peso, dureza, acima da clavícula, mais de 40 anos.",
+       "**Diminuem:** dor de garganta junto, menos de 2 cm, dor ao toque.",
+       "**Não ajudam:** febre, manchas na pele, baço palpável, vários lugares."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Antes dos sinais, a probabilidade pré-teste",
+       "tabela:O que muda a probabilidade de doença grave em quem tem adenomegalia",
+       "tabela:Características do linfonodo benigno e do maligno",
+       "conceito:Achados que não ajudam, e por quê",
+       "pense:1"
+      ]
+     },
+     {
+      "titulo": "Trato ou investigo?",
+      "resumo": "O tempo decide",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Dias a semanas:** infecção ou inflamação. Trate a causa e reavalie.",
+       "**Semanas a meses:** tumor, tuberculose ou inflamação crônica. Investigue.",
+       "**Acima da clavícula:** investigue sempre, sem demora."
+      ],
+      "sons": [],
+      "blocos": [
+       "relampago:1",
+       "perola:2"
+      ]
+     },
+     {
+      "titulo": "Acima da clavícula",
+      "resumo": "O nódulo de Virchow",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**À esquerda:** barriga e pelve, pelo ducto torácico.",
+       "**À direita:** tórax, braço e pescoço. Quando o tumor vem da barriga, 1 em cada 4 vezes ele aparece deste lado.",
+       "**Metade** das pessoas ainda não sabe que tem a doença."
+      ],
+      "imagem": "fig-11-5",
+      "sons": [],
+      "blocos": [
+       "conceito:Supraclavicular: o nódulo de Virchow",
+       "sinal:Nódulo de Virchow (linfonodo supraclavicular)",
+       "ilustracao:fig-11-5"
+      ]
+     },
+     {
+      "titulo": "O que costuma enganar",
+      "resumo": "Seis erros comuns",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Palpar em pinça**, como músculo.",
+       "**Comparar com alimento.** Escreva em centímetros.",
+       "**Ficar tranquilo porque dói.**",
+       "**Pular a fossa acima da clavícula.**"
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Seis erros que comprometem a conclusão"
+      ]
+     },
+     {
+      "titulo": "Perna que não desincha",
+      "resumo": "Linfedema e sinal de Stemmer",
+      "nivel": "completo",
+      "passos": [
+       "Tente pinçar a pele do segundo dedo do pé.",
+       "**Faz prega:** sinal negativo.",
+       "**Não faz prega:** sinal positivo. Fala a favor de linfedema."
+      ],
+      "pontos": [],
+      "imagem": "fig-11-7",
+      "sons": [],
+      "blocos": [
+       "sinal:Linfedema e sinal de Stemmer",
+       "ilustracao:fig-11-7"
+      ]
+     },
+     {
+      "titulo": "Pontuação de risco",
+      "resumo": "O escore que junta os achados",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:O escore de linfonodo de Vassilakopoulos"
+      ]
+     },
+     {
+      "titulo": "Síndromes e imitadores",
+      "resumo": "Nem todo caroço é linfonodo",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Ferida no dedo, febre e linfonodo:** síndrome ulceroglandular.",
+       "**Olho vermelho e linfonodo na frente da orelha:** síndrome de Parinaud."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Síndromes com nome e imitadores de linfonodo",
+       "conceito:Localizada × generalizada: duas definições em uso"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "conceito:Onde este tópico encontra os outros",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "topicoId": "aparelho-respiratorio/exame-do-torax/palpacao-do-torax",
    "revisao": "pendente",
    "minutos": 8,
@@ -41101,6 +43537,686 @@
       "sons": [],
       "blocos": [
        "cena:1",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "topicoId": "exame-fisico-geral/avaliacao-geral/pele-mucosas-e-faneros",
+   "revisao": "pendente",
+   "minutos": 8,
+   "caso": {
+    "titulo": "\"Será que é alergia?\"",
+    "texto": "Menina de 4 anos, com febre desde a manhã. Apareceram pintas vermelhas na perna. A mãe pergunta se foi algo que ela comeu.",
+    "figura": "manchas-escuras"
+   },
+   "passos": [
+    {
+     "tipo": "pergunta",
+     "titulo": "Encoste um vidro na pele dela. O que acontece com as manchas?",
+     "figura": "manchas-escuras",
+     "aperta": {
+      "figura": "manchas-escuras-vidro",
+      "texto": "Aperte a figura para encostar o vidro"
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Somem debaixo do vidro",
+       "retorno": "Aperte de novo e compare. Embaixo do vidro, elas têm a mesma cor da pele ao lado.",
+       "certa": false
+      },
+      {
+       "texto": "Continuam ali",
+       "retorno": "Isso. O aperto não tirou a cor.",
+       "certa": true
+      }
+     ],
+     "explica": "Se a mancha **fica**, o sangue já saiu do vaso, e apertar não o empurra de volta. A alergia comum não faz isso.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Aperte as duas e sinta a diferença",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Some",
+       "texto": "O sangue está **dentro** do vaso, que abriu demais. Apertou, ele sai, e a pele clareia. É o vermelho da alergia, do sol e de muitas viroses.",
+       "figura": "manchas-claras",
+       "aperta": {
+        "figura": "manchas-claras-vidro",
+        "texto": "Aperte para encostar o vidro"
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Fica",
+       "texto": "O sangue está **fora** do vaso. Apertar não muda nada. É mancha **hemorrágica**.",
+       "figura": "manchas-escuras",
+       "aperta": {
+        "figura": "manchas-escuras-vidro",
+        "texto": "Aperte para encostar o vidro"
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Febre e manchas que não somem. O que você faz com a menina?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Antialérgico, e volta amanhã",
+       "retorno": "A mancha da alergia some quando você aperta. Esta não some, e amanhã pode ser tarde.",
+       "certa": false
+      },
+      {
+       "texto": "Hemograma, e espero o resultado",
+       "retorno": "O hemograma entra na coleta. Mas o antibiótico não espera por ele.",
+       "certa": false
+      },
+      {
+       "texto": "Chamo ajuda, pego uma veia e trato agora",
+       "retorno": "Isso. Febre com mancha que fica é emergência até prova em contrário.",
+       "certa": true
+      }
+     ],
+     "explica": "Pode ser **doença meningocócica**, que piora em horas. Acesso, volume, culturas e **antibiótico cedo**. Tire toda a roupa dela: outras manchas podem estar escondidas.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Três nomes para o sangue fora do vaso",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Petéquias",
+       "texto": "Em **ponto**. Pequenas, de até 1 cm.",
+       "figura": "petequias",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Víbices",
+       "texto": "Em **linha**, como um risco.",
+       "figura": "vibices",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Equimose",
+       "texto": "Em **placa**, com mais de 1 cm. Muda de cor com os dias: vermelha, roxa, azul e amarela.",
+       "figura": "equimose",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "toque",
+     "titulo": "Agora, a palidez. Onde ela aparece melhor?",
+     "texto": "A pálpebra de baixo está puxada. Toque no lugar que mais ajuda.",
+     "figura": "olho-normal",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "alvo": {
+      "x0": 0.26,
+      "y0": 0.55,
+      "x1": 0.76,
+      "y1": 0.73
+     },
+     "zonas": [
+      {
+       "x0": 0,
+       "y0": 0,
+       "x1": 1,
+       "y1": 0.55,
+       "texto": "No branco do olho você procura o amarelo. Para a palidez, desça um pouco."
+      },
+      {
+       "x0": 0,
+       "y0": 0.73,
+       "x1": 1,
+       "y1": 1,
+       "texto": "Aqui é o dedo que puxa. Olhe a faixa que ele deixou à mostra."
+      }
+     ],
+     "perto": "Procure a faixa vermelha, na borda da pálpebra de baixo.",
+     "explica": "É a **rima da conjuntiva**. Sem anemia, a borda é bem vermelha e o resto é mais claro. São **duas cores**.",
+     "depois": [
+      {
+       "forma": "letra",
+       "x": 0.5,
+       "y": 0.655,
+       "texto": "1",
+       "cor": "ok",
+       "rotulo": "Borda vermelha: a rima"
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Em qual destes olhos você desconfia de anemia?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Borda vermelha",
+       "retorno": "Aqui há duas cores: a borda vermelha e o resto mais claro. É o normal.",
+       "certa": false,
+       "figura": "olho-normal"
+      },
+      {
+       "texto": "Tudo da mesma cor",
+       "retorno": "Isso. A borda perdeu o vermelho, e tudo ficou pálido por igual.",
+       "certa": true,
+       "figura": "olho-palido"
+      },
+      {
+       "texto": "Branco do olho amarelo",
+       "retorno": "Aqui o branco do olho ficou amarelo. É outra pergunta: bilirrubina.",
+       "certa": false,
+       "figura": "olho-amarelo"
+      }
+     ],
+     "explica": "É o lugar que **mais aumenta a suspeita** de anemia. Depois dele, as pregas da palma da mão. A unha não ajuda. E mucosa corada **não descarta**: na dúvida, peça o hemograma.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Pele amarela, olhos brancos. Qual pergunta resolve?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "\"Tem comido muita cenoura ou mamão?\"",
+       "retorno": "Isso. O pigmento desses alimentos pinta a pele e poupa o olho.",
+       "certa": true
+      },
+      {
+       "texto": "\"Já teve hepatite?\"",
+       "retorno": "Na hepatite, o olho amarela antes da pele. Os dela estão brancos.",
+       "certa": false
+      },
+      {
+       "texto": "\"A urina está escura?\"",
+       "retorno": "Urina escura acompanha a bilirrubina alta. Aí o olho também estaria amarelo.",
+       "certa": false
+      }
+     ],
+     "explica": "É a **carotenodermia**, que não faz mal. Aparece mais nas palmas e nas plantas. Guarde a regra: pele amarela com olho e boca poupados **não é icterícia**.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Icterícia: os três primeiros lugares do amarelo",
+     "texto": "Sempre perto da janela, com luz natural.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Olho",
+       "texto": "É onde aparece primeiro. Puxe a pálpebra e olhe também a parte **coberta**, que o sol não escurece.",
+       "figura": "olho-amarelo",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Freio da língua",
+       "texto": "Peça que encoste a ponta da língua no céu da boca.",
+       "figura": "freio-amarelo",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Céu da boca",
+       "texto": "Peça que incline a cabeça para trás e abra bem a boca.",
+       "figura": "palato-amarelo",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Olho branco afasta bilirrubina alta?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Afasta. O amarelo aparece logo",
+       "retorno": "Ele demora. Com bilirrubina de 3, vários examinadores olham e não percebem.",
+       "certa": false
+      },
+      {
+       "texto": "Afasta, se a luz for boa",
+       "retorno": "A luz natural ajuda muito. Mesmo assim, o começo escapa de muita gente.",
+       "certa": false
+      },
+      {
+       "texto": "Não afasta. O começo passa despercebido",
+       "retorno": "Isso. Perto do limite, o olho humano falha.",
+       "certa": true
+      }
+     ],
+     "explica": "O amarelo começa a aparecer com **2 a 3 mg/dL** de bilirrubina, o dobro ou o triplo do normal. Nesse ponto, só 7 ou 8 de cada 10 examinadores percebem. Na dúvida, peça o exame.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Dedos azuis. O que você olha para saber de onde vem?",
+     "figura": "mao-azul",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "A língua",
+       "retorno": "Isso. A língua é quente e bem irrigada. Ela só fica azul quando falta oxigênio no sangue.",
+       "certa": true
+      },
+      {
+       "texto": "As unhas dos pés",
+       "retorno": "Elas também ficam azuis só de frio. Não separam uma causa da outra.",
+       "certa": false
+      },
+      {
+       "texto": "A ponta do nariz",
+       "retorno": "O nariz esfria fácil, como os dedos. Você precisa de um lugar sempre quente.",
+       "certa": false
+      }
+     ],
+     "explica": "Se só os dedos estão azuis, pense em frio ou em sangue que passa devagar. **Aqueça a mão** e olhe de novo.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "A língua decide",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Azul",
+       "texto": "**Cianose central.** Falta oxigênio no sangue: pulmão ou coração. Aquecer não muda. Dar oxigênio costuma melhorar.",
+       "figura": "lingua-azul",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Rosada",
+       "texto": "**Cianose periférica.** O sangue está bom, mas passa devagar: frio, pouca circulação ou veia fechada. Aquecer melhora.",
+       "figura": "lingua-rosa",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Uma bolinha de 4 mm, com líquido claro dentro. Qual destas é?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Pápula",
+       "retorno": "Aqui dentro há células, e não líquido. Se você furar, não sai nada.",
+       "certa": false,
+       "figura": "lesao-papula"
+      },
+      {
+       "texto": "Bolha",
+       "retorno": "Também tem líquido claro, mas passa de 1 cm. A dele tem 4 mm.",
+       "certa": false,
+       "figura": "lesao-bolha"
+      },
+      {
+       "texto": "Pústula",
+       "retorno": "Aqui o conteúdo é pus, amarelo. O dele é claro.",
+       "certa": false,
+       "figura": "lesao-pustula"
+      },
+      {
+       "texto": "Vesícula",
+       "retorno": "Isso. Líquido claro e menos de 1 cm.",
+       "certa": true,
+       "figura": "lesao-vesicula"
+      }
+     ],
+     "explica": "Duas perguntas dão o nome: **o que tem dentro** e **passa de 1 cm**? Sólida e pequena, pápula. Líquida e pequena, vesícula. Líquida e grande, bolha. Com pus, pústula.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Cansaço há meses e falta de ferro grave. Qual unha você espera?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Vidro de relógio",
+       "retorno": "Esta é curva para fora, com a ponta do dedo larga. Faz pensar em pulmão e coração.",
+       "certa": false,
+       "figura": "unha-vidro"
+      },
+      {
+       "texto": "Em colher",
+       "retorno": "Isso. O meio afundou, e uma gota de água ficaria parada ali.",
+       "certa": true,
+       "figura": "unha-colher"
+      },
+      {
+       "texto": "Sulco atravessado",
+       "retorno": "O sulco marca uma doença que parou o crescimento da unha semanas atrás.",
+       "certa": false,
+       "figura": "unha-sulco"
+      },
+      {
+       "texto": "Descolada",
+       "retorno": "A ponta se soltou do leito. Pense em tireoide acelerada.",
+       "certa": false,
+       "figura": "unha-descolada"
+      }
+     ],
+     "explica": "É a **coiloníquia**. Peça hemograma e ferritina, e pergunte **por onde o ferro está saindo**: menstruação, estômago, intestino.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Homem de 60 anos: olhos amarelos, calafrios e dor abaixo das costelas, à direita. Dá para esperar?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Dá. Remédio para dor e retorno em uma semana",
+       "retorno": "O calafrio avisa que há infecção. Junto com o amarelo, ela pode estar no caminho da bile.",
+       "certa": false
+      },
+      {
+       "texto": "Não. Pode ser infecção da via biliar",
+       "retorno": "Isso. Bile parada e bactéria viram infecção no sangue em horas.",
+       "certa": true
+      },
+      {
+       "texto": "Dá, se os olhos não piorarem",
+       "retorno": "O tom do amarelo não mede a gravidade. A febre com calafrio, sim, mudou tudo.",
+       "certa": false
+      }
+     ],
+     "explica": "Amarelo, febre com calafrio e dor à direita formam a **tríade de Charcot**. Pense em **colangite**. Hoje: culturas, antibiótico, ultrassom e avaliação da cirurgia.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "Um pedaço de vidro mudou a noite",
+     "desfecho": "Não era alergia. A menina tinha uma doença meningocócica no começo. O antibiótico correu na veia em minutos, e ela voltou para casa em dez dias.",
+     "linhas": [
+      "**Aperte a mancha.** Some: sangue dentro do vaso. Fica: sangue fora.",
+      "**Febre com mancha que fica** é emergência.",
+      "**Palidez** na borda da pálpebra. **Amarelo** no olho. **Azul** na língua."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Mancha vermelha:** aperte. Se fica, é sangue fora do vaso.",
+     "**Cor:** palidez na borda da pálpebra, amarelo no olho, azul na língua.",
+     "**Lesão:** o que tem dentro e se passa de 1 cm."
+    ],
+    "imagem": "pele-mucosas-e-faneros-1",
+    "gavetas": [
+     {
+      "titulo": "Mancha vermelha: aperte",
+      "resumo": "Some ou fica?",
+      "nivel": "essencial",
+      "passos": [
+       "Aperte com o dedo ou com uma lâmina de vidro transparente.",
+       "**Sumiu:** sangue dentro do vaso. Eritema, alergia, virose, aranha vascular.",
+       "**Ficou:** sangue fora do vaso. Mancha hemorrágica.",
+       "**Ficou e tem febre:** emergência. Tire toda a roupa e procure outras."
+      ],
+      "pontos": [],
+      "imagem": "fig-10-7",
+      "sons": [],
+      "blocos": [
+       "conceito:Digitopressão, vitropressão e puntipressão",
+       "ilustracao:fig-10-7",
+       "perola:1"
+      ]
+     },
+     {
+      "titulo": "Sangue fora do vaso",
+      "resumo": "Ponto, linha ou placa",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Petéquias:** pontos de até 1 cm.",
+       "**Víbices:** em linha.",
+       "**Equimose:** placa com mais de 1 cm.",
+       "**Cor da equimose:** vermelha até 2 dias, roxa até o 4º, azul até o 6º, amarela até o 8º."
+      ],
+      "imagem": "fig-10-8",
+      "sons": [],
+      "blocos": [
+       "sinal:Manchas hemorrágicas (petéquias, víbices e equimoses)",
+       "ilustracao:fig-10-8"
+      ]
+     },
+     {
+      "titulo": "Palidez",
+      "resumo": "Borda da pálpebra e palma da mão",
+      "nivel": "essencial",
+      "passos": [
+       "Puxe a pálpebra de baixo com delicadeza.",
+       "Compare a borda com a parte mais perto do olho.",
+       "**Duas cores:** normal. **Uma cor só, pálida:** suspeite de anemia.",
+       "Olhe também as pregas da palma da mão."
+      ],
+      "pontos": [
+       "**Pele escura:** use a palma, a planta e as mucosas.",
+       "**Unha:** não ajuda.",
+       "**Mucosa corada** não descarta anemia."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Palidez: onde procurar",
+       "entendimento:O método da rima conjuntival",
+       "sinal:Palidez da rima conjuntival",
+       "ilustracao:pele-mucosas-e-faneros-1",
+       "tabela:O que cada sítio de palidez acrescenta na suspeita de anemia",
+       "pense:1"
+      ]
+     },
+     {
+      "titulo": "Amarelo",
+      "resumo": "Icterícia: olho, freio da língua, céu da boca",
+      "nivel": "essencial",
+      "passos": [
+       "Procure luz natural.",
+       "Olhe o branco do olho, também sob a pálpebra.",
+       "Peça a língua para cima e olhe o freio. Depois, o céu da boca."
+      ],
+      "pontos": [
+       "**Começa a aparecer:** bilirrubina de 2 a 3 mg/dL. Antes disso, só no exame.",
+       "**Com febre, calafrio e dor à direita:** colangite. É para hoje."
+      ],
+      "imagem": "fig-10-4",
+      "sons": [],
+      "blocos": [
+       "conceito:Icterícia: onde procurar",
+       "sinal:Icterícia",
+       "ilustracao:fig-10-4",
+       "conceito:A partir de que nível a icterícia se vê",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "Azul",
+      "resumo": "Cianose: a língua decide",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Central:** língua azul. Pulmão ou coração. Aquecer não muda.",
+       "**Periférica:** língua rosada, dedos azuis. Frio ou circulação lenta. Aquecer melhora.",
+       "**Só um braço ou uma perna:** veia fechada.",
+       "**Anemia esconde a cianose.** Meça a saturação."
+      ],
+      "imagem": "fig-10-5",
+      "sons": [],
+      "blocos": [
+       "conceito:Cianose: onde olhar e um esquema prático",
+       "sinal:Cianose",
+       "ilustracao:fig-10-5"
+      ]
+     },
+     {
+      "titulo": "Nomes das lesões",
+      "resumo": "O que tem dentro e o tamanho",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Mancha:** só muda a cor. O dedo não sente nada.",
+       "**Pápula:** sólida, até 1 cm. **Nódulo:** sólido, mais fundo.",
+       "**Vesícula:** líquido, até 1 cm. **Bolha:** líquido, mais de 1 cm.",
+       "**Pústula:** com pus.",
+       "**Erosão:** perda rasa. **Úlcera:** chega à derme e deixa cicatriz."
+      ],
+      "imagem": "fig-10-1",
+      "sons": [],
+      "blocos": [
+       "conceito:Um vocabulário de seis grupos",
+       "ilustracao:fig-10-1",
+       "tabela:Resumo operacional das lesões elementares",
+       "ilustracao:fig-10-2"
+      ]
+     },
+     {
+      "titulo": "Unhas, cabelos e pelos",
+      "resumo": "O que cada unha conta",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Em colher:** falta de ferro grave.",
+       "**Em vidro de relógio:** pulmão, coração.",
+       "**Sulco atravessado:** uma doença semanas atrás.",
+       "**Descolada na ponta:** hipertireoidismo.",
+       "**Pontos brancos:** comum em quem é sadio."
+      ],
+      "imagem": "fig-10-6",
+      "sons": [],
+      "blocos": [
+       "conceito:Cabelos, pelos e unhas",
+       "tabela:Alterações das unhas com nome próprio",
+       "ilustracao:fig-10-6",
+       "sinal:Manobra de Sabouraud (tração dos cabelos)"
+      ]
+     },
+     {
+      "titulo": "Como examinar a pele",
+      "resumo": "Luz, pele à mostra e comparação",
+      "nivel": "essencial",
+      "passos": [
+       "Luz natural, ou a mais clara que houver.",
+       "Descubra uma região de cada vez.",
+       "Olhe a cor da pele e das mucosas.",
+       "Passe a polpa de três dedos sobre cada lesão.",
+       "Compare com o outro lado do corpo.",
+       "Termine nas unhas, no cabelo e nos pelos."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:O órgão mais extenso do corpo, examinado em três perguntas",
+       "manobra:Exame da pele, das mucosas e dos fâneros",
+       "checklist:Pele, mucosas e fâneros em 10 passos"
+      ]
+     },
+     {
+      "titulo": "O que costuma enganar",
+      "resumo": "Seis erros comuns",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Olhar só a lesão da queixa.** A que decide pode estar em outro lugar.",
+       "**Não apertar** a mancha vermelha.",
+       "**Procurar palidez na unha.**"
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Seis erros que custam achados"
+      ]
+     },
+     {
+      "titulo": "Amarelo que não é icterícia",
+      "resumo": "Cenoura, gordura e remédio",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Carotenodermia:** palmas e plantas alaranjadas, olho e boca poupados.",
+       "**Gordura no olho:** poupa a volta da íris."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Icterícia × carotenodermia e outras cores amarelas",
+       "entendimento:Esclera ou conjuntiva? Duas leituras da mesma observação",
+       "conceito:Graduação em cruzes e progressão craniocaudal"
+      ]
+     },
+     {
+      "titulo": "Outras cores da pele",
+      "resumo": "Vitiligo, melasma e outras manchas",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Discromias comuns"
+      ]
+     },
+     {
+      "titulo": "Os dois ângulos da unha",
+      "resumo": "Qual deles você mediu?",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "entendimento:Dois ângulos diferentes na mesma unha"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "conceito:Onde este tópico encontra os outros",
        "resumo:1"
       ]
      }
@@ -42540,6 +45656,607 @@
    }
   },
   {
+   "topicoId": "exame-fisico-geral/sinais-vitais/pressao-arterial",
+   "revisao": "pendente",
+   "minutos": 8,
+   "caso": {
+    "titulo": "\"Normal, graças a Deus\"",
+    "texto": "Dona Irene tem 81 anos e caiu duas vezes neste mês. Foi sempre logo depois de sair da cama. Sentada, a pressão dela é 128 por 76.",
+    "figura": "medir-palpando"
+   },
+   "passos": [
+    {
+     "tipo": "pergunta",
+     "titulo": "A medida pode parar por aqui?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Sim. 128 por 76 afasta a pressão como causa",
+       "retorno": "Esse número vale só para ela sentada. E ninguém cai sentado: ela cai quando levanta.",
+       "certa": false
+      },
+      {
+       "texto": "Não. Falta medir com ela de pé",
+       "retorno": "Isso. Ela cai de pé, então a medida também precisa ser de pé.",
+       "certa": true
+      },
+      {
+       "texto": "Não. Falta repetir três vezes, sentada",
+       "retorno": "Repetir deixa o número mais confiável. Mas continua sem mostrar o que acontece quando ela levanta.",
+       "certa": false
+      }
+     ],
+     "explica": "Nesta aula você mede a pressão com as próprias mãos. No fim, volta à Dona Irene e mede do jeito que faltou.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "De onde vem o som?",
+     "texto": "O manguito aperta o braço. Veja a artéria por dentro.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Fechada",
+       "texto": "O aperto é maior que a pressão máxima. Nada passa, e você ouve **silêncio**.",
+       "figura": "arteria-fechada",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Meio aberta",
+       "texto": "O sangue passa em jatos, um por batida, e a parede treme. **Esse tremor é o som.**",
+       "figura": "arteria-jato",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": [],
+       "som": "korotkoff"
+      },
+      {
+       "nome": "Aberta",
+       "texto": "O aperto ficou menor que a pressão mínima. O sangue corre liso, e volta o **silêncio**.",
+       "figura": "arteria-aberta",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Você solta o ar devagar. Quando está a mínima?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Quando o som fica abafado",
+       "retorno": "O som abafou, mas a artéria ainda fecha um pouco a cada batida. Espere mais um instante.",
+       "certa": false
+      },
+      {
+       "texto": "Quando o som fica mais forte",
+       "retorno": "O som cresce no meio do caminho, porque os jatos aumentam. Ali a mínima ainda está longe.",
+       "certa": false
+      },
+      {
+       "texto": "Quando o som some",
+       "retorno": "Isso. No silêncio, a artéria ficou aberta o tempo todo.",
+       "certa": true
+      }
+     ],
+     "explica": "O primeiro som é a **máxima**. O silêncio é a **mínima**. O que vem no meio só confirma que você está no lugar certo.",
+     "barras": []
+    },
+    {
+     "tipo": "pressao",
+     "titulo": "Agora meça você",
+     "texto": "Um colega avisa: \"Insufle até 140, já basta\". Segure o botão, solte o ar e marque os dois números.",
+     "sistolica": 172,
+     "diastolica": 94,
+     "hiato": {
+      "de": 148,
+      "ate": 118
+     },
+     "palpar": false,
+     "para": 140,
+     "explica": "Você ouviu bem. Quem errou foi a técnica. Este homem tem um trecho mudo no meio dos sons, o **hiato auscultatório**. O manguito parou dentro dele, e uma pressão alta virou quase normal."
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Como achar a máxima sem depender do ouvido?",
+     "figura": "medir-palpando",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Insuflar sempre até 250",
+       "retorno": "Você passaria do trecho mudo, mas com dor à toa. E a dor também sobe a pressão.",
+       "certa": false
+      },
+      {
+       "texto": "Sentir o pulso enquanto insufla",
+       "retorno": "Isso. No trecho mudo o pulso continua batendo. Ele só some quando você passa da máxima.",
+       "certa": true
+      },
+      {
+       "texto": "Medir no outro braço",
+       "retorno": "Comparar os braços é útil na primeira consulta. Mas o trecho mudo pode estar nos dois.",
+       "certa": false
+      }
+     ],
+     "explica": "O número em que o pulso some é a **máxima estimada**. Para ouvir, insufle **20 a 30 acima** dele. O trecho mudo aparece em até 1 de cada 5 idosos com hipertensão.",
+     "barras": []
+    },
+    {
+     "tipo": "ordena",
+     "titulo": "Ponha a técnica em ordem",
+     "texto": "Toque no que vem primeiro. Depois, no seguinte.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "itens": [
+      {
+       "texto": "Paciente sentado, em repouso por 3 a 5 minutos"
+      },
+      {
+       "texto": "Braço nu e apoiado na altura do coração, com o manguito certo",
+       "cedo": "Antes do braço vem o repouso. Quem acabou de andar chega com a pressão mais alta."
+      },
+      {
+       "texto": "Sentir o pulso e insuflar até ele sumir",
+       "cedo": "Ainda falta preparar o paciente. Sem isso, o número já nasce errado."
+      },
+      {
+       "texto": "Soltar todo o ar e esperar 1 minuto",
+       "cedo": "Essa pausa vem depois da palpação. O manguito ainda não encheu."
+      },
+      {
+       "texto": "Insuflar 20 a 30 acima, soltar devagar e ouvir",
+       "cedo": "Acima de quanto? Primeiro você precisa da máxima estimada pelo pulso."
+      },
+      {
+       "texto": "Anotar o valor, o braço e a posição",
+       "cedo": "Ainda não há número para anotar. Isso fecha a medida."
+      }
+     ],
+     "explica": "A pausa de 1 minuto evita medir com o braço cheio de sangue parado. Ao soltar, desça **2 a 3 por segundo**: mais rápido que isso, você perde o primeiro som."
+    },
+    {
+     "tipo": "pressao",
+     "titulo": "Meça de novo, agora com os dedos no pulso",
+     "texto": "É outro paciente. Insufle até o pulso sumir e suba mais 20 a 30. Depois solte o ar.",
+     "sistolica": 164,
+     "diastolica": 88,
+     "hiato": {
+      "de": 142,
+      "ate": 116
+     },
+     "palpar": true,
+     "explica": "O pulso avisou onde estava a máxima, e o trecho mudo não enganou você. Um erro de até 8 é do próprio método."
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Braço grosso, manguito estreito. O número sai como?",
+     "figura": "manguito-estreito",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Mais baixo que o real",
+       "retorno": "Isso acontece com o manguito largo demais, e o erro costuma ser menor.",
+       "certa": false
+      },
+      {
+       "texto": "Igual, se você ouvir bem",
+       "retorno": "O ouvido não corrige. O erro nasce no aperto, antes de qualquer som.",
+       "certa": false
+      },
+      {
+       "texto": "Mais alto que o real",
+       "retorno": "Isso. A faixa fina aperta mal e precisa de mais ar para fechar a artéria.",
+       "certa": true
+      }
+     ],
+     "explica": "Meça a volta do braço. A bolsa de ar precisa ter **40%** dela de largura e **80%** de comprimento. Um manguito estreito inventa hipertensos.",
+     "barras": [],
+     "depois": {
+      "figura": "manguito-certo",
+      "marcas": [],
+      "ciclos": [],
+      "tracados": []
+     }
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Deu 150 por 82. Qual é a classe?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Pré-hipertensão, por causa do 82",
+       "retorno": "O 82, sozinho, daria pré-hipertensão. Mas o 150 está uma classe acima, e a mais alta manda.",
+       "certa": false
+      },
+      {
+       "texto": "Hipertensão estágio 1, por causa do 150",
+       "retorno": "Isso. O 150 cai na faixa de 140 a 159.",
+       "certa": true
+      },
+      {
+       "texto": "Hipertensão estágio 2, juntando os dois",
+       "retorno": "As classes não se somam. Cada número tem a sua, e vale a mais alta.",
+       "certa": false
+      }
+     ],
+     "explica": "Dê uma classe para cada número e fique com a **mais alta**. No consultório, hipertensão começa em **140** na máxima ou **90** na mínima.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Primeira consulta, 150 por 82. Já é hipertenso?",
+     "texto": "Ele não tem doença do coração, nem lesão nos rins ou nos olhos.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Sim. Passou de 140",
+       "retorno": "Uma consulta mostra um dia só. Dor, café e nervosismo sobem o número e depois passam.",
+       "certa": false
+      },
+      {
+       "texto": "Ainda não. Falta confirmar",
+       "retorno": "Isso. Uma medida alta abre a investigação, mas não fecha o diagnóstico.",
+       "certa": true
+      },
+      {
+       "texto": "Não. A mínima está abaixo de 90",
+       "retorno": "Basta um dos dois números alto. Só a máxima subir é comum no idoso.",
+       "certa": false
+      }
+     ],
+     "explica": "Confirme em **duas consultas ou mais**, ou com medidas em casa: média de **130 por 80** para cima. Com lesão de órgão ou doença do coração, uma medida bem feita já basta.",
+     "barras": []
+    },
+    {
+     "tipo": "toque",
+     "titulo": "De volta à Dona Irene: ela levanta. Onde o sangue fica parado?",
+     "texto": "Toque no lugar.",
+     "figura": "corpo-em-pe",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "alvo": {
+      "x0": 0.31,
+      "y0": 0.6,
+      "x1": 0.69,
+      "y1": 0.99
+     },
+     "zonas": [
+      {
+       "x0": 0.34,
+       "y0": 0.2,
+       "x1": 0.66,
+       "y1": 0.36,
+       "texto": "Ao coração chega menos sangue, não mais. Pense para onde o peso puxa."
+      },
+      {
+       "x0": 0,
+       "y0": 0.2,
+       "x1": 0.33,
+       "y1": 0.66,
+       "texto": "Os braços guardam pouco sangue. Procure veias mais compridas e mais baixas."
+      },
+      {
+       "x0": 0.67,
+       "y0": 0.2,
+       "x1": 1,
+       "y1": 0.66,
+       "texto": "Os braços guardam pouco sangue. Procure veias mais compridas e mais baixas."
+      }
+     ],
+     "perto": "O peso puxa o sangue para baixo. Siga as veias até o fim.",
+     "explica": "As veias das pernas esticam e seguram sangue. Volta menos ao coração, e a pressão cai. O corpo corrige em segundos, apertando os vasos. No idoso, ou com certos remédios, a correção falha.",
+     "depois": [
+      {
+       "forma": "linha",
+       "x1": 0.43,
+       "y1": 0.68,
+       "x2": 0.43,
+       "y2": 0.92,
+       "cor": "azul",
+       "rotulo": "Sangue parado nas veias das pernas"
+      },
+      {
+       "forma": "linha",
+       "x1": 0.59,
+       "y1": 0.68,
+       "x2": 0.59,
+       "y2": 0.92,
+       "cor": "azul"
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Deitada, 134 por 78. De pé há 3 minutos, 108 por 70. O que é isso?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Queda normal da idade",
+       "retorno": "Cair um pouco é comum. A máxima dela caiu 26, e isso já explica os tombos.",
+       "certa": false
+      },
+      {
+       "texto": "Nada, porque a mínima caiu só 8",
+       "retorno": "Basta um dos dois números. A mínima ficou dentro do limite, a máxima não.",
+       "certa": false
+      },
+      {
+       "texto": "Hipotensão ortostática",
+       "retorno": "Isso. A máxima caiu 26, e o limite é 20.",
+       "certa": true
+      }
+     ],
+     "explica": "Meça deitada e depois de **3 minutos de pé**. Queda de **mais de 20** na máxima, ou de **mais de 10** na mínima, fecha o achado.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "O que você faz primeiro?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Peço as caixas de remédio e procuro a causa",
+       "retorno": "Isso. A hipotensão ortostática quase sempre tem um motivo, e muitos se corrigem.",
+       "certa": true
+      },
+      {
+       "texto": "Suspendo hoje todos os remédios da pressão",
+       "retorno": "Parar tudo de uma vez pode soltar a pressão. Antes, veja qual remédio mudou e quando.",
+       "certa": false
+      },
+      {
+       "texto": "Marco retorno em seis meses",
+       "retorno": "Em seis meses ela pode cair de novo, e a próxima queda pode quebrar o quadril.",
+       "certa": false
+      }
+     ],
+     "explica": "Procure **pouco volume** (vômito, diarreia, sangramento, pouca água) e **remédio** novo ou em dose alta. Ensine a sentar na beira da cama antes de levantar.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "Ela caía porque a pressão caía",
+     "desfecho": "Na sacola havia um diurético com a dose dobrada havia um mês. Com a dose corrigida, a pressão de pé ficou em 126 por 74, e ela não caiu mais.",
+     "linhas": [
+      "**Antes de ouvir, sinta o pulso.** Ele não se deixa enganar pelo trecho mudo.",
+      "**Máxima no primeiro som, mínima no silêncio.** Solte 2 a 3 por segundo.",
+      "**Caiu ou é idoso?** Meça deitado e com 3 minutos de pé."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Medir:** repouso, braço na altura do coração, manguito certo e pulso antes do estetoscópio.",
+     "**Ler:** máxima no primeiro som, mínima no silêncio. Vale a classe mais alta.",
+     "**Idoso ou queda:** deitado e de pé, aos 3 minutos. Mais de 20 ou de 10 é ortostática."
+    ],
+    "imagem": "pressao-arterial-1",
+    "gavetas": [
+     {
+      "titulo": "Como medir",
+      "resumo": "Do repouso à anotação, em oito passos",
+      "nivel": "essencial",
+      "passos": [
+       "Repouso de 3 a 5 minutos, bexiga vazia. Nada de café, cigarro, álcool ou exercício na última hora.",
+       "Sentado, costas e pés apoiados. Braço nu, na altura do 4º espaço intercostal.",
+       "Manguito 2 a 3 cm acima da dobra do cotovelo, com a bolsa sobre a artéria braquial.",
+       "Sinta o pulso e insufle até ele sumir. Esvazie e espere 1 minuto.",
+       "Insufle 20 a 30 acima desse valor e solte 2 a 3 mmHg por segundo.",
+       "Primeiro som: máxima. Silêncio: mínima. Ouça mais 20 a 30 mmHg abaixo.",
+       "Repita depois de 1 minuto. Na primeira consulta, meça nos dois braços e fique com o maior.",
+       "Anote o valor exato, o braço e a posição."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "ilustracao:pressao-arterial-1",
+       "manobra:Aferição da PA pelo método auscultatório"
+      ]
+     },
+     {
+      "titulo": "Classes da pressão",
+      "resumo": "No consultório, em adultos",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Normal:** menos de 120 e menos de 80.",
+       "**Pré-hipertensão:** 120 a 139 ou 80 a 89.",
+       "**Estágio 1:** 140 a 159 ou 90 a 99.",
+       "**Estágio 2:** 160 a 179 ou 100 a 109.",
+       "**Estágio 3:** 180 ou mais, ou 110 ou mais.",
+       "**Dois números em faixas diferentes?** Vale a mais alta."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Classificação da PA no consultório em adultos: DBHA 2025 (a partir de 18 anos)",
+       "conceito:Como ler a tabela"
+      ]
+     },
+     {
+      "titulo": "Quando é hipertensão",
+      "resumo": "Uma medida alta não basta",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**No consultório:** 140 por 90 ou mais, em duas consultas ou mais.",
+       "**Em casa (MRPA):** média de 130 por 80 ou mais.",
+       "**Aparelho de 24 horas (MAPA):** média de 130 por 80 ou mais.",
+       "**Uma medida basta** se já existe lesão de órgão ou doença cardiovascular."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Definição de hipertensão conforme o método de aferição: DBHA 2025",
+       "entendimento:Uma medida alta ainda não é hipertensão"
+      ]
+     },
+     {
+      "titulo": "Pressão ao levantar",
+      "resumo": "Hipotensão ortostática, em três medidas",
+      "nivel": "essencial",
+      "passos": [
+       "Meça com a pessoa deitada.",
+       "Peça que fique de pé, com alguém por perto.",
+       "Meça de novo aos 3 minutos. Pergunte se há tontura."
+      ],
+      "pontos": [
+       "**É ortostática** se a máxima cair mais de 20 ou a mínima mais de 10.",
+       "**Procure:** pouco volume, remédio novo ou em dose alta, falha do reflexo no idoso."
+      ],
+      "imagem": "fig-05-5",
+      "sons": [],
+      "blocos": [
+       "conceito:Hipotensão ortostática no idoso",
+       "sinal:Hipotensão ortostática",
+       "ilustracao:fig-05-5"
+      ]
+     },
+     {
+      "titulo": "O trecho mudo",
+      "resumo": "Hiato auscultatório, o som que some e volta",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**O que é:** os sons somem depois da máxima e voltam 30 a 40 mmHg abaixo.",
+       "**Em quem:** até 1 de cada 5 idosos com hipertensão.",
+       "**O erro:** parar de insuflar dentro dele e anotar uma máxima baixa.",
+       "**A defesa:** o pulso continua batendo durante o trecho mudo. Sinta antes de ouvir."
+      ],
+      "imagem": "fig-05-4",
+      "sons": [],
+      "blocos": [
+       "perola:1",
+       "conceito:Hiato auscultatório",
+       "ilustracao:fig-05-4"
+      ]
+     },
+     {
+      "titulo": "Escolher o manguito",
+      "resumo": "O tamanho errado muda o diagnóstico",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Largura da bolsa:** cerca de 40% da volta do braço.",
+       "**Comprimento da bolsa:** cerca de 80% da volta do braço.",
+       "**Estreito demais:** o número sai mais alto que o real.",
+       "**Largo demais:** sai mais baixo, com erro menor."
+      ],
+      "imagem": "fig-05-3",
+      "sons": [],
+      "blocos": [
+       "ilustracao:fig-05-3"
+      ]
+     },
+     {
+      "titulo": "Os sons",
+      "resumo": "As cinco fases de Korotkoff",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Fase I:** surge a pancada clara. É a máxima.",
+       "**Fases II e III:** entra um murmúrio, depois o som fica nítido.",
+       "**Fase IV:** o som abafa de repente.",
+       "**Fase V:** silêncio. É a mínima.",
+       "**Nunca some?** Anote três números: 150 por 70 por 0."
+      ],
+      "imagem": "pressao-arterial-2",
+      "sons": [
+       {
+        "arquivo": "korotkoff",
+        "nome": "Som nítido, fases I e III"
+       },
+       {
+        "arquivo": "korotkoff-abafado",
+        "nome": "Som abafado, fase IV"
+       }
+      ],
+      "blocos": [
+       "ilustracao:pressao-arterial-2",
+       "conceito:As cinco fases, uma a uma",
+       "ilustracao:fig-05-2"
+      ]
+     },
+     {
+      "titulo": "A força dos primeiros sons",
+      "resumo": "Quando ela muda de batida em batida",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Forte, fraco, forte, fraco:** pulso alternante, do ventrículo esquerdo que falha.",
+       "**Some quando a pessoa inspira:** pulso paradoxal."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O que a intensidade dos sons revela"
+      ]
+     },
+     {
+      "titulo": "Artéria dura que engana",
+      "resumo": "Sinal de Osler e pseudo-hipertensão",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Sinal de Osler:** com o manguito acima da máxima, a artéria do punho ainda se sente, como um cordão.",
+       "**Suspeite** se a pressão é sempre alta e nenhum órgão sofreu.",
+       "**Não decide:** o sinal erra muito, para os dois lados."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Sinal de Osler e pseudo-hipertensão",
+       "sinal:Sinal de Osler"
+      ]
+     },
+     {
+      "titulo": "O que o número mostra",
+      "resumo": "Coração, vasos e a variação do dia",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:O que a PA mede",
+       "conceito:A PA não é um número fixo",
+       "pense:1",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "topicoId": "aparelho-cardiovascular/exame-cardiaco/sopros-cardiacos",
    "revisao": "pendente",
    "minutos": 8,
@@ -43211,6 +46928,588 @@
      {
       "titulo": "Caso e resumo do guia",
       "resumo": "A cena de abertura e as três frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "topicoId": "exame-fisico-geral/sinais-vitais/temperatura-e-frequencia-respiratoria",
+   "revisao": "pendente",
+   "minutos": 7,
+   "caso": {
+    "titulo": "\"Afebril, 36,8 °C\"",
+    "texto": "Leito 7. Homem com diabetes, internado há dois dias. A prancheta diz: afebril, respiração 18. Mas a pressão está caindo, e hoje ele está confuso.",
+    "figura": "contar-respiracao"
+   },
+   "passos": [
+    {
+     "tipo": "pergunta",
+     "titulo": "36,8 °C afasta uma infecção grave?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Sim. Sem febre, não há infecção",
+       "retorno": "A febre é uma reação do corpo. Quem está muito doente às vezes não consegue reagir.",
+       "certa": false
+      },
+      {
+       "texto": "Não. Ele pode estar grave e sem febre",
+       "retorno": "Isso. Num doente grave, a falta de febre é mau sinal, e não alívio.",
+       "certa": true
+      },
+      {
+       "texto": "Sim, se a medida foi feita na axila",
+       "retorno": "A axila é o local certo no Brasil. O problema aqui não é o termômetro.",
+       "certa": false
+      }
+     ],
+     "explica": "Diabético, idoso, pessoa em choque ou muito fraca pode ter infecção grave **sem febre**. Guarde isso. No fim, você volta ao leito 7.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "A pele mostra para onde a febre vai",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Subindo",
+       "texto": "Os vasos da pele fecham e os pelos arrepiam. A pele fica **fria e pálida**, e a pessoa treme.",
+       "figura": "pele-arrepiada",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Caindo",
+       "texto": "Os vasos abrem e vem o suor. A pele fica **quente, vermelha e molhada**.",
+       "figura": "pele-suando",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Ela já está com 38,9 °C, treme e pede cobertor. Por que sente frio?",
+     "figura": "pele-arrepiada",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "O quarto está frio demais",
+       "retorno": "Um quarto frio arrepia qualquer pessoa, mas não leva ninguém a 38,9.",
+       "certa": false
+      },
+      {
+       "texto": "O corpo está perdendo calor",
+       "retorno": "É o contrário. Com os vasos da pele fechados, ela está guardando calor.",
+       "certa": false
+      },
+      {
+       "texto": "O cérebro subiu a temperatura que quer manter",
+       "retorno": "Isso. Para o novo alvo, 38,9 ainda é pouco. O corpo treme para chegar lá.",
+       "certa": true
+      }
+     ],
+     "explica": "A febre é um **termostato regulado para cima**. O calafrio avisa que a temperatura **ainda vai subir**. O suor avisa que ela está caindo.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Trabalhou o dia no sol e chegou confuso, com 40,2 °C. É febre?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "É. Passou de 37,8, é febre",
+       "retorno": "O número passou do corte, mas o mecanismo é outro. O termostato dele não mudou.",
+       "certa": false
+      },
+      {
+       "texto": "Não. É hipertermia",
+       "retorno": "Isso. O termostato está no lugar. Foi o calor de fora que venceu.",
+       "certa": true
+      },
+      {
+       "texto": "É, e um antitérmico resolve",
+       "retorno": "O antitérmico baixa o termostato. O dele nunca subiu, então o remédio não ajuda.",
+       "certa": false
+      }
+     ],
+     "explica": "Na **hipertermia** sobra calor: sol, esforço, roupa demais. Ela se trata **resfriando o corpo**, e rápido. A confusão mostra que é emergência.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "37,6 °C na axila. É febre?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Na criança, sim. No adulto, ainda não",
+       "retorno": "Isso. O corte da criança é mais baixo.",
+       "certa": true
+      },
+      {
+       "texto": "Sim, nos dois",
+       "retorno": "No adulto, a febre começa acima de 37,8. Com 37,6 ele está subfebril: repita a medida.",
+       "certa": false
+      },
+      {
+       "texto": "Não, em nenhum dos dois",
+       "retorno": "Na criança, o corte baixou em 2025. A partir de 37,5 já é febre.",
+       "certa": false
+      }
+     ],
+     "explica": "Na axila, a febre começa em **37,5 na criança** e **acima de 37,8 no adulto**. Anote sempre o local e a hora: o fim da tarde sobe o número.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Volte ao leito 7 e conte a respiração dele",
+     "texto": "A prancheta diz 18. Toque em começar e conte cada vez que o tórax sobe.",
+     "figura": "contar-respiracao",
+     "ritmo": {
+      "curva": "respiracao-rapida",
+      "conta": true
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "14 por minuto",
+       "retorno": "14 foi o que você contou em meio minuto. Falta dobrar.",
+       "certa": false
+      },
+      {
+       "texto": "18 por minuto",
+       "retorno": "18 é o número da prancheta. Conte de novo sem pensar nela: são bem mais.",
+       "certa": false
+      },
+      {
+       "texto": "28 por minuto",
+       "retorno": "Isso. São 14 em meio minuto, então 28 por minuto.",
+       "certa": true
+      }
+     ],
+     "explica": "O normal do adulto é **16 a 20**. De **25 para cima**, sem ceder, pense em doença séria. No leito, conte o **minuto inteiro**: a conta curta acha só 1 de cada 4 pacientes que respiram rápido.",
+     "barras": [],
+     "depois": {
+      "figura": "contar-respiracao",
+      "marcas": [],
+      "ciclos": [],
+      "tracados": [
+       {
+        "curva": "respiracao-rapida",
+        "rotulo": "14 fôlegos em 30 segundos",
+        "fases": true
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Por que segurar o punho dele enquanto conta a respiração?",
+     "figura": "contar-respiracao",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Para contar o pulso ao mesmo tempo",
+       "retorno": "Contar as duas coisas juntas faz errar as duas. Aqui a mão no punho é um disfarce.",
+       "certa": false
+      },
+      {
+       "texto": "Para ele não perceber a contagem",
+       "retorno": "Isso. Quem sabe que está sendo contado respira diferente.",
+       "certa": true
+      },
+      {
+       "texto": "Para sentir se a pele está quente",
+       "retorno": "O dorso da mão na testa serviria melhor. A mão no punho serve para distrair.",
+       "certa": false
+      }
+     ],
+     "explica": "A respiração é o único sinal vital que a pessoa controla. Mantenha os dedos no punho e **olhe o tórax**.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Três ritmos que pedem atenção",
+     "texto": "Olhe cada tórax respirar.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Cheyne-Stokes",
+       "texto": "Cresce, diminui e **para**. Depois recomeça. Pense em insuficiência cardíaca ou lesão no cérebro.",
+       "figura": "contar-respiracao",
+       "ritmo": {
+        "curva": "respiracao-cheyne-stokes",
+        "conta": false
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Kussmaul",
+       "texto": "**Funda e rápida**, sem descanso. O corpo joga gás carbônico fora para corrigir a acidose.",
+       "figura": "contar-respiracao",
+       "ritmo": {
+        "curva": "respiracao-kussmaul",
+        "conta": false
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Biot",
+       "texto": "**Sem nenhum padrão**, com pausas soltas. Pense em lesão no tronco do cérebro ou meningite.",
+       "figura": "contar-respiracao",
+       "ritmo": {
+        "curva": "respiracao-biot",
+        "conta": false
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Moça com diabetes, vômitos e glicose de 480. O que essa respiração diz?",
+     "ritmo": {
+      "curva": "respiracao-kussmaul",
+      "conta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "É ansiedade",
+       "retorno": "A ansiedade acelera, mas o fôlego costuma ser curto. O dela é rápido e fundo.",
+       "certa": false
+      },
+      {
+       "texto": "O sangue dela está ácido",
+       "retorno": "Isso. É a respiração de Kussmaul, a resposta do corpo à acidose.",
+       "certa": true
+      },
+      {
+       "texto": "O coração dela está falhando",
+       "retorno": "Aí se espera a de Cheyne-Stokes, que tem uma pausa longa a cada ciclo. Aqui quase não há pausa.",
+       "certa": false
+      }
+     ],
+     "explica": "Fôlego fundo e rápido em quem tem diabetes: pense em **cetoacidose**. Peça gasometria e cetonas, e comece o volume.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "O desenho da febre ao longo dos dias",
+     "texto": "A linha tracejada é a temperatura normal. A curva encosta nela?",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Contínua",
+       "texto": "Alta o tempo todo. Varia **até 1 grau** no dia. Lembra pneumonia e febre tifoide.",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": [
+        {
+         "curva": "febre-continua",
+         "fases": true
+        }
+       ]
+      },
+      {
+       "nome": "Remitente",
+       "texto": "Varia **mais de 1 grau**, mas não chega ao normal. Lembra infecção no sangue e abscesso.",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": [
+        {
+         "curva": "febre-remitente",
+         "fases": true
+        }
+       ]
+      },
+      {
+       "nome": "Intermitente",
+       "texto": "Tem picos e **volta ao normal** entre eles. Lembra malária e infecção urinária.",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": [
+        {
+         "curva": "febre-intermitente",
+         "fases": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Qual é esta curva?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [
+      {
+       "curva": "febre-remitente",
+       "fases": true
+      }
+     ],
+     "opcoes": [
+      {
+       "texto": "Contínua",
+       "retorno": "Na contínua, o dia varia até 1 grau. Aqui ela vai de menos de 38 a quase 40.",
+       "certa": false
+      },
+      {
+       "texto": "Intermitente",
+       "retorno": "Na intermitente, a curva encosta na linha tracejada. Esta chega perto e não encosta.",
+       "certa": false
+      },
+      {
+       "texto": "Remitente",
+       "retorno": "Isso. Varia muito e nunca chega ao normal.",
+       "certa": true
+      }
+     ],
+     "explica": "Duas perguntas resolvem. Ela **encosta no normal**? Varia **mais de 1 grau** no dia? A curva sugere a causa, mas não fecha o diagnóstico.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Leito 7: respiração 28, confuso, pressão caindo, 36,8 °C. O que fazer?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Esperar a febre aparecer para tratar",
+       "retorno": "Ela pode nunca aparecer. E cada hora perdida pesa numa infecção grave.",
+       "certa": false
+      },
+      {
+       "texto": "Dar um calmante, porque ele respira rápido",
+       "retorno": "Respirar rápido é o pedido de socorro dele. O calmante esconde o sinal e pode piorar tudo.",
+       "certa": false
+      },
+      {
+       "texto": "Tratar agora como infecção grave",
+       "retorno": "Isso. O conjunto fala mais alto que o termômetro.",
+       "certa": true
+      }
+     ],
+     "explica": "Garanta oxigênio, acesso e volume. Colha culturas e dê o **antibiótico cedo**. Enquanto isso, procure o foco: pulmão, urina, pele e abdome.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "Grave, e sem febre",
+     "desfecho": "Era uma infecção urinária que tinha chegado ao sangue. Com volume e antibiótico na primeira hora, ele acordou lúcido na manhã seguinte.",
+     "linhas": [
+      "**Sem febre não é sem infecção.** Desconfie no idoso, no diabético e no paciente em choque.",
+      "**Conte a respiração por um minuto**, sem avisar. Normal: 16 a 20.",
+      "**Febre na axila:** acima de 37,8 no adulto, a partir de 37,5 na criança."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Febre na axila:** acima de 37,8 no adulto, 37,5 ou mais na criança. Anote local e hora.",
+     "**Respiração:** 16 a 20 por minuto. Conte 60 segundos, sem avisar.",
+     "**Grave sem febre existe:** idoso, diabético, choque."
+    ],
+    "imagem": "temperatura-e-frequencia-respiratoria-1",
+    "gavetas": [
+     {
+      "titulo": "Medir a temperatura",
+      "resumo": "Axila seca, termômetro na dobra, valor e hora",
+      "nivel": "essencial",
+      "passos": [
+       "Higienize o termômetro e enxugue a axila.",
+       "Ponha a ponta no fundo da axila e feche o braço contra o corpo.",
+       "Espere o aviso do digital, cerca de 1 minuto.",
+       "Anote o valor, o local e a hora."
+      ],
+      "pontos": [
+       "**Axila:** 35,5 a 37 °C.",
+       "**Boca:** 36 a 37,4 °C.",
+       "**Reto:** 36 a 37,5 °C, cerca de meio grau acima da axila."
+      ],
+      "sons": [],
+      "blocos": [
+       "ilustracao:temperatura-e-frequencia-respiratoria-1",
+       "manobra:Aferição da temperatura axilar",
+       "tabela:Valores normais da temperatura corporal por local de aferição"
+      ]
+     },
+     {
+      "titulo": "É febre?",
+      "resumo": "Os cortes na axila",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Adulto:** febre acima de 37,8. De 37,3 a 37,7 é subfebril, repita a medida.",
+       "**Criança:** febre a partir de 37,5.",
+       "**Alta:** acima de 38,5.",
+       "**Hipotermia:** abaixo de 35,5. Num paciente grave, é sinal de perigo."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Intensidade da febre pela temperatura axilar",
+       "conceito:Uma escada, um corte",
+       "conceito:Febre na criança: SBP 2025",
+       "pense:1"
+      ]
+     },
+     {
+      "titulo": "O paciente com febre",
+      "resumo": "Primeiro a gravidade, depois o foco",
+      "nivel": "essencial",
+      "passos": [
+       "Confirme com o termômetro e anote.",
+       "Procure gravidade: pressão baixa, respiração rápida, confusão, nuca rígida, petéquias.",
+       "**Grave?** Estabilize, colha culturas e dê o antimicrobiano cedo.",
+       "**Estável?** Procure o foco: tosse, urina, abdome, pele, articulações.",
+       "**Mais de 1 semana?** Investigue como febre prolongada."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "fluxograma:Abordagem inicial do paciente com febre",
+       "entendimento:A febre que não aparece"
+      ]
+     },
+     {
+      "titulo": "Contar a respiração",
+      "resumo": "Dedos no punho, olhos no tórax",
+      "nivel": "essencial",
+      "passos": [
+       "Termine o pulso e deixe os dedos no punho.",
+       "Olhe o tórax subir e conte por 60 segundos.",
+       "Anote também a profundidade e a regularidade."
+      ],
+      "pontos": [
+       "**Normal:** 16 a 20 por minuto.",
+       "**25 ou mais, sem ceder:** separa melhor quem está doente."
+      ],
+      "imagem": "fig-07-2",
+      "sons": [],
+      "blocos": [
+       "conceito:A faixa normal e os desvios",
+       "manobra:Contagem da frequência respiratória",
+       "ilustracao:fig-07-2",
+       "conceito:Onde fica o limiar que discrimina doença",
+       "perola:1"
+      ]
+     },
+     {
+      "titulo": "Ritmos da respiração",
+      "resumo": "Cheyne-Stokes, Kussmaul e Biot",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Cheyne-Stokes:** cresce, diminui e para. Ventrículo esquerdo ou cérebro.",
+       "**Kussmaul:** funda e rápida. Acidose.",
+       "**Biot:** sem padrão. Tronco do cérebro, meningite.",
+       "**Lenta demais:** abaixo de 16. Pense em opioide."
+      ],
+      "imagem": "temperatura-e-frequencia-respiratoria-3",
+      "sons": [],
+      "blocos": [
+       "tabela:Alterações do ritmo e da frequência respiratórios",
+       "ilustracao:temperatura-e-frequencia-respiratoria-3",
+       "sinal:Respiração de Cheyne-Stokes",
+       "sinal:Respiração de Kussmaul",
+       "sinal:Respiração de Biot"
+      ]
+     },
+     {
+      "titulo": "Curvas da febre",
+      "resumo": "A curva encosta no normal?",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Contínua:** varia até 1 grau no dia.",
+       "**Remitente:** varia mais de 1 grau e não chega ao normal.",
+       "**Intermitente:** volta ao normal entre os picos."
+      ],
+      "imagem": "temperatura-e-frequencia-respiratoria-2",
+      "sons": [],
+      "blocos": [
+       "ilustracao:temperatura-e-frequencia-respiratoria-2",
+       "tabela:Padrões de curva térmica"
+      ]
+     },
+     {
+      "titulo": "Febre ou hipertermia",
+      "resumo": "O termostato subiu, ou sobrou calor?",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Febre:** o termostato subiu. Calafrio na subida, suor na queda.",
+       "**Hipertermia:** o termostato não mudou. Sol, esforço, roupa demais."
+      ],
+      "imagem": "fig-07-3",
+      "sons": [],
+      "blocos": [
+       "conceito:O que o termostato hipotalâmico faz",
+       "ilustracao:fig-07-3",
+       "conceito:Febre não é hipertermia"
+      ]
+     },
+     {
+      "titulo": "Boca, reto e ouvido",
+      "resumo": "Quando usar e o que engana",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Boca:** não serve logo após café, cigarro ou água gelada.",
+       "**Reto:** meio grau acima da axila.",
+       "**Ouvido:** rápido, e o que mais varia."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Outras vias e o que as distorce",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "Curvas mais raras",
+      "resumo": "Irregular e recorrente",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "tabela:Padrões menos frequentes"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
       "nivel": "completo",
       "passos": [],
       "pontos": [],

@@ -25,6 +25,10 @@ jest.mock('../sync/orquestrador', () => ({
   }),
 }));
 
+// Esta suíte cobre a leitura por seções, que vale para o tópico sem aula em
+// passos. A pressão arterial já tem a sua: aqui o conteúdo entra sem aulas.
+jest.mock('../../assets/generated/content.json', () => ({ ...jest.requireActual('../../assets/generated/content.json'), aulas: [] }));
+
 const TOPICO_ID = 'exame-fisico-geral/sinais-vitais/pressao-arterial';
 
 function renderTopico(store: MemoryProgressStore, topicoId: string = TOPICO_ID) {

@@ -30,6 +30,11 @@ const PRECORDIO = achar('inspecao-e-palpacao-do-precordio');
 const JUGULAR = achar('pulso-venoso-jugular-e-turgencia');
 const PERCUSSAO = achar('percussao-do-torax');
 const PALPACAO = achar('palpacao-do-torax');
+const PRESSAO = achar('pressao-arterial');
+const PULSO = achar('frequencia-cardiaca-e-pulso');
+const TEMPERATURA = achar('temperatura-e-frequencia-respiratoria');
+const PELE = achar('pele-mucosas-e-faneros');
+const ECTOSCOPIA = achar('ectoscopia');
 
 const rotuloDoPonto = { percutir: 'Percutir', sentir: 'Sentir', auscultar: 'Auscultar', apertar: 'Apertar', tocar: 'Testar', olhar: 'Olhar' };
 
@@ -50,10 +55,17 @@ const estadoGuardado = async (store: MemoryProgressStore, aula: Aula) => lerEsta
 /** Vence o passo atual pelo caminho mais curto. `errar` escolhe antes uma opção errada. */
 async function vencer(tela: Tela, p: Passo, errar = false) {
   if (p.tipo === 'pergunta') {
-    if (errar) await fireEvent.press(tela.getByText(p.opcoes.find((o) => !o.certa)!.texto));
-    await fireEvent.press(tela.getByText(p.opcoes.find((o) => o.certa)!.texto));
+    // Opção em figura: o nome só aparece depois da resposta.
+    const opcao = (i: number) => (p.opcoes[i].figura ? tela.getByLabelText(new RegExp(`^Figura ${'ABCD'[i]}:`)) : tela.getByText(p.opcoes[i].texto));
+    if (errar) await fireEvent.press(opcao(p.opcoes.findIndex((o) => !o.certa)));
+    await fireEvent.press(opcao(p.opcoes.findIndex((o) => o.certa)));
   } else if (p.tipo === 'toque') {
     await fireEvent.press(tela.getByText('Mostrar onde fica'));
+  } else if (p.tipo === 'ordena') {
+    // O último entra sozinho.
+    for (const item of p.itens.slice(0, -1)) await fireEvent.press(tela.getByLabelText(item.texto));
+  } else if (p.tipo === 'pressao') {
+    await fireEvent.press(tela.getByText('Mostrar a medida certa'));
   } else if (p.tipo === 'examina') {
     // Examina os errados primeiro e deixa um ponto certo por último.
     const certo = p.pontos.find((x) => x.certa)!;
@@ -190,6 +202,116 @@ test('sentir o frêmito: a mão vibra na força do ponto, e "Mostrar onde fica" 
   await waitFor(async () => expect((await estadoGuardado(store, PALPACAO)).erros).toEqual([i]));
 });
 
+/** Abre a aula direto em um passo. */
+async function abrirEm<T extends Passo['tipo']>(aula: Aula, tipo: T, filtro: (p: Extract<Passo, { tipo: T }>) => boolean = () => true) {
+  const i = aula.passos.findIndex((p) => p.tipo === tipo && filtro(p as Extract<Passo, { tipo: T }>));
+  const store = new MemoryProgressStore();
+  await store.definirPreferencia(chaveDaAula(aula.topicoId), `${i}||`);
+  return { ...(await abrir(aula, { store })), p: aula.passos[i] as Extract<Passo, { tipo: T }>, i };
+}
+
+test('em ordem: item cedo demais explica por quê, e a lista só avança no certo', async () => {
+  const { tela, store, p, i } = await abrirEm(ECTOSCOPIA, 'ordena');
+  const ultimo = p.itens[p.itens.length - 1];
+  expect(tela.getByText('Complete a ordem')).toBeTruthy();
+  await fireEvent.press(tela.getByLabelText(ultimo.texto));
+  expect(tela.getByText(ultimo.cedo!)).toBeTruthy();
+  for (const item of p.itens.slice(0, -1)) await fireEvent.press(tela.getByLabelText(item.texto));
+  expect(tela.getByText('Esta é a ordem.')).toBeTruthy();
+  expect(tela.getByText('Continuar')).toBeTruthy();
+  await waitFor(async () => expect((await estadoGuardado(store, ECTOSCOPIA)).erros).toEqual([i]));
+});
+
+test('opções em figura: o nome fica escondido até o acerto, e o erro diz o que há naquela figura', async () => {
+  const { tela, p } = await abrirEm(ECTOSCOPIA, 'pergunta', (x) => Boolean(x.opcoes[0].figura));
+  const certa = p.opcoes.findIndex((o) => o.certa);
+  const errada = p.opcoes.findIndex((o) => !o.certa);
+  expect(tela.queryByText(p.opcoes[certa].texto)).toBeNull();
+  await fireEvent.press(tela.getByLabelText(new RegExp(`^Figura ${'ABCD'[errada]}:`)));
+  expect(tela.getByText(p.opcoes[errada].retorno)).toBeTruthy();
+  await fireEvent.press(tela.getByLabelText(new RegExp(`^Figura ${'ABCD'[certa]}:`)));
+  for (const o of p.opcoes) expect(tela.getAllByText(new RegExp(o.texto)).length).toBeGreaterThan(0);
+});
+
+test('o pulso: o desenho só aparece depois de pôr o dedo', async () => {
+  const { tela } = await abrir(PULSO);
+  const desenho = () => tela.queryByLabelText(/intervalos e forças sempre diferentes/);
+  expect(desenho()).toBeNull();
+  jest.useFakeTimers();
+  try {
+    await fireEvent.press(tela.getByText('Pôr o dedo no pulso'));
+    await act(async () => { jest.advanceTimersByTime(3000); });
+    expect(desenho()).toBeTruthy();
+    // Tirou o dedo antes de completar: some. Completou uma volta: fica.
+    await fireEvent.press(tela.getByText('Tirar o dedo'));
+    expect(desenho()).toBeNull();
+    await fireEvent.press(tela.getByLabelText('Pôr o dedo na artéria'));
+    await act(async () => { jest.advanceTimersByTime(10_500); });
+    await fireEvent.press(tela.getByText('Tirar o dedo'));
+    expect(desenho()).toBeTruthy();
+  } finally {
+    jest.useRealTimers();
+  }
+});
+
+test('contar a respiração: o relógio corre trinta segundos e para', async () => {
+  const { tela } = await abrirEm(TEMPERATURA, 'pergunta', (x) => Boolean(x.ritmo?.conta));
+  jest.useFakeTimers();
+  try {
+    await fireEvent.press(tela.getByText('Começar a contar'));
+    await act(async () => { jest.advanceTimersByTime(10_200); });
+    expect(tela.getByText('10 de 30 segundos')).toBeTruthy();
+    await act(async () => { jest.advanceTimersByTime(21_000); });
+    expect(tela.getByText('Acabou o tempo. Quantas você contou?')).toBeTruthy();
+    await fireEvent.press(tela.getByText('Contar de novo'));
+    await act(async () => { jest.advanceTimersByTime(2_100); });
+    expect(tela.getByText('2 de 30 segundos')).toBeTruthy();
+  } finally {
+    jest.useRealTimers();
+  }
+});
+
+test('apertar a mancha mostra a figura com o vidro, e soltar devolve a primeira', async () => {
+  const p = PELE.passos[0];
+  if (p.tipo !== 'pergunta' || !p.aperta) throw new Error();
+  const { tela } = await abrir(PELE);
+  const area = tela.getByLabelText(p.aperta.texto);
+  jest.useFakeTimers();
+  try {
+    const antes = JSON.stringify(tela.toJSON()).split('manchas-escuras-vidro').length;
+    await fireEvent(area, 'pressIn');
+    const durante = JSON.stringify(tela.toJSON()).split('manchas-escuras-vidro').length;
+    await fireEvent(area, 'pressOut');
+    await act(async () => { jest.advanceTimersByTime(2000); });
+    const depois = JSON.stringify(tela.toJSON()).split('manchas-escuras-vidro').length;
+    expect(durante >= antes && depois === antes).toBe(true);
+  } finally {
+    jest.useRealTimers();
+  }
+});
+
+test('medir a pressão: insuflar pouco não responde, e a medida marcada depois é conferida', async () => {
+  const { tela, p } = await abrirEm(PRESSAO, 'pressao', (x) => x.para === undefined);
+  expect(tela.getByText('Meça a pressão')).toBeTruthy();
+  jest.useFakeTimers();
+  try {
+    const mmHg = () => Number(/em (\d+) mil/.exec(tela.getByLabelText(/^Manômetro em/).props.accessibilityLabel)![1]);
+    await fireEvent(tela.getByText('Segure para insuflar'), 'pressIn');
+    for (let k = 0; k < 80 && mmHg() < p.sistolica + 25; k++) await act(async () => { jest.advanceTimersByTime(100); });
+    await fireEvent(tela.getByText(/insuflar$/), 'pressOut');
+    expect(mmHg()).toBeGreaterThan(p.sistolica);
+    await fireEvent.press(tela.getByText('Soltar o ar devagar'));
+    for (let k = 0; k < 400 && mmHg() > p.sistolica - 2; k++) await act(async () => { jest.advanceTimersByTime(100); });
+    await fireEvent.press(tela.getByText('Ouvi o primeiro som'));
+    for (let k = 0; k < 600 && mmHg() > p.diastolica - 1; k++) await act(async () => { jest.advanceTimersByTime(100); });
+    await fireEvent.press(tela.getByText(/Agora: o som sumiu/));
+  } finally {
+    jest.useRealTimers();
+  }
+  expect(tela.getByText(p.explica.replace(/\*\*/g, ''))).toBeTruthy();
+  expect(tela.getByText('Continuar')).toBeTruthy();
+});
+
 test('retoma do passo guardado, e voltar não prende quem já respondeu', async () => {
   const store = new MemoryProgressStore();
   await store.definirPreferencia(chaveDaAula(PRECORDIO.topicoId), '4|0|');
@@ -264,7 +386,7 @@ test('fechar volta para o tópico', async () => {
 test('tópico sem aula mostra uma saída', async () => {
   const tela = await render(
     <Provedores>
-      <TelaAula topicoId="exame-fisico-geral/sinais-vitais/pressao-arterial" />
+      <TelaAula topicoId="topico/que/nao-existe" />
     </Provedores>,
   );
   await waitFor(() => expect(tela.getByText('Aula não encontrada')).toBeTruthy());

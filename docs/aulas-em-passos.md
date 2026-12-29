@@ -13,7 +13,8 @@ dois modos:
 |---|---|
 | Aparelho cardiovascular | 4 de 4 |
 | Aparelho respiratório | 4 de 4 |
-| Os outros dez | seguem na leitura por seções |
+| Exame físico geral | 7 de 7 |
+| Os outros nove | seguem na leitura por seções |
 
 Um tópico passa para o novo formato assim que existe um arquivo dele em
 `content/aulas/`.
@@ -26,7 +27,7 @@ Um tópico passa para o novo formato assim que existe um arquivo dele em
 | `src/content/aulaSchema.ts` | o formato: tipos de passo, marcas da figura, gavetas |
 | `assets/aulas/*.webp` | figuras sem nomes escritos, com a marca SemioGuia |
 | `livro/figuras-de-aula.py` | gera as figuras das aulas a partir das pranchas do livro |
-| `src/content/tracados.ts` | os desenhos de linha com nome: nota da percussão e fôlego |
+| `src/content/tracados.ts` | os desenhos de linha com nome: nota da percussão, fôlego, pulso, ritmo da respiração e curva da febre |
 | `src/aulas/` | as telas: capa, passos, ficha |
 
 `npm run build:content` recusa a aula se faltar uma figura, se uma pergunta não
@@ -40,6 +41,8 @@ gavetas**. Assim, nenhum texto revisado some da ficha.
 | `pergunta` | três opções; cada opção errada explica o próprio equívoco |
 | `toque` | tocar no lugar certo da figura ou do desenho do ciclo cardíaco |
 | `examina` | examinar tocando nos pontos da figura: cada um responde com som, vibração ou o que se percebe, e o aluno diz onde está a alteração |
+| `ordena` | pôr a técnica em ordem, tocando no que vem primeiro |
+| `pressao` | medir a pressão: segurar para insuflar, soltar devagar, ouvir e marcar os dois números |
 | `procura` | arrastar o dedo até sentir a batida mais forte |
 | `simula` | um achado que só aparece com o tempo (a coluna da jugular) |
 | `compara` | alternar entre estados na mesma figura |
@@ -59,6 +62,24 @@ apertar, testar a sensibilidade, olhar de perto (`gesto`).
   direita; som broncovesicular entre as escápulas) com `retorno` próprio.
 - Todo som usado aqui precisa de desenho em `TRACADO_DO_SOM`: quem está sem
   áudio acompanha pelo traçado.
+
+### Peças que entram em qualquer passo com figura
+
+- `ritmo: { curva: pulso-fibrilacao, x: 0.7, y: 0.66 }`: o aluno põe o dedo na
+  artéria e sente o pulso (vibração, anel e o desenho que se forma). Com uma
+  curva `respiracao-*`, o tórax da figura enche e esvazia. Com `conta: true`,
+  aparece um relógio para contar.
+- `aperta: { figura: manchas-escuras-vidro, texto: Aperte para encostar o vidro }`:
+  enquanto o dedo aperta, entra a segunda figura.
+- `opcoes[].figura`: as opções viram figuras com letra. O `texto` é o nome, que só
+  aparece depois da resposta. Ou todas têm figura, ou nenhuma.
+- `figuraDepois` no `toque`: a figura troca quando o aluno acerta o lugar.
+- `tracados: [{ curva: febre-remitente }]`: um ou mais desenhos de linha.
+
+Na figura da pergunta não pode haver nada que entregue a resposta. Os ajustes
+(cortar, espelhar, repintar de verde o linfonodo vermelho) ficam em `AJUSTES`,
+em `livro/figuras-de-aula.py`. Para refazer só algumas figuras:
+`python3 livro/figuras-de-aula.py nome-da-figura`.
 
 Texto com vírgula dentro de `{ }` precisa de aspas. Sem elas o fim da frase
 sumiria da tela; agora o `build:content` recusa o arquivo e aponta o trecho.

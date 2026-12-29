@@ -83,7 +83,7 @@ preservada.
 
 ## Sons sintetizados
 
-Os demais 15 sons são **inteiramente sintetizados** por
+Os demais 17 sons são **inteiramente sintetizados** por
 `scripts/gerar-sons.py` (numpy → WAV). Não derivam de nenhuma gravação;
 não há direitos de terceiros envolvidos.
 
@@ -92,6 +92,11 @@ Cinco deles são as notas da percussão do tórax (`percussao-*.wav`,
 escolhidos para que a ordem entre as notas (timpânica, hipersonora, clara,
 submaciça, maciça) se mantenha também no alto-falante do celular, que não
 tem graves. São ilustrações para treinar o contraste, e não gravações.
+
+Outros dois são os sons de Korotkoff da aula de pressão arterial
+(`korotkoff.wav` e `korotkoff-abafado.wav`, 2026-12): uma batida seca e uma
+batida mais grave e fraca, que a tela repete a cada 0,8 segundo entre a máxima
+e a mínima.
 
 ## Notas de curadoria
 

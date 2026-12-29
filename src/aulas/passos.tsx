@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Animated, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
+import { Image } from 'expo-image';
 import { Check } from 'lucide-react-native';
 import type { AlvoDeToque, Passo, PassoDe } from '../content/aulaSchema';
 import { FIGURAS_DE_AULA } from '../content/figurasDeAula';
@@ -13,9 +14,12 @@ import { LinhaDoCiclo } from './Ciclo';
 import { Examina } from './Examina';
 import { COR_DA_MARCA, DesenhoDaColuna, FiguraAula } from './FiguraAula';
 import { nivelEm } from './jugular';
+import { Ordena } from './Ordena';
+import { Pressao } from './Pressao';
 import { LinhaDoTracado } from './Tracado';
+import { VisualDoPasso } from './Visual';
 import { useMedidas } from './medidas';
-import { Abas, AreaDeToque, BotaoGrande, LinkDeTexto, Prosa, Retorno, TituloDoPasso, VisualDoPasso, abasEmLinha } from './pecas';
+import { Abas, AreaDeToque, BotaoGrande, LinkDeTexto, Prosa, Retorno, TituloDoPasso, abasEmLinha } from './pecas';
 
 // Um componente por tipo de passo. Quem pede resposta avisa por `aoResponder`
 // (certo de primeira? quantas tentativas?) e só então a aula libera o avanço.
@@ -33,7 +37,7 @@ function Mostra({ passo }: PropsDoPasso<PassoDe<'mostra'>>) {
   return (
     <>
       <TituloDoPasso>{passo.titulo}</TituloDoPasso>
-      <VisualDoPasso visual={passo} largura={largura} alturaMax={alturaDaFigura} />
+      <VisualDoPasso visual={passo} largura={largura} alturaMax={alturaDaFigura} aberto />
       <Prosa>{passo.texto}</Prosa>
     </>
   );
@@ -78,6 +82,7 @@ function Compara({ passo }: PropsDoPasso<PassoDe<'compara'>>) {
         alturaMax={pilulas ? Math.round(alturaDaFigura * 0.82) : alturaDaFigura}
         apagadas={outras}
         nomeDoSom={estado.nome}
+        aberto
         sobre={passo.juntos ? ({ w, h }) => <AreaDeToque w={w} h={h} rotulo="Toque em um dos pontos da figura" aoTocar={escolherPorToque(w, h)} /> : undefined}
       />
       <View accessibilityLiveRegion="polite" style={{ gap: espaco.xs }}>
@@ -120,6 +125,47 @@ function Barras({ barras }: { barras: PassoDe<'pergunta'>['barras'] }) {
   );
 }
 
+/**
+ * Opções que são imagens: rostos, unhas, manchas. Antes da resposta só a letra;
+ * depois, o nome de cada uma. O nome fica embaixo, nunca sobre o desenho.
+ */
+function OpcoesEmFiguras({ opcoes, certa, tentadas, resolvida, largura, aoEscolher }: { opcoes: PassoDe<'pergunta'>['opcoes']; certa: number; tentadas: readonly number[]; resolvida: boolean; largura: number; aoEscolher: (i: number) => void }) {
+  const { paleta, escala } = useTema();
+  const lado = Math.floor((Math.min(largura, 440) - espaco.m) / 2);
+  const corpo = Math.round(15 * escala);
+  return (
+    <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: espaco.m, alignSelf: 'center', width: lado * 2 + espaco.m }}>
+      {opcoes.map((opcao, i) => {
+        const { fonte: arquivo, razao, descricao } = FIGURAS_DE_AULA[opcao.figura!];
+        const letra = String.fromCharCode(65 + i);
+        const verde = resolvida && i === certa;
+        const errada = tentadas.includes(i) && i !== certa;
+        const aberta = resolvida || errada;
+        return (
+          <Pressionavel
+            key={i}
+            accessibilityRole="button"
+            accessibilityLabel={`Figura ${letra}: ${descricao}${aberta ? `. ${opcao.texto}.` : ''}${verde ? ' Resposta certa.' : errada ? ' Você já tentou esta.' : ''}`}
+            disabled={aberta}
+            onPress={() => aoEscolher(i)}
+            style={{ width: lado, borderWidth: 2, borderRadius: 14, overflow: 'hidden', borderColor: verde ? paleta.ok : paleta.linha, backgroundColor: verde ? paleta.okFundo : aberta ? paleta.superficie2 : paleta.superficie }}
+          >
+            <View style={{ backgroundColor: PAPEL, alignItems: 'center' }}>
+              <Image source={arquivo} contentFit="contain" style={{ width: lado - 4, height: (lado - 4) / Math.max(0.8, razao) }} />
+            </View>
+            <View style={{ minHeight: 44, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6, paddingVertical: 6, paddingHorizontal: espaco.s }}>
+              <Text style={{ flexShrink: 1, textAlign: 'center', fontFamily: aberta ? fonte.corpoBold : fonte.corpoForte, fontSize: aberta ? corpo : corpo + 2, lineHeight: Math.round(corpo * 1.3), color: aberta && !verde ? paleta.tinta2 : paleta.tinta }}>
+                {aberta ? opcao.texto : letra}
+              </Text>
+              {verde ? <Check size={18} color={paleta.ok} strokeWidth={3} /> : null}
+            </View>
+          </Pressionavel>
+        );
+      })}
+    </View>
+  );
+}
+
 function Pergunta({ passo, aoResponder }: PropsDoPasso<PassoDe<'pergunta'>>) {
   const { paleta, escala } = useTema();
   const { largura, alturaDaFigura } = useMedidas();
@@ -127,6 +173,8 @@ function Pergunta({ passo, aoResponder }: PropsDoPasso<PassoDe<'pergunta'>>) {
   const [resolvida, setResolvida] = useState(false);
   const certa = passo.opcoes.findIndex((o) => o.certa);
   const corpo = Math.round(16 * escala);
+  const emFiguras = passo.opcoes[0].figura !== undefined;
+  const ultima = tentadas[tentadas.length - 1];
 
   function resolver(dePrimeira: boolean, tentativas: number) {
     setResolvida(true);
@@ -143,16 +191,29 @@ function Pergunta({ passo, aoResponder }: PropsDoPasso<PassoDe<'pergunta'>>) {
     }
   }
 
+  const retornoDoErro = (opcao: (typeof passo.opcoes)[number]) => (
+    <Retorno key={tentadas.length} certo={false}>
+      <Prosa tamanho={16}>{opcao.retorno}</Prosa>
+      <LinkDeTexto cor={paleta.tinta} rotulo="Mostrar a resposta" onPress={() => resolver(false, tentadas.length)} />
+    </Retorno>
+  );
+
   return (
     <>
       <TituloDoPasso>{passo.titulo}</TituloDoPasso>
       {passo.texto ? <Prosa>{passo.texto}</Prosa> : null}
-      <VisualDoPasso visual={resolvida && passo.depois ? passo.depois : passo} largura={largura} alturaMax={alturaDaFigura} />
+      <VisualDoPasso visual={resolvida && passo.depois ? passo.depois : passo} largura={largura} alturaMax={alturaDaFigura} aberto={resolvida} />
+      {emFiguras ? (
+        <>
+          <OpcoesEmFiguras opcoes={passo.opcoes} certa={certa} tentadas={tentadas} resolvida={resolvida} largura={largura} aoEscolher={escolher} />
+          {!resolvida && ultima !== undefined ? retornoDoErro(passo.opcoes[ultima]) : null}
+        </>
+      ) : null}
       <View style={{ gap: espaco.s + 2 }}>
-        {passo.opcoes.map((opcao, i) => {
+        {(emFiguras ? [] : passo.opcoes).map((opcao, i) => {
           const verde = resolvida && i === certa;
           const errada = tentadas.includes(i) && i !== certa;
-          const ultimaErrada = !resolvida && errada && tentadas[tentadas.length - 1] === i;
+          const ultimaErrada = !resolvida && errada && ultima === i;
           return (
             <View key={i} style={{ gap: espaco.s }}>
               <Pressionavel
@@ -196,12 +257,7 @@ function Pergunta({ passo, aoResponder }: PropsDoPasso<PassoDe<'pergunta'>>) {
                   </View>
                 ) : null}
               </Pressionavel>
-              {ultimaErrada ? (
-                <Retorno certo={false}>
-                  <Prosa tamanho={16}>{opcao.retorno}</Prosa>
-                  <LinkDeTexto cor={paleta.tinta} rotulo="Mostrar a resposta" onPress={() => resolver(false, tentadas.length)} />
-                </Retorno>
-              ) : null}
+              {ultimaErrada ? retornoDoErro(opcao) : null}
             </View>
           );
         })}
@@ -253,7 +309,7 @@ function Toque({ passo, aoResponder }: PropsDoPasso<PassoDe<'toque'>>) {
       <VisualDoPasso
         // Só depois da resposta o ciclo ganha a sombra e os nomes das fases.
         sombra={resolvido}
-        visual={{ ...passo, marcas, ciclos: resolvido ? passo.ciclos.map((c) => ({ ...c, fases: true })) : passo.ciclos }}
+        visual={{ ...passo, figura: (resolvido && passo.figuraDepois) || passo.figura, marcas, ciclos: resolvido ? passo.ciclos.map((c) => ({ ...c, fases: true })) : passo.ciclos }}
         largura={largura}
         alturaMax={alturaDaFigura}
         sobre={({ w, h }) => (resolvido ? null : <AreaDeToque w={w} h={h} rotulo={`${passo.titulo} Toque na figura.`} aoTocar={(x, y) => tocar(x, y, w / h)} />)}
@@ -502,6 +558,10 @@ export function PassoView({ passo, aoResponder, jaVencido, registrarInicio }: Pr
       return <Procura passo={passo} aoResponder={aoResponder} />;
     case 'examina':
       return <Examina passo={passo} aoResponder={aoResponder} />;
+    case 'ordena':
+      return <Ordena passo={passo} aoResponder={aoResponder} />;
+    case 'pressao':
+      return <Pressao passo={passo} aoResponder={aoResponder} />;
     case 'simula':
       return <Simula passo={passo} aoResponder={aoResponder} jaVencido={jaVencido} registrarInicio={registrarInicio} />;
     case 'fim':

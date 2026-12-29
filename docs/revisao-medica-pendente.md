@@ -177,3 +177,35 @@ Mesma regra: resumem o texto já aprovado, foram escritas agora e aparecem como
 31. **Notas da percussão sintetizadas:** cinco sons feitos por computador, com a
     ordem conferida por medida (o timpânico é o mais longo, o maciço o mais
     curto). Vale ouvir no celular e dizer se parecem com o que você percute.
+
+## Aulas do exame físico geral (7)
+
+Mesma regra das anteriores. Depois de ler, troque `revisao: pendente` por
+`revisao: ok` em `content/aulas/`, nos arquivos `pressao-arterial.md`,
+`frequencia-cardiaca-e-pulso.md`, `temperatura-e-frequencia-respiratoria.md`,
+`ectoscopia.md`, `antropometria-e-hidratacao.md`, `pele-mucosas-e-faneros.md` e
+`linfonodos.md`. Pontos que pedem o seu olhar:
+
+32. **Condutas dos casos:** idosa que cai ao levantar (revisar os remédios e
+    procurar a causa, em vez de suspender tudo); pulso irregular (dois números,
+    eletrocardiograma e ver se está estável); queda de 22 mmHg na inspiração com
+    jugular cheia (tratar como tamponamento, ultrassom agora); infecção grave sem
+    febre (oxigênio, volume, culturas e antibiótico cedo); respiração de Kussmaul
+    com glicose de 480 (gasometria, cetonas e volume); idoso com vômitos (repor,
+    achar a causa e pesar de novo amanhã); febre com mancha que não some sob o
+    vidro (chamar ajuda, acesso e antibiótico agora); olhos amarelos, calafrios e
+    dor à direita (culturas, antibiótico, ultrassom e cirurgia hoje); linfonodo de
+    3 cm, duro e preso acima da clavícula (procurar a origem e biópsia).
+33. **Finais inventados:** diurético com dose dobrada; fibrilação atrial no
+    eletrocardiograma; infecção urinária que chegou ao sangue; a moça que só
+    olhava o celular; gastroenterite que passou pela casa inteira; doença
+    meningocócica no começo; doença que tinha começado no ovário.
+34. **Sons da pressão sintetizados:** a batida e a batida abafada foram feitas por
+    computador. Na aula o ar desce a 4 mmHg por segundo, e o texto ensina 2 a 3.
+35. **Curvas desenhadas:** pulsos, ritmos da respiração e curvas da febre mostram
+    a forma do achado. A fibrilação foi montada para dar 96 no peito e 78 no
+    punho; a respiração rápida, para dar 28 por minuto.
+36. **Frases de apoio que valem conferir:** a pausa de 1 minuto entre as duas
+    insuflações "evita medir com o braço cheio de sangue parado"; "cada quilo que
+    sumiu é mais ou menos um litro"; perguntar por corticoide "em comprimido,
+    injeção, pomada e bombinha".
