@@ -3,6 +3,14 @@
 Uma entrada por publicação em gh-pages, a mais recente primeiro.
 Gerado de `src/versao/changelog.ts` por `npm run changelog`: edite lá.
 
+## 1.7.0 (2026-12-29)
+
+- Anamnese em aulas: a entrevista, a queixa e a história da doença, a revisão do corpo inteiro, os hábitos e a família
+- Converse com o paciente: escolha o que dizer e veja o que ele responde. Uma pergunta mal feita fecha a porta, e você pode voltar uma fala
+- Escute Dona Cecília por 30 segundos e descubra em que momento você teria interrompido
+- Abra a sacola de remédios, leia a árvore da família e faça a conta do cigarro
+- São 19 aulas agora, todas ainda em revisão pelo autor: conte no fim de cada uma onde ela travou
+
 ## 1.6.0 (2026-12-29)
 
 - Exame físico geral em aulas: pressão, pulso, temperatura e respiração, ectoscopia, peso e hidratação, pele e linfonodos

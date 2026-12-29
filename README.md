@@ -36,8 +36,8 @@ o uso offline.
 | Ilustrações | **217** pranchas pintadas, em WebP com a marca SemioGuia (cobertura em `npm run relatorio:ilustracoes`) |
 | Sons do exame | **27** (17 sintetizados por script, entre eles as 5 notas da percussão e a batida da pressão, e 10 gravações clínicas reais: HF_Lung_V1 CC BY 4.0 e CirCor DigiScope ODC-BY 1.0), com fonocardiograma sincronizado |
 | Acesso | Anamnese e Exame físico geral abertos; os outros dez abrem com um anúncio, por aba e por sessão. R$ 24,90 uma vez tiram os anúncios e liberam o uso offline |
-| Aulas em passos | **15**, do exame físico geral, do coração e do tórax (em revisão pelo autor): `docs/aulas-em-passos.md` |
-| Testes | **83 suítes / 618 testes** verdes |
+| Aulas em passos | **19**, da anamnese, do exame físico geral, do coração e do tórax (em revisão pelo autor): `docs/aulas-em-passos.md` |
+| Testes | **83 suítes / 636 testes** verdes |
 
 ## Como o app se sustenta
 
@@ -204,7 +204,7 @@ npx expo start          # i = iOS, a = Android, w = web
 Antes de qualquer publicação, os gates:
 
 ```bash
-npm test                # 83 suítes / 618 testes
+npm test                # 83 suítes / 636 testes
 npx tsc --noEmit
 npm run checar:contraste
 npm run checar:rv

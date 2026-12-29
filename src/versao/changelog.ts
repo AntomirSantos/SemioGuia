@@ -13,6 +13,17 @@ export interface EntradaChangelog {
 
 export const CHANGELOG: EntradaChangelog[] = [
   {
+    versao: '1.7.0',
+    data: '2026-12-29',
+    linhas: [
+      'Anamnese em aulas: a entrevista, a queixa e a história da doença, a revisão do corpo inteiro, os hábitos e a família',
+      'Converse com o paciente: escolha o que dizer e veja o que ele responde. Uma pergunta mal feita fecha a porta, e você pode voltar uma fala',
+      'Escute Dona Cecília por 30 segundos e descubra em que momento você teria interrompido',
+      'Abra a sacola de remédios, leia a árvore da família e faça a conta do cigarro',
+      'São 19 aulas agora, todas ainda em revisão pelo autor: conte no fim de cada uma onde ela travou',
+    ],
+  },
+  {
     versao: '1.6.0',
     data: '2026-12-29',
     linhas: [

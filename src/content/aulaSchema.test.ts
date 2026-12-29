@@ -1,4 +1,4 @@
-import { aulaSchema, chavesDosBlocos, conferirGavetas, figurasDaAula, type Aula } from './aulaSchema';
+import { aulaSchema, chavesDosBlocos, conferirGavetas, ehPassoDeResposta, figurasDaAula, type Aula } from './aulaSchema';
 
 const gaveta = (titulo: string, blocos: string[]) => ({ titulo, resumo: 'Resumo.', blocos });
 
@@ -74,6 +74,45 @@ test('lista a figura que a palpação mostra depois de achar', () => {
     };
   });
   expect(figurasDaAula(r.data as Aula)).toEqual(expect.arrayContaining(['antes', 'depois']));
+});
+
+const conversa = (mudanca: (p: any) => void = () => {}) =>
+  com((a) => {
+    a.passos[0] = {
+      tipo: 'conversa', titulo: 'Fale', paciente: 'Dona Ana', abre: 'Oi.', figura: 'sala', explica: 'E.',
+      turnos: [{ opcoes: [{ voce: 'A?', paciente: 'Não.', retorno: 'Fechou.' }, { voce: 'B?', paciente: 'Sim.', retorno: 'Abriu.', certa: true }] }],
+    };
+    mudanca(a.passos[0]);
+  });
+
+test('conversa: uma fala certa em cada turno, e ela conta no placar', () => {
+  const r = conversa();
+  expect(r.success).toBe(true);
+  expect(ehPassoDeResposta(r.data!.passos[0])).toBe(true);
+  expect(figurasDaAula(r.data as Aula)).toContain('sala');
+  expect(conversa((p) => { p.turnos[0].opcoes[0].certa = true; }).success).toBe(false);
+  expect(conversa((p) => { delete p.turnos[0].opcoes[1].certa; }).success).toBe(false);
+  expect(conversa((p) => { delete p.turnos[0].opcoes[0].retorno; }).success).toBe(false);
+  expect(conversa((p) => { p.turnos = []; }).success).toBe(false);
+});
+
+const escuta = (mudanca: (p: any) => void = () => {}) =>
+  com((a) => {
+    a.passos[0] = {
+      tipo: 'escuta', titulo: 'Ouça', texto: 'T.', paciente: 'Dona Ana', segundos: 20, interrompeu: 'I.', esperou: 'E.', explica: 'X.',
+      falas: [{ aos: 0, texto: 'Um.' }, { aos: 8, texto: '(Cala.)' }, { aos: 14, texto: 'Três.', chave: true }],
+    };
+    mudanca(a.passos[0]);
+  });
+
+test('escuta: uma frase chave só, falas em ordem e dentro do tempo; não conta no placar', () => {
+  const r = escuta();
+  expect(r.success).toBe(true);
+  expect(ehPassoDeResposta(r.data!.passos[0])).toBe(false);
+  expect(escuta((p) => { p.falas[0].chave = true; }).success).toBe(false);
+  expect(escuta((p) => { delete p.falas[2].chave; }).success).toBe(false);
+  expect(escuta((p) => { p.falas[1].aos = 15; }).success).toBe(false);
+  expect(escuta((p) => { p.segundos = 14; }).success).toBe(false);
 });
 
 const exame = (mudanca: (p: any) => void = () => {}) =>

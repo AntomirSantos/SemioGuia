@@ -11,6 +11,8 @@ import { useTema } from '../design/ThemeContext';
 import { espaco, fonte } from '../design/tokens';
 import { PAPEL } from '../blocos/Ilustracao';
 import { LinhaDoCiclo } from './Ciclo';
+import { Conversa } from './Conversa';
+import { Escuta } from './Escuta';
 import { Examina } from './Examina';
 import { COR_DA_MARCA, DesenhoDaColuna, FiguraAula } from './FiguraAula';
 import { nivelEm } from './jugular';
@@ -562,6 +564,10 @@ export function PassoView({ passo, aoResponder, jaVencido, registrarInicio }: Pr
       return <Ordena passo={passo} aoResponder={aoResponder} />;
     case 'pressao':
       return <Pressao passo={passo} aoResponder={aoResponder} />;
+    case 'conversa':
+      return <Conversa passo={passo} aoResponder={aoResponder} />;
+    case 'escuta':
+      return <Escuta passo={passo} aoResponder={aoResponder} />;
     case 'simula':
       return <Simula passo={passo} aoResponder={aoResponder} jaVencido={jaVencido} registrarInicio={registrarInicio} />;
     case 'fim':

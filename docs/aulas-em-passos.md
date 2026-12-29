@@ -14,7 +14,8 @@ dois modos:
 | Aparelho cardiovascular | 4 de 4 |
 | Aparelho respiratório | 4 de 4 |
 | Exame físico geral | 7 de 7 |
-| Os outros nove | seguem na leitura por seções |
+| Anamnese | 4 de 4 |
+| Os outros oito | seguem na leitura por seções |
 
 Um tópico passa para o novo formato assim que existe um arquivo dele em
 `content/aulas/`.
@@ -27,6 +28,7 @@ Um tópico passa para o novo formato assim que existe um arquivo dele em
 | `src/content/aulaSchema.ts` | o formato: tipos de passo, marcas da figura, gavetas |
 | `assets/aulas/*.webp` | figuras sem nomes escritos, com a marca SemioGuia |
 | `livro/figuras-de-aula.py` | gera as figuras das aulas a partir das pranchas do livro |
+| `livro/desenhos-de-aula.py` | desenha os quadros que o livro não tem sem texto (heredograma), em `livro/quadros-de-aula/` |
 | `src/content/tracados.ts` | os desenhos de linha com nome: nota da percussão, fôlego, pulso, ritmo da respiração e curva da febre |
 | `src/aulas/` | as telas: capa, passos, ficha |
 
@@ -44,6 +46,8 @@ gavetas**. Assim, nenhum texto revisado some da ficha.
 | `ordena` | pôr a técnica em ordem, tocando no que vem primeiro |
 | `pressao` | medir a pressão: segurar para insuflar, soltar devagar, ouvir e marcar os dois números |
 | `procura` | arrastar o dedo até sentir a batida mais forte |
+| `conversa` | escolher o que dizer, fala por fala, e ver o que o paciente responde |
+| `escuta` | ouvir o paciente contar, com relógio, e interromper quando achar que já basta |
 | `simula` | um achado que só aparece com o tempo (a coluna da jugular) |
 | `compara` | alternar entre estados na mesma figura |
 | `mostra` | uma figura e duas frases |
@@ -52,7 +56,8 @@ gavetas**. Assim, nenhum texto revisado some da ficha.
 ### O passo `examina`
 
 Serve para tudo o que se faz ponto a ponto: percutir, pôr a mão, auscultar,
-apertar, testar a sensibilidade, olhar de perto (`gesto`).
+apertar, testar a sensibilidade, olhar de perto ou perguntar (`gesto`). Com
+`gesto: perguntar`, cada ponto responde com a fala do paciente, entre aspas.
 
 - Cada ponto tem `nome`, lugar (`x`, `y`) e `resposta`: **o que se percebe ali,
   nunca o diagnóstico**. Pode ter `som` e `forca` (0 a 1, vira vibração e barra).
@@ -62,6 +67,24 @@ apertar, testar a sensibilidade, olhar de perto (`gesto`).
   direita; som broncovesicular entre as escápulas) com `retorno` próprio.
 - Todo som usado aqui precisa de desenho em `TRACADO_DO_SOM`: quem está sem
   áudio acompanha pelo traçado.
+
+### Os passos `conversa` e `escuta`
+
+São os passos da anamnese: o aluno treina a fala, não só o nome da técnica.
+
+- `conversa` tem de 1 a 5 `turnos`, cada um com 2 ou 3 `opcoes`: `voce` (o que o
+  aluno diz), `paciente` (o que ele responde) e `retorno`. Uma opção é a certa.
+- A fala errada também recebe resposta: o paciente se fecha, concorda por
+  educação ou muda de assunto. É isso que ensina. O `retorno` só explica.
+- Texto entre parênteses é gesto, não fala: "(baixa os olhos) Tem uma coisa."
+- `escuta` tem de 3 a 8 `falas` com o segundo em que saem (`aos`). Uma é a
+  `chave`, sempre depois de uma pausa. `interrompeu` e `esperou` são os dois finais.
+
+### A opção certa não pode se entregar
+
+A certa não deve ser sempre a frase mais comprida, nem ficar sempre no mesmo
+lugar. Um teste em `src/aulas/tecnicas.test.ts` cobra isso das conversas. Nas
+perguntas, confira a olho antes de fechar a aula.
 
 ### Peças que entram em qualquer passo com figura
 

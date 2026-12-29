@@ -1,5 +1,7 @@
 import conteudo from '../../assets/generated/content.json';
 import { aulaSchema } from '../content/aulaSchema';
+import { partesDaFala } from './Conversa';
+import { ditasAte } from './Escuta';
 import { ordemDaTela } from './Ordena';
 import { avaliarMedida, temSom } from './Pressao';
 
@@ -33,4 +35,58 @@ test('cada medida ruim tem o seu motivo', () => {
 
 test('a medida mandada pela técnica errada nunca dá certo: insuflar até ali perde a máxima', () => {
   for (const p of passos) if (p.tipo === 'pressao' && p.para !== undefined) expect(p.para).toBeLessThan(p.sistolica);
+});
+
+test('o que está entre parênteses é gesto, o resto é fala', () => {
+  expect(partesDaFala('(Espera em silêncio.)')).toEqual([{ gesto: true, texto: 'Espera em silêncio.' }]);
+  expect(partesDaFala('É um aperto. (Os olhos enchem.) Vem de noite.')).toEqual([
+    { gesto: false, texto: 'É um aperto.' },
+    { gesto: true, texto: 'Os olhos enchem.' },
+    { gesto: false, texto: 'Vem de noite.' },
+  ]);
+});
+
+test('a escuta mostra só o que já foi dito', () => {
+  const falas = [0, 5, 21].map((aos) => ({ aos, texto: `${aos}`, chave: aos === 21 }));
+  expect(ditasAte(falas, 4.9).map((f) => f.aos)).toEqual([0]);
+  expect(ditasAte(falas, 21).map((f) => f.aos)).toEqual([0, 5, 21]);
+});
+
+const conversas = passos.flatMap((p) => (p.tipo === 'conversa' ? [p] : []));
+const turnos = conversas.flatMap((p) => p.turnos);
+
+test('nas conversas, cada fala ruim tem o seu motivo, e ninguém é chamado de doutor nem de doutora', () => {
+  for (const p of conversas) {
+    const retornos = p.turnos.flatMap((t) => t.opcoes.map((o) => o.retorno));
+    expect(new Set(retornos).size).toBe(retornos.length);
+    for (const r of retornos) {
+      expect(r.length).toBeGreaterThan(25);
+      expect(r).not.toMatch(/^(errad|incorret|parab)/i);
+    }
+    // O app não sabe se quem estuda é homem ou mulher.
+    for (const t of [p.abre ?? '', ...p.turnos.flatMap((x) => x.opcoes.map((o) => o.paciente))]) expect(t).not.toMatch(/doutor/i);
+  }
+});
+
+test('a fala certa não mora sempre no mesmo lugar nem é sempre a mais comprida', () => {
+  expect(turnos.length).toBeGreaterThan(10);
+  const lugar = [0, 0, 0];
+  let maisLonga = 0;
+  for (const t of turnos) {
+    const certa = t.opcoes.findIndex((o) => o.certa);
+    lugar[certa]++;
+    if (t.opcoes.every((o, i) => i === certa || o.voce.length < t.opcoes[certa].voce.length)) maisLonga++;
+  }
+  for (const n of lugar) expect(n / turnos.length).toBeLessThan(0.55);
+  expect(maisLonga / turnos.length).toBeLessThan(0.5);
+});
+
+test('na escuta, o mais importante vem depois do silêncio e depois do tempo que se costuma esperar', () => {
+  const escutas = passos.flatMap((p) => (p.tipo === 'escuta' ? [p] : []));
+  expect(escutas.length).toBeGreaterThan(0);
+  for (const p of escutas) {
+    const i = p.falas.findIndex((f) => f.chave);
+    expect(partesDaFala(p.falas[i - 1].texto).every((x) => x.gesto)).toBe(true);
+    if (p.media) expect(p.falas[i].aos).toBeGreaterThan(p.media.segundos);
+  }
 });

@@ -143,16 +143,32 @@ FIGURAS = {
     'ducto-toracico': ('fig-11-5', 0, 'Base do pescoço de frente, com o ducto torácico subindo até a veia do lado esquerdo e um linfonodo acima da clavícula esquerda'),
     'linfonodo-movel': ('fig-11-6', 0, 'Corte da pele: um linfonodo pequeno e solto entre dois dedos'),
     'linfonodo-fixo': ('fig-11-6', 1, 'Corte da pele: um linfonodo grande, irregular e preso ao músculo'),
+    # Anamnese
+    'consulta-sem-barreira': ('fig-01-1', 0, 'Paciente e médico em cadeiras iguais, de frente um para o outro, sem nada no meio'),
+    'consulta-com-tela': ('fig-01-2', 0, 'O médico olha para o computador, que fica entre ele e o paciente. O paciente olha para o chão'),
+    'senhora-olhos-baixos': ('fig-51-1', 0, 'Senhora de cabelos grisalhos, sentada, com os olhos baixos'),
+    'homem-conta': ('fig-50-1', 1, 'Homem sentado, falando e mostrando a palma da mão'),
+    'homem-de-oculos': ('fig-49-1', 0, 'Homem de óculos, sentado de frente, com as mãos sobre as pernas'),
+    'dor-localizada': ('fig-02-1', 0, 'Pernas vistas de trás, com uma mancha vermelha só no joelho direito'),
+    'dor-irradiada': ('fig-02-1', 1, 'Pernas vistas de trás: a faixa vermelha desce da coluna até o pé, no trajeto de um nervo'),
+    'dor-referida': ('fig-02-1', 2, 'Pernas vistas de trás, com os ossos desenhados: uma mancha vermelha no quadril e outra no joelho'),
+    'escada-sobe': ('fig-02-2', 0, 'Mulher sobe a escada sem parar'),
+    'escada-para': ('fig-02-2', 1, 'A mulher está parada no meio da escada, apoiada no corrimão, com a mão no peito'),
+    'dorme-recostada': ('fig-02-2', 2, 'A mulher dorme recostada em três travesseiros'),
+    'corpo-orgaos': ('fig-03-1', 0, 'Corpo de frente, da cabeça às coxas, com o cérebro, a tireoide, os pulmões, o coração, os órgãos do abdome, a bexiga, os ossos de um lado e os músculos do outro'),
+    'sacola-de-remedios': ('fig-04-1', 0, 'Sobre a mesa, uma sacola, três caixas de remédio, duas cartelas usadas pela metade, um conta-gotas, um colírio, uma bombinha e folhas para chá'),
+    'heredograma': ('heredograma', None, 'Heredograma de três gerações. Lado do pai: avô com morte súbita aos 49 anos, avó saudável aos 88, pai com infarto aos 52. Lado da mãe: avô morto em acidente aos 60, avó com AVC aos 84, mãe com pressão alta aos 74. O paciente tem 46 anos, uma irmã saudável e um irmão com colesterol alto'),
+    'heredograma-coracao': ('heredograma-coracao', None, 'O mesmo heredograma, com o avô paterno e o pai pintados de vermelho: morreram do coração aos 49 e aos 52 anos'),
 }
 JS = r"""
 const { chromium } = require('playwright'); const fs = require('fs');
 (async () => {
-  const { itens, sai, marca, fonte } = JSON.parse(fs.readFileSync(process.argv[2]));
+  const { itens, sai, fonte } = JSON.parse(fs.readFileSync(process.argv[2]));
   const b = await chromium.launch();
   await Promise.all([0, 1, 2, 3].map(async k => {
     const p = await b.newPage({ viewport: { width: 1200, height: 1000 } });
     for (let i = k; i < itens.length; i += 4) {
-      const [n, w, h, dado] = itens[i];
+      const [n, w, h, dado, marca] = itens[i];
       await p.setContent(`<style>@font-face{font-family:Nunito;font-weight:800;src:url(data:font/ttf;base64,${fonte})}*{margin:0}#f{position:relative;width:${w}px;height:${h}px}img{display:block;width:100%}</style><div id="f"><img src="${dado}">${marca}</div>`);
       await p.evaluate(() => document.fonts.load('800 30px Nunito').then(() => document.images[0].decode()));
       await p.locator('#f').screenshot({ path: `${sai}/${n}.png` });
@@ -164,8 +180,9 @@ const { chromium } = require('playwright'); const fs = require('fs');
 
 
 # Ajustes do quadro original: a parte que fica (`corte`, em frações), lado trocado
-# (`espelho`) e linfonodos vermelhos repintados de verde (`verde`), para a figura
-# da pergunta não entregar a resposta.
+# (`espelho`), linfonodos vermelhos repintados de verde (`verde`), para a figura
+# da pergunta não entregar a resposta, e cabelo preto que vira grisalho (`grisalho`),
+# para o desenho ter a idade do paciente do caso.
 AJUSTES = {
     'rosto-normal': {'corte': (0, 0, 1, 0.842)},
     'biotipo-longo': {'corte': (0.13, 0.03, 0.87, 0.57)},
@@ -175,7 +192,26 @@ AJUSTES = {
     'pescoco-linfonodos': {'espelho': True},
     'tronco-examinar': {'corte': (0, 0, 1, 0.56), 'verde': (0.18, 0.31, 0.82, 0.39)},
     'tronco-linfonodos': {'corte': (0, 0, 1, 0.56)},
+    'senhora-olhos-baixos': {'corte': (0.64, 0.07, 1, 0.73)},
+    'homem-conta': {'corte': (0, 0, 0.585, 1), 'grisalho': [(0.225, 0.05, 0.38, 0.14), (0.225, 0.14, 0.338, 0.21)]},
+    'homem-de-oculos': {'corte': (0, 0.02, 1, 0.62)},
+    'dor-localizada': {'corte': (0, 0.38, 1, 1)},
+    'dor-irradiada': {'corte': (0, 0.38, 1, 1)},
+    'dor-referida': {'corte': (0, 0.38, 1, 1)},
+    'corpo-orgaos': {'corte': (0, 0, 1, 0.6)},
 }
+
+
+# Figura com texto dentro: a marca vai palavra por palavra, só onde não há nada escrito (centros em px).
+MARCA_EM = {n: [(430, 72), (88, 330), (786, 285), (313, 524), (547, 524)] for n in ('heredograma', 'heredograma-coracao')}
+
+
+def marca_de(nome, w, h):
+    if nome not in MARCA_EM:
+        return app.MARCA
+    estilo = re.search(r'<g ([^>]+)>', app.MARCA).group(1).replace('font-size="30"', 'font-size="25"')
+    palavras = ''.join(f'<text x="{x}" y="{y}" transform="rotate(-28 {x} {y})">SemioGuia</text>' for x, y in MARCA_EM[nome])
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" style="position:absolute;inset:0;width:100%;height:100%"><g {estilo} text-anchor="middle" dominant-baseline="middle">{palavras}</g></svg>'
 
 
 def esverdear(im, caixa):
@@ -196,7 +232,19 @@ def esverdear(im, caixa):
     return Image.fromarray(rgb.round().astype('uint8'))
 
 
-def quadro(figura, i, corte=None, espelho=False, verde=None, largura=860):
+def agrisalhar(im, caixas):
+    a = np.array(im, dtype=float)
+    h, w = a.shape[:2]
+    for x0, y0, x1, y1 in caixas:
+        r = a[round(y0 * h):round(y1 * h), round(x0 * w):round(x1 * w)]
+        claro = r.max(-1)
+        m = np.clip((135 - claro) / 45, 0, 1)[..., None]  # só o que é escuro: o cabelo, não a pele
+        cinza = np.clip(118 + (claro - 35) * 1.15, 90, 215)[..., None] * np.array([1, 1, 1.02])
+        r[:] = r * (1 - m) + cinza * m
+    return Image.fromarray(a.round().clip(0, 255).astype('uint8'))
+
+
+def quadro(figura, i, corte=None, espelho=False, verde=None, grisalho=None, largura=860):
     s = '' if i is None else open(f'{AQUI}/figuras/{figura}.svg', encoding='utf-8').read()
     abrir = lambda k: Image.open(io.BytesIO(base64.b64decode(re.findall(r'xlink:href="data:image/\w+;base64,([^"]+)"', s)[k]))).convert('RGB')
     if isinstance(i, tuple):
@@ -215,6 +263,8 @@ def quadro(figura, i, corte=None, espelho=False, verde=None, largura=860):
         im = abrir(i)
     if verde:
         im = esverdear(im, verde)
+    if grisalho:
+        im = agrisalhar(im, grisalho)
     if corte:
         im = im.crop(tuple(round(v * t) for v, t in zip(corte, (im.width, im.height) * 2)))
     if espelho:
@@ -232,15 +282,17 @@ if __name__ == '__main__':
     nunito = next(f for f in os.listdir(AQUI + '/fontes') if re.match(r'Nunito_800\w*\.ttf', f) and 'Italic' not in f)
     with tempfile.TemporaryDirectory() as t:
         itens = [[n, *quadro(f, i, **AJUSTES.get(n, {}))] for n, (f, i, _) in FIGURAS.items()]
+        for x in itens:
+            x.append(marca_de(x[0], x[1], x[2]))
         # Com nomes na linha de comando, só essas imagens são refeitas (o índice sai sempre inteiro).
         refazer = [x for x in itens if not sys.argv[1:] or x[0] in sys.argv[1:]]
-        json.dump({'itens': refazer, 'sai': t, 'marca': app.MARCA, 'fonte': base64.b64encode(open(f'{AQUI}/fontes/{nunito}', 'rb').read()).decode()}, open(t + '/a.json', 'w'))
+        json.dump({'itens': refazer, 'sai': t, 'fonte': base64.b64encode(open(f'{AQUI}/fontes/{nunito}', 'rb').read()).decode()}, open(t + '/a.json', 'w'))
         open(t + '/a.js', 'w').write(JS)
         subprocess.run(['node', t + '/a.js', t + '/a.json'], check=True)
         with open(os.path.join(RAIZ, 'src/content/figurasDeAula.ts'), 'w', encoding='utf-8') as g:
             g.write('// Gerado por livro/figuras-de-aula.py: não edite à mão.\n// Quadros do livro sem nomes, para as aulas em passos, com a proporção largura/altura.\n')
             g.write('export const FIGURAS_DE_AULA: Record<string, { fonte: number; razao: number; descricao: string }> = {\n')
-            for n, w, h, _ in itens:
+            for n, w, h, *_ in itens:
                 if os.path.exists(f'{t}/{n}.png'):
                     Image.open(f'{t}/{n}.png').convert('RGB').save(f'{sai}/{n}.webp', 'WEBP', quality=80, method=5)
                 g.write(f"  '{n}': {{ fonte: require('../../assets/aulas/{n}.webp'), razao: {w / h:.4f}, descricao: '{FIGURAS[n][2]}' }},\n")

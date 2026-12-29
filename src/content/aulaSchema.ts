@@ -145,7 +145,7 @@ const examina = z
     texto: frase,
     figura: nomeDeFigura,
     figuraDepois: nomeDeFigura.optional(),
-    gesto: z.enum(['percutir', 'sentir', 'auscultar', 'apertar', 'tocar', 'olhar']),
+    gesto: z.enum(['percutir', 'sentir', 'auscultar', 'apertar', 'tocar', 'olhar', 'perguntar']),
     pontos: z
       .array(
         z.object({
@@ -208,6 +208,51 @@ const pressao = z
   .refine((p) => p.sistolica - p.diastolica >= 20, { message: 'a máxima precisa ficar bem acima da mínima' })
   .refine((p) => !p.hiato || (p.sistolica > p.hiato.de && p.hiato.de > p.hiato.ate && p.hiato.ate > p.diastolica), { message: 'o hiato precisa caber entre a máxima e a mínima' });
 
+// Conversa com o paciente: a cada turno o aluno escolhe o que dizer e vê o que
+// o paciente responde. Trecho entre parênteses é gesto, não fala: "(Espera em
+// silêncio.)". No turno errado a conversa mostra a consequência e volta.
+const conversa = z.object({
+  tipo: z.literal('conversa'),
+  titulo: frase,
+  texto: frase.optional(),
+  figura: nomeDeFigura.optional(),
+  paciente: frase,
+  abre: frase.optional(),
+  turnos: z
+    .array(
+      z.object({
+        opcoes: z
+          .array(z.object({ voce: frase, paciente: frase, retorno: frase, certa: z.boolean().default(false) }))
+          .min(2)
+          .max(3)
+          .refine((ops) => ops.filter((o) => o.certa).length === 1, { message: 'cada turno da conversa precisa de exatamente uma fala certa' }),
+      }),
+    )
+    .min(1)
+    .max(5),
+  explica: frase,
+});
+
+// O paciente fala e o aluno decide quando interromper. A fala `chave` é a que
+// muda a consulta. Não conta no placar: é a experiência que abre a explicação.
+const escuta = z
+  .object({
+    tipo: z.literal('escuta'),
+    titulo: frase,
+    texto: frase,
+    figura: nomeDeFigura.optional(),
+    paciente: frase,
+    segundos: z.number().int().min(10).max(60),
+    falas: z.array(z.object({ aos: z.number().min(0), texto: frase, chave: z.boolean().default(false) })).min(3).max(8),
+    // Quanto tempo se espera na vida real, para comparar.
+    media: z.object({ nome: frase, segundos: z.number().positive() }).optional(),
+    interrompeu: frase,
+    esperou: frase,
+    explica: frase,
+  })
+  .refine((p) => p.falas.filter((f) => f.chave).length === 1, { message: 'a escuta precisa de exatamente uma fala chave' })
+  .refine((p) => p.falas.every((f, i) => f.aos < p.segundos && (i === 0 || f.aos > p.falas[i - 1].aos)), { message: 'as falas da escuta precisam estar em ordem de tempo e antes do fim' });
+
 // Um achado que só aparece com o tempo: a coluna da jugular sobe e desce.
 const simula = z.object({
   tipo: z.literal('simula'),
@@ -226,7 +271,7 @@ const simula = z.object({
 
 const fim = z.object({ tipo: z.literal('fim'), titulo: frase, desfecho: frase, linhas: z.array(frase).length(3) });
 
-export const passoSchema = z.discriminatedUnion('tipo', [mostra, compara, pergunta, toque, procura, examina, ordena, pressao, simula, fim]);
+export const passoSchema = z.discriminatedUnion('tipo', [mostra, compara, pergunta, toque, procura, examina, ordena, pressao, conversa, escuta, simula, fim]);
 
 export const gavetaSchema = z.object({
   titulo: frase,
@@ -276,7 +321,7 @@ export type Aula = z.infer<typeof aulaSchema>;
 
 /** Os passos em que o aluno responde (contam no placar). */
 export function ehPassoDeResposta(p: Passo): boolean {
-  return p.tipo === 'pergunta' || p.tipo === 'toque' || p.tipo === 'examina' || p.tipo === 'ordena' || (p.tipo === 'pressao' && p.para === undefined);
+  return p.tipo === 'pergunta' || p.tipo === 'toque' || p.tipo === 'examina' || p.tipo === 'ordena' || p.tipo === 'conversa' || (p.tipo === 'pressao' && p.para === undefined);
 }
 
 /** Nomes de todas as figuras de aula que a aula usa. */

@@ -209,3 +209,35 @@ Mesma regra das anteriores. Depois de ler, troque `revisao: pendente` por
     insuflações "evita medir com o braço cheio de sangue parado"; "cada quilo que
     sumiu é mais ou menos um litro"; perguntar por corticoide "em comprimido,
     injeção, pomada e bombinha".
+
+## Aulas da anamnese (4)
+
+Mesma regra das anteriores. Depois de ler, troque `revisao: pendente` por
+`revisao: ok` em `content/aulas/`, nos arquivos `entrevista-clinica.md`,
+`queixa-e-hda.md`, `interrogatorio.md` e `antecedentes-e-habitos.md`. Pontos que
+pedem o seu olhar:
+
+37. **Entrevista clínica:** nódulo duro na mama (exame no mesmo dia, mamografia e
+    ultrassom com prioridade); dor no peito com suor frio (perguntas curtas e
+    diretas enquanto já trata, e a história completa depois); tempo da conversa,
+    cerca de 10 minutos na doença aguda e de 30 a 60 na doença longa.
+38. **Queixa e história da doença:** sinais de alarme da dor de estômago (perda de
+    peso, sangramento, anemia, dificuldade para engolir, vômitos que não param) e
+    endoscopia com prioridade; dor súbita em quem tem úlcera (cirurgia agora);
+    "dói, come, passa" como ritmo da úlcera do duodeno.
+39. **Revisão do corpo inteiro:** glicose de 200 mg/dL ou mais, a qualquer hora e
+    com sintomas, fecha o diabetes; urina em grande volume não é próstata; rigidez
+    de mais de uma hora de manhã é junta inflamada; fezes pretas como piche
+    (pronto-socorro no dia, hemograma, endoscopia, suspender o anti-inflamatório,
+    perguntar por anticoagulante e bebida); o ferro escurece as fezes, e a pesquisa
+    de sangue oculto não ajuda ali.
+40. **Hábitos e família:** 20 anos-maço como limite para pensar em DPOC; 6 cigarros
+    de palha valem um maço; 5 doses em uma ocasião para homem e 4 para mulher; CAGE
+    com 2 respostas "sim" acha cerca de 3 em cada 4 pessoas com dependência;
+    colírio que fecha os brônquios; alergia "inconclusiva" na ficha; infarto
+    precoce antes dos 55 no pai ou irmão e dos 65 na mãe ou irmã; silicose décadas
+    depois da pedreira; espirometria e imagem para o caso do Seu Geraldo.
+41. **Finais inventados:** o nódulo da Dona Cecília; o tumor pequeno do Seu Osmar;
+    a glicose de 312 do Seu Renato; a espirometria e a tomografia do Seu Geraldo.
+42. **Falas dos pacientes:** foram escritas para soar como consulta de verdade.
+    Veja se alguma parece forçada ou desrespeitosa.

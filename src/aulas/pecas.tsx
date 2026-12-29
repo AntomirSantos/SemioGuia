@@ -135,7 +135,8 @@ export function Retorno({ certo, titulo, children }: { certo: boolean; titulo?: 
         }}
       >
         <Text style={{ fontFamily: fonte.corpoForte, fontSize: Math.round(16 * escala), color: certo ? paleta.ok : paleta.tinta }}>
-          {titulo ?? (certo ? 'Isso.' : 'Ainda não')}
+          {/* O título já é negrito: os asteriscos do texto não aparecem. */}
+          {titulo?.replace(/\*\*/g, '') ?? (certo ? 'Isso.' : 'Ainda não')}
         </Text>
         {children}
       </View>

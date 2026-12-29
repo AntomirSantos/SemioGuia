@@ -31,6 +31,8 @@ const O_QUE_FALTA: Partial<Record<Aula['passos'][number]['tipo'], string>> = {
   examina: 'Examine e responda',
   ordena: 'Complete a ordem',
   pressao: 'Meça a pressão',
+  conversa: 'Escolha o que dizer',
+  escuta: 'Ouça primeiro',
 };
 
 function sairParaOTopico(topicoId: string) {

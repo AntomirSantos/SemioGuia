@@ -27,6 +27,7 @@ const GESTO: Record<Exame['gesto'], { nome: string; dica: string }> = {
   apertar: { nome: 'Apertar', dica: 'Toque em um ponto para apertar.' },
   tocar: { nome: 'Testar', dica: 'Toque em um ponto para testar.' },
   olhar: { nome: 'Olhar', dica: 'Toque em um ponto para olhar de perto.' },
+  perguntar: { nome: 'Perguntar', dica: 'Toque em um ponto para perguntar.' },
 };
 
 const AREA = 48; // área de toque: maior que o desenho do ponto

@@ -37340,6 +37340,800 @@
  ],
  "aulas": [
   {
+   "topicoId": "anamnese/entrevista-clinica/antecedentes-e-habitos",
+   "revisao": "pendente",
+   "minutos": 9,
+   "caso": {
+    "titulo": "“Fuma?” “Não.”",
+    "texto": "Seu Geraldo, 64 anos, tem uma falta de ar que piora há meses. Você pergunta se ele fuma. Ele diz que não, e é verdade. A caneta já ia riscar o item.",
+    "figura": "esforco-sentado"
+   },
+   "passos": [
+    {
+     "tipo": "conversa",
+     "titulo": "Ele disse que não fuma. E agora?",
+     "paciente": "Seu Geraldo",
+     "abre": "Não, não fumo.",
+     "turnos": [
+      {
+       "opcoes": [
+        {
+         "voce": "Que bom! E bebida?",
+         "paciente": "Só socialmente.",
+         "retorno": "Ele disse a verdade sobre hoje. Você riscou o item sem perguntar sobre ontem.",
+         "certa": false
+        },
+        {
+         "voce": "E antes, já fumou?",
+         "paciente": "Já. Parei faz seis meses.",
+         "retorno": "**Pergunte o passado junto com o presente.** Quase ninguém conta que já fumou se você não pedir.",
+         "certa": true
+        },
+        {
+         "voce": "Tem certeza?",
+         "paciente": "Estou dizendo que não fumo.",
+         "retorno": "Virou interrogatório. Ele não mentiu: a pergunta é que só valia para hoje.",
+         "certa": false
+        }
+       ]
+      },
+      {
+       "opcoes": [
+        {
+         "voce": "O senhor fumava muito ou fumava pouco?",
+         "paciente": "Normal.",
+         "retorno": "“Normal”, para ele, pode ser um maço. Adjetivo não entra em conta nenhuma.",
+         "certa": false
+        },
+        {
+         "voce": "E por que não parou antes?",
+         "paciente": "Eu tentei. Não é fácil, não.",
+         "retorno": "Soou como bronca. Dependência é doença, e ele vai medir as próximas respostas.",
+         "certa": false
+        },
+        {
+         "voce": "Quantos por dia, e por quantos anos?",
+         "paciente": "Um maço por dia. Uns trinta anos.",
+         "retorno": "**Quanto e por quanto tempo.** Sem os dois números, o hábito não vira dado.",
+         "certa": true
+        }
+       ]
+      },
+      {
+       "opcoes": [
+        {
+         "voce": "O que fez o senhor parar?",
+         "paciente": "A falta de ar. Eu já não subia a ladeira.",
+         "retorno": "**O motivo de parar é uma pista.** A doença é mais velha do que ele contou.",
+         "certa": true
+        },
+        {
+         "voce": "Parabéns por ter parado! Foi a melhor decisão.",
+         "paciente": "Obrigado.",
+         "retorno": "Vale dizer, e ele merece. Mas a pista está no motivo, e essa pergunta ficou de fora.",
+         "certa": false
+        }
+       ]
+      }
+     ],
+     "explica": "Trinta anos de cigarro estavam a **uma pergunta** de distância. O “não” dele valia só para hoje."
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Um maço por dia, durante 30 anos. Qual é a carga de cigarro dele?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "600 anos-maço",
+       "retorno": "Aqui você contou cigarros. A unidade é o **maço**: 20 cigarros valem 1.",
+       "certa": false
+      },
+      {
+       "texto": "30 anos-maço",
+       "retorno": "Isso. **Maços por dia vezes anos.**",
+       "certa": true
+      },
+      {
+       "texto": "1,5 ano-maço",
+       "retorno": "Você dividiu por 20 uma conta que já estava em maços.",
+       "certa": false
+      }
+     ],
+     "explica": "Se a pessoa contar em cigarros, divida por 20 antes: 10 cigarros são meio maço. Escreva o número **com a unidade**.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Quem fumou mais?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "10 cigarros por dia, por 40 anos",
+       "retorno": "Meio maço vezes 40: **20**. O tempo longo engana.",
+       "certa": false
+      },
+      {
+       "texto": "6 cigarros de palha por dia, por 25 anos",
+       "retorno": "Seis de palha valem um maço: **25**. Muita gente esquece de contar a palha.",
+       "certa": false
+      },
+      {
+       "texto": "30 cigarros por dia, por 20 anos",
+       "retorno": "Isso. Um maço e meio vezes 20: **30**.",
+       "certa": true
+      }
+     ],
+     "explica": "O número muda a suspeita. Quase todo mundo com **DPOC** por cigarro fumou **20 anos-maço ou mais**. Com 5, procure outra causa para a falta de ar.",
+     "barras": []
+    },
+    {
+     "tipo": "conversa",
+     "titulo": "E a bebida?",
+     "paciente": "Seu Geraldo",
+     "abre": "Bebo socialmente.",
+     "turnos": [
+      {
+       "opcoes": [
+        {
+         "voce": "Ah, então é só socialmente. Isso não faz mal.",
+         "paciente": "É, só com os amigos.",
+         "retorno": "Cada pessoa tem o seu “socialmente”. Você aprovou um número que ninguém disse.",
+         "certa": false
+        },
+        {
+         "voce": "O senhor é alcoólatra?",
+         "paciente": "Que é isso? Claro que não.",
+         "retorno": "Rótulo assusta. Daqui para a frente, ele vai diminuir tudo.",
+         "certa": false
+        },
+        {
+         "voce": "O que o senhor bebe, e em quantos dias?",
+         "paciente": "Cerveja. Sexta e sábado.",
+         "retorno": "**O quê e com que frequência.** “Socialmente” virou dois dias por semana.",
+         "certa": true
+        }
+       ]
+      },
+      {
+       "opcoes": [
+        {
+         "voce": "E no dia em que bebe mais, são quantas?",
+         "paciente": "No sábado, umas oito latas.",
+         "retorno": "**O máximo em um dia.** É a pergunta que traz o número que faltava.",
+         "certa": true
+        },
+        {
+         "voce": "E são poucas, umas duas latinhas por dia?",
+         "paciente": "É, por aí.",
+         "retorno": "Você ofereceu um número bonito, e ele aceitou.",
+         "certa": false
+        }
+       ]
+      },
+      {
+       "opcoes": [
+        {
+         "voce": "O senhor precisa parar com isso, ainda mais com falta de ar.",
+         "paciente": "(Cruza os braços.) Eu vim pela falta de ar.",
+         "retorno": "O conselho chegou antes da história. Ele escuta melhor quando sente que foi ouvido.",
+         "certa": false
+        },
+        {
+         "voce": "Alguém já criticou o senhor por beber?",
+         "paciente": "Minha filha. Fico bravo na hora. Depois me sinto culpado.",
+         "retorno": "**Sem julgar.** E ele respondeu a duas perguntas do **CAGE**: a crítica que irrita e a culpa.",
+         "certa": true
+        }
+       ]
+      }
+     ],
+     "explica": "Pergunte **quanto**, não se bebe. Cinco doses ou mais em uma mesma ocasião, para homens, já é beber demais. Para mulheres, quatro."
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Dois “sim” nas quatro perguntas do CAGE. O que isso quer dizer?",
+     "texto": "As quatro: já quis **diminuir**? Ficou **bravo** com críticas? Sentiu **culpa**? Bebeu **ao acordar**?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Nada ainda: só preocupa com quatro",
+       "retorno": "O corte é **dois**. Esperar os quatro deixa muita gente para trás.",
+       "certa": false
+      },
+      {
+       "texto": "Dependência confirmada",
+       "retorno": "O CAGE levanta a suspeita, não fecha o diagnóstico. Falta saber o que a bebida faz na vida dele.",
+       "certa": false
+      },
+      {
+       "texto": "Suspeita forte: aprofunde a conversa",
+       "retorno": "Isso. Dois já acendem a luz.",
+       "certa": true
+      }
+     ],
+     "explica": "Dois “sim” acham cerca de **3 em cada 4** pessoas com dependência. Mas zero não afasta: quem esconde responde não para tudo.",
+     "barras": []
+    },
+    {
+     "tipo": "toque",
+     "titulo": "Peça a sacola, não a lista",
+     "texto": "Ele trouxe tudo o que tem em casa. Toque no que mostra se ele **toma mesmo** o que foi receitado.",
+     "figura": "sacola-de-remedios",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "alvo": {
+      "x0": 0.41,
+      "y0": 0.44,
+      "x1": 0.585,
+      "y1": 0.645
+     },
+     "zonas": [
+      {
+       "x0": 0.54,
+       "y0": 0.6,
+       "x1": 0.64,
+       "y1": 0.71,
+       "texto": "O colírio quase ninguém chama de remédio, e alguns fecham os brônquios. Anote. Mas ele não mostra quantas gotas foram usadas."
+      },
+      {
+       "x0": 0.59,
+       "y0": 0.41,
+       "x1": 0.66,
+       "y1": 0.56,
+       "texto": "Gotas também contam. Pergunte o que é e para quê. Só que o vidro não diz se ele toma todo dia."
+      },
+      {
+       "x0": 0.71,
+       "y0": 0.52,
+       "x1": 0.785,
+       "y1": 0.68,
+       "texto": "Uma bombinha! Quem receitou, e como ele usa? Vale perguntar. Mas daqui não dá para contar as doses."
+      },
+      {
+       "x0": 0.7,
+       "y0": 0.39,
+       "x1": 0.86,
+       "y1": 0.58,
+       "texto": "Chá também entra na ficha: pode atrapalhar o que você vai receitar. Mas procure o que dá para contar."
+      },
+      {
+       "x0": 0.18,
+       "y0": 0.37,
+       "x1": 0.4,
+       "y1": 0.62,
+       "texto": "A caixa mostra o que foi receitado. Se ele toma, é outra história."
+      },
+      {
+       "x0": 0.63,
+       "y0": 0.23,
+       "x1": 0.77,
+       "y1": 0.46,
+       "texto": "A caixa mostra o que foi receitado. Se ele toma, é outra história."
+      },
+      {
+       "x0": 0.26,
+       "y0": 0.02,
+       "x1": 0.64,
+       "y1": 0.46,
+       "texto": "Pedir a sacola já foi uma ótima ideia. Agora olhe o que saiu de dentro dela."
+      }
+     ],
+     "perto": "Procure alguma coisa em que dê para **contar** o que já foi usado.",
+     "explica": "**As cartelas.** Veja quando foram compradas e conte o que sobrou. Sobrou muito? Pergunte sem bronca: “em quantos dias da semana o senhor esquece?”. O que ele toma de verdade também é um dado.",
+     "depois": []
+    },
+    {
+     "tipo": "conversa",
+     "titulo": "“Sou alérgico a dipirona”",
+     "paciente": "Seu Geraldo",
+     "abre": "Ah, e eu sou alérgico a dipirona.",
+     "turnos": [
+      {
+       "opcoes": [
+        {
+         "voce": "(Anota em vermelho: alérgico a dipirona.)",
+         "paciente": "Isso. Está anotado em todo lugar.",
+         "retorno": "É um carimbo sem história. Ele pode passar décadas sem um remédio que talvez possa tomar.",
+         "certa": false
+        },
+        {
+         "voce": "O que aconteceu quando o senhor tomou?",
+         "paciente": "Não sei direito. Foi numa internação, faz vinte anos.",
+         "retorno": "**Procure a ligação:** o que sentiu e quanto tempo depois de tomar.",
+         "certa": true
+        },
+        {
+         "voce": "Isso é muito raro. Pode tomar.",
+         "paciente": "Eu, hein. Não tomo, não.",
+         "retorno": "Pode ser rara, e pode ser grave. Descartar sem perguntar é tão arriscado quanto aceitar.",
+         "certa": false
+        }
+       ]
+      },
+      {
+       "opcoes": [
+        {
+         "voce": "Se o senhor não lembra, então não foi alergia.",
+         "paciente": "Se você diz...",
+         "retorno": "Não lembrar não é prova de nada. O risco pode ser real.",
+         "certa": false
+        },
+        {
+         "voce": "Teve mancha na pele, inchaço, falta de ar?",
+         "paciente": "Não lembro. Só sei que ficou anotado.",
+         "retorno": "Você procurou os sinais de uma alergia de verdade. “Não lembro” também é resposta.",
+         "certa": true
+        }
+       ]
+      }
+     ],
+     "explica": "Escreva assim: **“relato de alergia a dipirona há 20 anos, reação desconhecida, inconclusivo”**. Protege hoje e deixa a porta aberta para esclarecer."
+    },
+    {
+     "tipo": "ordena",
+     "titulo": "Falar de sexo sem constranger",
+     "texto": "Qual assunto vem primeiro?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "itens": [
+      {
+       "texto": "Outros assuntos, até a pessoa ficar à vontade"
+      },
+      {
+       "texto": "Infância e adolescência",
+       "cedo": "Ainda não. Vocês mal começaram a conversar."
+      },
+      {
+       "texto": "Idade da primeira relação",
+       "cedo": "Assim, de repente, assusta. Chegue pela linha da vida."
+      },
+      {
+       "texto": "“Com quem você mora?”",
+       "cedo": "Quase. Falta terminar a parte que ficou no passado."
+      },
+      {
+       "texto": "Parceiros e proteção",
+       "cedo": "É a parte mais íntima. Ela vem por último."
+      }
+     ],
+     "explica": "“Com quem você mora?” deixa a pessoa contar quem ela ama, **sem você presumir**. Pergunta feita com naturalidade recebe resposta tranquila."
+    },
+    {
+     "tipo": "toque",
+     "titulo": "Outro paciente: 46 anos, sem queixa. Olhe a família dele",
+     "texto": "Quadrado é homem, círculo é mulher, risco é quem já morreu. Toque no lado que preocupa.",
+     "figura": "heredograma",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "figuraDepois": "heredograma-coracao",
+     "alvo": {
+      "x0": 0,
+      "y0": 0,
+      "x1": 0.335,
+      "y1": 0.63
+     },
+     "zonas": [
+      {
+       "x0": 0.335,
+       "y0": 0,
+       "x1": 0.5,
+       "y1": 0.3,
+       "texto": "Esta avó tem 88 anos e está bem. Procure quem morreu cedo."
+      },
+      {
+       "x0": 0.53,
+       "y0": 0,
+       "x1": 0.74,
+       "y1": 0.3,
+       "texto": "Morreu cedo, mas em um acidente. Isso não passa de pai para filho."
+      },
+      {
+       "x0": 0.74,
+       "y0": 0,
+       "x1": 1,
+       "y1": 0.3,
+       "texto": "AVC aos 84 anos. Nessa idade, pesa bem menos na conta dele."
+      },
+      {
+       "x0": 0.6,
+       "y0": 0.32,
+       "x1": 0.92,
+       "y1": 0.63,
+       "texto": "A pressão alta da mãe conta. Mas existe um lado da família que assusta mais."
+      },
+      {
+       "x0": 0.08,
+       "y0": 0.67,
+       "x1": 0.37,
+       "y1": 1,
+       "texto": "A irmã está bem aos 50. Suba uma geração."
+      },
+      {
+       "x0": 0.37,
+       "y0": 0.67,
+       "x1": 0.62,
+       "y1": 1,
+       "texto": "Este é ele, sem sentir nada. A pista está em quem veio antes."
+      },
+      {
+       "x0": 0.62,
+       "y0": 0.67,
+       "x1": 0.95,
+       "y1": 1,
+       "texto": "O colesterol do irmão é mais uma pista. De que lado ele vem?"
+      }
+     ],
+     "perto": "Compare a **causa** e a **idade** de cada morte.",
+     "explica": "**O lado do pai:** morte súbita aos 49, infarto aos 52. “Meu pai morreu do coração” não contaria isso. Pergunte **de quê** e **com que idade**. Infarto antes dos 55 no pai ou no irmão, ou antes dos 65 na mãe ou na irmã, já conta como precoce. Este homem precisa medir pressão, colesterol e glicose agora.",
+     "depois": []
+    },
+    {
+     "tipo": "conversa",
+     "titulo": "De volta ao Seu Geraldo. Em que ele trabalha?",
+     "paciente": "Seu Geraldo",
+     "abre": "Sou motorista.",
+     "turnos": [
+      {
+       "opcoes": [
+        {
+         "voce": "Motorista? Então o senhor passa o dia sentado.",
+         "paciente": "É, passo.",
+         "retorno": "Você imaginou o trabalho em vez de perguntar.",
+         "certa": false
+        },
+        {
+         "voce": "Motorista de quê? O que o senhor carrega?",
+         "paciente": "Entulho de demolição. Vivo branco de pó.",
+         "retorno": "**Profissão é rótulo.** O que adoece é o que ele respira, carrega e faz.",
+         "certa": true
+        },
+        {
+         "voce": "(Anota: motorista.)",
+         "paciente": "(Espera a próxima pergunta.)",
+         "retorno": "“Motorista” não fala do pó. Falta perguntar o que vai dentro do caminhão.",
+         "certa": false
+        }
+       ]
+      },
+      {
+       "opcoes": [
+        {
+         "voce": "E antes disso, trabalhou em quê?",
+         "paciente": "Em pedreira, quebrando pedra. Doze anos.",
+         "retorno": "**Os trabalhos antigos também.** O pó de pedra aparece no pulmão décadas depois.",
+         "certa": true
+        },
+        {
+         "voce": "E há quanto tempo o senhor dirige caminhão?",
+         "paciente": "Vinte e dois anos.",
+         "retorno": "Dado bom, mas ainda do trabalho atual. A exposição que importa costuma estar no passado.",
+         "certa": false
+        }
+       ]
+      },
+      {
+       "opcoes": [
+        {
+         "voce": "A empresa dava máscara? E vocês usavam?",
+         "paciente": "Dava. Ninguém usava.",
+         "retorno": "Vale para prevenir. Mas outra pergunta mostra se o pó já fez estrago.",
+         "certa": false
+        },
+        {
+         "voce": "Algum colega ficou com a mesma falta de ar?",
+         "paciente": "Dois. Um deles já usa oxigênio.",
+         "retorno": "Às vezes, só esta pergunta já dá o diagnóstico.",
+         "certa": true
+        }
+       ]
+      }
+     ],
+     "explica": "Cigarro e pó de pedra se somam no mesmo pulmão. Quem para em “motorista” perde metade da causa."
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Junte tudo: 30 anos-maço, pó de pedra e falta de ar que só piora. O que você faz?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Começo uma bombinha e revejo em seis meses",
+       "retorno": "Pode até aliviar. Mas você trataria o provável sem olhar para o perigoso.",
+       "certa": false
+      },
+      {
+       "texto": "Peço espirometria e imagem do tórax",
+       "retorno": "Isso. Uma mede o ar que sai. A outra procura o que não pode passar.",
+       "certa": true
+      },
+      {
+       "texto": "Peço que volte se piorar",
+       "retorno": "Ele já piorou. Foi por isso que largou o cigarro.",
+       "certa": false
+      }
+     ],
+     "explica": "**DPOC, silicose e câncer de pulmão** cabem na mesma história. A espirometria mostra a obstrução. A imagem procura o resto. E falta perguntar: tossiu sangue? Emagreceu?",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Você vai receitar uma bombinha de uso diário. O que pergunta antes?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "“O senhor entendeu a receita?”",
+       "retorno": "Vale perguntar. Mas ele pode entender tudo e não ter como comprar.",
+       "certa": false
+      },
+      {
+       "texto": "“O senhor consegue comprar ou retirar no posto?”",
+       "retorno": "Isso. É pergunta de anamnese, não é indelicadeza.",
+       "certa": true
+      },
+      {
+       "texto": "Nada: o posto dá todos os remédios",
+       "retorno": "Nem todos, nem sempre. Pergunte e mostre onde ele retira.",
+       "certa": false
+      }
+     ],
+     "explica": "**Plano que a pessoa não pode cumprir não é plano.** Não ter como comprar está entre as causas mais comuns de abandono. Por isso casa, renda, estudo e quem ajuda também entram na história.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "Uma pergunta valeu trinta anos",
+     "desfecho": "A espirometria mostrou DPOC. A tomografia não achou tumor, mas mostrou marcas antigas do pó de pedra. Seu Geraldo segue sem fumar, faz reabilitação e retira a bombinha no posto.",
+     "linhas": [
+      "**O “não” é sobre hoje.** Pergunte: “e antes?”.",
+      "**Hábito precisa de número:** quanto, por quanto tempo.",
+      "**Família:** de quê e com que idade. **Trabalho:** o que respirou, desde o primeiro."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Cigarro:** maços por dia vezes anos. De 20 para cima, pense em DPOC.",
+     "**Bebida:** o quê, quantos dias, e o máximo em um dia.",
+     "**Família:** de quê e com que idade. **Trabalho:** o que respirou."
+    ],
+    "imagem": "antecedentes-e-habitos-1",
+    "gavetas": [
+     {
+      "titulo": "Roteiro completo",
+      "resumo": "O que perguntar, em ordem",
+      "nivel": "essencial",
+      "passos": [
+       "**Vida:** nascimento, desenvolvimento, puberdade, vida sexual, menopausa.",
+       "**Doenças:** infância e vida adulta.",
+       "**Alergias, cirurgias, traumas, transfusões.**",
+       "**Gestações e vacinas.**",
+       "**Remédios em uso**, até os que ele não chama de remédio.",
+       "**Família:** quem, de quê, com que idade.",
+       "**Hábitos:** comida, exercício, cigarro, bebida, drogas.",
+       "**Trabalho:** o de hoje e os antigos.",
+       "**Casa, renda, estudo e apoio.**"
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:O contexto em que a doença aconteceu",
+       "manobra:Antecedentes, hábitos e história social",
+       "checklist:Antecedentes e hábitos em 10 passos"
+      ]
+     },
+     {
+      "titulo": "Cigarro",
+      "resumo": "A conta, a palha e o limite de 20",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Conta:** cigarros por dia, divididos por 20, vezes os anos.",
+       "**Palha:** 6 valem 1 maço.",
+       "**20 anos-maço ou mais:** pense em DPOC.",
+       "**Pergunte também:** quando parou, por quê e quem fuma em casa."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Tabagismo: a carga tabágica",
+       "pense:1"
+      ]
+     },
+     {
+      "titulo": "Bebida",
+      "resumo": "Quantidade, ocasião única e CAGE",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**O quê, quanto, em quantos dias, há quantos anos.**",
+       "**Em uma ocasião:** 5 doses para homens, 4 para mulheres.",
+       "**CAGE:** quis diminuir, irritou-se com críticas, sentiu culpa, bebeu ao acordar.",
+       "**Dois “sim”:** suspeita forte. **Zero** não afasta."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Álcool: quantificar sem julgar"
+      ]
+     },
+     {
+      "titulo": "O que anotar de cada hábito",
+      "resumo": "E quando o “não” não é toda a verdade",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Pergunte **quanto**, não **se**.",
+       "Pergunte o **passado** junto com o presente.",
+       "Resposta curta demais? Anote como veio e **volte ao assunto** em outra consulta."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:O que registrar em cada hábito",
+       "conceito:Quando a resposta não é a verdade"
+      ]
+     },
+     {
+      "titulo": "Remédios em uso",
+      "resumo": "Peça a sacola, não a lista",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "“Me mostra o que a senhora tomou hoje?”",
+       "**O que quase ninguém conta:** colírio, bombinha, chá, anticoncepcional, analgésico.",
+       "**Cartela pela metade:** ele não está tomando.",
+       "Anote para quê, desde quando e quem receitou."
+      ],
+      "imagem": "fig-04-1",
+      "sons": [],
+      "blocos": [
+       "conceito:Medicamentos em uso: um item de registro",
+       "ilustracao:fig-04-1"
+      ]
+     },
+     {
+      "titulo": "Doenças, cirurgias e alergias",
+      "resumo": "O que levantar e como escrever",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Não sabe o nome da doença?** Pergunte o que sentiu: ficou amarelo? teve febre longa?",
+       "**Alergia:** a quê, o que sentiu, quanto tempo depois.",
+       "Não lembra? Escreva **inconclusivo**.",
+       "**Cirurgia:** motivo, data e lugar."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O que se levanta, e como",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "Família",
+      "resumo": "De quê e com que idade",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Pais, irmãos e filhos primeiro. Depois avós, tios e primos.",
+       "**Quem morreu:** de quê e com que idade.",
+       "**Pergunte pelo nome:** pressão, diabetes, câncer, infarto, AVC, colesterol, tuberculose.",
+       "**Desenhe:** quadrado homem, círculo mulher, risco quem morreu."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:A carga que veio de casa",
+       "ilustracao:antecedentes-e-habitos-1"
+      ]
+     },
+     {
+      "titulo": "Trabalho",
+      "resumo": "O que a pessoa faz e respira",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**O que faz de verdade?** Com que produto, em que lugar, por quantas horas.",
+       "**E antes disso?** O pó de pedra aparece décadas depois.",
+       "**Algum colega tem a mesma coisa?**",
+       "**Melhora nas férias?** O ambiente pode piorar uma asma que já existia."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:História ocupacional dirigida"
+      ]
+     },
+     {
+      "titulo": "Casa, renda e apoio",
+      "resumo": "O que decide se o tratamento acontece",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Casa:** água, esgoto, animais, parede de barro.",
+       "**Dinheiro:** consegue comprar o que você receitou?",
+       "**Estudo:** escolha as palavras que ele entende.",
+       "**Apoio:** quem ajuda, com quem mora, se há violência."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Onde a pessoa mora, com quem e com o quê",
+       "perola:2"
+      ]
+     },
+     {
+      "titulo": "Vida sexual e desenvolvimento",
+      "resumo": "Como perguntar sem constranger",
+      "nivel": "essencial",
+      "passos": [
+       "Converse antes sobre outros assuntos.",
+       "Comece pela infância e pela adolescência.",
+       "Pergunte a idade da primeira relação.",
+       "“Com quem você mora?”",
+       "Só então, parceiros e proteção."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "entendimento:Como abordar a sexualidade sem constranger ninguém",
+       "conceito:Gestação, desenvolvimento e vida sexual"
+      ]
+     },
+     {
+      "titulo": "O que costuma enganar",
+      "resumo": "Cinco erros comuns",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**“Tabagista”**, sem número.",
+       "**Parar no nome da profissão.**",
+       "**Achar que a lista de remédios está completa.**",
+       "**Alergia sem história.**",
+       "**Tom de delegacia.** Quem se sente julgado esconde."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Cinco erros que empobrecem esta parte da anamnese",
+       "perola:1"
+      ]
+     },
+     {
+      "titulo": "Comida e exercício",
+      "resumo": "Tipo, frequência e há quanto tempo",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Comida:** o que come em um dia comum, quantas refeições, quanta água, quanto ultraprocessado.",
+       "**Exercício:** qual, quantas vezes, quanto dura, há quanto tempo.",
+       "**Sentado:** quantas horas por dia."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Alimentação e atividade física"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "topicoId": "exame-fisico-geral/avaliacao-geral/antropometria-e-hidratacao",
    "revisao": "pendente",
    "minutos": 7,
@@ -40252,6 +41046,663 @@
    }
   },
   {
+   "topicoId": "anamnese/entrevista-clinica/a-entrevista-clinica",
+   "revisao": "pendente",
+   "minutos": 8,
+   "caso": {
+    "titulo": "“Tem uma coisa, mas nem sei se é daqui”",
+    "texto": "Dona Cecília, 66 anos, veio renovar a receita da pressão. Se você conduzir bem a conversa, ela vai dizer essa frase no fim. Se não, ela pega a receita e vai embora.",
+    "figura": "senhora-olhos-baixos"
+   },
+   "passos": [
+    {
+     "tipo": "conversa",
+     "titulo": "Ela entrou e sentou. Como você começa?",
+     "texto": "Escolha o que dizer e veja o que ela responde.",
+     "paciente": "Dona Cecília",
+     "turnos": [
+      {
+       "opcoes": [
+        {
+         "voce": "A senhora veio por causa da pressão, não é?",
+         "paciente": "É, foi isso.",
+         "retorno": "Você perguntou e respondeu. Ela só concordou, por educação, e o motivo dela ficou de fora.",
+         "certa": false
+        },
+        {
+         "voce": "O que trouxe a senhora aqui hoje?",
+         "paciente": "Vim renovar a receita. E, já que estou aqui, queria contar umas coisas.",
+         "retorno": "**Pergunta aberta:** ela escolhe por onde começar.",
+         "certa": true
+        },
+        {
+         "voce": "Dor no peito? Falta de ar? Tontura?",
+         "paciente": "Não. Não. Não.",
+         "retorno": "Três perguntas, três nãos. Assim você só fica sabendo do que pensou em perguntar.",
+         "certa": false
+        }
+       ]
+      }
+     ],
+     "explica": "Comece por uma pergunta **larga**, que não aponta para nenhuma resposta. As perguntas certeiras vêm depois, quando a história dela acabar."
+    },
+    {
+     "tipo": "escuta",
+     "titulo": "Agora ela vai contar",
+     "texto": "Interrompa quando achar que já dá para perguntar.",
+     "figura": "senhora-olhos-baixos",
+     "paciente": "Dona Cecília",
+     "segundos": 30,
+     "falas": [
+      {
+       "aos": 0,
+       "texto": "A receita acabou na sexta. Vim de carona com a vizinha.",
+       "chave": false
+      },
+      {
+       "aos": 5,
+       "texto": "Ela faz fisioterapia aqui do lado, coitada, por causa do joelho.",
+       "chave": false
+      },
+      {
+       "aos": 10,
+       "texto": "O remédio eu tomo certinho, todo dia, depois do café.",
+       "chave": false
+      },
+      {
+       "aos": 15,
+       "texto": "(Ela para de falar e olha para as mãos.)",
+       "chave": false
+      },
+      {
+       "aos": 21,
+       "texto": "É que eu não durmo mais. Fico pensando na minha irmã.",
+       "chave": true
+      },
+      {
+       "aos": 26,
+       "texto": "Faz um ano que ela morreu.",
+       "chave": false
+      }
+     ],
+     "media": {
+      "nome": "Média medida em 74 consultas",
+      "segundos": 18
+     },
+     "interrompeu": "Ela ainda ia dizer o mais importante. Veio **depois do silêncio**, quando a fala parecia ter acabado.",
+     "esperou": "Você segurou o silêncio. Foi ele que trouxe o mais importante.",
+     "explica": "A vizinha, o joelho, o café: parecia conversa à toa. Na primeira pausa, dá vontade de falar. **Espere.** Os 18 segundos são o tempo medido, não o recomendado."
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Só com a conversa, antes de encostar no paciente: quantos diagnósticos já estão prontos?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Cerca de 1 em cada 10",
+       "retorno": "Isso é mais ou menos o que o exame físico acrescenta, depois da conversa.",
+       "certa": false
+      },
+      {
+       "texto": "Cerca de 1 em cada 3",
+       "retorno": "É mais do que isso, até no estudo mais exigente.",
+       "certa": false
+      },
+      {
+       "texto": "Mais da metade",
+       "retorno": "Isso. De 56% a 85%, conforme o estudo.",
+       "certa": true
+      }
+     ],
+     "explica": "Nenhum aparelho do hospital rende tanto. Quem conduz mal a conversa perde a maior parte do que a consulta tinha a oferecer.",
+     "barras": [
+      {
+       "nome": "Prontos só com a história",
+       "de": 56,
+       "ate": 85
+      },
+      {
+       "nome": "O que o exame físico acrescenta",
+       "de": 8,
+       "ate": 17
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Qual destas perguntas já traz a resposta dentro?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "“Como é essa dor?”",
+       "retorno": "Esta é **aberta**. Ela responde com as palavras dela e mostra o que acha importante.",
+       "certa": false
+      },
+      {
+       "texto": "“A dor aparece quando a senhora caminha?”",
+       "retorno": "Esta é **dirigida**. Pede um dado que faltou e aceita um sim ou um não.",
+       "certa": false
+      },
+      {
+       "texto": "“Como está a sua falta de ar hoje?”",
+       "retorno": "Isso. Ela nunca falou em falta de ar.",
+       "certa": true
+      }
+     ],
+     "explica": "É uma pergunta **indutora** disfarçada: já parte do princípio de que a falta de ar existe. O certo é o mais simples: “a senhora sente falta de ar?”. **Aberta primeiro, dirigida depois, indutora nunca.**",
+     "barras": []
+    },
+    {
+     "tipo": "conversa",
+     "titulo": "Ela falou da irmã. Continue",
+     "paciente": "Dona Cecília",
+     "abre": "Desde que ela morreu, eu ando com uma gastura.",
+     "turnos": [
+      {
+       "opcoes": [
+        {
+         "voce": "Gastura? Deve ser gastrite.",
+         "paciente": "Será? Eu nem sinto dor.",
+         "retorno": "Você traduziu antes de entender. Gastura pode ser azia, enjoo, fraqueza ou aflição.",
+         "certa": false
+        },
+        {
+         "voce": "É uma queimação depois de comer, que sobe até a garganta?",
+         "paciente": "É... pode ser.",
+         "retorno": "Ela aceitou a sua palavra para não discordar. “Pode ser” quase nunca é um dado.",
+         "certa": false
+        },
+        {
+         "voce": "Como é essa gastura? Me conte do seu jeito.",
+         "paciente": "É um nó na garganta. Vem quando eu deito e penso nela. (Os olhos enchem de lágrimas.)",
+         "retorno": "**Esclarecimento:** antes de traduzir a palavra, peça que ela explique.",
+         "certa": true
+        }
+       ]
+      },
+      {
+       "opcoes": [
+        {
+         "voce": "(Espera em silêncio, sem mexer no papel.)",
+         "paciente": "Ela descobriu tarde. Escondeu de todo mundo até o fim.",
+         "retorno": "**Silêncio:** quem se emociona precisa de tempo, não de pergunta.",
+         "certa": true
+        },
+        {
+         "voce": "Não chore, isso passa.",
+         "paciente": "(Enxuga o rosto.) Desculpe. E a receita?",
+         "retorno": "Você quis consolar e fechou a porta. Ela entendeu que ali não era lugar de chorar.",
+         "certa": false
+        },
+        {
+         "voce": "E a pressão, a senhora tem medido em casa direitinho?",
+         "paciente": "Tenho. Está boa.",
+         "retorno": "Mudar de assunto alivia você, não ela. O que ela ia contar ficou para trás.",
+         "certa": false
+        }
+       ]
+      },
+      {
+       "opcoes": [
+        {
+         "voce": "Por que ela não procurou um médico?",
+         "paciente": "Não sei. Isso não era comigo.",
+         "retorno": "“Por que não” soa como cobrança. Ela se defendeu, e a conversa esfriou.",
+         "certa": false
+        },
+        {
+         "voce": "Escondeu de todo mundo...",
+         "paciente": "É. E hoje eu entendo por que ela fez isso.",
+         "retorno": "**Reafirmação:** devolver as palavras dela mostra que você ouviu e puxa o resto.",
+         "certa": true
+        },
+        {
+         "voce": "Qual era a doença?",
+         "paciente": "Câncer.",
+         "retorno": "Você vai precisar desse dado. Mas ela estava contando, e a pergunta fechada cortou o fio.",
+         "certa": false
+        }
+       ]
+      }
+     ],
+     "explica": "Repare: você quase não falou. Outras três técnicas completam o conjunto. **Facilitação:** “e depois?”, um aceno. **Apoio:** “eu imagino o quanto foi difícil”. **Confronto:** “a senhora diz que está bem, mas parece triste”."
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Duas consultas com as mesmas perguntas. Em qual delas o paciente conta mais?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Com a tela no meio",
+       "retorno": "Ninguém saiu do lugar, mas o olhar do médico saiu. Repare no paciente: ele já desistiu de contar.",
+       "certa": false,
+       "figura": "consulta-com-tela"
+      },
+      {
+       "texto": "Sem nada no meio",
+       "retorno": "Isso. Cadeiras iguais e olhos na mesma altura.",
+       "certa": true,
+       "figura": "consulta-sem-barreira"
+      }
+     ],
+     "explica": "O seu corpo fala antes da primeira pergunta. Anote pouco e volte a olhar. No leito, sente-se: na altura dos olhos, quem está deitado se sente menos vulnerável.",
+     "barras": []
+    },
+    {
+     "tipo": "conversa",
+     "titulo": "A filha entra no meio da consulta",
+     "texto": "Você pergunta à Dona Cecília como ela tem dormido. A filha responde na frente: “Dorme a noite inteira, sim”.",
+     "paciente": "Dona Cecília",
+     "turnos": [
+      {
+       "opcoes": [
+        {
+         "voce": "(Anota: dorme bem.)",
+         "paciente": "(Olha para a filha e não diz nada.)",
+         "retorno": "Você registrou a versão da filha com o nome da mãe. E ela acabou de contar que não dorme.",
+         "certa": false
+        },
+        {
+         "voce": "Entendi. E para a senhora, como têm sido as noites?",
+         "paciente": "Deitar, eu deito cedo. Dormir, eu não durmo.",
+         "retorno": "**A pergunta volta para quem é dela.** Primeiro a paciente, depois a filha, as duas na sala.",
+         "certa": true
+        },
+        {
+         "voce": "Filha, preciso que a senhora espere lá fora enquanto conversamos.",
+         "paciente": "Não precisa, deixa ela ficar.",
+         "retorno": "A filha também sabe coisas que ajudam. Ouça as duas agora e garanta um momento a sós depois.",
+         "certa": false
+        }
+       ]
+      },
+      {
+       "opcoes": [
+        {
+         "voce": "Dona Cecília, a senhora prefere que a sua filha espere lá fora?",
+         "paciente": "Não, imagine. Pode ficar.",
+         "retorno": "Com a filha ouvindo, quase ninguém diz que sim. Não deixe esse pedido nas costas dela.",
+         "certa": false
+        },
+        {
+         "voce": "Eu sempre converso uns minutos a sós com cada paciente.",
+         "paciente": "(A filha sai. Dona Cecília solta os ombros.)",
+         "retorno": "**Um momento a sós**, como rotina sua, sem acusar ninguém.",
+         "certa": true
+        }
+       ]
+      }
+     ],
+     "explica": "O acompanhante é ouvido e levado a sério, mas não ocupa o lugar do paciente. Violência, sexo e drogas não aparecem na frente dele. Para o exame, ela escolhe se quer a filha por perto. E anote sempre **quem contou a história**."
+    },
+    {
+     "tipo": "ordena",
+     "titulo": "Ponha a entrevista em ordem",
+     "texto": "Toque no que vem primeiro.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "itens": [
+      {
+       "texto": "Cumprimentar pelo nome e dizer o seu"
+      },
+      {
+       "texto": "Fazer uma pergunta larga e deixar contar",
+       "cedo": "Antes disso, ela precisa saber quem você é."
+      },
+      {
+       "texto": "Perguntar só o que faltou",
+       "cedo": "Se você afunila agora, nunca descobre o que ela contaria sem ajuda."
+      },
+      {
+       "texto": "Devolver a história: “entendi bem?”",
+       "cedo": "Ainda falta história para devolver. Primeiro, complete o que ficou vago."
+      },
+      {
+       "texto": "Perguntar se ficou algo de fora",
+       "cedo": "Esta é a última porta. Ela só se abre para quem já se sentiu ouvido."
+      }
+     ],
+     "explica": "**Abra, ouça, afunile, devolva.** Doença aguda com poucos sintomas pede cerca de 10 minutos. Doença longa e variada pede de 30 a 60."
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Outro paciente: homem de 50 anos, dor no peito agora, suando frio. A conversa muda?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Não: pergunta larga, e deixo contar",
+       "retorno": "Serve para quase todos. Aqui, porém, cada minuto a mais custa músculo do coração.",
+       "certa": false
+      },
+      {
+       "texto": "Sim: perguntas curtas e diretas, enquanto já trato",
+       "retorno": "Isso. Na emergência, a ordem se inverte.",
+       "certa": true
+      },
+      {
+       "texto": "Sim: trato primeiro e só pergunto quando ele melhorar",
+       "retorno": "Faltariam dados que mudam o tratamento: a hora em que começou, as alergias, os remédios em uso.",
+       "certa": false
+      }
+     ],
+     "explica": "Quando a vida está em jogo, a pergunta **dirigida** vem primeiro. A história completa espera o paciente estabilizar. Ela espera, mas não some: volte a ela depois.",
+     "barras": []
+    },
+    {
+     "tipo": "conversa",
+     "titulo": "Fim da consulta. A sala de espera está cheia",
+     "texto": "Você acabou de contar à Dona Cecília a história que entendeu. Faltam três frases suas.",
+     "paciente": "Dona Cecília",
+     "turnos": [
+      {
+       "opcoes": [
+        {
+         "voce": "A senhora entendeu tudo?",
+         "paciente": "Entendi, entendi. (Pega a bolsa.)",
+         "retorno": "Assim, quem está em prova é ela. Quase todo mundo responde que sim.",
+         "certa": false
+        },
+        {
+         "voce": "Então é isso. Aqui está a sua receita, até a próxima.",
+         "paciente": "Fique com Deus. (Vai embora.)",
+         "retorno": "A consulta acabou, e você nunca vai saber que faltava uma frase.",
+         "certa": false
+        },
+        {
+         "voce": "Eu entendi bem? Ficou faltando alguma coisa?",
+         "paciente": "(Baixa os olhos.) Tem uma coisa. Mas nem sei se é daqui.",
+         "retorno": "**Resumo de checagem:** a dúvida é sua, e a porta continua aberta.",
+         "certa": true
+        }
+       ]
+      },
+      {
+       "opcoes": [
+        {
+         "voce": "(Solta a caneta e se vira para ela.) Pode falar. É daqui, sim.",
+         "paciente": "Achei um caroço no seio. Faz quatro meses.",
+         "retorno": "**Agenda oculta:** o motivo real da consulta, que só aparece quando há confiança.",
+         "certa": true
+        },
+        {
+         "voce": "Traga esse assunto na próxima consulta.",
+         "paciente": "(Guarda a receita na bolsa.) Está bem.",
+         "retorno": "Assuntos assim raramente sobrevivem a um “traga na próxima”. Ela usou toda a coragem que tinha.",
+         "certa": false
+        },
+        {
+         "voce": "É sobre dinheiro? Problema em casa?",
+         "paciente": "Não, não. Deixa para lá.",
+         "retorno": "Adivinhar tira dela a vez de falar. Diga só que ela pode, e espere.",
+         "certa": false
+        }
+       ]
+      },
+      {
+       "opcoes": [
+        {
+         "voce": "Fique tranquila, na maioria das vezes não é nada.",
+         "paciente": "Tomara. Então eu já vou.",
+         "retorno": "Você prometeu o que ainda não sabe. E deu a ela um motivo para não examinar.",
+         "certa": false
+        },
+        {
+         "voce": "Que bom que a senhora me contou. Vamos examinar agora.",
+         "paciente": "(Respira fundo.) Eu estava com tanto medo.",
+         "retorno": "**Apoio:** acolhe o medo sem prometer resultado.",
+         "certa": true
+        },
+        {
+         "voce": "Quatro meses? Por que a senhora esperou tanto?",
+         "paciente": "(Chora.) Eu sabia que não devia ter falado.",
+         "retorno": "Ela já se culpa. A pergunta virou bronca, e a porta se fechou.",
+         "certa": false
+        }
+       ]
+      }
+     ],
+     "explica": "O motivo real costuma chegar na despedida. Os mais comuns são sexualidade, drogas, violência em casa, dinheiro, medo da morte e saúde mental. **Não adie.**"
+    },
+    {
+     "tipo": "fim",
+     "titulo": "O motivo da consulta chegou na saída",
+     "desfecho": "Havia um nódulo duro na mama esquerda. Dona Cecília saiu com mamografia e ultrassom marcados com prioridade, e voltou com a filha para saber o resultado. A receita da pressão era só o bilhete de entrada.",
+     "linhas": [
+      "**Abra largo e espere.** O importante costuma vir depois do silêncio.",
+      "**Aberta** primeiro, **dirigida** depois, **indutora** nunca.",
+      "**Devolva a história** e pergunte o que faltou. É ali que o motivo real aparece."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Abra largo** e deixe contar, por mais de 18 segundos.",
+     "**Aberta** primeiro, **dirigida** depois, **indutora** nunca.",
+     "**Feche devolvendo a história:** “entendi bem? falta alguma coisa?”"
+    ],
+    "imagem": "a-entrevista-clinica-1",
+    "gavetas": [
+     {
+      "titulo": "Do começo ao fim",
+      "resumo": "Os passos da entrevista",
+      "nivel": "essencial",
+      "passos": [
+       "Chame pelo nome, diga o seu e pergunte sobre o acompanhante.",
+       "Abra largo: “o que trouxe a senhora aqui hoje?”",
+       "Deixe contar. Sustente com um aceno, um “e depois?”.",
+       "Só no fim da fala, pergunte o que faltou.",
+       "Confirme o sentido de cada palavra popular.",
+       "Resuma em voz alta e peça correção.",
+       "Pergunte se ficou algo de fora."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "manobra:Condução da entrevista clínica",
+       "ilustracao:a-entrevista-clinica-1",
+       "checklist:Entrevista clínica em 10 passos"
+      ]
+     },
+     {
+      "titulo": "Como perguntar",
+      "resumo": "Aberta, dirigida e indutora",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Aberta:** “como é essa dor?”. Para começar.",
+       "**Dirigida:** “ela aparece quando o senhor caminha?”. Para completar.",
+       "**Indutora:** “ela aperta, não é?”. Não use.",
+       "**Disfarçada:** “como está a sua falta de ar?”. Também induz."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Abertas primeiro, dirigidas depois",
+       "tabela:A mesma informação, três formas de pedir"
+      ]
+     },
+     {
+      "titulo": "As seis técnicas",
+      "resumo": "Qual usar em cada hora",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Silêncio:** ele se emocionou ou organiza as ideias. Ruim com quem fala demais.",
+       "**Facilitação:** “continue”, um aceno. A fala perdeu o fio.",
+       "**Esclarecimento:** “como é essa tontura?”. A palavra tem vários sentidos.",
+       "**Reafirmação:** repita as palavras importantes dele.",
+       "**Apoio:** “eu compreendo”. Sem prometer resultado.",
+       "**Confronto:** “o senhor parece irritado”. Pouco e com cuidado."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:As técnicas da entrevista",
+       "tabela:As manobras da entrevista, uma a uma",
+       "perola:2",
+       "pense:1"
+      ]
+     },
+     {
+      "titulo": "Como fechar",
+      "resumo": "Resumo de checagem e agenda oculta",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Conte a história que você entendeu: “entendi bem?”.",
+       "Pergunte: “falta alguma coisa?”. E espere.",
+       "“Será que eu fui claro?” é melhor do que “o senhor entendeu?”.",
+       "**Se vier um assunto difícil na saída, não adie.**"
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O resumo de checagem",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "Antes da primeira pergunta",
+      "resumo": "Acolher também é técnica",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Chame pelo **nome**. Se a pessoa usa nome social, é esse o nome.",
+       "**Senhor ou senhora**, nunca “vovô” ou “vozinha”.",
+       "Receba de pé. No leito, sente-se.",
+       "Nada entre vocês: nem mesa, nem tela."
+      ],
+      "imagem": "fig-01-1",
+      "sons": [],
+      "blocos": [
+       "conceito:Acolhimento: o que acontece antes da primeira pergunta",
+       "ilustracao:fig-01-1",
+       "ilustracao:fig-01-2"
+      ]
+     },
+     {
+      "titulo": "Identificação",
+      "resumo": "O perfil que muda a probabilidade",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Idade:** cada faixa tem as suas doenças.",
+       "**Onde nasceu, mora e viajou:** Chagas, esquistossomose, malária.",
+       "**O que faz e como faz.** “Pedreiro” não basta.",
+       "**Quem contou a história**, e o quanto confiar."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Identificação: o perfil que muda probabilidades",
+       "entendimento:Quem contou a história, e quanto ela vale"
+      ]
+     },
+     {
+      "titulo": "O que escrever",
+      "resumo": "A história não é a transcrição da conversa",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Nas palavras dele:** o motivo da consulta.",
+       "**Em linguagem clínica:** o resto, depois de confirmar o sentido.",
+       "**Em ordem de tempo.**",
+       "**Rótulo não é queixa.** Sangue nas fezes não é “hemorroida” antes do exame."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:A história não é a transcrição da conversa",
+       "entendimento:O rótulo que o paciente traz pronto"
+      ]
+     },
+     {
+      "titulo": "Por que a conversa vale tanto",
+      "resumo": "De 56% a 85% dos diagnósticos",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**A história sozinha** fecha de 56% a 85% dos diagnósticos, conforme o estudo.",
+       "**18 segundos:** o tempo médio até a primeira interrupção.",
+       "Enquanto ouve, você também cria vínculo e já raciocina."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O instrumento de maior rendimento diagnóstico",
+       "perola:1",
+       "conceito:Três coisas acontecem ao mesmo tempo"
+      ]
+     },
+     {
+      "titulo": "O que costuma enganar",
+      "resumo": "Cinco erros que custam a história",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Pressa.** Doença aguda pede uns 10 minutos. Doença longa, de 30 a 60.",
+       "**Entrar com a hipótese pronta** e só perguntar o que a confirma.",
+       "**Interromper cedo.**",
+       "**Olhar para a tela.**"
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Cinco erros que custam a história",
+       "perola:3"
+      ]
+     },
+     {
+      "titulo": "Entrevistas difíceis",
+      "resumo": "Quem fala demais, quem fala pouco e quem responde pelo outro",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Fala demais:** perguntas dirigidas, resumo no meio e pauta combinada.",
+       "**Quase não fala:** diga que quer ouvir. “Como foi o dia de ontem?”. E veja se ele ouve bem.",
+       "**O acompanhante responde:** devolva a pergunta ao paciente. Garanta um momento a sós."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O paciente prolixo",
+       "conceito:O paciente lacônico",
+       "conceito:O acompanhante que responde"
+      ]
+     },
+     {
+      "titulo": "Dá para confiar na história?",
+      "resumo": "Sinais de alerta no relato",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**“Não bebo”**, sem mais nada.",
+       "**Datas que não fecham**, mais de uma vez.",
+       "**Conclusão no lugar do fato:** “foi da comida”.",
+       "**Concorda com tudo.** Pode ser só educação."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Sinais de alerta para informações não confiáveis"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "topicoId": "exame-fisico-geral/sinais-vitais/frequencia-cardiaca-e-pulso",
    "revisao": "pendente",
    "minutos": 7,
@@ -41641,6 +43092,692 @@
       "blocos": [
        "cena:1",
        "conceito:Onde este tópico encontra os outros",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "topicoId": "anamnese/entrevista-clinica/interrogatorio-sintomatologico",
+   "revisao": "pendente",
+   "minutos": 7,
+   "caso": {
+    "titulo": "Ele veio porque a ereção falha",
+    "texto": "Seu Renato, 47 anos, conta que a ereção falha há seis meses. Diz que o resto está ótimo. A consulta já ia terminando quando você resolve perguntar do corpo inteiro.",
+    "figura": "homem-de-oculos"
+   },
+   "passos": [
+    {
+     "tipo": "examina",
+     "titulo": "Pergunte do corpo inteiro",
+     "texto": "Toque em cada parte e ouça o que ele responde. Uma das respostas não combina com “o resto está ótimo”.",
+     "figura": "corpo-orgaos",
+     "gesto": "perguntar",
+     "pontos": [
+      {
+       "nome": "Cabeça",
+       "x": 0.5,
+       "y": 0.05,
+       "resposta": "“Dor de cabeça, só quando durmo mal.”",
+       "certa": false
+      },
+      {
+       "nome": "Boca e garganta",
+       "x": 0.5,
+       "y": 0.17,
+       "resposta": "“Vivo com sede. Ando com uma garrafa no carro.”",
+       "certa": true
+      },
+      {
+       "nome": "Pescoço",
+       "x": 0.5,
+       "y": 0.29,
+       "resposta": "“Nenhum caroço, não. Engulo bem.”",
+       "certa": false
+      },
+      {
+       "nome": "Pulmões",
+       "x": 0.41,
+       "y": 0.42,
+       "resposta": "“Respiro bem. Não tenho tosse.”",
+       "certa": false
+      },
+      {
+       "nome": "Coração",
+       "x": 0.552,
+       "y": 0.42,
+       "resposta": "“Nunca senti nada no peito.”",
+       "certa": false
+      },
+      {
+       "nome": "Digestão",
+       "x": 0.5,
+       "y": 0.63,
+       "resposta": "“Como de tudo. O intestino funciona todo dia.”",
+       "certa": false
+      },
+      {
+       "nome": "Urina",
+       "x": 0.5,
+       "y": 0.815,
+       "resposta": "“Levanto umas quatro vezes toda noite para urinar.”",
+       "certa": true
+      },
+      {
+       "nome": "Ossos e juntas",
+       "x": 0.27,
+       "y": 0.52,
+       "resposta": "“Nada. Jogo bola aos sábados.”",
+       "certa": false
+      },
+      {
+       "nome": "Músculos",
+       "x": 0.75,
+       "y": 0.52,
+       "resposta": "“Força eu tenho, graças a Deus.”",
+       "certa": false
+      }
+     ],
+     "minimo": 6,
+     "botao": "Esta porta se abriu",
+     "perto": "Aqui ele respondeu como quem está bem. Procure a resposta que chama atenção.",
+     "explica": "**Sede e urina.** Ele não contou porque achava que era calor e café. Quem só segue a queixa nunca pergunta isso. Esta varredura do corpo inteiro é o **interrogatório sintomatológico**.",
+     "depois": [
+      {
+       "forma": "ponto",
+       "x": 0.5,
+       "y": 0.17,
+       "cor": "ok",
+       "rotulo": "Sede"
+      },
+      {
+       "forma": "ponto",
+       "x": 0.5,
+       "y": 0.815,
+       "cor": "ok",
+       "rotulo": "Urina"
+      }
+     ]
+    },
+    {
+     "tipo": "conversa",
+     "titulo": "A porta se abriu. Entre",
+     "paciente": "Seu Renato",
+     "abre": "Levanto umas quatro vezes toda noite para urinar.",
+     "turnos": [
+      {
+       "opcoes": [
+        {
+         "voce": "Na sua idade, isso costuma ser a próstata.",
+         "paciente": "Meu pai operou a dele. Deve ser.",
+         "retorno": "Você deu o diagnóstico antes da segunda pergunta. Ele aceitou, e a porta se fechou.",
+         "certa": false
+        },
+        {
+         "voce": "E de cada vez, sai pouco ou sai muito?",
+         "paciente": "Muito. Parece que eu bebi um balde.",
+         "retorno": "**Achou? Descreva.** Muito volume não é problema de próstata: é urina demais.",
+         "certa": true
+        },
+        {
+         "voce": "Certo. E o intestino, funciona bem?",
+         "paciente": "Funciona.",
+         "retorno": "Você achou um sintoma e passou direto. Sem detalhe, “urina muito” não diz nada a ninguém.",
+         "certa": false
+        }
+       ]
+      },
+      {
+       "opcoes": [
+        {
+         "voce": "E o peso, mudou?",
+         "paciente": "Mudou. Perdi oito quilos, e olha que eu como bem.",
+         "retorno": "**Sem empurrar** para o sim nem para o não. Por isso a resposta vale.",
+         "certa": true
+        },
+        {
+         "voce": "O senhor emagreceu, não é?",
+         "paciente": "É... acho que sim.",
+         "retorno": "Agora você não sabe se ele emagreceu ou se só concordou.",
+         "certa": false
+        },
+        {
+         "voce": "E o peso, tudo normal?",
+         "paciente": "Tudo.",
+         "retorno": "Esta empurra para o não. Ele respondeu o que a pergunta pedia.",
+         "certa": false
+        }
+       ]
+      }
+     ],
+     "explica": "Muita urina, muita sede, emagrecer comendo bem. Para ele, eram três bobagens sem relação com a ereção. Juntas, contam **uma história só**."
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Qual exame responde a essa história?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "PSA, da próstata",
+       "retorno": "Quem tem próstata grande urina pouco e muitas vezes. Ele urina **muito** de cada vez.",
+       "certa": false
+      },
+      {
+       "texto": "Testosterona",
+       "retorno": "Pode entrar depois, por causa da ereção. Mas não explica a sede nem o peso.",
+       "certa": false
+      },
+      {
+       "texto": "Glicose no sangue",
+       "retorno": "Isso. Pense em **diabetes**.",
+       "certa": true
+      }
+     ],
+     "explica": "O açúcar que sobra no sangue sai na urina e leva a água junto. Daí a sede. Com os anos, ele machuca vasos e nervos, e a ereção falha. **A queixa era a consequência.** Com esses sintomas, glicose de 200 mg/dL ou mais, a qualquer hora do dia, já dá o diagnóstico.",
+     "barras": []
+    },
+    {
+     "tipo": "mostra",
+     "titulo": "Faça como o vigia da noite",
+     "texto": "Ele empurra **todas** as portas do corredor, uma vez cada, sempre na mesma ordem. Só entra na que se abre. Faça uma pergunta geral para cada parte. Veio um sim? Aí você para e detalha.",
+     "figura": "corpo-orgaos",
+     "marcas": [
+      {
+       "forma": "letra",
+       "x": 0.5,
+       "y": 0.08,
+       "texto": "1",
+       "cor": "neutra",
+       "rotulo": "Cabeça e pescoço"
+      },
+      {
+       "forma": "letra",
+       "x": 0.5,
+       "y": 0.4,
+       "texto": "2",
+       "cor": "neutra",
+       "rotulo": "Tórax"
+      },
+      {
+       "forma": "letra",
+       "x": 0.5,
+       "y": 0.62,
+       "texto": "3",
+       "cor": "neutra",
+       "rotulo": "Abdome"
+      },
+      {
+       "forma": "letra",
+       "x": 0.5,
+       "y": 0.815,
+       "texto": "4",
+       "cor": "neutra",
+       "rotulo": "Urina e genitais"
+      },
+      {
+       "forma": "letra",
+       "x": 0.27,
+       "y": 0.52,
+       "texto": "5",
+       "cor": "neutra",
+       "rotulo": "Ossos e juntas"
+      },
+      {
+       "forma": "letra",
+       "x": 0.75,
+       "y": 0.52,
+       "texto": "6",
+       "cor": "neutra",
+       "rotulo": "Músculos, nervos e vasos"
+      }
+     ],
+     "ciclos": [],
+     "tracados": []
+    },
+    {
+     "tipo": "conversa",
+     "titulo": "Agora é você quem faz a ronda",
+     "texto": "Dona Lúcia, 52 anos, veio por dor no joelho e já contou a história toda. Falta a revisão do corpo.",
+     "paciente": "Dona Lúcia",
+     "turnos": [
+      {
+       "opcoes": [
+        {
+         "voce": "A senhora enxerga bem?",
+         "paciente": "Enxergo. Por quê? Tem alguma coisa nos meus olhos?",
+         "retorno": "Ela veio pelo joelho. Sem aviso, procura um motivo escondido na pergunta.",
+         "certa": false
+        },
+        {
+         "voce": "Agora vou perguntar do corpo inteiro, não só do joelho.",
+         "paciente": "Ah, sim. Pode perguntar.",
+         "retorno": "**Avise antes.** Resolve metade do incômodo.",
+         "certa": true
+        },
+        {
+         "voce": "Agora são umas perguntas de rotina, coisa rápida, está bem?",
+         "paciente": "Está bem. Não tenho nada.",
+         "retorno": "Você deu a entender que a resposta certa é “nada”. Foi o que ela entregou.",
+         "certa": false
+        }
+       ]
+      },
+      {
+       "opcoes": [
+        {
+         "voce": "Azia, gases, diarreia, prisão de ventre, sangue nas fezes?",
+         "paciente": "Não... não.",
+         "retorno": "Cinco perguntas de uma vez. Ela nega tudo para acabar logo.",
+         "certa": false
+        },
+        {
+         "voce": "Nada de intestino, né?",
+         "paciente": "Nada.",
+         "retorno": "A resposta já veio pronta. Ela nem teve tempo de pensar.",
+         "certa": false
+        },
+        {
+         "voce": "Como anda a sua digestão?",
+         "paciente": "Boa. O que me pega mesmo é o reumatismo.",
+         "retorno": "**Uma pergunta geral por vez**, e uma pausa. De quebra, outra porta se abriu.",
+         "certa": true
+        }
+       ]
+      },
+      {
+       "opcoes": [
+        {
+         "voce": "O que a senhora chama de reumatismo?",
+         "paciente": "As mãos. Amanhecem duras. Levo mais de uma hora para abrir.",
+         "retorno": "**Traduza a palavra popular** antes de escrever. Reumatismo, para cada pessoa, é uma dor diferente.",
+         "certa": true
+        },
+        {
+         "voce": "(Anota: reumatismo.)",
+         "paciente": "(Espera a próxima pergunta.)",
+         "retorno": "Isso não é um dado, é um apelido. Ninguém sabe o que ela sente.",
+         "certa": false
+        },
+        {
+         "voce": "Reumatismo é da idade mesmo, não tem muito jeito.",
+         "paciente": "Pois é. Fazer o quê?",
+         "retorno": "Você fechou a porta que ela acabou de abrir.",
+         "certa": false
+        }
+       ]
+      }
+     ],
+     "explica": "Mãos duras por mais de uma hora, de manhã, falam de **junta inflamada**. O joelho dela acaba de ganhar outra história. E ninguém tinha perguntado das mãos."
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Ela respondeu “não” para tudo do pulmão. O que você escreve?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Nada: só anoto o que ela tem",
+       "retorno": "Se ela voltar com tosse em dois meses, ninguém vai saber se é novidade.",
+       "certa": false
+      },
+      {
+       "texto": "“Nega tosse, catarro, chiado e falta de ar”",
+       "retorno": "Isso. **O “não” de hoje é a régua de amanhã.**",
+       "certa": true
+      },
+      {
+       "texto": "“Sem alterações”",
+       "retorno": "Sem alterações em quê? Escrito assim, parece que ninguém perguntou.",
+       "certa": false
+      }
+     ],
+     "explica": "Escreva o que a pessoa tem **e o que ela nega**. Meses depois, é o que mostra se uma queixa nova é mesmo nova.",
+     "barras": []
+    },
+    {
+     "tipo": "ordena",
+     "titulo": "Ponha a revisão em ordem",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "itens": [
+      {
+       "texto": "Ouvir a história dela até o fim"
+      },
+      {
+       "texto": "Avisar: “vou perguntar do corpo inteiro”",
+       "cedo": "Se a revisão vem primeiro, ela toma o lugar da história."
+      },
+      {
+       "texto": "Fazer uma pergunta geral para cada parte",
+       "cedo": "Falta o aviso. Sem ele, a pessoa estranha a pergunta."
+      },
+      {
+       "texto": "Veio um sim? Descer aos detalhes",
+       "cedo": "Detalhe do quê? Nenhuma porta se abriu ainda."
+      },
+      {
+       "texto": "Escrever o que ela tem e o que ela nega",
+       "cedo": "Ainda falta a resposta inteira para escrever."
+      }
+     ],
+     "explica": "Escolha uma ordem do corpo e **não mude mais**. Quem improvisa esquece um pedaço por consulta. E o que a história já contou não precisa voltar aqui."
+    },
+    {
+     "tipo": "examina",
+     "titulo": "Seu Jorge, 62 anos, veio por cansaço",
+     "texto": "Faça a ronda. Desta vez, várias portas se abrem. Só uma leva à causa.",
+     "figura": "corpo-orgaos",
+     "gesto": "perguntar",
+     "pontos": [
+      {
+       "nome": "Cabeça",
+       "x": 0.5,
+       "y": 0.05,
+       "resposta": "“Fico tonto quando me levanto depressa.”",
+       "certa": false,
+       "retorno": "Combina com o cansaço: é mais um efeito. Continue até achar de onde ele vem."
+      },
+      {
+       "nome": "Boca e garganta",
+       "x": 0.5,
+       "y": 0.17,
+       "resposta": "“Tudo bem. Uso dentadura e me dou com ela.”",
+       "certa": false
+      },
+      {
+       "nome": "Pescoço",
+       "x": 0.5,
+       "y": 0.29,
+       "resposta": "“Nada. Colarinho do mesmo tamanho.”",
+       "certa": false
+      },
+      {
+       "nome": "Pulmões",
+       "x": 0.41,
+       "y": 0.42,
+       "resposta": "“Falta o ar na ladeira. Parado, não.”",
+       "certa": false,
+       "retorno": "Ele cansa porque falta alguma coisa ao corpo. O pulmão só sente a falta."
+      },
+      {
+       "nome": "Coração",
+       "x": 0.552,
+       "y": 0.42,
+       "resposta": "“Dispara quando subo a escada.”",
+       "certa": false,
+       "retorno": "O coração corre para compensar. Compensar o quê? Siga perguntando."
+      },
+      {
+       "nome": "Digestão",
+       "x": 0.5,
+       "y": 0.63,
+       "resposta": "“As fezes andam pretas, feito piche. Deve ser o feijão.”",
+       "certa": true
+      },
+      {
+       "nome": "Urina",
+       "x": 0.5,
+       "y": 0.815,
+       "resposta": "“Normal. Levanto uma vez por noite.”",
+       "certa": false
+      },
+      {
+       "nome": "Ossos e juntas",
+       "x": 0.27,
+       "y": 0.52,
+       "resposta": "“O joelho. Tomo um anti-inflamatório por conta própria.”",
+       "certa": false,
+       "retorno": "Boa pista: esse remédio pode ter começado tudo. Mas onde ele fez o estrago?"
+      },
+      {
+       "nome": "Músculos",
+       "x": 0.75,
+       "y": 0.52,
+       "resposta": "“Fraqueza no corpo todo, não em um lugar.”",
+       "certa": false,
+       "retorno": "É o próprio cansaço, com outro nome. Falta a causa."
+      }
+     ],
+     "minimo": 5,
+     "botao": "A causa está aqui",
+     "perto": "Aqui não há novidade. Procure uma resposta que explique o cansaço.",
+     "explica": "**Fezes pretas como piche** são sangue digerido, vindo do alto do tubo digestivo. O cansaço era falta de sangue. E ele tomava anti-inflamatório para o joelho. Se você não pergunta, ele leva o feijão como culpado.",
+     "depois": [
+      {
+       "forma": "ponto",
+       "x": 0.5,
+       "y": 0.63,
+       "cor": "alerta",
+       "rotulo": "O sangue vem daqui"
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Fezes pretas há duas semanas, tontura e coração acelerado. E agora?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Receito ferro e reavalio em um mês",
+       "retorno": "O ferro repõe, mas ele continua sangrando. E o ferro também escurece as fezes: a pista some.",
+       "certa": false
+      },
+      {
+       "texto": "Peço sangue oculto nas fezes e marco retorno",
+       "retorno": "Esse sangue não está oculto: ele já contou. O resultado não mudaria o que fazer.",
+       "certa": false
+      },
+      {
+       "texto": "Pressão e pulso agora, e pronto-socorro hoje",
+       "retorno": "Isso. É sangramento até provar o contrário.",
+       "certa": true
+      }
+     ],
+     "explica": "**Melena** é hemorragia digestiva: hemograma, endoscopia e observação, no mesmo dia. Suspenda o anti-inflamatório e pergunte por anticoagulante e bebida.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "A sua revisão achou seis sintomas novos. O que isso quer dizer?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Que a revisão foi muito boa",
+       "retorno": "Achar é ótimo. Mas tanta novidade no fim mostra que a história parou cedo demais.",
+       "certa": false
+      },
+      {
+       "texto": "Que a história da doença ficou pela metade",
+       "retorno": "Isso. Volte a ela e ligue os achados.",
+       "certa": true
+      },
+      {
+       "texto": "Que a pessoa tem seis doenças",
+       "retorno": "Pode até ter. O mais comum é um fio só ligando vários deles.",
+       "certa": false
+      }
+     ],
+     "explica": "Um homem tratava uma gastrite. Só na revisão ele contou das **pernas inchadas**. As duas coisas juntas eram **cirrose**. História bem feita deixa pouco para a revisão achar.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "A queixa era a consequência",
+     "desfecho": "A glicose do Seu Renato veio em 312 mg/dL. Em poucas semanas de tratamento, a sede e as noites no banheiro sumiram. A ereção, que trouxe ele até aqui, passou a ser tratada pela causa.",
+     "linhas": [
+      "**Empurre todas as portas**, sempre na mesma ordem. Entre só na que se abrir.",
+      "**Pergunte sem empurrar:** “o senhor sente falta de ar?”.",
+      "**Escreva também o que ele nega.** É a régua da próxima consulta."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Avise** e siga sempre a mesma ordem, da cabeça aos pés.",
+     "**Uma pergunta geral** por sistema. Veio um sim? Detalhe.",
+     "**Escreva os sins e os nãos.**"
+    ],
+    "imagem": "fig-03-1",
+    "gavetas": [
+     {
+      "titulo": "Como fazer a revisão",
+      "resumo": "Duas velocidades",
+      "nivel": "essencial",
+      "passos": [
+       "Avise: “vou perguntar do corpo inteiro”.",
+       "Siga uma ordem fixa.",
+       "**Rápida:** uma pergunta geral por sistema. “Como anda a sua digestão?”",
+       "Veio um não? Escreva e siga.",
+       "**Lenta:** veio um sim? Descreva por inteiro, como na história.",
+       "Veja se o achado se liga à doença de agora ou aponta outra."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "manobra:Interrogatório sintomatológico",
+       "conceito:A pergunta que abre cada sistema",
+       "checklist:Interrogatório sintomatológico em 10 passos"
+      ]
+     },
+     {
+      "titulo": "Roteiro da cabeça aos pés",
+      "resumo": "O que perguntar em cada parte",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Geral:** febre, peso, cansaço, suor, calafrio.",
+       "**Pele:** mancha, coceira, ferida, cabelo, unha.",
+       "**Cabeça e pescoço:** visão, audição, garganta, rouquidão, caroço.",
+       "**Tórax:** tosse, falta de ar, dor, palpitação, mama.",
+       "**Abdome:** engolir, azia, dor, intestino, sangue.",
+       "**Urina e genitais:** volume, cor, dor, corrimento, menstruação, ereção.",
+       "**Sangue e hormônios:** palidez, roxos, sede, calor ou frio demais.",
+       "**Juntas, músculos e vasos:** rigidez, inchaço, fraqueza, dor ao andar.",
+       "**Nervos e emoções:** desmaio, memória, força, sono, tristeza."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Roteiro de varredura por segmento e sistema",
+       "conceito:Segmentos e sistemas, conciliados",
+       "ilustracao:fig-03-1"
+      ]
+     },
+     {
+      "titulo": "O que escrever",
+      "resumo": "O que a pessoa tem e o que ela nega",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Tem:** com lugar, tempo, intensidade, o que muda.",
+       "**Nega:** pelo nome. “Nega tosse, catarro e falta de ar.”",
+       "“Sem alterações” não informa nada."
+      ],
+      "sons": [],
+      "blocos": [
+       "perola:1",
+       "pense:1"
+      ]
+     },
+     {
+      "titulo": "Por que vale a pena",
+      "resumo": "A gastrite que era cirrose, a impotência que era diabetes",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "A pessoa esquece, tem medo ou acha que não importa.",
+       "Uma doença de um sistema aparece em outro.",
+       "Se a história foi bem feita, a revisão acha pouco. E o pouco pode ser o principal."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O que a HDA não contou",
+       "entendimento:Por que a varredura vale a pena"
+      ]
+     },
+     {
+      "titulo": "Aproveite para prevenir",
+      "resumo": "Uma pergunta de prevenção por sistema",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Pele:** sol e protetor.",
+       "**Olhos, boca:** último exame de vista, último dentista.",
+       "**Mamas e colo do útero:** última mamografia, último preventivo.",
+       "**Sexo:** preservativo.",
+       "**Coluna e juntas:** peso, postura, movimento repetido."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Promoção da saúde dentro do interrogatório"
+      ]
+     },
+     {
+      "titulo": "O que costuma enganar",
+      "resumo": "Recitar em vez de perguntar",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Lista em voz corrida.** A pessoa nega tudo para acabar.",
+       "**“Nada de intestino, né?”** já traz a resposta.",
+       "**Achado sem detalhe:** “refere tontura”.",
+       "**Palavra popular sem tradução:** gastura, reumatismo, fraqueza.",
+       "**Repetir a história** que já foi contada."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:A armadilha do interrogatório mecânico",
+       "conceito:Cinco erros que esvaziam a revisão",
+       "perola:2",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "Quando a hipótese guia",
+      "resumo": "O que muda com a experiência",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "A primeira hipótese surge por volta de **28 segundos**. A certa leva uns **6 minutos**.",
+       "Aprofunde onde as hipóteses se separam.",
+       "**Muda a profundidade, nunca a cobertura.**"
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Quando a hipótese passa a guiar a varredura"
+      ]
+     },
+     {
+      "titulo": "Completa ou dirigida?",
+      "resumo": "Um ponto em que os autores discordam",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Aprendendo:** percorra tudo. É assim que se forma o repertório.",
+       "**Com experiência:** passe por tudo, por cima, e aprofunde onde precisa."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Uma divergência que vale conhecer"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
        "resumo:1"
       ]
      }
@@ -46239,6 +48376,649 @@
        "conceito:A PA não é um número fixo",
        "pense:1",
        "relampago:1"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "topicoId": "anamnese/entrevista-clinica/queixa-principal-e-hda",
+   "revisao": "pendente",
+   "minutos": 8,
+   "caso": {
+    "titulo": "“É só a minha gastrite”",
+    "texto": "Seu Osmar, 58 anos, já entra guardando o cartão do convênio. “Dez anos disso. Só vim renovar o remédio.” O nome da doença está pronto. O que ele sente, ninguém pergunta há dez anos.",
+    "figura": "homem-conta"
+   },
+   "passos": [
+    {
+     "tipo": "pergunta",
+     "titulo": "“É só a minha gastrite.” O que você escreve como queixa principal?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "“Gastrite há 10 anos”",
+       "retorno": "Gastrite é um diagnóstico, e quem deu foi ele. Nenhum sintoma entrou na sua ficha.",
+       "certa": false
+      },
+      {
+       "texto": "“Dispepsia crônica”",
+       "retorno": "Você só trocou o rótulo dele por outro mais bonito. O que ele sente continua de fora.",
+       "certa": false
+      },
+      {
+       "texto": "Ainda nada: falta saber o que ele sente",
+       "retorno": "Isso. **Rótulo não é queixa.** Atrás do nome existe um sintoma.",
+       "certa": true
+      }
+     ],
+     "explica": "Quem aceita o rótulo para de procurar. Sangue nas fezes que chega como “hemorroida” pode ser câncer. Antes de escrever, transforme o nome da doença em **sintoma**.",
+     "barras": []
+    },
+    {
+     "tipo": "conversa",
+     "titulo": "Faça o sintoma aparecer",
+     "paciente": "Seu Osmar",
+     "abre": "É a minha gastrite. Dez anos disso.",
+     "turnos": [
+      {
+       "opcoes": [
+        {
+         "voce": "Gastrite nervosa, não é?",
+         "paciente": "Deve ser. Sou muito nervoso.",
+         "retorno": "Você completou o rótulo. Agora são dois nomes e nenhum sintoma.",
+         "certa": false
+        },
+        {
+         "voce": "Vamos esquecer esse nome. O que o senhor sente?",
+         "paciente": "Uma queimação aqui, na boca do estômago.",
+         "retorno": "**O rótulo virou sintoma,** com lugar e jeito.",
+         "certa": true
+        },
+        {
+         "voce": "E o remédio que o senhor toma, está fazendo efeito?",
+         "paciente": "Está. Pode pôr a mesma dose.",
+         "retorno": "Você aceitou o nome da doença e já pulou para o tratamento.",
+         "certa": false
+        }
+       ]
+      },
+      {
+       "opcoes": [
+        {
+         "voce": "Há quanto tempo, exatamente? Preciso do ano certo.",
+         "paciente": "Ah, faz tempo. Põe aí uns dez anos.",
+         "retorno": "Pressionado, ele chuta um número redondo. Parece um dado, mas não é.",
+         "certa": false
+        },
+        {
+         "voce": "O senhor já sentia isso quando mudou de casa?",
+         "paciente": "Não. Começou logo depois. Meu neto tinha acabado de nascer, e ele fez dez anos.",
+         "retorno": "**Prenda a data a um acontecimento.** A memória guarda a mudança e o nascimento, não o dia.",
+         "certa": true
+        }
+       ]
+      },
+      {
+       "opcoes": [
+        {
+         "voce": "Então a dor está igual há dez anos, certo?",
+         "paciente": "É, mais ou menos.",
+         "retorno": "A resposta já estava na pergunta. Ele concordou, e a mudança passou sem ninguém ver.",
+         "certa": false
+        },
+        {
+         "voce": "Quando foi a última endoscopia?",
+         "paciente": "Faz nove anos. Deu gastrite.",
+         "retorno": "Dado útil, na hora errada. Você ainda não sabe o que está diferente agora.",
+         "certa": false
+        },
+        {
+         "voce": "E nos últimos meses, o que mudou?",
+         "paciente": "Agora dói todo dia. Acordo de noite com ela. E já perdi seis quilos.",
+         "retorno": "**A mudança é a notícia.** É por ela que ele está aqui, mesmo sem saber.",
+         "certa": true
+        }
+       ]
+      }
+     ],
+     "explica": "Quem sente a mesma coisa há anos precisa de **duas histórias**: como era antes e o que mudou, com a data. O prontuário antigo só conta a primeira."
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Agora sim. Qual é a queixa principal do Seu Osmar?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "“Dor, queimação, insônia, fraqueza e perda de peso”",
+       "retorno": "Uma lista esconde o principal. Escolha o que mais incomoda. O resto entra na história.",
+       "certa": false
+      },
+      {
+       "texto": "“Dor na boca do estômago”",
+       "retorno": "É meia queixa. Sem o tempo, ninguém sabe se começou ontem ou há dez anos.",
+       "certa": false
+      },
+      {
+       "texto": "“Dor na boca do estômago todo dia, há 2 meses”",
+       "retorno": "Isso. **Um sintoma e o tempo dele.**",
+       "certa": true
+      }
+     ],
+     "explica": "Pense no **título de um capítulo**: curto, sem contar o final. Pode ser nas palavras dele ou em termo médico. Só não pode ser diagnóstico.",
+     "barras": []
+    },
+    {
+     "tipo": "ordena",
+     "titulo": "Ele contou tudo fora de ordem",
+     "texto": "Estamos em fevereiro. Monte a história, do começo para hoje.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "itens": [
+      {
+       "texto": "Mudou de casa. Queimação de vez em quando"
+      },
+      {
+       "texto": "Endoscopia no ano seguinte: “deu gastrite”",
+       "cedo": "Alguma coisa fez ele procurar esse exame. O sintoma veio antes."
+      },
+      {
+       "texto": "No Natal, a dor passou a vir todo dia",
+       "cedo": "Isto é recente. Primeiro conte como era antes de mudar."
+      },
+      {
+       "texto": "Há um mês, acorda de noite com dor",
+       "cedo": "Um mês atrás a dor já era diária. O que abriu essa fase?"
+      },
+      {
+       "texto": "Hoje: seis quilos a menos, dor agora",
+       "cedo": "Hoje é o fim da história. Ainda falta o caminho até aqui."
+      }
+     ],
+     "explica": "Uma história sem ordem é só uma lista. A dor é o **sintoma-guia**: ela puxa os outros pela linha do tempo. E repare no intervalo: nove anos iguais, dois meses diferentes."
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Outro paciente: o joelho dói, mas o exame do joelho é normal. O que você examina agora?",
+     "figura": "dor-localizada",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "O joelho de novo, com mais força",
+       "retorno": "Ele já mostrou que está bem. Apertar mais só acrescenta dor.",
+       "certa": false
+      },
+      {
+       "texto": "O quadril",
+       "retorno": "Isso. A dor aparece em um lugar, e a doença mora em outro.",
+       "certa": true
+      },
+      {
+       "texto": "Nada: deve ser emocional",
+       "retorno": "É cedo para dizer isso. Falta olhar os vizinhos que mandam dor para o joelho.",
+       "certa": false
+      }
+     ],
+     "explica": "É a **dor referida**. Quem só pergunta “onde dói?” trata o joelho de quem tem o quadril doente.",
+     "barras": [],
+     "depois": {
+      "figura": "dor-referida",
+      "marcas": [],
+      "ciclos": [],
+      "tracados": []
+     }
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Três dores na mesma perna",
+     "texto": "Toque em cada nome e compare o desenho.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Localizada",
+       "texto": "**Mora onde dói.** Ele cobre o lugar com um dedo.",
+       "figura": "dor-localizada",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Irradiada",
+       "texto": "**Desce pelo trajeto de um nervo.** Ele risca a perna com o dedo, de cima até o pé.",
+       "figura": "dor-irradiada",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Referida",
+       "texto": "**Engana.** Dói no joelho, e a doença está no quadril. No meio do caminho, nada dói.",
+       "figura": "dor-referida",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "“Dói de madrugada. Eu como um biscoito e passa.” Em que você pensa?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Pedra na vesícula",
+       "retorno": "A dor da vesícula costuma vir **depois** de comer, sobretudo gordura. Aqui a comida alivia.",
+       "certa": false
+      },
+      {
+       "texto": "Úlcera do duodeno",
+       "retorno": "Isso. É o ritmo **dói, come, passa**.",
+       "certa": true
+      },
+      {
+       "texto": "Dor do coração",
+       "retorno": "Essa costuma vir com o esforço e passar com o repouso, não com biscoito.",
+       "certa": false
+      }
+     ],
+     "explica": "Em geral, a dor **piora quando o órgão trabalha**: respirar piora a dor da pleura, andar piora a do quadril. A úlcera do duodeno é a exceção. A comida segura o ácido, e a dor cede.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Três momentos da mesma mulher, que tem falta de ar. Em qual ela está pior?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Sobe sem parar",
+       "retorno": "Ela sobe e segue. Este é o ponto de partida, a melhor fase.",
+       "certa": false,
+       "figura": "escada-sobe"
+      },
+      {
+       "texto": "Para no meio",
+       "retorno": "Já piorou: a escada que ela vencia agora pede uma parada. Mas existe um degrau abaixo deste.",
+       "certa": false,
+       "figura": "escada-para"
+      },
+      {
+       "texto": "Dorme recostada",
+       "retorno": "Isso. A falta de ar chegou ao repouso.",
+       "certa": true,
+       "figura": "dorme-recostada"
+      }
+     ],
+     "explica": "Ninguém precisou escrever “muita falta de ar”. Conte **o que ela conseguia fazer e não consegue mais**, com a data de cada degrau. Adjetivo cada um entende de um jeito.",
+     "barras": []
+    },
+    {
+     "tipo": "conversa",
+     "titulo": "De volta ao Seu Osmar. Complete a dor",
+     "paciente": "Seu Osmar",
+     "turnos": [
+      {
+       "opcoes": [
+        {
+         "voce": "Então a dor é no estômago mesmo?",
+         "paciente": "É, no estômago.",
+         "retorno": "Muita gente chama de estômago a barriga inteira. Você confirmou uma palavra, não um lugar.",
+         "certa": false
+        },
+        {
+         "voce": "Aponte com um dedo. Ela anda para algum lado?",
+         "paciente": "(O dedo para na boca do estômago.) Aqui. Não sai daqui.",
+         "retorno": "**Onde e para onde.** O dedo dele vale mais do que o nome do órgão.",
+         "certa": true
+        },
+        {
+         "voce": "E além do estômago, dói mais alguma coisa no corpo?",
+         "paciente": "O joelho, às vezes. As costas, de tarde.",
+         "retorno": "Você abriu outras dores antes de terminar esta. Uma por vez, cada uma por inteiro.",
+         "certa": false
+        }
+       ]
+      },
+      {
+       "opcoes": [
+        {
+         "voce": "De zero a dez, sendo dez a pior dor que o senhor já sentiu?",
+         "paciente": "Seis. De noite, chega a oito.",
+         "retorno": "**Quanto.** Um número com escala dá para comparar na próxima consulta.",
+         "certa": true
+        },
+        {
+         "voce": "Dói muito ou dói pouco?",
+         "paciente": "Dói bastante.",
+         "retorno": "“Bastante” para quem? Daqui a um mês, ninguém vai saber se melhorou.",
+         "certa": false
+        }
+       ]
+      },
+      {
+       "opcoes": [
+        {
+         "voce": "E essa dor toda atrapalha a sua vida no dia a dia?",
+         "paciente": "Um pouco.",
+         "retorno": "Pergunta fechada, resposta curta. “Um pouco” não mostra o que ele perdeu.",
+         "certa": false
+        },
+        {
+         "voce": "O senhor ainda trabalha?",
+         "paciente": "Já me aposentei.",
+         "retorno": "Assim você só mede quem trabalha. A dor pode ter tirado outras coisas dele.",
+         "certa": false
+        },
+        {
+         "voce": "O que o senhor deixou de fazer por causa dela?",
+         "paciente": "Parei de pescar. E não termino o prato: fico cheio logo.",
+         "retorno": "**O que ela tirou dele.** Mede a gravidade em vida real, e ainda trouxe um dado novo.",
+         "certa": true
+        }
+       ]
+      }
+     ],
+     "explica": "Serve para qualquer sintoma: **onde, como, quanto, desde quando, o que muda, o que vem junto**. E, no fim, como está hoje."
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Um colega escreveu esta história. O que falta nela?",
+     "texto": "“Há 10 anos, queimação na boca do estômago, uma vez por mês, que passava com antiácido. Desde o Natal, dor diária, nota 6, pior de noite. Perdeu 6 kg. Endoscopia há 9 anos: gastrite.”",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Quando começou",
+       "retorno": "Está lá, e bem escrito: dez anos atrás, com a piora desde o Natal.",
+       "certa": false
+      },
+      {
+       "texto": "O diagnóstico provável",
+       "retorno": "Hipótese não mora na história. Ela vem depois, com o exame físico pronto.",
+       "certa": false
+      },
+      {
+       "texto": "Como ele está hoje",
+       "retorno": "Isso. A história parou no Natal.",
+       "certa": true
+      }
+     ],
+     "explica": "**A situação atual é o item mais esquecido.** Quem lê precisa saber como ele chegou: com dor agora? Comendo? De pé? Feche sempre com uma frase sobre hoje.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Três pessoas com úlcera conhecida. Qual delas não pode esperar?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "“A queimação voltou, igual às outras vezes.”",
+       "retorno": "É a dor que ela já conhece. Merece cuidado, mas não corrida.",
+       "certa": false
+      },
+      {
+       "texto": "“Veio de repente, fortíssima, e tomou a barriga toda.”",
+       "retorno": "Isso. A dor antiga virou outra em minutos.",
+       "certa": true
+      },
+      {
+       "texto": "“Diminuiu desde que comecei o remédio.”",
+       "retorno": "É a resposta que se espera do tratamento. Siga acompanhando.",
+       "certa": false
+      }
+     ],
+     "explica": "Pense em **úlcera perfurada**: emergência, avaliação da cirurgia agora. Sintoma que muda de jeito é um sintoma **novo** com o nome do antigo.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Seu Osmar: a dor mudou, seis quilos a menos, cheio com pouca comida. E agora?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Renovo o remédio e dobro a dose",
+       "retorno": "O remédio pode calar a dor e esconder a causa por mais alguns meses.",
+       "certa": false
+      },
+      {
+       "texto": "Marco um retorno para daqui a seis meses",
+       "retorno": "Se for o que preocupa, seis meses mudam o que dá para oferecer a ele.",
+       "certa": false
+      },
+      {
+       "texto": "Examino hoje e peço endoscopia com prioridade",
+       "retorno": "Isso. Quem pediu o exame foi a mudança, não os dez anos.",
+       "certa": true
+      }
+     ],
+     "explica": "**Alarme na dor de estômago:** perda de peso, sangramento, anemia, dificuldade para engolir, vômitos que não param. Com um deles, a endoscopia não espera.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "Dez anos de rótulo, dois meses de doença nova",
+     "desfecho": "A endoscopia mostrou um tumor pequeno no estômago, ainda em fase de operar. Na ficha antiga estava escrito “gastrite”, e bastava renovar. O que salvou tempo foi uma pergunta: o que mudou?",
+     "linhas": [
+      "**Queixa principal:** um sintoma e o tempo dele. Nunca um diagnóstico.",
+      "**História:** do começo até hoje, com as datas presas a acontecimentos.",
+      "**Doença antiga que piorou:** como era antes, o que mudou e quando."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Queixa principal:** um sintoma e o tempo dele, sem diagnóstico.",
+     "**História:** sintoma-guia, em ordem, do começo até hoje.",
+     "**Mudou de jeito?** Trate como sintoma novo e ponha a data."
+    ],
+    "imagem": "queixa-principal-e-hda-1",
+    "gavetas": [
+     {
+      "titulo": "A queixa principal",
+      "resumo": "O que escrever e o que não escrever",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Com o tempo junto:** “dor de cabeça há 1 dia”.",
+       "**Sem diagnóstico:** nada de “enxaqueca há 1 dia”.",
+       "**Uma só.** Se forem várias, pergunte qual mais incomoda.",
+       "**Sem sintoma também vale:** encaminhamento, exame alterado, vontade de parar de fumar."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Duas peças que se encaixam",
+       "conceito:Como obter, o que registrar",
+       "tabela:Queixa principal: o que escrever e o que não escrever"
+      ]
+     },
+     {
+      "titulo": "Como montar a história",
+      "resumo": "Os passos da HDA",
+      "nivel": "essencial",
+      "passos": [
+       "Deixe contar, sem perguntas.",
+       "Escolha o **sintoma-guia**: o mais antigo, o que mais pesa ou a própria queixa.",
+       "Ache o começo e prenda a data a um acontecimento.",
+       "Descreva o sintoma por inteiro, item por item.",
+       "Pergunte o que mudou, quando e em que sentido.",
+       "Encaixe as outras queixas, os exames e os tratamentos na linha do tempo.",
+       "Termine em **hoje**: como está e o que deixou de fazer.",
+       "Leia o resumo para ele corrigir."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "manobra:Construção da história da doença atual",
+       "checklist:Queixa principal e HDA em 10 passos",
+       "perola:1",
+       "ilustracao:queixa-principal-e-hda-1"
+      ]
+     },
+     {
+      "titulo": "Qualquer sintoma",
+      "resumo": "Os seis itens do esquema",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Começo:** quando, de repente ou aos poucos, com que gatilho.",
+       "**Como é:** lugar, duração, intensidade, frequência, tipo.",
+       "**O que melhora e o que piora.**",
+       "**O que vem junto.**",
+       "**Como evoluiu.**",
+       "**Como está hoje.** É o mais esquecido."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O esquema geral, válido para qualquer sintoma",
+       "tabela:Esquema para análise de um sintoma"
+      ]
+     },
+     {
+      "titulo": "Quando é dor",
+      "resumo": "Lugar, irradiação, ritmo e o que a muda",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Aponte com um dedo.** “Dor na vesícula” não é um lugar.",
+       "**Irradiada:** segue um nervo. **Referida:** dói longe da doença.",
+       "**Tipo:** pontada, queimação, aperto, cólica, latejante.",
+       "**Regra:** piora quando o órgão trabalha.",
+       "**Exceção:** úlcera do duodeno. Dói, come, passa."
+      ],
+      "imagem": "fig-02-1",
+      "sons": [],
+      "blocos": [
+       "conceito:O conjunto completo, quando o sintoma é dor",
+       "ilustracao:fig-02-1",
+       "pense:1"
+      ]
+     },
+     {
+      "titulo": "Quanto dói",
+      "resumo": "Escala no lugar do adjetivo",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Zero a dez:** zero é sem dor, dez é a pior dor possível.",
+       "**Rostos:** para crianças, idosos e quem se perde com números.",
+       "**O que deixou de fazer?** Sono, trabalho, casa, sexo, lazer.",
+       "Escreva sempre **qual escala** você usou."
+      ],
+      "sons": [],
+      "blocos": [
+       "entendimento:Intensidade: o adjetivo não basta",
+       "perola:2"
+      ]
+     },
+     {
+      "titulo": "Desde quando",
+      "resumo": "Datas, acontecimentos e sintoma-guia",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "“Já sentia isso quando se mudou?” vale mais do que “há quanto tempo?”.",
+       "Casamento, gravidez, mudança, acidente, festa de fim de ano.",
+       "Sem data exata, escreva a **época provável**.",
+       "**Sintoma-guia:** a mesma doença pode ter guias diferentes em cada pessoa."
+      ],
+      "sons": [],
+      "blocos": [
+       "entendimento:Por que ancorar datas em eventos",
+       "conceito:A espinha dorsal da narrativa"
+      ]
+     },
+     {
+      "titulo": "Doença antiga que piorou",
+      "resumo": "Duas histórias em uma",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Como era antes:** frequência, força, o que aliviava.",
+       "**O que mudou, e quando.** É a data que importa.",
+       "**Dor de úlcera** que fica súbita e toma a barriga: perfuração.",
+       "**Dor de vesícula** que vira faixa, com vômitos: pancreatite."
+      ],
+      "imagem": "fig-02-2",
+      "sons": [],
+      "blocos": [
+       "conceito:O paciente crônico que agudizou",
+       "ilustracao:fig-02-2",
+       "conceito:Quando o sintoma muda de caráter"
+      ]
+     },
+     {
+      "titulo": "O que costuma enganar",
+      "resumo": "Cinco erros que arruínam a história",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Escrever o diagnóstico** no lugar do sintoma.",
+       "**Descrever pela metade:** só o lugar e o tempo.",
+       "**“Dor forte”**, sem escala.",
+       "**Escrever fora de ordem.**",
+       "**Esquecer o presente.**"
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Cinco erros que arruínam uma boa história",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "Aguda ou crônica?",
+      "resumo": "Onde fica a fronteira",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Aguda:** em geral, menos de 1 mês. Há quem estenda a 3.",
+       "**Crônica:** na prática, mais de 3 meses.",
+       "**Ritmo:** muda ao longo do dia. **Períodos:** semanas ruins, meses bons."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Aguda e crônica, onde fica a fronteira"
+      ]
+     },
+     {
+      "titulo": "Várias queixas juntas",
+      "resumo": "Uma por vez, e qual veio primeiro",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "Descreva **cada uma por inteiro**, como se fosse a única.",
+       "Pergunte: **qual apareceu primeiro?**",
+       "Só depois decida se é uma doença ou mais de uma."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Sintomas múltiplos e concomitantes"
       ]
      },
      {

@@ -2,6 +2,7 @@ import { act, fireEvent, render, waitFor } from '@testing-library/react-native';
 import { router } from 'expo-router';
 import conteudo from '../../assets/generated/content.json';
 import { TelaAula } from '../aulas/Aula';
+import { partesDaFala } from '../aulas/Conversa';
 import { chaveDaAula, lerEstado } from '../aulas/estado';
 import { aulaSchema, ehPassoDeResposta, type Aula, type Passo } from '../content/aulaSchema';
 import { MemoryProgressStore } from '../progress/memoryStore';
@@ -35,8 +36,12 @@ const PULSO = achar('frequencia-cardiaca-e-pulso');
 const TEMPERATURA = achar('temperatura-e-frequencia-respiratoria');
 const PELE = achar('pele-mucosas-e-faneros');
 const ECTOSCOPIA = achar('ectoscopia');
+const ENTREVISTA = achar('a-entrevista-clinica');
+const INTERROGATORIO = achar('interrogatorio-sintomatologico');
 
-const rotuloDoPonto = { percutir: 'Percutir', sentir: 'Sentir', auscultar: 'Auscultar', apertar: 'Apertar', tocar: 'Testar', olhar: 'Olhar' };
+const rotuloDoPonto = { percutir: 'Percutir', sentir: 'Sentir', auscultar: 'Auscultar', apertar: 'Apertar', tocar: 'Testar', olhar: 'Olhar', perguntar: 'Perguntar' };
+// O botão da fala é lido sem os parênteses do gesto.
+const falada = (texto: string) => partesDaFala(texto).map((p) => p.texto).join(' ');
 
 async function abrir(aula: Aula, opcoes: { store?: MemoryProgressStore; rever?: boolean } = {}) {
   const store = opcoes.store ?? new MemoryProgressStore();
@@ -72,6 +77,12 @@ async function vencer(tela: Tela, p: Passo, errar = false) {
     const caminho = [...p.pontos.filter((x) => x !== certo).slice(0, Math.max(1, p.minimo - 1)), certo];
     for (const x of caminho) await fireEvent.press(tela.getByLabelText(`${rotuloDoPonto[p.gesto]}: ${x.nome}`));
     await fireEvent.press(tela.getByText(p.botao));
+  } else if (p.tipo === 'conversa') {
+    if (errar) await fireEvent.press(tela.getByLabelText(falada(p.turnos[0].opcoes.find((o) => !o.certa)!.voce)));
+    for (const t of p.turnos) await fireEvent.press(tela.getByLabelText(falada(t.opcoes.find((o) => o.certa)!.voce)));
+  } else if (p.tipo === 'escuta') {
+    await fireEvent.press(tela.getByText(`Ouvir ${p.paciente}`));
+    await fireEvent.press(tela.getByText('Interromper e perguntar'));
   } else if (p.tipo === 'procura') {
     await fireEvent.press(tela.getByText('Mostrar onde bate'));
   } else if (p.tipo === 'simula') {
@@ -312,6 +323,73 @@ test('medir a pressão: insuflar pouco não responde, e a medida marcada depois 
   expect(tela.getByText('Continuar')).toBeTruthy();
 });
 
+test('conversa: a fala ruim mostra o que o paciente responde e volta; a certa segue, com o nome da técnica', async () => {
+  const { tela, store, p, i } = await abrirEm(ENTREVISTA, 'conversa', (x) => x.turnos.length === 3 && Boolean(x.abre));
+  const [primeiro, segundo] = p.turnos;
+  const ruim = primeiro.opcoes.find((o) => !o.certa)!;
+  const boa = primeiro.opcoes.find((o) => o.certa)!;
+  expect(tela.getByLabelText(`${p.paciente}: ${falada(p.abre!)}`)).toBeTruthy();
+  expect(tela.getByText('Escolha o que dizer')).toBeTruthy();
+
+  await fireEvent.press(tela.getByLabelText(falada(ruim.voce)));
+  expect(tela.getByLabelText(`${p.paciente}: ${falada(ruim.paciente)}`)).toBeTruthy();
+  expect(tela.getByText('Volte uma fala')).toBeTruthy();
+  expect(tela.getByLabelText(`${falada(ruim.voce)} Você já tentou esta.`)).toBeTruthy();
+  // Ainda no mesmo turno: a fala seguinte não apareceu.
+  expect(tela.queryByLabelText(falada(segundo.opcoes[0].voce))).toBeNull();
+
+  await fireEvent.press(tela.getByLabelText(falada(boa.voce)));
+  expect(tela.getByLabelText(`${p.paciente}: ${falada(boa.paciente)}`)).toBeTruthy();
+  expect(tela.queryByText('Volte uma fala')).toBeNull();
+  expect(tela.getByLabelText(falada(segundo.opcoes[0].voce))).toBeTruthy();
+
+  for (const t of p.turnos.slice(1)) await fireEvent.press(tela.getByLabelText(falada(t.opcoes.find((o) => o.certa)!.voce)));
+  expect(tela.getByText('A conversa chegou lá.')).toBeTruthy();
+  expect(tela.getByText('Continuar')).toBeTruthy();
+  await waitFor(async () => expect((await estadoGuardado(store, ENTREVISTA)).erros).toEqual([i]));
+});
+
+test('conversa: "Mostrar o que dizer" leva adiante, e acertar tudo não deixa erro guardado', async () => {
+  const { tela, p } = await abrirEm(ENTREVISTA, 'conversa');
+  await fireEvent.press(tela.getByLabelText(falada(p.turnos[0].opcoes.find((o) => !o.certa)!.voce)));
+  await fireEvent.press(tela.getByText('Mostrar o que dizer'));
+  expect(tela.getByText('A conversa chegou lá.')).toBeTruthy();
+
+  const outra = await abrirEm(INTERROGATORIO, 'conversa');
+  await vencer(outra.tela, outra.p);
+  expect(outra.tela.getByText('Boa conversa, de primeira.')).toBeTruthy();
+  expect((await estadoGuardado(outra.store, INTERROGATORIO)).erros).toEqual([]);
+});
+
+test('escuta: quem interrompe cedo descobre a frase que perdeu; quem espera ouve até o fim', async () => {
+  const { tela, p } = await abrirEm(ENTREVISTA, 'escuta');
+  const chave = p.falas.find((f) => f.chave)!;
+  const diz = (f: { texto: string }) => tela.queryByLabelText(`${p.paciente}: ${falada(f.texto)}`);
+  expect(tela.getByText('Ouça primeiro')).toBeTruthy();
+  jest.useFakeTimers();
+  try {
+    await fireEvent.press(tela.getByText(`Ouvir ${p.paciente}`));
+    await act(async () => { jest.advanceTimersByTime(10_400); });
+    expect(diz(p.falas[0])).toBeTruthy();
+    expect(diz(chave)).toBeNull();
+    await fireEvent.press(tela.getByText('Interromper e perguntar'));
+    expect(tela.getByText('Você interrompeu aos 10 segundos.')).toBeTruthy();
+    expect(tela.getByText(p.interrompeu.replace(/\*\*/g, ''))).toBeTruthy();
+    expect(tela.getByText(chave.texto)).toBeTruthy();
+    expect(tela.getByLabelText(`${p.media!.nome}: ${p.media!.segundos} segundos`)).toBeTruthy();
+    expect(tela.getByText('Continuar')).toBeTruthy();
+
+    await fireEvent.press(tela.getByText('Ouvir de novo'));
+    await act(async () => { jest.advanceTimersByTime(chave.aos * 1000 + 400); });
+    expect(diz(chave)).toBeTruthy();
+    await act(async () => { jest.advanceTimersByTime((p.segundos - chave.aos) * 1000 + 400); });
+    expect(tela.getByText('Você ouviu até o fim.')).toBeTruthy();
+    expect(tela.getByText(p.esperou.replace(/\*\*/g, ''))).toBeTruthy();
+  } finally {
+    jest.useRealTimers();
+  }
+});
+
 test('retoma do passo guardado, e voltar não prende quem já respondeu', async () => {
   const store = new MemoryProgressStore();
   await store.definirPreferencia(chaveDaAula(PRECORDIO.topicoId), '4|0|');
@@ -345,6 +423,8 @@ test.each(aulas.map((a) => [a.topicoId.split('/').pop()!, a] as const))('%s vai 
     const errar: boolean = !errou && p.tipo === 'pergunta';
     await vencer(tela, p, errar);
     errou = errou || errar;
+    // O asterisco do negrito nunca chega à tela.
+    expect(tela.queryAllByText(/\*\*/)).toHaveLength(0);
     await fireEvent.press(tela.getByText('Continuar'));
   }
   const fim = aula.passos[aula.passos.length - 1];
