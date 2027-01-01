@@ -61,6 +61,18 @@ export interface Febre {
   descricao: string;
 }
 
+/** Ruídos da barriga: cada surto é um ronco (começo e duração em segundos, e a força). */
+export interface Ruidos {
+  tipo: 'ruidos';
+  segundos: number;
+  surtos: readonly (readonly [inicio: number, duracao: number, forca: number])[];
+  /** O surto cresce até o fim, como a corredeira que empurra o obstáculo. */
+  cresce?: boolean;
+  /** Pingos agudos, em segundos. */
+  pingos?: readonly number[];
+  descricao: string;
+}
+
 /** Ondas em intervalos iguais, repetindo as forças dadas. */
 function regular(segundos: number, porMinuto: number, forcas: readonly number[] = [0.75]): [number, number][] {
   const passo = 60 / porMinuto / segundos;
@@ -145,7 +157,12 @@ export const TRACADOS = {
   'febre-continua': { tipo: 'febre', dias: 4, graus: [37.2, 38.6, 39.3, 39.7, 39.2, 39.0, 39.5, 39.8, 39.3, 39.1, 39.6, 39.7, 39.2, 39.0, 39.4, 39.8, 39.3], descricao: 'sempre alta, varia menos de um grau por dia' },
   'febre-remitente': { tipo: 'febre', dias: 4, graus: [37.9, 38.6, 39.6, 39.0, 37.8, 38.4, 39.8, 39.1, 37.9, 38.5, 39.5, 39.0, 37.7, 38.6, 39.9, 39.0, 37.9], descricao: 'sobe e desce mais de um grau por dia, sem chegar ao normal' },
   'febre-intermitente': { tipo: 'febre', dias: 4, graus: [36.5, 37.0, 39.4, 38.2, 36.6, 36.8, 39.7, 38.0, 36.5, 36.9, 39.5, 38.3, 36.6, 36.9, 39.6, 38.1, 36.5], descricao: 'picos altos, e a temperatura volta ao normal entre eles' },
-} as const satisfies Record<string, Nota | Folego | Pulso | Respiracao | Febre>;
+
+  // Os tempos são os de scripts/gerar-sons.py: o desenho acompanha o som.
+  'ruidos-normais': { tipo: 'ruidos', segundos: 11, surtos: [[0.15, 0.85, 0.75], [6, 1.15, 0.65]], descricao: 'dois roncos curtos, com uns cinco segundos de silêncio entre eles' },
+  'ruidos-metalicos': { tipo: 'ruidos', segundos: 9, surtos: [[0.3, 3.6, 0.8]], cresce: true, pingos: [2.9, 3.45, 4.05, 4.32, 5, 5.75, 6.05, 7.2], descricao: 'uma corredeira que cresce e termina em pingos agudos' },
+  'ruidos-ausentes': { tipo: 'ruidos', segundos: 11, surtos: [], descricao: 'uma linha reta: nenhum ruído' },
+} as const satisfies Record<string, Nota | Folego | Pulso | Respiracao | Febre | Ruidos>;
 
 export type NomeDoTracado = keyof typeof TRACADOS;
 export const NOMES_DOS_TRACADOS = Object.keys(TRACADOS) as [NomeDoTracado, ...NomeDoTracado[]];
@@ -171,6 +188,8 @@ export const TRACADO_DO_SOM: Partial<Record<string, NomeDoTracado>> = {
   roncos: 'folego-ronco',
   estridor: 'folego-estridor',
   'atrito-pleural': 'folego-atrito',
+  'ruidos-normais': 'ruidos-normais',
+  'ruidos-metalicos': 'ruidos-metalicos',
 };
 
 /** Pontos da vibração, em frações da largura e da meia altura. */

@@ -1,10 +1,13 @@
 import { act, fireEvent, render, waitFor } from '@testing-library/react-native';
 import { router } from 'expo-router';
+import { AccessibilityInfo } from 'react-native';
 import conteudo from '../../assets/generated/content.json';
 import { TelaAula } from '../aulas/Aula';
+import { tempoPorExtenso } from '../aulas/AuscultaLonga';
 import { partesDaFala } from '../aulas/Conversa';
 import { chaveDaAula, lerEstado } from '../aulas/estado';
 import { aulaSchema, ehPassoDeResposta, type Aula, type Passo } from '../content/aulaSchema';
+import { _resetReducedMotionCacheParaTeste } from '../design/useReducedMotion';
 import { MemoryProgressStore } from '../progress/memoryStore';
 import { __mockPlayer } from '../testes/expo-audio-mock';
 import { Provedores } from '../testes/provedores';
@@ -38,6 +41,8 @@ const PELE = achar('pele-mucosas-e-faneros');
 const ECTOSCOPIA = achar('ectoscopia');
 const ENTREVISTA = achar('a-entrevista-clinica');
 const INTERROGATORIO = achar('interrogatorio-sintomatologico');
+const INSPECAO_DO_ABDOME = achar('inspecao-e-ausculta-do-abdome');
+const PALPACAO_DO_ABDOME = achar('palpacao-do-abdome');
 
 const rotuloDoPonto = { percutir: 'Percutir', sentir: 'Sentir', auscultar: 'Auscultar', apertar: 'Apertar', tocar: 'Testar', olhar: 'Olhar', perguntar: 'Perguntar' };
 // O botão da fala é lido sem os parênteses do gesto.
@@ -81,8 +86,8 @@ async function vencer(tela: Tela, p: Passo, errar = false) {
     if (errar) await fireEvent.press(tela.getByLabelText(falada(p.turnos[0].opcoes.find((o) => !o.certa)!.voce)));
     for (const t of p.turnos) await fireEvent.press(tela.getByLabelText(falada(t.opcoes.find((o) => o.certa)!.voce)));
   } else if (p.tipo === 'escuta') {
-    await fireEvent.press(tela.getByText(`Ouvir ${p.paciente}`));
-    await fireEvent.press(tela.getByText('Interromper e perguntar'));
+    await fireEvent.press(tela.getByText(p.ausculta?.comecar ?? `Ouvir ${p.paciente}`));
+    await fireEvent.press(tela.getByText(p.ausculta?.antes ?? 'Interromper e perguntar'));
   } else if (p.tipo === 'procura') {
     await fireEvent.press(tela.getByText('Mostrar onde bate'));
   } else if (p.tipo === 'simula') {
@@ -307,14 +312,22 @@ test('medir a pressão: insuflar pouco não responde, e a medida marcada depois 
   jest.useFakeTimers();
   try {
     const mmHg = () => Number(/em (\d+) mil/.exec(tela.getByLabelText(/^Manômetro em/).props.accessibilityLabel)![1]);
+    // Longe do alvo o tempo anda em passos largos; perto dele, em passos curtos.
+    const descerAte = async (alvo: number) => {
+      for (let k = 0; k < 600; k++) {
+        const falta = mmHg() - alvo;
+        if (falta <= 0) return;
+        await act(async () => { jest.advanceTimersByTime(falta > 8 ? 500 : 100); });
+      }
+    };
     await fireEvent(tela.getByText('Segure para insuflar'), 'pressIn');
     for (let k = 0; k < 80 && mmHg() < p.sistolica + 25; k++) await act(async () => { jest.advanceTimersByTime(100); });
     await fireEvent(tela.getByText(/insuflar$/), 'pressOut');
     expect(mmHg()).toBeGreaterThan(p.sistolica);
     await fireEvent.press(tela.getByText('Soltar o ar devagar'));
-    for (let k = 0; k < 400 && mmHg() > p.sistolica - 2; k++) await act(async () => { jest.advanceTimersByTime(100); });
+    await descerAte(p.sistolica - 2);
     await fireEvent.press(tela.getByText('Ouvi o primeiro som'));
-    for (let k = 0; k < 600 && mmHg() > p.diastolica - 1; k++) await act(async () => { jest.advanceTimersByTime(100); });
+    await descerAte(p.diastolica - 1);
     await fireEvent.press(tela.getByText(/Agora: o som sumiu/));
   } finally {
     jest.useRealTimers();
@@ -387,6 +400,77 @@ test('escuta: quem interrompe cedo descobre a frase que perdeu; quem espera ouve
     expect(tela.getByText(p.esperou.replace(/\*\*/g, ''))).toBeTruthy();
   } finally {
     jest.useRealTimers();
+  }
+});
+
+test('escuta longa no estetoscópio: desistir cedo mostra o ruído que faltou; esperar traz o som', async () => {
+  const { tela, p } = await abrirEm(INSPECAO_DO_ABDOME, 'escuta');
+  const a = p.ausculta!;
+  const chave = p.falas.find((f) => f.chave)!;
+  const limpo = (texto: string) => texto.replace(/\*\*/g, '');
+  (__mockPlayer.seekTo as jest.Mock).mockClear();
+  jest.useFakeTimers();
+  try {
+    await fireEvent.press(tela.getByText(a.comecar));
+    await act(async () => { jest.advanceTimersByTime(6_400); });
+    expect(tela.getByText(tempoPorExtenso(6 * a.fator))).toBeTruthy();
+    expect(tela.queryByText(a.depois)).toBeNull();
+    await fireEvent.press(tela.getByText(a.antes));
+    expect(tela.getByText(`${a.desistiu} ${tempoPorExtenso(6 * a.fator)}.`)).toBeTruthy();
+    expect(tela.getByText(limpo(p.interrompeu))).toBeTruthy();
+    expect(tela.getByText('Continuar')).toBeTruthy();
+
+    await fireEvent.press(tela.getByText('Escutar de novo'));
+    (__mockPlayer.seekTo as jest.Mock).mockClear();
+    await act(async () => { jest.advanceTimersByTime(chave.aos * 1000 + 400); });
+    // O ruído chegou: toca do começo, e o botão muda.
+    expect(__mockPlayer.seekTo).toHaveBeenCalledWith(0);
+    expect(tela.queryByText(a.antes)).toBeNull();
+    await fireEvent.press(tela.getByText(a.depois));
+    expect(tela.getByText(`${a.chave} veio com ${tempoPorExtenso(chave.aos * a.fator)}.`)).toBeTruthy();
+    expect(tela.getByText(limpo(p.esperou))).toBeTruthy();
+  } finally {
+    jest.useRealTimers();
+  }
+});
+
+test('figura em movimento: quem pediu menos movimento a vê parada, e o aluno liga e desliga', async () => {
+  const pediuMenos = jest.spyOn(AccessibilityInfo, 'isReduceMotionEnabled').mockResolvedValue(true);
+  _resetReducedMotionCacheParaTeste();
+  const { tela, p } = await abrirEm(PALPACAO_DO_ABDOME, 'pergunta', (x) => Boolean(x.filme));
+  const { ms, quadros } = p.filme!;
+  // Os quadros ficam por cima da figura; só o da vez é opaco.
+  const acesos = () => {
+    const opacidades: number[] = [];
+    const andar = (no: unknown): void => {
+      if (Array.isArray(no)) return no.forEach(andar);
+      if (!no || typeof no !== 'object') return;
+      const { type, props, children } = no as { type?: string; props?: { style?: unknown }; children?: unknown };
+      const estilo = Object.assign({}, ...[props?.style].flat(4).filter(Boolean)) as { opacity?: number };
+      if (type?.includes('ExpoImage') && estilo.opacity !== undefined) opacidades.push(estilo.opacity);
+      andar(children);
+    };
+    andar(tela.toJSON());
+    expect(opacidades).toHaveLength(quadros.length);
+    return opacidades.flatMap((o, i) => (o === 1 ? [i] : []));
+  };
+  jest.useFakeTimers();
+  try {
+    await act(async () => { jest.advanceTimersByTime(3000); });
+    expect(acesos()).toEqual([]);
+    await fireEvent.press(tela.getByText('Ver o movimento'));
+    await act(async () => { jest.advanceTimersByTime(ms + 20); });
+    expect(acesos()).toEqual([0]);
+    await act(async () => { jest.advanceTimersByTime(ms); });
+    expect(acesos()).toEqual([1]);
+    await fireEvent.press(tela.getByText('Parar o movimento'));
+    await act(async () => { jest.advanceTimersByTime(3000); });
+    expect(acesos()).toEqual([1]);
+  } finally {
+    jest.useRealTimers();
+    // No jest-expo esta função já é um mock: restaurar deixaria os outros testes sem resposta.
+    pediuMenos.mockResolvedValue(false);
+    _resetReducedMotionCacheParaTeste();
   }
 });
 

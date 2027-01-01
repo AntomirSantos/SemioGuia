@@ -10,6 +10,8 @@ from PIL import Image, ImageDraw
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(AQUI)
+sys.path.insert(0, AQUI)
+from movimento import MOVIMENTOS  # noqa: E402
 spec = importlib.util.spec_from_file_location('para_o_app', AQUI + '/para-o-app.py')
 app = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(app)
@@ -157,6 +159,38 @@ FIGURAS = {
     'dorme-recostada': ('fig-02-2', 2, 'A mulher dorme recostada em três travesseiros'),
     'corpo-orgaos': ('fig-03-1', 0, 'Corpo de frente, da cabeça às coxas, com o cérebro, a tireoide, os pulmões, o coração, os órgãos do abdome, a bexiga, os ossos de um lado e os músculos do outro'),
     'sacola-de-remedios': ('fig-04-1', 0, 'Sobre a mesa, uma sacola, três caixas de remédio, duas cartelas usadas pela metade, um conta-gotas, um colírio, uma bombinha e folhas para chá'),
+    # Abdome
+    'barriga-visceras': ('inspecao-e-ausculta-do-abdome-1', 0, 'Abdome de frente com os órgãos à vista: fígado e vesícula sob as costelas direitas, estômago no meio, intestinos no centro e bexiga embaixo'),
+    'barriga-globosa': ('fig-24-2', 1, 'Pessoa deitada de costas, de perfil: a barriga cresce toda para a frente'),
+    'barriga-escavada': ('fig-24-2', 2, 'Pessoa deitada de costas, de perfil: a barriga afunda abaixo das costelas'),
+    'barriga-batraquio': ('fig-24-2', 3, 'Homem deitado, visto de cima: a barriga escorre para os dois lados e achata no meio'),
+    'barriga-avental': ('fig-24-2', 4, 'Pessoa em pé, de perfil: a parte de baixo da barriga pende sobre a coxa'),
+    **{f'onda-{k + 1}': ('fig-24-2', 1, 'Barriga crescida, vista de lado, com pequenas ondas que andam pela parede') for k in range(8)},
+    'mancha-flanco': ('fig-24-3', 1, 'Tronco virado de lado com uma mancha roxa no flanco'),
+    'corte-deitado': ('fig-25-2', 1, 'Barriga cortada, com a pessoa de costas: as alças com ar boiam no alto e o líquido ocupa os dois lados e o fundo'),
+    'corte-de-lado': ('fig-25-2', 3, 'A mesma barriga cortada, com a pessoa de lado: as alças com ar foram para o lado de cima e o líquido desceu todo'),
+    'deitado-costas': ('fig-25-2', 0, 'Homem de óculos deitado de costas, com a barriga grande e os braços finos'),
+    'deitado-lado': ('fig-25-2', 2, 'Homem de óculos deitado de lado, com a barriga virada para a frente'),
+    'piparote': ('fig-25-3', 0, 'Três mãos na barriga: uma dá um peteleco no flanco direito, outra aperta a linha do meio com a borda, a terceira espera espalmada no flanco esquerdo'),
+    'traube-livre': ('fig-25-4', 0, 'Tronco de frente com fígado, estômago e baço normal, escondido atrás das costelas: a bolha de ar do estômago está livre'),
+    'traube-baco': ('fig-25-4', 1, 'O mesmo tronco com o baço muito aumentado, que desce para a frente e cobre a bolha de ar do estômago'),
+    'figado-costelas': ('percussao-do-abdome-1', 0, 'Lado direito do tronco com o fígado atrás das costelas, os pulmões acima e o estômago ao lado'),
+    'mao-na-fossa': ('palpacao-do-abdome-1', 0, 'Abdome de frente com o fígado sob as costelas direitas e a mão do examinador bem embaixo, sobre a bacia direita'),
+    'baco-de-lado': ('fig-26-2', 0, 'Homem deitado sobre o lado direito, com a coxa de cima dobrada, o braço sobre a cabeça e o baço desenhado sob as costelas esquerdas'),
+    'baco-maos': ('fig-26-2', 1, 'De perto: uma mão empurra as costelas esquerdas e a outra espera embaixo delas, onde o baço chega'),
+    **{f'aorta-{k + 1}': ('fig-26-4', 0, 'Barriga cortada, com uma mão de cada lado da aorta dilatada: a cada batida ela incha e as mãos se afastam') for k in range(3)},
+    **{f'massa-{k + 1}': ('fig-26-4', 1, 'Barriga cortada, com uma mão de cada lado de uma massa apoiada na aorta: a cada batida as duas mãos sobem juntas') for k in range(3)},
+    'vesicula-cheia': ('fig-26-5', 0, 'Fígado, vesícula esticada, ductos da bile dilatados e um tumor na cabeça do pâncreas, que fecha a saída'),
+    'barriga-sinais': ('abdome-agudo-e-sinais-peritoneais-1', 0, 'Abdome de frente com fígado, vesícula, cólon e, embaixo à direita, o apêndice inflamado'),
+    'mao-afunda': ('fig-27-1', 0, 'Parede da barriga cortada: a mão afunda devagar e empurra a alça inflamada'),
+    'mao-encosta': ('fig-27-1', 0, 'Parede da barriga cortada: a mão só encosta na pele, e a alça inflamada está logo embaixo'),
+    'mao-meio': ('fig-27-1', 0, 'A mão começa a afundar devagar na parede da barriga'),
+    'mao-solta': ('fig-27-1', 1, 'A mesma parede: a mão saiu de uma vez e a parede voltou de repente'),
+    'psoas': ('fig-27-3', 0, 'Homem deitado sobre o lado esquerdo: o examinador puxa a coxa direita para trás, e o músculo psoas aparece em vermelho'),
+    'obturador': ('fig-27-3', 1, 'Homem deitado de costas, com o quadril e o joelho direitos dobrados: o examinador gira a coxa para dentro'),
+    'murphy': ('fig-27-4', 0, 'Mulher deitada, com careta de dor: o polegar do examinador aperta logo abaixo das costelas direitas, sobre a vesícula'),
+    'murphy-perto': ('fig-27-4', 1, 'De perto: o polegar encosta na vesícula inflamada, na borda do fígado'),
+    'moca-deitada': ('fig-27-4', 0, 'Mulher deitada na maca, parada, de olhos fechados e testa franzida'),
     'heredograma': ('heredograma', None, 'Heredograma de três gerações. Lado do pai: avô com morte súbita aos 49 anos, avó saudável aos 88, pai com infarto aos 52. Lado da mãe: avô morto em acidente aos 60, avó com AVC aos 84, mãe com pressão alta aos 74. O paciente tem 46 anos, uma irmã saudável e um irmão com colesterol alto'),
     'heredograma-coracao': ('heredograma-coracao', None, 'O mesmo heredograma, com o avô paterno e o pai pintados de vermelho: morreram do coração aos 49 e aos 52 anos'),
 }
@@ -199,6 +233,18 @@ AJUSTES = {
     'dor-irradiada': {'corte': (0, 0.38, 1, 1)},
     'dor-referida': {'corte': (0, 0.38, 1, 1)},
     'corpo-orgaos': {'corte': (0, 0, 1, 0.6)},
+    # Quadros de filme: o mesmo desenho, deformado de poucos pixels (livro/movimento.py).
+    **{f'onda-{k + 1}': {'folga': 46, 'mexe': ('onda', k / 8)} for k in range(8)},
+    **{f'aorta-{k + 1}': {'mexe': ('expande', k / 2)} for k in range(3)},
+    **{f'massa-{k + 1}': {'mexe': ('sobe', k / 2)} for k in range(3)},
+    'mao-encosta': {'mexe': ('afunda', 0, 1)},
+    'mao-meio': {'mexe': ('afunda', 0.5, 1)},
+    'moca-deitada': {'corte': (0.05, 0, 0.8, 0.44)},
+    'barriga-globosa': {'corte': (0.1, 0, 0.72, 1)},
+    'barriga-escavada': {'corte': (0.1, 0, 0.72, 1)},
+    'barriga-batraquio': {'corte': (0, 0.16, 1, 0.64)},
+    'barriga-avental': {'corte': (0, 0.2, 1, 0.66)},
+    'mao-na-fossa': {'corte': (0, 0, 1, 0.98)},
 }
 
 
@@ -244,7 +290,7 @@ def agrisalhar(im, caixas):
     return Image.fromarray(a.round().clip(0, 255).astype('uint8'))
 
 
-def quadro(figura, i, corte=None, espelho=False, verde=None, grisalho=None, largura=860):
+def quadro(figura, i, corte=None, espelho=False, verde=None, grisalho=None, mexe=None, folga=0, largura=860):
     s = '' if i is None else open(f'{AQUI}/figuras/{figura}.svg', encoding='utf-8').read()
     abrir = lambda k: Image.open(io.BytesIO(base64.b64decode(re.findall(r'xlink:href="data:image/\w+;base64,([^"]+)"', s)[k]))).convert('RGB')
     if isinstance(i, tuple):
@@ -261,6 +307,16 @@ def quadro(figura, i, corte=None, espelho=False, verde=None, grisalho=None, larg
         im = Image.open(f'{AQUI}/quadros-de-aula/{figura}.webp').convert('RGB')
     else:
         im = abrir(i)
+    if mexe:
+        # Depois do quanto podem vir outros quadros da mesma figura.
+        nome, quanto, *outros = mexe
+        im = MOVIMENTOS[nome](im, quanto, *(abrir(k) for k in outros))
+    if folga:
+        # Papel a mais em cima, para o que se mexe não encostar na borda.
+        alto = Image.new('RGB', (im.width, im.height + folga))
+        alto.paste(im.crop((0, 0, im.width, 2)).resize((im.width, folga)), (0, 0))
+        alto.paste(im, (0, folga))
+        im = alto
     if verde:
         im = esverdear(im, verde)
     if grisalho:

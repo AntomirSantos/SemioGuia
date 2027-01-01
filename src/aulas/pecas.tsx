@@ -14,12 +14,17 @@ import { espaco, fonte, tipo } from '../design/tokens';
 const CORPO = 17;
 
 /** Texto da aula: parágrafos separados por linha em branco e **negrito**. */
+/** "RV 3,2" e "30 s" não se separam na virada da linha. */
+export function semQuebra(texto: string): string {
+  return texto.replace(/\bRV (?=\d)/g, 'RV\u00a0').replace(/(\d) (?=(?:s|min|h|cm|mm|m|mL|L|kg|mg|mmHg|°C)\b)/g, '$1\u00a0');
+}
+
 export function Prosa({ children, cor, tamanho = CORPO }: { children: string; cor?: string; tamanho?: number }) {
   const { paleta, escala } = useTema();
   const corpo = Math.round(tamanho * escala);
   return (
     <View style={{ gap: espaco.s }}>
-      {children
+      {semQuebra(children)
         .trim()
         .split(/\n{2,}/)
         .map((p, i) => (
@@ -136,7 +141,7 @@ export function Retorno({ certo, titulo, children }: { certo: boolean; titulo?: 
       >
         <Text style={{ fontFamily: fonte.corpoForte, fontSize: Math.round(16 * escala), color: certo ? paleta.ok : paleta.tinta }}>
           {/* O título já é negrito: os asteriscos do texto não aparecem. */}
-          {titulo?.replace(/\*\*/g, '') ?? (certo ? 'Isso.' : 'Ainda não')}
+          {titulo ? semQuebra(titulo.replace(/\*\*/g, '')) : certo ? 'Isso.' : 'Ainda não'}
         </Text>
         {children}
       </View>

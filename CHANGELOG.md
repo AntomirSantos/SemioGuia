@@ -3,6 +3,14 @@
 Uma entrada por publicação em gh-pages, a mais recente primeiro.
 Gerado de `src/versao/changelog.ts` por `npm run changelog`: edite lá.
 
+## 1.8.0 (2027-01-01)
+
+- Exame do abdome em aulas: olhar e ouvir, percutir, palpar e a barriga que dói agora, cada uma com um paciente do começo ao fim
+- Figuras que se mexem: a onda que anda pela barriga, a aorta que empurra as duas mãos e a mão que afunda e solta
+- Ouça os ruídos da barriga e descubra quanto tempo de silêncio é preciso para escrever "ausentes"
+- Duas pessoas chegam juntas com dor forte: descubra qual das duas barrigas é a mais grave
+- São 23 aulas agora, todas ainda em revisão pelo autor: conte no fim de cada uma onde ela travou
+
 ## 1.7.0 (2026-12-29)
 
 - Anamnese em aulas: a entrevista, a queixa e a história da doença, a revisão do corpo inteiro, os hábitos e a família

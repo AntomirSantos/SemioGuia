@@ -12,6 +12,7 @@ import { espaco, fonte } from '../design/tokens';
 import { PAPEL } from '../blocos/Ilustracao';
 import { LinhaDoCiclo } from './Ciclo';
 import { Conversa } from './Conversa';
+import { AuscultaLonga } from './AuscultaLonga';
 import { Escuta } from './Escuta';
 import { Examina } from './Examina';
 import { COR_DA_MARCA, DesenhoDaColuna, FiguraAula } from './FiguraAula';
@@ -135,10 +136,13 @@ function OpcoesEmFiguras({ opcoes, certa, tentadas, resolvida, largura, aoEscolh
   const { paleta, escala } = useTema();
   const lado = Math.floor((Math.min(largura, 440) - espaco.m) / 2);
   const corpo = Math.round(15 * escala);
+  const altura = (i: number) => (opcoes[i] ? (lado - 4) / Math.max(0.8, FIGURAS_DE_AULA[opcoes[i].figura!].razao) : 0);
   return (
     <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: espaco.m, alignSelf: 'center', width: lado * 2 + espaco.m }}>
       {opcoes.map((opcao, i) => {
-        const { fonte: arquivo, razao, descricao } = FIGURAS_DE_AULA[opcao.figura!];
+        const { fonte: arquivo, descricao } = FIGURAS_DE_AULA[opcao.figura!];
+        // As duas da mesma fileira têm a mesma altura, a da maior.
+        const par = i % 2 === 0 ? i + 1 : i - 1;
         const letra = String.fromCharCode(65 + i);
         const verde = resolvida && i === certa;
         const errada = tentadas.includes(i) && i !== certa;
@@ -153,7 +157,7 @@ function OpcoesEmFiguras({ opcoes, certa, tentadas, resolvida, largura, aoEscolh
             style={{ width: lado, borderWidth: 2, borderRadius: 14, overflow: 'hidden', borderColor: verde ? paleta.ok : paleta.linha, backgroundColor: verde ? paleta.okFundo : aberta ? paleta.superficie2 : paleta.superficie }}
           >
             <View style={{ backgroundColor: PAPEL, alignItems: 'center' }}>
-              <Image source={arquivo} contentFit="contain" style={{ width: lado - 4, height: (lado - 4) / Math.max(0.8, razao) }} />
+              <Image source={arquivo} contentFit="contain" style={{ width: lado - 4, height: Math.max(altura(i), altura(par)) }} />
             </View>
             <View style={{ minHeight: 44, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6, paddingVertical: 6, paddingHorizontal: espaco.s }}>
               <Text style={{ flexShrink: 1, textAlign: 'center', fontFamily: aberta ? fonte.corpoBold : fonte.corpoForte, fontSize: aberta ? corpo : corpo + 2, lineHeight: Math.round(corpo * 1.3), color: aberta && !verde ? paleta.tinta2 : paleta.tinta }}>
@@ -567,7 +571,7 @@ export function PassoView({ passo, aoResponder, jaVencido, registrarInicio }: Pr
     case 'conversa':
       return <Conversa passo={passo} aoResponder={aoResponder} />;
     case 'escuta':
-      return <Escuta passo={passo} aoResponder={aoResponder} />;
+      return passo.ausculta ? <AuscultaLonga passo={passo} ausculta={passo.ausculta} aoResponder={aoResponder} /> : <Escuta passo={passo} aoResponder={aoResponder} />;
     case 'simula':
       return <Simula passo={passo} aoResponder={aoResponder} jaVencido={jaVencido} registrarInicio={registrarInicio} />;
     case 'fim':

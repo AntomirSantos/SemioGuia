@@ -15,7 +15,8 @@ dois modos:
 | Aparelho respiratório | 4 de 4 |
 | Exame físico geral | 7 de 7 |
 | Anamnese | 4 de 4 |
-| Os outros oito | seguem na leitura por seções |
+| Exame do abdome | 4 de 4 |
+| Os outros sete | seguem na leitura por seções |
 
 Um tópico passa para o novo formato assim que existe um arquivo dele em
 `content/aulas/`.
@@ -29,7 +30,8 @@ Um tópico passa para o novo formato assim que existe um arquivo dele em
 | `assets/aulas/*.webp` | figuras sem nomes escritos, com a marca SemioGuia |
 | `livro/figuras-de-aula.py` | gera as figuras das aulas a partir das pranchas do livro |
 | `livro/desenhos-de-aula.py` | desenha os quadros que o livro não tem sem texto (heredograma), em `livro/quadros-de-aula/` |
-| `src/content/tracados.ts` | os desenhos de linha com nome: nota da percussão, fôlego, pulso, ritmo da respiração e curva da febre |
+| `livro/movimento.py` | deforma um desenho parado em alguns quadros, para a figura que se mexe (onda na barriga, aorta que pulsa, mão que afunda) |
+| `src/content/tracados.ts` | os desenhos de linha com nome: nota da percussão, fôlego, pulso, ritmo da respiração, curva da febre e ruídos da barriga |
 | `src/aulas/` | as telas: capa, passos, ficha |
 
 `npm run build:content` recusa a aula se faltar uma figura, se uma pergunta não
@@ -47,7 +49,7 @@ gavetas**. Assim, nenhum texto revisado some da ficha.
 | `pressao` | medir a pressão: segurar para insuflar, soltar devagar, ouvir e marcar os dois números |
 | `procura` | arrastar o dedo até sentir a batida mais forte |
 | `conversa` | escolher o que dizer, fala por fala, e ver o que o paciente responde |
-| `escuta` | ouvir o paciente contar, com relógio, e interromper quando achar que já basta |
+| `escuta` | ouvir o paciente contar, com relógio, e interromper quando achar que já basta; ou, com `ausculta`, esperar um som no estetoscópio |
 | `simula` | um achado que só aparece com o tempo (a coluna da jugular) |
 | `compara` | alternar entre estados na mesma figura |
 | `mostra` | uma figura e duas frases |
@@ -66,7 +68,9 @@ apertar, testar a sensibilidade, olhar de perto ou perguntar (`gesto`). Com
 - Ponha pelo menos um ponto **diferente e normal** (frêmito mais forte em cima, à
   direita; som broncovesicular entre as escápulas) com `retorno` próprio.
 - Todo som usado aqui precisa de desenho em `TRACADO_DO_SOM`: quem está sem
-  áudio acompanha pelo traçado.
+  áudio acompanha pelo traçado. Som novo pede três coisas: a receita em
+  `scripts/gerar-sons.py`, `python3 scripts/gerar-envelopes.py` e a linha em
+  `src/config/sons.ts`.
 
 ### Os passos `conversa` e `escuta`
 
@@ -79,6 +83,10 @@ São os passos da anamnese: o aluno treina a fala, não só o nome da técnica.
 - Texto entre parênteses é gesto, não fala: "(baixa os olhos) Tem uma coisa."
 - `escuta` tem de 3 a 8 `falas` com o segundo em que saem (`aos`). Uma é a
   `chave`, sempre depois de uma pausa. `interrompeu` e `esperou` são os dois finais.
+- Com `ausculta: { som, x, y, fator, comecar, antes, depois, desistiu, chave }`, a
+  escuta vira o silêncio do estetoscópio: o aluno decide quando anotar "ausentes".
+  O relógio corre `fator` vezes mais depressa (10, se não disser), e **o texto
+  precisa avisar**. A figura é obrigatória, e o som só toca na hora da `chave`.
 
 ### A opção certa não pode se entregar
 
@@ -96,6 +104,10 @@ perguntas, confira a olho antes de fechar a aula.
   enquanto o dedo aperta, entra a segunda figura.
 - `opcoes[].figura`: as opções viram figuras com letra. O `texto` é o nome, que só
   aparece depois da resposta. Ou todas têm figura, ou nenhuma.
+- `filme: { quadros: [aorta-2, aorta-3], ms: 190, vaiEVolta: true }`: a figura se
+  mexe, trocando de quadro (1 a 8 quadros além do primeiro, de 80 a 1500 ms cada).
+  Use só quando o achado **é** o movimento. Embaixo há sempre "Parar o movimento",
+  e quem pediu menos movimento no celular vê a figura parada, com "Ver o movimento".
 - `figuraDepois` no `toque`: a figura troca quando o aluno acerta o lugar.
 - `tracados: [{ curva: febre-remitente }]`: um ou mais desenhos de linha.
 

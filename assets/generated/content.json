@@ -37340,6 +37340,789 @@
  ],
  "aulas": [
   {
+   "topicoId": "abdome/exame-do-abdome/abdome-agudo-e-sinais-peritoneais",
+   "revisao": "pendente",
+   "minutos": 9,
+   "caso": {
+    "titulo": "Duas macas, duas barrigas",
+    "texto": "Duas pessoas chegam juntas, com dor forte na barriga. Bia, 22 anos, não se mexe. Seu Anselmo, 74, não para quieto. Você fica com ela. Um colega fica com ele.",
+    "figura": "moca-deitada"
+   },
+   "passos": [
+    {
+     "tipo": "pergunta",
+     "titulo": "Olhe da porta, antes de tocar",
+     "texto": "A maca de Bia passa pelo degrau, e ela segura a barriga. Seu Anselmo rola de um lado para o outro. Quem tem o **peritônio** inflamado, a pele que forra a barriga por dentro?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Seu Anselmo, que não para",
+       "retorno": "Ele rola porque nenhuma posição alivia. Com o peritônio inflamado, cada volta doeria mais, e ele ficaria quieto.",
+       "certa": false
+      },
+      {
+       "texto": "Bia, que não se mexe",
+       "retorno": "Para ela, cada movimento dói.",
+       "certa": true
+      },
+      {
+       "texto": "Os dois, porque a dor é forte",
+       "retorno": "A força da dor é parecida. O corpo, não. Um deles foge do movimento, e o outro procura por ele.",
+       "certa": false
+      }
+     ],
+     "explica": "Peritônio inflamado é uma **queimadura de sol por dentro**. Tosse, solavanco, batida leve: tudo o que mexe nele dói. Quem não acha posição tem outra dor. **Guarde Seu Anselmo: ele vai voltar.**",
+     "barras": []
+    },
+    {
+     "tipo": "conversa",
+     "titulo": "Agora, a história dela",
+     "paciente": "Bia",
+     "abre": "Não aperta, por favor. Dói muito.",
+     "turnos": [
+      {
+       "opcoes": [
+        {
+         "voce": "Dói aqui embaixo, do lado direito?",
+         "paciente": "Dói.",
+         "retorno": "Você ganhou um lugar e perdeu a história. Falta saber onde a dor **começou**.",
+         "certa": false
+        },
+        {
+         "voce": "Onde começou, e para onde foi?",
+         "paciente": "Ontem era em volta do umbigo. Hoje desceu para cá. E eu nem consigo pensar em comida.",
+         "retorno": "Dor que **começa no meio e desce para a direita**, sem fome: é o roteiro clássico da apendicite.",
+         "certa": true
+        },
+        {
+         "voce": "De zero a dez, quanto dói?",
+         "paciente": "Nove.",
+         "retorno": "O número ajuda a tratar a dor. Mas não diz de onde ela vem.",
+         "certa": false
+        }
+       ]
+      },
+      {
+       "opcoes": [
+        {
+         "voce": "Você não está grávida, está?",
+         "paciente": "Não... acho que não.",
+         "retorno": "A pergunta já veio com a resposta pronta. E um “acho que não” não afasta gravidez.",
+         "certa": false
+        },
+        {
+         "voce": "Nem vou perguntar de gravidez, fique tranquila.",
+         "paciente": "Está bem.",
+         "retorno": "Você quis poupar Bia. Só que gravidez fora do útero, quando rompe, mata e parece apendicite.",
+         "certa": false
+        },
+        {
+         "voce": "Posso pedir um teste de gravidez? Peço sempre.",
+         "paciente": "Pode. Minha menstruação atrasou uns dias.",
+         "retorno": "**Quem pode engravidar faz o teste, sempre.** O dela veio negativo.",
+         "certa": true
+        }
+       ]
+      }
+     ],
+     "explica": "A dor migrou, a fome sumiu, e o teste veio negativo. Agora, a barriga."
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Como provocar o peritônio com pouca dor?",
+     "texto": "Você quer saber se ele está inflamado. Qual é o primeiro teste?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Apertar fundo e soltar de uma vez",
+       "retorno": "É o mais famoso e o que mais dói. Há dois jeitos mais gentis de fazer a mesma pergunta.",
+       "certa": false
+      },
+      {
+       "texto": "Esperar o exame de sangue",
+       "retorno": "Ele ajuda depois. Mas não diz onde está a inflamação, e você pode descobrir isso agora.",
+       "certa": false
+      },
+      {
+       "texto": "Pedir que ela tussa",
+       "retorno": "É o degrau da porta, sem a maca.",
+       "certa": true
+      }
+     ],
+     "explica": "Careta, mão na barriga ou tosse pela metade contam como resposta. Depois, **bata de leve** com o dedo. Aqui você procura **dor**, e não som. Se doer, aumenta um pouco a probabilidade de peritonite (RV 2,4).",
+     "barras": []
+    },
+    {
+     "tipo": "examina",
+     "titulo": "Agora, a sua mão",
+     "texto": "Ela tossiu e fez careta. Comece **longe** do lugar que dói e escute Bia em cada ponto. Onde a parede se defende?",
+     "figura": "cintura",
+     "figuraDepois": "barriga-sinais",
+     "gesto": "apertar",
+     "pontos": [
+      {
+       "nome": "Embaixo, à esquerda",
+       "x": 0.76,
+       "y": 0.8,
+       "resposta": "Parede macia, mas ela faz careta: “Dói do outro lado!”",
+       "certa": false,
+       "retorno": "Você apertou aqui, e doeu lá. Guarde isso, porque tem nome. Só que a parede deste lado continua macia."
+      },
+      {
+       "nome": "Costelas direitas, embaixo",
+       "x": 0.24,
+       "y": 0.4,
+       "resposta": "Parede macia. Ela puxa o ar fundo, sem careta.",
+       "certa": false
+      },
+      {
+       "nome": "Boca do estômago",
+       "x": 0.5,
+       "y": 0.28,
+       "resposta": "Parede macia. “Aí não dói.”",
+       "certa": false
+      },
+      {
+       "nome": "Em volta do umbigo",
+       "x": 0.49,
+       "y": 0.58,
+       "resposta": "Parede macia. “Foi aí que começou.”",
+       "certa": false
+      },
+      {
+       "nome": "Embaixo, à direita",
+       "x": 0.25,
+       "y": 0.8,
+       "resposta": "A parede endurece e não cede, nem com conversa.",
+       "certa": true
+      }
+     ],
+     "minimo": 4,
+     "botao": "A parede se defende aqui",
+     "perto": "Aqui a parede está macia. Continue.",
+     "explica": "Parede dura que **não cede** é defesa. É o sinal que mais pesa, e mesmo assim aumenta só um pouco a probabilidade de peritonite (RV 3,6).\n\nE a esquerda? Apertar ali dói na **direita**: é o **sinal de Rovsing**. Aumenta um pouco a probabilidade de apendicite (RV 2,3).",
+     "depois": [
+      {
+       "forma": "letra",
+       "x": 0.749,
+       "y": 0.771,
+       "texto": "A",
+       "cor": "azul",
+       "rotulo": "Você aperta aqui"
+      },
+      {
+       "forma": "letra",
+       "x": 0.251,
+       "y": 0.771,
+       "texto": "B",
+       "cor": "alerta",
+       "rotulo": "E dói aqui"
+      }
+     ]
+    },
+    {
+     "tipo": "toque",
+     "titulo": "Dê o endereço da dor",
+     "texto": "A linha vai da ponta do osso da bacia ao umbigo. O ponto clássico fica a **um terço** dela, do lado do osso. Toque nele.",
+     "figura": "barriga-sinais",
+     "marcas": [
+      {
+       "forma": "linha",
+       "x1": 0.127,
+       "y1": 0.838,
+       "x2": 0.5,
+       "y2": 0.638,
+       "cor": "azul"
+      },
+      {
+       "forma": "ponto",
+       "x": 0.127,
+       "y": 0.838,
+       "cor": "azul",
+       "rotulo": "Ponta do osso da bacia"
+      },
+      {
+       "forma": "ponto",
+       "x": 0.5,
+       "y": 0.638,
+       "cor": "azul",
+       "rotulo": "Umbigo"
+      }
+     ],
+     "ciclos": [],
+     "tracados": [],
+     "alvo": {
+      "x": 0.251,
+      "y": 0.771,
+      "raio": 0.08
+     },
+     "zonas": [
+      {
+       "x0": 0.34,
+       "y0": 0.6,
+       "x1": 0.54,
+       "y1": 0.77,
+       "texto": "Este terço é o do umbigo. Conte a partir do osso."
+      },
+      {
+       "x0": 0.02,
+       "y0": 0.77,
+       "x1": 0.17,
+       "y1": 0.95,
+       "texto": "Aqui ainda é o osso. Ande um terço da linha, na direção do umbigo."
+      },
+      {
+       "x0": 0.24,
+       "y0": 0.86,
+       "x1": 0.47,
+       "y1": 0.97,
+       "texto": "Você tocou no próprio apêndice, e ele muda de lugar em cada pessoa. O ponto clássico fica em cima da linha."
+      }
+     ],
+     "perto": "Siga a linha e conte um terço, a partir do osso.",
+     "explica": "É o **ponto de McBurney**. Dor máxima ali aumenta um pouco a probabilidade de apendicite (RV 3,4). Mas olhe o desenho: a ponta do apêndice está mais embaixo. **Não doeu no ponto? Procure em volta.**",
+     "depois": [
+      {
+       "forma": "letra",
+       "x": 0.251,
+       "y": 0.771,
+       "texto": "M",
+       "cor": "alerta",
+       "rotulo": "Ponto de McBurney"
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Em que momento dói mais?",
+     "texto": "A mão afunda devagar e depois sai de uma vez. Embaixo dela, a alça inflamada.",
+     "figura": "mao-encosta",
+     "filme": {
+      "quadros": [
+       "mao-meio",
+       "mao-afunda",
+       "mao-solta"
+      ],
+      "ms": 750,
+      "vaiEVolta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Enquanto a mão afunda",
+       "retorno": "Incomoda. Mas, devagar, o peritônio desce junto com a mão e quase não é puxado.",
+       "certa": false
+      },
+      {
+       "texto": "Quando a mão sai de repente",
+       "retorno": "O que dói é a volta.",
+       "certa": true
+      },
+      {
+       "texto": "Enquanto a mão fica parada",
+       "retorno": "Parada, ela não mexe em nada. O peritônio inflamado reclama é do movimento.",
+       "certa": false
+      }
+     ],
+     "explica": "É o **sinal de Blumberg**. Tem mais fama do que força: aumenta um pouco a probabilidade de peritonite (RV 2,0), e machuca. Se a tosse e a batida leve já responderam, **você não precisa dele**.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Por que só o joelho direito fica dobrado?",
+     "texto": "Bia não quer esticar a perna direita. O que ela está poupando?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Um músculo atrás do apêndice",
+       "retorno": "O músculo psoas.",
+       "certa": true
+      },
+      {
+       "texto": "A parede da barriga",
+       "retorno": "Para soltar a parede, ela dobraria as duas pernas. Repare que é só a direita.",
+       "certa": false
+      },
+      {
+       "texto": "A articulação do quadril",
+       "retorno": "Quadril doente também faz isso, e vale examinar. Mas a dor dela começou em volta do umbigo.",
+       "certa": false
+      }
+     ],
+     "explica": "O apêndice inflamado encosta no **psoas**, o músculo que dobra o quadril. Esticar o músculo dói. Para testar, puxe a coxa direita **para trás**. Se doer, aumenta um pouco a probabilidade de apendicite (RV 2,0).",
+     "barras": [],
+     "depois": {
+      "figura": "psoas",
+      "marcas": [],
+      "ciclos": [],
+      "tracados": []
+     }
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Ela pede algo para a dor",
+     "texto": "O cirurgião chega em uma hora. O que você faz?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Espero, para não esconder o exame",
+       "retorno": "Muita gente aprendeu assim. Os estudos mostraram que o remédio não atrapalha o diagnóstico.",
+       "certa": false
+      },
+      {
+       "texto": "Dou o remédio agora",
+       "retorno": "A dor já deu o recado dela.",
+       "certa": true
+      },
+      {
+       "texto": "Dou se o exame de sangue vier normal",
+       "retorno": "Normal ou alterado, a dor é a mesma, e o remédio também. O resultado não muda esta decisão.",
+       "certa": false
+      }
+     ],
+     "explica": "**Trate a dor.** O exame continua valendo depois do remédio, e Bia ainda vai ser examinada outras vezes.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Outro plantão, outra barriga",
+     "texto": "Mulher de 45 anos, dor embaixo das costelas direitas. Seu polegar afunda ali e **fica parado**. Ela puxa o ar fundo. O que torna o sinal positivo?",
+     "figura": "murphy",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Ela diz que o ponto dói",
+       "retorno": "Muita coisa dói naquele canto. Este sinal pede algo que você vê acontecer.",
+       "certa": false
+      },
+      {
+       "texto": "Você sente uma bola lisa",
+       "retorno": "Bola lisa que não dói é o sinal de Courvoisier, da bile entupida. Aqui a vesícula está inflamada.",
+       "certa": false
+      },
+      {
+       "texto": "O ar para no meio do caminho",
+       "retorno": "Ela trava a inspiração.",
+       "certa": true
+      }
+     ],
+     "explica": "O fígado desce e empurra a vesícula inflamada contra o seu dedo. É o **sinal de Murphy**, e ele está no **fôlego**. Aumenta um pouco a probabilidade de colecistite (RV 3,2).",
+     "barras": [],
+     "depois": {
+      "figura": "murphy-perto",
+      "marcas": [],
+      "ciclos": [],
+      "tracados": []
+     }
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "A barriga virou uma tábua",
+     "texto": "Homem de 50 anos. Uma **punhalada** na boca do estômago, de repente, há uma hora. A barriga inteira está dura. Você bate sobre o fígado e ouve isto.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [
+      {
+       "curva": "nota-timpanica",
+       "rotulo": "O som sobre o fígado dele",
+       "fases": true
+      }
+     ],
+     "som": "percussao-timpanica",
+     "opcoes": [
+      {
+       "texto": "Cólica de vesícula",
+       "retorno": "Ela dói muito, mas a barriga não vira uma tábua. E o fígado continuaria surdo.",
+       "certa": false
+      },
+      {
+       "texto": "Estômago ou duodeno furado",
+       "retorno": "Há ar onde não podia haver.",
+       "certa": true
+      },
+      {
+       "texto": "Gastrite forte",
+       "retorno": "Gastrite arde no mesmo lugar. Mas não endurece a barriga inteira nem põe ar na frente do fígado.",
+       "certa": false
+      }
+     ],
+     "explica": "O ar escapou e cobriu o fígado: o surdo virou **tambor**.\n\nÉ cirurgia. **Jejum, acesso na veia, analgésico, antibiótico e cirurgião agora.** Faça também um eletrocardiograma: infarto pode doer na boca do estômago.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Nem sim, nem não",
+     "texto": "Rapaz de 19 anos, dor há cinco horas. Tosse sem careta. Embaixo, à direita, dói só um pouco. E agora?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Examino de novo em algumas horas",
+       "retorno": "A mudança é o melhor sinal.",
+       "certa": true
+      },
+      {
+       "texto": "Alta, porque a tosse não doeu",
+       "retorno": "Cinco horas é cedo. A dor da apendicite pode ainda não ter chegado ao lugar dela.",
+       "certa": false
+      },
+      {
+       "texto": "Cirurgia, para garantir",
+       "retorno": "Operar na dúvida também machuca. Entre a casa e o centro cirúrgico há um caminho do meio.",
+       "certa": false
+      }
+     ],
+     "explica": "O seu exame escolhe um de três destinos. **Casa:** quase nenhuma chance de algo grave. **Centro cirúrgico:** muita chance. **Dúvida:** imagem, e o mesmo exame de novo, com a mesma mão.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "De volta à outra maca",
+     "texto": "O colega resume Seu Anselmo. “Pior dor da vida, há três horas. Fibrilação atrial, parou o anticoagulante há duas semanas. Mas a barriga está **mole**, com ruídos. Devem ser gases.” Você concorda?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Sim: barriga mole tranquiliza",
+       "retorno": "É o engano mais perigoso daqui. A barriga pode estar mole só porque ainda é cedo. E ruídos não afastam nada.",
+       "certa": false
+      },
+      {
+       "texto": "Em parte: espero a barriga endurecer",
+       "retorno": "Quando a parede endurecer, o intestino já terá morrido. O relógio corre contra ele.",
+       "certa": false
+      },
+      {
+       "texto": "Não: a dor é maior que o exame",
+       "retorno": "Essa diferença **é** o achado.",
+       "certa": true
+      }
+     ],
+     "explica": "Sem o anticoagulante, um coágulo saiu do coração e entupiu a artéria do intestino. O intestino está **sem sangue**, e o peritônio ainda não reclamou.",
+     "barras": [],
+     "depois": {
+      "figura": "corpo-orgaos",
+      "marcas": [
+       {
+        "forma": "letra",
+        "x": 0.53,
+        "y": 0.43,
+        "texto": "A",
+        "cor": "alerta",
+        "rotulo": "O coágulo nasce aqui"
+       },
+       {
+        "forma": "letra",
+        "x": 0.49,
+        "y": 0.71,
+        "texto": "B",
+        "cor": "alerta",
+        "rotulo": "E entope a artéria daqui"
+       }
+      ],
+      "ciclos": [],
+      "tracados": []
+     }
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "O que pedir para Seu Anselmo?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Exame de sangue, e decidir depois",
+       "retorno": "No começo, ele pode vir normal. Cada hora de espera custa um pedaço de intestino.",
+       "certa": false
+      },
+      {
+       "texto": "Tomografia das artérias, agora",
+       "retorno": "É a **angiotomografia**.",
+       "certa": true
+      },
+      {
+       "texto": "Ultrassom da barriga",
+       "retorno": "O ar do intestino esconde as artérias dele. Falta um exame que desenhe os vasos.",
+       "certa": false
+      }
+     ],
+     "explica": "Ao mesmo tempo: analgésico, anticoagulante e cirurgia avisada. Afaste os outros que matam, com eletrocardiograma, palpação da aorta e pulsos nas virilhas.\n\nNo prontuário, troque “abdome normal” por “**dor desproporcional ao exame**”. Quem ler vai entender a pressa.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "A barriga mole era a mais grave",
+     "desfecho": "Bia operou o apêndice e foi para casa dois dias depois. Seu Anselmo teve a artéria aberta a tempo, porque alguém desconfiou de uma barriga mole.",
+     "linhas": [
+      "**Mexeu, doeu:** peritônio.",
+      "**Tosse e batida leve** vêm antes de soltar a mão.",
+      "**Dor enorme com barriga mole:** intestino sem sangue, até prova em contrário."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Parado:** peritônio. **Inquieto:** cólica, ou intestino sem sangue.",
+     "**Parede dura que não cede** é o sinal que mais pesa.",
+     "**Na dúvida,** repita o exame em algumas horas. A mudança é o melhor sinal."
+    ],
+    "imagem": "abdome-agudo-e-sinais-peritoneais-1",
+    "gavetas": [
+     {
+      "titulo": "Como examinar a barriga que dói agora",
+      "resumo": "Da porta até as virilhas",
+      "nivel": "essencial",
+      "passos": [
+       "Olhe da porta. Está imóvel? A barriga sobe com a respiração?",
+       "Peça que tussa. Careta ou mão na barriga contam como resposta.",
+       "Ausculte. É para procurar obstrução.",
+       "Bata de leve, atento à dor, e não ao som.",
+       "Palpe longe da dor. Ela fica por último.",
+       "Parede dura? Distraia. Cede ou não cede?",
+       "Procure o que a história sugere: vesícula, apêndice, rim, aorta.",
+       "Olhe as virilhas. Hérnia presa causa dor e obstrução.",
+       "Repita tudo em algumas horas. O que mudou?"
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:A pergunta do abdome agudo",
+       "perola:1",
+       "manobra:Exame do abdome com suspeita de irritação peritoneal",
+       "checklist:Abdome agudo em 10 passos",
+       "perola:2"
+      ]
+     },
+     {
+      "titulo": "Onde a parede endureceu?",
+      "resumo": "O lugar aponta o órgão",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Embaixo, à direita:** apendicite.",
+       "**Embaixo, à esquerda:** diverticulite.",
+       "**Sob as costelas direitas:** colecistite.",
+       "**A barriga inteira, como uma tábua:** víscera furada ou peritonite espalhada."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Duas contrações, duas tradições de nomes"
+      ]
+     },
+     {
+      "titulo": "Barriga em tábua",
+      "resumo": "Víscera furada: é cirurgia",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**História:** punhalada na boca do estômago, que vai para os ombros e piora ao mexer.",
+       "**Exame:** imóvel, respiração curta, barriga dura e tambor sobre o fígado.",
+       "**Agora:** jejum, acesso na veia, analgésico, antibiótico, exames e cirurgião.",
+       "**Eletrocardiograma:** infarto também dói ali."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O quadro clássico da perfuração"
+      ]
+     },
+     {
+      "titulo": "Tosse, batida leve e Blumberg",
+      "resumo": "Do mais gentil ao que mais dói",
+      "nivel": "essencial",
+      "passos": [
+       "Peça que tussa e olhe o rosto.",
+       "Bata de leve em todas as regiões.",
+       "Só se ainda puder mudar a conduta: aperte devagar, avise e solte de uma vez.",
+       "Doeu mais na volta? É o sinal de Blumberg."
+      ],
+      "pontos": [],
+      "imagem": "fig-27-1",
+      "sons": [],
+      "blocos": [
+       "conceito:Percussão dolorosa e teste da tosse",
+       "pense:1",
+       "relampago:1",
+       "sinal:Sinal de Blumberg",
+       "manobra:Manobra da descompressão súbita",
+       "ilustracao:fig-27-1"
+      ]
+     },
+     {
+      "titulo": "Apêndice",
+      "resumo": "Um ponto e três manobras",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**McBurney:** dor máxima a um terço da linha entre a ponta do osso da bacia e o umbigo.",
+       "**Rovsing:** aperte embaixo, à esquerda. Dói à direita.",
+       "**Psoas:** deitado sobre o lado esquerdo, puxe a coxa direita para trás.",
+       "**Obturador:** dobre o quadril e o joelho direitos e gire a coxa para dentro. Nos estudos, não ajudou a decidir."
+      ],
+      "imagem": "fig-27-3",
+      "sons": [],
+      "blocos": [
+       "ilustracao:abdome-agudo-e-sinais-peritoneais-1",
+       "conceito:McBurney, Rovsing, psoas e obturador",
+       "sinal:Sinal de Rovsing",
+       "sinal:Sinal do psoas",
+       "sinal:Sinal do obturador",
+       "manobra:Sinais do psoas e do obturador",
+       "ilustracao:fig-27-3"
+      ]
+     },
+     {
+      "titulo": "Vesícula",
+      "resumo": "Sinal de Murphy: o fôlego para no meio",
+      "nivel": "essencial",
+      "passos": [
+       "Ache o encontro das costelas direitas com a borda externa do músculo reto.",
+       "Afunde o polegar ali, e não afrouxe.",
+       "Peça uma inspiração funda.",
+       "Parou no meio, pela dor? É positivo."
+      ],
+      "pontos": [],
+      "imagem": "fig-27-4",
+      "sons": [],
+      "blocos": [
+       "sinal:Sinal de Murphy",
+       "ilustracao:fig-27-4",
+       "conceito:Como Murphy descreveu, e o que os dados acrescentaram"
+      ]
+     },
+     {
+      "titulo": "Rim",
+      "resumo": "Sinal de Giordano: a batida nas costas",
+      "nivel": "essencial",
+      "passos": [
+       "Paciente sentado, costas à mostra.",
+       "Ache o ângulo entre a última costela e a coluna.",
+       "Bata com a lateral da mão, de leve, e compare os lados.",
+       "Dor forte de um lado só? Pense em infecção ou pedra no rim. Músculo contraído também dói."
+      ],
+      "pontos": [],
+      "imagem": "fig-27-5",
+      "sons": [],
+      "blocos": [
+       "manobra:Punho-percussão lombar (sinal de Giordano)",
+       "sinal:Sinal de Giordano",
+       "ilustracao:fig-27-5"
+      ]
+     },
+     {
+      "titulo": "Quem engana",
+      "resumo": "Doença grave com exame quase normal",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Idoso:** a parede responde pouco. Depois dos 60 anos, até 1 em cada 4 com colecistite não sente dor ao apertar.",
+       "**Intestino sem sangue:** dor enorme, barriga mole. Pense nele em quem tem fibrilação atrial ou doença dos vasos.",
+       "**Gravidez fora do útero:** parece apendicite. Quem pode engravidar faz o teste.",
+       "**Infarto:** pode doer na boca do estômago. Faça um eletrocardiograma."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Colecistite, diverticulite e o que muda no idoso"
+      ]
+     },
+     {
+      "titulo": "Ruídos no abdome agudo",
+      "resumo": "Servem para obstrução, e não para peritonite",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Peritonite:** ruído presente não tranquiliza, e ruído ausente não confirma.",
+       "**Obstrução:** ruídos aumentados aumentam bastante a probabilidade (RV 5,0)."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O que o silêncio diz e o que não diz"
+      ]
+     },
+     {
+      "titulo": "Erros comuns",
+      "resumo": "Seis enganos no abdome agudo",
+      "nivel": "essencial",
+      "passos": [
+       "Soltar a mão de repente por rotina.",
+       "Examinar uma vez só.",
+       "Ficar tranquilo porque há ruídos.",
+       "Ficar tranquilo porque não há febre.",
+       "Esperar do idoso a mesma dor do jovem.",
+       "Esquecer de testar se a dor é da parede."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Seis erros no abdome agudo"
+      ]
+     },
+     {
+      "titulo": "Quanto vale cada achado",
+      "resumo": "Peritonite e apendicite em números",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Parede rígida:** aumenta um pouco a probabilidade de peritonite (RV 3,6).",
+       "**Batida leve que dói:** aumenta um pouco (RV 2,4). Sem dor, diminui um pouco (RV 0,5).",
+       "**Soltar a mão dói:** aumenta um pouco (RV 2,0).",
+       "**Dor que piora ao levantar a cabeça:** diminui bastante (RV 0,1). A dor é da parede.",
+       "**Febre:** quase não muda a probabilidade (RV 1,4)."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Sinais de peritonite na dor abdominal aguda",
+       "conceito:Lendo a tabela da peritonite",
+       "tabela:Achados de apendicite na dor abdominal aguda"
+      ]
+     },
+     {
+      "titulo": "Escore de Alvarado",
+      "resumo": "Dez pontos na suspeita de apendicite",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**2 pontos cada:** dor embaixo, à direita, e leucócitos acima de 10.000/µL.",
+       "**1 ponto cada:** dor que migrou, falta de apetite, enjoo ou vômito, dor ao soltar a mão, temperatura de 37,3 °C ou mais e mais de 75% de neutrófilos.",
+       "**7 ou mais:** aumenta um pouco a probabilidade (RV 3,1).",
+       "**4 ou menos:** diminui bastante (RV 0,1)."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O escore de Alvarado e o ponto que não está no ponto"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "conceito:Onde este tópico encontra os outros",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "topicoId": "anamnese/entrevista-clinica/antecedentes-e-habitos",
    "revisao": "pendente",
    "minutos": 9,
@@ -42321,6 +43104,775 @@
    }
   },
   {
+   "topicoId": "abdome/exame-do-abdome/inspecao-e-ausculta-do-abdome",
+   "revisao": "pendente",
+   "minutos": 8,
+   "caso": {
+    "titulo": "\"Virose forte\"",
+    "texto": "Mulher de 58 anos, cólicas e vômitos desde ontem. \"Comi alguma coisa estragada.\" Já tomou soro e remédio para enjoo, e está para ter alta. Ninguém levantou a blusa.",
+    "figura": "barriga-globosa"
+   },
+   "passos": [
+    {
+     "tipo": "ordena",
+     "titulo": "Você descobre a barriga dela",
+     "texto": "Quatro etapas. Toque nelas na ordem em que você faria.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "itens": [
+      {
+       "texto": "Olhar"
+      },
+      {
+       "texto": "Ouvir",
+       "cedo": "O estetoscópio vem logo. Antes, os olhos: a barriga inteira, sem encostar."
+      },
+      {
+       "texto": "Percutir",
+       "cedo": "Bater mexe no intestino e acorda ruídos que não existiam. Falta uma etapa antes."
+      },
+      {
+       "texto": "Palpar",
+       "cedo": "No resto do corpo, a mão vem cedo. Aqui ela é a última: apertar muda os ruídos e contrai a barriga."
+      }
+     ],
+     "explica": "Para saber se um bebê dorme, você olha da porta e escuta. Se mexer no berço, ele acorda.\n\n**O intestino é esse bebê.** Um intestino parado pode roncar embaixo da mão. Por isso, no abdome, ela é a última."
+    },
+    {
+     "tipo": "toque",
+     "titulo": "Dê o endereço",
+     "texto": "Antes de seguir, treine o mapa. Ache a **fossa ilíaca direita** dela, a casa do apêndice.",
+     "figura": "barriga-visceras",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "alvo": {
+      "x0": 0.13,
+      "y0": 0.59,
+      "x1": 0.39,
+      "y1": 0.86
+     },
+     "zonas": [
+      {
+       "x0": 0.61,
+       "y0": 0.58,
+       "x1": 0.9,
+       "y1": 0.87,
+       "texto": "Altura certa, lado trocado. A barriga olha para você: a direita dela fica à sua esquerda."
+      },
+      {
+       "x0": 0.08,
+       "y0": 0.05,
+       "x1": 0.36,
+       "y1": 0.43,
+       "texto": "Lado certo, alto demais. Atrás dessas costelas fica o hipocôndrio direito, do fígado e da vesícula."
+      },
+      {
+       "x0": 0.64,
+       "y0": 0.05,
+       "x1": 0.92,
+       "y1": 0.43,
+       "texto": "Esse é o hipocôndrio esquerdo, do baço. Desça até o osso da bacia e troque de lado."
+      },
+      {
+       "x0": 0.36,
+       "y0": 0.05,
+       "x1": 0.64,
+       "y1": 0.36,
+       "texto": "Esse é o epigástrio, do estômago e do pâncreas. A fossa ilíaca fica bem embaixo, junto do osso da bacia."
+      },
+      {
+       "x0": 0.36,
+       "y0": 0.36,
+       "x1": 0.64,
+       "y1": 0.6,
+       "texto": "Aí é o meio, em volta do umbigo. Vá para baixo e para o lado, até o osso da bacia."
+      },
+      {
+       "x0": 0.39,
+       "y0": 0.62,
+       "x1": 0.61,
+       "y1": 1,
+       "texto": "Esse é o hipogástrio, da bexiga e do útero. A fossa ilíaca fica ao lado, sobre o osso da bacia."
+      },
+      {
+       "x0": 0.08,
+       "y0": 0.43,
+       "x1": 0.36,
+       "y1": 0.58,
+       "texto": "Quase: esse é o flanco direito. Desça mais um pouco."
+      },
+      {
+       "x0": 0.64,
+       "y0": 0.43,
+       "x1": 0.92,
+       "y1": 0.58,
+       "texto": "Esse é o flanco esquerdo. Desça até o osso da bacia e troque de lado."
+      }
+     ],
+     "perto": "Procure o osso da bacia, do lado direito dela.",
+     "explica": "Para falar rápido, use quatro quadrantes. Para raciocinar, use **nove regiões**: cada uma guarda poucos órgãos.",
+     "depois": [
+      {
+       "forma": "letra",
+       "x": 0.24,
+       "y": 0.25,
+       "texto": "A",
+       "cor": "neutra",
+       "rotulo": "Hipocôndrio direito: fígado e vesícula"
+      },
+      {
+       "forma": "letra",
+       "x": 0.56,
+       "y": 0.29,
+       "texto": "B",
+       "cor": "neutra",
+       "rotulo": "Epigástrio: estômago"
+      },
+      {
+       "forma": "letra",
+       "x": 0.25,
+       "y": 0.71,
+       "texto": "C",
+       "cor": "ok",
+       "rotulo": "Fossa ilíaca direita: ceco e apêndice"
+      },
+      {
+       "forma": "letra",
+       "x": 0.5,
+       "y": 0.94,
+       "texto": "D",
+       "cor": "neutra",
+       "rotulo": "Hipogástrio: bexiga"
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Qual barriga tem líquido solto?",
+     "texto": "Três pessoas estão deitadas, e uma, em pé. Olhe para onde cada barriga foi.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Globosa",
+       "retorno": "Esta foi toda para a frente. É uma pergunta, e não uma resposta: ar, líquido, gordura, bebê, fezes ou massa.",
+       "certa": false,
+       "figura": "barriga-globosa"
+      },
+      {
+       "texto": "Escavada",
+       "retorno": "Esta afundou abaixo das costelas. É a barriga de quem emagreceu muito.",
+       "certa": false,
+       "figura": "barriga-escavada"
+      },
+      {
+       "texto": "Em avental",
+       "retorno": "Esta é a de quem está em pé. A dobra que pende sobre a coxa é gordura, e gordura não escorre.",
+       "certa": false,
+       "figura": "barriga-avental"
+      },
+      {
+       "texto": "De batráquio",
+       "retorno": "Achata no meio e escorre para os lados.",
+       "certa": true,
+       "figura": "barriga-batraquio"
+      }
+     ],
+     "explica": "Líquido solto obedece à gravidade: com a pessoa deitada, desce para os flancos. A barriga da nossa paciente é a **globosa**. Falta descobrir o que a encheu.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Uma cicatriz que ela não contou",
+     "texto": "No meio da barriga há um corte antigo. \"Ah, foi há vinte anos, nem lembrei.\" Ela tem cólica e vômitos. O que isso muda?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Nada, depois de tanto tempo",
+       "retorno": "Por fora está tudo quieto. Por dentro, a cicatriz pode prender o intestino décadas depois.",
+       "certa": false
+      },
+      {
+       "texto": "O intestino pode estar preso por dentro",
+       "retorno": "Cicatriz, cólica e vômitos, juntos.",
+       "certa": true
+      },
+      {
+       "texto": "Uma hérnia pode ter saído pelo corte antigo",
+       "retorno": "Pode, e você veria um caroço ali quando ela tossisse. Nada saltou. Pense no lado de dentro.",
+       "certa": false
+      }
+     ],
+     "explica": "São as **bridas**: cordões de cicatriz que grudam e dobram o intestino. Por isso, descubra do **xifoide ao púbis**. Cicatrizes e hérnias ficam justamente onde a roupa cobre.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Abaixe os olhos até a altura da barriga",
+     "texto": "Olhe a parede por alguns segundos. Ela faz careta a cada onda. O que está andando ali?",
+     "figura": "onda-1",
+     "filme": {
+      "quadros": [
+       "onda-2",
+       "onda-3",
+       "onda-4",
+       "onda-5",
+       "onda-6",
+       "onda-7",
+       "onda-8"
+      ],
+      "ms": 230,
+      "vaiEVolta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "O intestino, forçando passagem",
+       "retorno": "O relevo caminha, e dói.",
+       "certa": true
+      },
+      {
+       "texto": "A respiração, que levanta a parede",
+       "retorno": "A respiração sobe e desce a parte de cima inteira, de uma vez. Aqui o relevo anda de um lado para o outro.",
+       "certa": false
+      },
+      {
+       "texto": "A aorta, que bate embaixo da pele",
+       "retorno": "Em gente magra ela aparece, sempre no mesmo ponto e no ritmo do pulso. Aqui o relevo caminha.",
+       "certa": false
+      }
+     ],
+     "explica": "São **ondas peristálticas**. Com cólica, elas aumentam **muito** a probabilidade de obstrução do intestino (RV 18,8).\n\nSó 6 em cada 100 obstruídos têm ondas. **Não ver onda não tranquiliza.**",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Falta olhar um lugar",
+     "texto": "Barriga grande, cólica e ondas. Existe um lugar que quase todo mundo deixa coberto. Qual?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "O umbigo, atrás de veias tortas",
+       "retorno": "Veias tortas ali falam de sangue que não passa pelo fígado. Aqui, quem não passa é o conteúdo do intestino.",
+       "certa": false
+      },
+      {
+       "texto": "Os flancos, atrás de manchas roxas",
+       "retorno": "Vale olhar sempre. Mas mancha no flanco fala de sangramento, e as pistas dela são de intestino entupido.",
+       "certa": false
+      },
+      {
+       "texto": "As virilhas, enquanto ela tosse",
+       "retorno": "Uma alça presa ali entope o intestino.",
+       "certa": true
+      }
+     ],
+     "explica": "**Hérnia presa** se acha com os olhos, antes de qualquer exame. Nela, nada saltou com a tosse. A cicatriz continua sendo a principal suspeita.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Agora, o estetoscópio",
+     "texto": "Ligue o som: é a barriga dela. Compare os dois desenhos. O que ela está dizendo?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [
+      {
+       "curva": "ruidos-normais",
+       "rotulo": "Barriga normal",
+       "fases": true
+      },
+      {
+       "curva": "ruidos-metalicos",
+       "rotulo": "A barriga dela",
+       "fases": true
+      }
+     ],
+     "som": "ruidos-metalicos",
+     "opcoes": [
+      {
+       "texto": "Que ela está com fome",
+       "retorno": "A fome dá roncos graves e soltos, sem hora marcada. Aqui o som é fino, cresce e termina em pingos.",
+       "certa": false
+      },
+      {
+       "texto": "Que a passagem está estreita",
+       "retorno": "Líquido e gás espremidos contra o obstáculo.",
+       "certa": true
+      },
+      {
+       "texto": "Que o intestino parou de trabalhar",
+       "retorno": "Parado, ele ficaria calado. Este trabalha demais, e a cólica vem junto.",
+       "certa": false
+      }
+     ],
+     "explica": "É o **ruído metálico**: agudo, como pingo em torneira. Ruídos aumentados aumentam bastante a probabilidade de obstrução (RV 5,0).\n\n**A diarreia também os aumenta.** Sozinho, o som não decide.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Virose ou obstrução?",
+     "texto": "A virose também dá cólica, vômito e ruído alto. Que pergunta separa as duas?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "\"Quando saiu gás pela última vez?\"",
+       "retorno": "Ela responde: \"Ontem de manhã.\"",
+       "certa": true
+      },
+      {
+       "texto": "\"Quantas vezes vomitou desde ontem?\"",
+       "retorno": "Isso mede quanto líquido ela perdeu, e serve para o soro. Só que as duas doenças fazem vomitar.",
+       "certa": false
+      },
+      {
+       "texto": "\"Alguém em casa está igual?\"",
+       "retorno": "Ajuda a pensar em virose. Mas um parente doente não impede que o intestino dela esteja preso.",
+       "certa": false
+      }
+     ],
+     "explica": "**Virose não prende os gases.** Cólica, vômitos, barriga que cresceu e parada de gases e fezes são obstrução **até prova em contrário**.",
+     "barras": []
+    },
+    {
+     "tipo": "escuta",
+     "titulo": "Quanto dura o silêncio?",
+     "texto": "Outro leito: homem de 40 anos, sem dor, em jejum para um exame. Ligue o som. **Aqui, 1 segundo vale 10.** Quando você escreve \"ruídos ausentes\"?",
+     "figura": "cintura",
+     "paciente": "o homem do outro leito",
+     "segundos": 30,
+     "falas": [
+      {
+       "aos": 0,
+       "texto": "Nenhum ruído.",
+       "chave": false
+      },
+      {
+       "aos": 8,
+       "texto": "Nada ainda.",
+       "chave": false
+      },
+      {
+       "aos": 15,
+       "texto": "Continua calado.",
+       "chave": false
+      },
+      {
+       "aos": 21,
+       "texto": "**Um ronco.**",
+       "chave": true
+      }
+     ],
+     "interrompeu": "O estetoscópio saiu antes do primeiro ronco. No prontuário, ficou um intestino parado que não existe.",
+     "esperou": "Você esperou. Quem escreve depois de dez segundos teria anotado um intestino parado que não existe.",
+     "explica": "Ele não tem nada. Uma pessoa saudável pode ficar até **4 minutos** sem nenhum ruído, e fazer mais de 30 por minuto pouco depois. \"Ausentes\" é palavra forte: pede escuta longa.",
+     "ausculta": {
+      "som": "ruidos-normais",
+      "x": 0.5,
+      "y": 0.78,
+      "fator": 10,
+      "comecar": "Encostar o estetoscópio",
+      "antes": "Escrever \"ausentes\"",
+      "depois": "Escrever \"presentes\"",
+      "desistiu": "Você escreveu \"ausentes\" com",
+      "chave": "O primeiro ronco"
+     }
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Operada há 36 horas",
+     "texto": "Mulher operada da barriga. Está um pouco estufada, sem dor forte e sem febre. Você escuta por muito tempo, e nada. O que fazer?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [
+      {
+       "curva": "ruidos-ausentes",
+       "fases": true
+      }
+     ],
+     "opcoes": [
+      {
+       "texto": "Avisar que ela obstruiu",
+       "retorno": "A obstrução costuma doer em cólica e fazer barulho, pelo menos no começo. Aqui o intestino está quieto, e tem motivo.",
+       "certa": false
+      },
+      {
+       "texto": "Dar um laxante para o intestino pegar",
+       "retorno": "Empurrar um intestino recém-operado e parado pode machucar. Ele costuma acordar sozinho.",
+       "certa": false
+      },
+      {
+       "texto": "Reexaminar mais tarde",
+       "retorno": "O intestino mexido na cirurgia demora a voltar.",
+       "certa": true
+      }
+     ],
+     "explica": "Depois de cirurgia no abdome, **24 a 72 horas** de silêncio são esperadas: é o **íleo paralítico**. Passou disso, procure a causa: infecção, potássio baixo ou falta de sangue no intestino.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Uma mancha sem pancada",
+     "texto": "Homem de 50 anos, dor forte no alto da barriga há dois dias. Ninguém bateu nele. O que a mancha conta?",
+     "figura": "mancha-flanco",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Que ele tem pancreatite, com certeza",
+       "retorno": "É a causa mais lembrada. Só que aneurisma roto e baço rompido deixam a mesma mancha.",
+       "certa": false
+      },
+      {
+       "texto": "Que ele sangrou por dentro",
+       "retorno": "O sangue escorreu até a pele.",
+       "certa": true
+      },
+      {
+       "texto": "Que ele caiu e não se lembra",
+       "retorno": "Pergunte, é claro. Mas dor forte e mancha no flanco não esperam pela lembrança da queda.",
+       "certa": false
+      }
+     ],
+     "explica": "No flanco, é o **sinal de Grey-Turner**. Em volta do umbigo, o **sinal de Cullen**. Aparecem em menos de 3 em cada 100 pancreatites: **a falta da mancha não afasta nada**.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Um sopro na barriga",
+     "texto": "Moça de 24 anos, sem queixas. Entre o xifoide e o umbigo há um sopro curto, só na sístole. O que fazer?",
+     "marcas": [],
+     "ciclos": [
+      {
+       "rotulo": "O sopro dela",
+       "extras": [],
+       "sopro": "ejecao",
+       "fases": true
+      }
+     ],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Nada, é comum na idade dela",
+       "retorno": "Curto, no meio e em gente jovem.",
+       "certa": true
+      },
+      {
+       "texto": "Pedir exame das artérias dos rins",
+       "retorno": "Seria a conduta se o sopro durasse até a diástole, em quem tem pressão alta difícil de controlar.",
+       "certa": false
+      },
+      {
+       "texto": "Investigar aneurisma da aorta",
+       "retorno": "O aneurisma se procura com as mãos, e não com o ouvido. O sopro ajuda pouco nessa pergunta.",
+       "certa": false
+      }
+     ],
+     "explica": "De 4 a 20 em cada 100 pessoas saudáveis têm um sopro assim. O que muda tudo é o sopro que **entra na diástole**: com pressão alta grave, ele aumenta muito a probabilidade de estreitamento da artéria do rim (RV 38,9).",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Ela pode ir para casa?",
+     "texto": "Volte à mulher da \"virose\". Barriga grande, cicatriz, ondas com cólica, ruído metálico, nenhum gás desde ontem.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Sim, com orientação de voltar se piorar",
+       "retorno": "Era o que ia acontecer. Mas remédio para enjoo não solta um intestino preso, e \"piorar\" aqui pode ser ficar sem sangue.",
+       "certa": false
+      },
+      {
+       "texto": "Sim, se parar de vomitar com o soro",
+       "retorno": "O vômito pode até diminuir. O obstáculo continua no mesmo lugar.",
+       "certa": false
+      },
+      {
+       "texto": "Não: jejum, soro, imagem e cirurgião",
+       "retorno": "Tudo no mesmo turno.",
+       "certa": true
+      }
+     ],
+     "explica": "Se ela vomita, ponha também a sonda no estômago. **O que muda tudo:** a dor deixa de ir e vir, fica contínua, e a barriga se cala. O intestino pode estar sem sangue.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "Bastou levantar a blusa",
+     "desfecho": "Ela não foi para casa. A imagem mostrou o intestino dobrado por uma brida, e o cirurgião chegou antes que faltasse sangue.",
+     "linhas": [
+      "**Olhe, ouça, percuta, palpe.** A mão vem por último.",
+      "**Cicatriz, cólica e vômitos:** pense em bridas. E olhe as virilhas.",
+      "**Silêncio só vale** depois de escuta longa."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Olhar:** do xifoide ao púbis, com os olhos na altura da barriga.",
+     "**Ouvir:** antes da mão. O normal é um ruído a cada 5 a 10 segundos, com pausas de até 4 minutos.",
+     "**Cólica, vômitos e gases presos:** obstrução até prova em contrário."
+    ],
+    "imagem": "inspecao-e-ausculta-do-abdome-1",
+    "gavetas": [
+     {
+      "titulo": "Como olhar e ouvir",
+      "resumo": "Dez passos antes de encostar a mão",
+      "nivel": "essencial",
+      "passos": [
+       "Bexiga vazia, sempre que possível.",
+       "Paciente deitado de costas, braços ao longo do corpo.",
+       "Peça licença e descubra do xifoide ao púbis, com a genitália coberta.",
+       "Fique à direita dele, com as mãos e o estetoscópio aquecidos.",
+       "Olhe de frente. Depois, abaixe-se até a altura da barriga.",
+       "Leia a pele: cicatrizes, estrias, manchas, veias, umbigo.",
+       "Espere de 15 a 20 segundos sem tocar: a parede respira, pulsa ou ondula?",
+       "Peça que levante a cabeça e, depois, que tussa. Olhe também as virilhas.",
+       "Ausculte, com pressão leve, antes de percutir.",
+       "Procure sopros na aorta, dos lados do umbigo e logo abaixo dele."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:O abdome inverte a ordem",
+       "perola:1",
+       "manobra:Inspeção e ausculta do abdome",
+       "checklist:Inspeção e ausculta do abdome em 10 passos"
+      ]
+     },
+     {
+      "titulo": "O mapa da barriga",
+      "resumo": "Nove regiões, e o que mora em cada uma",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Em cima:** fígado e vesícula à direita, estômago e pâncreas no meio, baço à esquerda.",
+       "**No meio:** cólon e rim de cada lado, intestino delgado e aorta no centro.",
+       "**Embaixo:** ceco e apêndice à direita, bexiga e útero no meio, sigmoide à esquerda.",
+       "**Cuidado:** os órgãos mudam de lugar com a idade, a posição e a respiração."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Nove regiões, quatro quadrantes",
+       "ilustracao:inspecao-e-ausculta-do-abdome-1",
+       "tabela:O que se projeta em cada região",
+       "entendimento:Por que a projeção varia tanto"
+      ]
+     },
+     {
+      "titulo": "Formas do abdome",
+      "resumo": "Para onde a barriga foi",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Globoso:** todo para a frente. Ar, líquido, gordura, gravidez, fezes ou massa.",
+       "**De batráquio:** deitado, escorre para os lados. Líquido que está diminuindo.",
+       "**Pendular ou em avental:** cai com a pessoa em pé. Parede flácida ou obesidade.",
+       "**Escavado:** afundado. Emagrecimento acentuado.",
+       "**Só um lado cresceu:** volte ao mapa e pense no órgão dali."
+      ],
+      "imagem": "fig-24-2",
+      "sons": [],
+      "blocos": [
+       "tabela:Tipos de abdome",
+       "ilustracao:fig-24-2",
+       "perola:2",
+       "conceito:Abaulamentos e retrações"
+      ]
+     },
+     {
+      "titulo": "Pele e hérnias",
+      "resumo": "Cicatrizes, umbigo e o que salta com a tosse",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Cicatriz no meio:** laparotomia. **Fossa ilíaca direita:** apêndice ou hérnia. **Flanco direito:** vesícula.",
+       "**Umbigo saltado:** hérnia ou muito líquido.",
+       "**Faixa no meio ao levantar a cabeça:** diástase, sem buraco.",
+       "**Caroço que sai por um anel:** hérnia."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O que ler na superfície",
+       "manobra:Manobra de esforço para diástase e hérnias"
+      ]
+     },
+     {
+      "titulo": "O que se move",
+      "resumo": "Respiração, pulsações e ondas",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Barriga que não sobe com a respiração:** pense em peritônio inflamado.",
+       "**Pulsação no alto, em magros:** costuma ser a aorta normal. Para aneurisma, palpe.",
+       "**Ondas com cólica e ruído alto:** obstrução."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Respiração, pulsações e ondas",
+       "pense:1"
+      ]
+     },
+     {
+      "titulo": "Ruídos",
+      "resumo": "Normais, aumentados, diminuídos ou ausentes",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Normal:** um a cada 5 a 10 segundos, em lugar imprevisível. Escute 15 a 20 segundos em cada quadrante.",
+       "**Borborigmo:** o ronco da fome. É normal.",
+       "**Metálico:** agudo, de pingo em torneira. Obstrução incompleta.",
+       "**Patinhação:** palmada na água. O estômago não esvazia.",
+       "**Silêncio:** só depois de escuta longa. Íleo paralítico."
+      ],
+      "sons": [
+       {
+        "arquivo": "ruidos-normais",
+        "nome": "Ruídos normais"
+       },
+       {
+        "arquivo": "ruidos-metalicos",
+        "nome": "Ruído metálico"
+       }
+      ],
+      "blocos": [
+       "conceito:Ruídos hidroaéreos",
+       "sinal:Silêncio abdominal",
+       "perola:3"
+      ]
+     },
+     {
+      "titulo": "Parou ou entupiu?",
+      "resumo": "Íleo paralítico e obstrução, lado a lado",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Dor:** contínua no íleo, em cólica na obstrução.",
+       "**Ruídos:** poucos ou nenhum no íleo, altos e agudos na obstrução.",
+       "**Contexto do íleo:** pós-operatório, peritonite, potássio baixo, falta de sangue.",
+       "**Contexto da obstrução:** bridas, hérnia, vólvulo, tumor, fezes endurecidas."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Íleo × obstrução mecânica na beira do leito"
+      ]
+     },
+     {
+      "titulo": "Sopros",
+      "resumo": "O curto e no meio costuma ser normal",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Normal:** curto, na sístole, entre o xifoide e o umbigo, antes dos 40 anos.",
+       "**Investigue:** o que dura até a diástole, ou é mais forte longe do meio."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Sopros abdominais"
+      ]
+     },
+     {
+      "titulo": "Erros comuns",
+      "resumo": "Cinco jeitos de perder um achado",
+      "nivel": "essencial",
+      "passos": [
+       "Palpar antes de auscultar.",
+       "Examinar com a barriga meio coberta.",
+       "Chamar toda veia visível de circulação colateral.",
+       "Ver doença em um sopro curto de gente jovem.",
+       "Escrever \"ruídos presentes\" sem ter escutado."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Cinco erros que custam achados",
+       "perola:4"
+      ]
+     },
+     {
+      "titulo": "Quanto vale cada achado",
+      "resumo": "Os números da obstrução e do sopro",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Ondas visíveis:** aumentam muito a probabilidade de obstrução (RV 18,8), mas são raras.",
+       "**Barriga distendida:** aumenta bastante (RV 9,6). Sem distensão, diminui um pouco (RV 0,4).",
+       "**Ruídos aumentados:** aumentam bastante (RV 5,0). Normais, diminuem um pouco (RV 0,4)."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O que os números dizem da ausculta e da inspeção",
+       "conceito:O ceticismo sobre os ruídos hidroaéreos"
+      ]
+     },
+     {
+      "titulo": "Veias tortas na barriga",
+      "resumo": "Para onde corre o sangue",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Esvazie a veia com dois dedos** e solte um. Se encheu na hora, o sangue vem daquele lado.",
+       "**Tipo porta:** em volta do umbigo e para cima. O sangue sobe. Pense no fígado.",
+       "**Tipo cava inferior:** embaixo e nos flancos. O sangue sobe.",
+       "**Tipo cava superior:** no alto do tórax. O sangue desce, com rosto e pescoço inchados."
+      ],
+      "imagem": "fig-24-4",
+      "sons": [],
+      "blocos": [
+       "conceito:Tipos de circulação colateral",
+       "ilustracao:fig-24-4",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "Mancha roxa sem pancada",
+      "resumo": "Cullen no umbigo, Grey-Turner no flanco",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**O que diz:** houve sangramento dentro ou atrás do abdome.",
+       "**Causas:** pancreatite grave, gravidez ectópica rota, aneurisma roto, baço rompido.",
+       "**A ausência** não afasta nada."
+      ],
+      "imagem": "fig-24-3",
+      "sons": [],
+      "blocos": [
+       "sinal:Sinais de Cullen e de Grey-Turner",
+       "ilustracao:fig-24-3",
+       "conceito:Por onde o sangue chega à pele"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "conceito:Onde este tópico encontra os outros",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "topicoId": "aparelho-respiratorio/exame-do-torax/inspecao-do-torax",
    "revisao": "pendente",
    "minutos": 9,
@@ -45044,6 +46596,706 @@
    }
   },
   {
+   "topicoId": "abdome/exame-do-abdome/palpacao-do-abdome",
+   "revisao": "pendente",
+   "minutos": 8,
+   "caso": {
+    "titulo": "\"É dengue de novo\"",
+    "texto": "Davi, 29 anos, febre alta, calafrios e dor no corpo há seis dias. É a terceira vez que ele vem ao pronto-socorro. Nas duas primeiras, foi embora com o diagnóstico de dengue.",
+    "figura": "homem-de-oculos"
+   },
+   "passos": [
+    {
+     "tipo": "conversa",
+     "titulo": "Terceira visita. O que falta?",
+     "paciente": "Davi",
+     "abre": "A febre some, eu acho que sarei, e ela volta.",
+     "turnos": [
+      {
+       "opcoes": [
+        {
+         "voce": "Deve ser a dengue ainda. Tem bebido água?",
+         "paciente": "Tenho. Já me disseram isso duas vezes.",
+         "retorno": "Você herdou o diagnóstico das outras fichas. Terceira visita pede uma pergunta que ninguém fez.",
+         "certa": false
+        },
+        {
+         "voce": "Por onde você andou no último mês?",
+         "paciente": "Passei duas semanas pescando no Norte. Voltei há doze dias.",
+         "retorno": "**Nenhuma ficha dizia isso.** Febre depois de viagem muda a lista inteira de suspeitas.",
+         "certa": true
+        },
+        {
+         "voce": "Vou repetir os exames, para comparar com os outros.",
+         "paciente": "(Olha para o chão.) Está bem.",
+         "retorno": "Comparar ajuda. Mas repetir o exame repete a resposta. Falta um dado que ninguém anotou.",
+         "certa": false
+        }
+       ]
+      },
+      {
+       "opcoes": [
+        {
+         "voce": "A barriga dói inteira, não dói?",
+         "paciente": "Dói... acho que dói.",
+         "retorno": "Você pôs a resposta na pergunta, e ele concordou. Assim, a mão não sabe por onde começar.",
+         "certa": false
+        },
+        {
+         "voce": "E a pescaria, rendeu bastante peixe?",
+         "paciente": "(Ri.) Rendeu!",
+         "retorno": "Bom para quebrar o gelo. Falta saber o que a sua mão precisa saber antes de tocar nele.",
+         "certa": false
+        },
+        {
+         "voce": "Onde a barriga incomoda?",
+         "paciente": "É um peso, aqui embaixo das costelas, do lado esquerdo.",
+         "retorno": "**Pergunte antes de palpar.** Agora você já sabe por onde não começar.",
+         "certa": true
+        }
+       ]
+      }
+     ],
+     "explica": "Uma viagem e um peso à esquerda. Nenhum dos dois estava na ficha. Agora, a mão."
+    },
+    {
+     "tipo": "toque",
+     "titulo": "Por onde a mão começa?",
+     "texto": "O peso é embaixo das costelas **esquerdas** dele. Toque no lugar da primeira mão.",
+     "figura": "cintura",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "figuraDepois": "mao-na-fossa",
+     "alvo": {
+      "x0": 0.06,
+      "y0": 0.66,
+      "x1": 0.42,
+      "y1": 0.96
+     },
+     "zonas": [
+      {
+       "x0": 0.56,
+       "y0": 0.04,
+       "x1": 0.94,
+       "y1": 0.55,
+       "texto": "É aí que incomoda. Começando por aí, a parede inteira se contrai, e o resto do exame vira músculo."
+      },
+      {
+       "x0": 0.06,
+       "y0": 0.04,
+       "x1": 0.44,
+       "y1": 0.55,
+       "texto": "Longe da dor, muito bom. Mas, se o fígado for enorme, você já começa em cima dele. Desça mais."
+      },
+      {
+       "x0": 0.58,
+       "y0": 0.66,
+       "x1": 0.94,
+       "y1": 0.96,
+       "texto": "Longe das costelas, mas do mesmo lado da dor. Dá para ir ainda mais longe."
+      }
+     ],
+     "perto": "Pense no ponto mais distante da dor.",
+     "explica": "A parede da barriga é um **gato desconfiado**: quem vai direto ao que dói assusta o corpo todo. Mão quente, começo suave, **dor por último**.",
+     "depois": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "A parede ficou dura. É medo ou é defesa?",
+     "texto": "Davi está tenso, e a barriga endurece embaixo da sua mão. Como descobrir a diferença?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Apertar com mais força, até ela ceder",
+       "retorno": "Mais força assusta mais, e a parede responde com mais contração. Vá pelo caminho contrário.",
+       "certa": false
+      },
+      {
+       "texto": "Apertar outro lugar ao mesmo tempo",
+       "retorno": "Ele se distrai, e o medo cede.",
+       "certa": true
+      },
+      {
+       "texto": "Mandar que ele relaxe a barriga",
+       "retorno": "Quase ninguém relaxa por ordem. Conversar e dobrar as pernas ajudam, mas falta um teste.",
+       "certa": false
+      }
+     ],
+     "explica": "É a **manobra de Galambos**. Contração de medo **cede** com a distração. A **defesa** não cede: é um reflexo do peritônio inflamado, e pede pressa. Em Davi, cedeu.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "A dor é da parede ou é de dentro?",
+     "texto": "Outra paciente, dor em um ponto há meses. Você aperta o ponto e **não tira a mão**. Ela levanta a cabeça e os ombros, e a dor **aumenta**.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "É da parede",
+       "retorno": "Você apertou o próprio músculo.",
+       "certa": true
+      },
+      {
+       "texto": "É do intestino",
+       "retorno": "Se fosse de dentro, o músculo contraído viraria um escudo, e a dor diminuiria.",
+       "certa": false
+      },
+      {
+       "texto": "É do peritônio",
+       "retorno": "O peritônio inflamado dói muito, mas fica atrás do músculo. Contraído, ele o protegeria da sua mão.",
+       "certa": false
+      }
+     ],
+     "explica": "É o **sinal de Carnett**. Piorou ao levantar a cabeça: a dor mora na parede. Melhorou: vem de dentro. Uma causa clássica na parede é o nervo doente do diabetes.",
+     "barras": []
+    },
+    {
+     "tipo": "examina",
+     "titulo": "Agora, o fígado de Davi",
+     "texto": "Suba da bacia até as costelas. Em cada ponto, a mão afunda quando ele solta o ar e **espera** quando ele inspira. Onde uma borda toca os dedos?",
+     "figura": "cintura",
+     "gesto": "sentir",
+     "pontos": [
+      {
+       "nome": "Bacia, à direita",
+       "x": 0.22,
+       "y": 0.86,
+       "resposta": "Parede macia. Nada desce com a respiração.",
+       "forca": 0.08,
+       "certa": false
+      },
+      {
+       "nome": "Um pouco acima",
+       "x": 0.22,
+       "y": 0.72,
+       "resposta": "Parede macia. Nada desce com a respiração.",
+       "forca": 0.08,
+       "certa": false
+      },
+      {
+       "nome": "Altura do umbigo",
+       "x": 0.22,
+       "y": 0.58,
+       "resposta": "Parede macia. Nada desce com a respiração.",
+       "forca": 0.08,
+       "certa": false
+      },
+      {
+       "nome": "Logo abaixo das costelas",
+       "x": 0.28,
+       "y": 0.43,
+       "resposta": "Uma borda macia desce e toca os dedos.",
+       "forca": 0.75,
+       "certa": true
+      },
+      {
+       "nome": "Bacia, à esquerda",
+       "x": 0.76,
+       "y": 0.84,
+       "resposta": "Uma corda macia rola sob os dedos.",
+       "forca": 0.3,
+       "certa": false,
+       "retorno": "Essa corda é o sigmoide, normal em gente magra. A borda que você procura desce com a respiração, do outro lado."
+      }
+     ],
+     "minimo": 3,
+     "botao": "A borda está aqui",
+     "perto": "Nada desceu até a mão aqui. Suba mais um pouco pelo lado direito.",
+     "explica": "**Você não foi ao fígado: ele veio até você.** Quem começa colado nas costelas pode já estar em cima de um fígado enorme, sem perceber.",
+     "depois": [
+      {
+       "forma": "ponto",
+       "x": 0.28,
+       "y": 0.43,
+       "cor": "ok",
+       "rotulo": "Borda do fígado, 2 cm abaixo das costelas"
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Então o fígado dele está grande?",
+     "texto": "A borda é macia e passa 2 cm das costelas.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Sim: fígado normal não se palpa",
+       "retorno": "Parece lógico, e muita gente escreve isso. Mas em pessoas magras a borda normal desce até os dedos.",
+       "certa": false
+      },
+      {
+       "texto": "Ainda não dá para dizer",
+       "retorno": "Falta saber onde ele começa.",
+       "certa": true
+      },
+      {
+       "texto": "Não: fígado grande seria duro",
+       "retorno": "Fígado grande pode ser bem macio, como na hepatite. Dureza e tamanho são duas perguntas diferentes.",
+       "certa": false
+      }
+     ],
+     "explica": "Sentir a borda **quase não muda** a probabilidade de fígado grande (RV 1,9). Junte com o limite de cima, que se acha percutindo.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Qual destes três preocupa mais?",
+     "texto": "Três pessoas com doença do fígado há anos. Você quer saber quem já tem cirrose.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Fígado macio, 5 cm abaixo das costelas",
+       "retorno": "É o que mais chama a atenção. Mas a mão mede mal o volume. O que ela mede bem é outra coisa.",
+       "certa": false
+      },
+      {
+       "texto": "Fígado dolorido, com as pernas inchadas",
+       "retorno": "Dói porque cresceu depressa. Pense primeiro no coração, que não dá conta do sangue que volta.",
+       "certa": false
+      },
+      {
+       "texto": "Fígado firme, 1 cm abaixo das costelas",
+       "retorno": "O que conta é a dureza.",
+       "certa": true
+      }
+     ],
+     "explica": "Em quem já tem doença do fígado, borda **firme** aumenta um pouco a probabilidade de cirrose (RV 3,3). O fígado do cirrótico costuma ser **pequeno e duro**. O normal é elástico, como a ponta do nariz.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Agora, o lado do peso",
+     "texto": "Davi está de costas. Você procura o baço embaixo das costelas esquerdas, e nada. O que fazer?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Virar Davi sobre o lado direito",
+       "retorno": "O baço cai na direção da mão.",
+       "certa": true
+      },
+      {
+       "texto": "Anotar que o baço é normal",
+       "retorno": "É a saída mais rápida. Só que não sentir afasta pouco, ainda mais com uma tentativa só.",
+       "certa": false
+      },
+      {
+       "texto": "Repetir, afundando mais a mão",
+       "retorno": "Mão funda empurra o baço para longe. Ele precisa vir até os dedos, e não o contrário.",
+       "certa": false
+      }
+     ],
+     "explica": "É a **posição de Schuster**: perna de baixo esticada, coxa de cima dobrada, braço sobre a cabeça. Uma mão empurra as costelas, e a outra **espera** embaixo delas.",
+     "barras": [],
+     "depois": {
+      "figura": "baco-de-lado",
+      "marcas": [],
+      "ciclos": [],
+      "tracados": []
+     }
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Uma ponta firme tocou os seus dedos",
+     "texto": "O que mostra que é o baço, e não a última costela?",
+     "figura": "baco-maos",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "É dura e fica parada quando ele inspira",
+       "retorno": "Essa é a última costela, que é solta e engana muita gente.",
+       "certa": false
+      },
+      {
+       "texto": "Tem um entalhe e desce quando ele inspira",
+       "retorno": "Duas marcas do baço.",
+       "certa": true
+      },
+      {
+       "texto": "Dói bastante quando você aperta com os dedos",
+       "retorno": "Costela, rim e intestino também doem. Procure algo que só o baço tem.",
+       "certa": false
+      }
+     ],
+     "explica": "O baço normal mora atrás das costelas. Para passar delas, precisa **dobrar de tamanho**. Baço palpável é baço grande: aumenta bastante a probabilidade (RV 8,5).",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Uma barriga que pulsa",
+     "texto": "Homem de 68 anos, fumante. Uma mão de cada lado, acima do umbigo. Olhe as **mãos**, e não a artéria.",
+     "figura": "aorta-1",
+     "filme": {
+      "quadros": [
+       "aorta-2",
+       "aorta-3"
+      ],
+      "ms": 190,
+      "vaiEVolta": true
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "É a aorta normal de um magro",
+       "retorno": "Ela também pulsa forte em gente magra. Mas não empurra uma mão para longe da outra.",
+       "certa": false
+      },
+      {
+       "texto": "Há um tumor na frente da aorta",
+       "retorno": "Um tumor apoiado nela levaria as duas mãos para cima, juntas. Aqui elas se afastam.",
+       "certa": false
+      },
+      {
+       "texto": "É um aneurisma da aorta",
+       "retorno": "As mãos se afastam a cada batida.",
+       "certa": true
+      }
+     ],
+     "explica": "O que importa é a **direção**, e não a força. Mãos que se afastam aumentam bastante a probabilidade de aneurisma (RV 8,0). O desenho agora mostra uma massa apoiada na aorta: as duas só sobem.\n\n**Se dói na barriga ou nas costas,** pare de apertar e chame a cirurgia vascular agora.",
+     "barras": [],
+     "depois": {
+      "figura": "massa-1",
+      "filme": {
+       "quadros": [
+        "massa-2",
+        "massa-3"
+       ],
+       "ms": 190,
+       "vaiEVolta": true
+      },
+      "marcas": [],
+      "ciclos": [],
+      "tracados": []
+     }
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Amarela, sem dor nenhuma",
+     "texto": "Mulher de 70 anos, amarela há duas semanas. Embaixo das costelas direitas, uma massa lisa e redonda, que **não dói**. O que aconteceu?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "A vesícula inflamou",
+       "retorno": "Vesícula inflamada dói muito, e a pessoa para de respirar quando você aperta. Esta não dói nada.",
+       "certa": false
+      },
+      {
+       "texto": "A bile não consegue sair",
+       "retorno": "A vesícula esticou, cheia.",
+       "certa": true
+      },
+      {
+       "texto": "O fígado cresceu com uma hepatite",
+       "retorno": "Na hepatite, você sentiria uma borda dolorida. Aqui há uma bola lisa, e ela não dói.",
+       "certa": false
+      }
+     ],
+     "explica": "É o **sinal de Courvoisier**. Aumenta muito a probabilidade de bile entupida (RV 26). Que seja tumor, aumenta só um pouco (RV 2,6): cálculo também faz isso.",
+     "barras": [],
+     "depois": {
+      "figura": "vesicula-cheia",
+      "marcas": [
+       {
+        "forma": "letra",
+        "x": 0.32,
+        "y": 0.68,
+        "texto": "A",
+        "cor": "neutra",
+        "rotulo": "Vesícula esticada"
+       },
+       {
+        "forma": "letra",
+        "x": 0.45,
+        "y": 0.7,
+        "texto": "B",
+        "cor": "alerta",
+        "rotulo": "Tumor, fechando a saída"
+       }
+      ],
+      "ciclos": [],
+      "tracados": []
+     }
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Davi pode ir para casa?",
+     "texto": "Febre que some e volta, viagem ao Norte e baço palpável. O que vem agora?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Alta, com retorno se a febre voltar",
+       "retorno": "Foi o plano das outras duas vezes. A febre já voltou, e agora ele tem um baço grande.",
+       "certa": false
+      },
+      {
+       "texto": "Ultrassom, para medir o baço",
+       "retorno": "O ultrassom confirma o que a sua mão já sentiu. Falta descobrir por que ele cresceu.",
+       "certa": false
+      },
+      {
+       "texto": "Pesquisa de malária, hoje",
+       "retorno": "Antes de ele sair.",
+       "certa": true
+      }
+     ],
+     "explica": "Com febre depois de viagem a área tropical, o baço palpável aumenta bastante a probabilidade de **malária** (RV 6,5). Se o exame vier negativo e a suspeita continuar, repita.\n\n**Sinais de gravidade:** confusão, pele amarela, pouca urina.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "Não faltava exame caro",
+     "desfecho": "O exame confirmou malária, e Davi começou o tratamento no mesmo dia. Faltavam uma pergunta e virar o paciente de lado.",
+     "linhas": [
+      "**Dor por último,** com a mão quente.",
+      "**Afunde quando ele solta o ar, espere quando ele inspira.**",
+      "**Fígado palpável** pode ser normal. **Baço palpável** é baço grande."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Parede dura:** distraia. Cedeu, era medo. Não cedeu, é defesa.",
+     "**Fígado:** suba da bacia às costelas. Firme fala de cirrose.",
+     "**Baço:** não achou de costas? Vire sobre o lado direito."
+    ],
+    "imagem": "palpacao-do-abdome-1",
+    "gavetas": [
+     {
+      "titulo": "Como palpar a barriga",
+      "resumo": "Superficial, profunda e, por fim, os órgãos",
+      "nivel": "essencial",
+      "passos": [
+       "Mãos quentes. Paciente deitado, braços soltos, você à direita.",
+       "Pergunte onde dói. Esse lugar é o último.",
+       "Superficial: mão espalmada, toques leves, em todas as regiões. Olhe o rosto dele.",
+       "Procure falhas na parede: umbigo, cicatrizes, virilhas.",
+       "Parede dura? Converse, peça que respire fundo e dobre as pernas.",
+       "Profunda: afunde quando ele solta o ar.",
+       "Depois, os órgãos: fígado, baço, rins e aorta.",
+       "Achou uma massa? Descreva e meça em centímetros, com fita."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:A mão pergunta duas coisas",
+       "perola:1",
+       "manobra:Palpação superficial e profunda do abdome",
+       "checklist:Palpação do abdome em 10 passos"
+      ]
+     },
+     {
+      "titulo": "O que é normal sentir",
+      "resumo": "E o que nunca se sente",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Normal em magros:** fígado, aorta, polo do rim direito, ceco, cólon transverso e sigmoide.",
+       "**Nunca:** estômago, intestino delgado, pâncreas e vias biliares normais.",
+       "**Captura do rim:** uma mão atrás e outra na frente. O polo direito escapa de repente. É normal."
+      ],
+      "sons": [],
+      "blocos": [
+       "pense:1",
+       "conceito:As outras estruturas ao alcance da mão"
+      ]
+     },
+     {
+      "titulo": "Medo ou defesa?",
+      "resumo": "Manobra de Galambos",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Aperte outra região** com uma mão, enquanto palpa com a outra.",
+       "**Cedeu:** era medo, frio ou cócega.",
+       "**Não cedeu:** é defesa. Pense em peritônio inflamado."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Tensão normal e defesa",
+       "sinal:Manobra de Galambos"
+      ]
+     },
+     {
+      "titulo": "Dor da parede ou de dentro?",
+      "resumo": "Teste da parede abdominal, o sinal de Carnett",
+      "nivel": "essencial",
+      "passos": [
+       "Aperte o ponto até doer de forma moderada.",
+       "Mantenha a mão ali.",
+       "Peça que ele cruze os braços e levante a cabeça e os ombros.",
+       "Aumentou: a dor é da parede. Diminuiu: é de dentro."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "manobra:Manobra de elevação da cabeça (teste da parede abdominal)"
+      ]
+     },
+     {
+      "titulo": "Fígado",
+      "resumo": "Da bacia para cima, um palmo por vez",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Comece embaixo,** na fossa ilíaca direita, e suba 1 a 2 cm a cada respiração.",
+       "**Lemos Torres:** a outra mão, por trás, empurra as últimas costelas para a frente.",
+       "**Mathieu:** ao lado do ombro dele, voltado para os pés, dedos em gancho sob as costelas.",
+       "**Palpável não é grande.** Confira o limite de cima."
+      ],
+      "imagem": "fig-26-3",
+      "sons": [],
+      "blocos": [
+       "ilustracao:palpacao-do-abdome-1",
+       "manobra:Palpação da borda hepática",
+       "ilustracao:fig-26-3",
+       "sinal:Borda hepática palpável"
+      ]
+     },
+     {
+      "titulo": "Como descrever o que sentiu",
+      "resumo": "Cinco coisas do fígado e sete de uma massa",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Fígado:** borda, superfície, consistência, dor e distância das costelas.",
+       "**Firme:** cirrose. **Muitos nódulos:** cirrose. **Poucos e soltos:** metástases. **Dolorido:** cresceu depressa.",
+       "**Massa:** local, forma, tamanho, dor, consistência, mobilidade e pulsação.",
+       "**Antes de escrever massa:** afaste bexiga cheia, fezes no sigmoide, rim caído e coluna saliente."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Duas técnicas e o que descrever",
+       "tabela:O que descrever da borda e da superfície",
+       "perola:2",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "Baço",
+      "resumo": "De costas primeiro, depois de lado",
+      "nivel": "essencial",
+      "passos": [
+       "De costas: uma mão puxa as costelas esquerdas para a frente, a outra fica embaixo delas.",
+       "Aprofunde no fim da expiração e espere a inspiração.",
+       "Não achou? Vire-o sobre o lado direito, coxa esquerda dobrada, braço sobre a cabeça.",
+       "Achou? Procure o entalhe.",
+       "Confira se não é a última costela."
+      ],
+      "pontos": [],
+      "imagem": "fig-26-2",
+      "sons": [],
+      "blocos": [
+       "conceito:Por que só o baço aumentado é palpável",
+       "manobra:Palpação do baço e posição de Schuster",
+       "ilustracao:fig-26-2",
+       "sinal:Baço palpável (esplenomegalia)"
+      ]
+     },
+     {
+      "titulo": "Aorta",
+      "resumo": "As mãos se afastam ou só sobem?",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Como:** uma mão de cada lado, acima do umbigo.",
+       "**Afastam-se a cada batida:** aumenta bastante a probabilidade de aneurisma (RV 8,0).",
+       "**Com dor na barriga ou nas costas,** depois dos 50 anos: ruptura até prova em contrário. Não repita a palpação.",
+       "**Exame normal:** só tranquiliza em quem tem menos de 100 cm de cintura."
+      ],
+      "imagem": "fig-26-4",
+      "sons": [],
+      "blocos": [
+       "conceito:A aorta sob os dedos",
+       "ilustracao:fig-26-4"
+      ]
+     },
+     {
+      "titulo": "Vesícula que não dói",
+      "resumo": "Sinal de Courvoisier, em quem está amarelo",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**O que é:** massa lisa, redonda e sem dor sob as costelas direitas.",
+       "**O que diz:** a saída da bile está entupida, por tumor ou por cálculo."
+      ],
+      "imagem": "fig-26-5",
+      "sons": [],
+      "blocos": [
+       "sinal:Sinal de Courvoisier",
+       "ilustracao:fig-26-5",
+       "conceito:A história e a fisiologia por trás de Courvoisier"
+      ]
+     },
+     {
+      "titulo": "Erros comuns",
+      "resumo": "Seis jeitos de estragar a palpação",
+      "nivel": "essencial",
+      "passos": [
+       "Começar pelo lugar que dói.",
+       "Chamar toda borda palpável de fígado grande.",
+       "Confundir a última costela com o baço.",
+       "Medir em dedos, e não em centímetros.",
+       "Tratar medo e defesa como a mesma coisa.",
+       "Escrever massa sem percutir e sem esvaziar a bexiga."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Seis erros que comprometem a palpação"
+      ]
+     },
+     {
+      "titulo": "Quanto vale cada achado",
+      "resumo": "Os números do fígado e do baço",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Borda palpável:** quase não muda a probabilidade de fígado grande (RV 1,9).",
+       "**Borda firme, em quem tem doença do fígado:** aumenta um pouco a de cirrose (RV 3,3).",
+       "**Baço palpável e febre depois de viagem tropical:** aumenta bastante a de malária (RV 6,5).",
+       "**Baço palpável em quem está amarelo:** aumenta um pouco a de doença do fígado (RV 2,9)."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O que o fígado palpável realmente informa",
+       "conceito:O baço palpável em cinco contextos"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "conceito:Onde este tópico encontra os outros",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "topicoId": "aparelho-respiratorio/exame-do-torax/palpacao-do-torax",
    "revisao": "pendente",
    "minutos": 8,
@@ -46342,6 +48594,811 @@
       "sons": [],
       "blocos": [
        "entendimento:Dois ângulos diferentes na mesma unha"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "conceito:Onde este tópico encontra os outros",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "topicoId": "abdome/exame-do-abdome/percussao-do-abdome",
+   "revisao": "pendente",
+   "minutos": 8,
+   "caso": {
+    "titulo": "\"É barriga de chope\"",
+    "texto": "Homem de 52 anos. A calça não fecha há um mês. Bebe todos os dias, há muitos anos. \"Engordei nove quilos, é chope.\" Os amigos riem.",
+    "figura": "deitado-costas"
+   },
+   "passos": [
+    {
+     "tipo": "pergunta",
+     "titulo": "O que não combina com gordura?",
+     "texto": "Olhe o corpo inteiro dele, e não só a barriga.",
+     "figura": "deitado-costas",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Os braços finos",
+       "retorno": "Quem engorda, engorda por inteiro.",
+       "certa": true
+      },
+      {
+       "texto": "A bebida todos os dias",
+       "retorno": "Ela aponta uma causa, e você vai voltar a isso. Mas quem bebe também pode só engordar.",
+       "certa": false
+      },
+      {
+       "texto": "Os nove quilos em um mês",
+       "retorno": "É rápido, e já incomoda. Só que o peso não conta de que é feito. Procure no corpo o que a gordura não faria.",
+       "certa": false
+      }
+     ],
+     "explica": "Barriga grande com braços finos pede outra explicação: ar, massa ou **líquido**. É a percussão que começa a separar.",
+     "barras": []
+    },
+    {
+     "tipo": "examina",
+     "titulo": "Primeiro, uma barriga saudável",
+     "texto": "Ligue o som e bata nos pontos. Quase tudo soa igual. Onde o som fica surdo?",
+     "figura": "cintura",
+     "figuraDepois": "barriga-visceras",
+     "gesto": "percutir",
+     "pontos": [
+      {
+       "nome": "Costelas direitas, embaixo",
+       "x": 0.2,
+       "y": 0.33,
+       "resposta": "Som seco e curto. O dedo sente a parede dura.",
+       "som": "percussao-macica",
+       "certa": true
+      },
+      {
+       "nome": "Boca do estômago",
+       "x": 0.5,
+       "y": 0.28,
+       "resposta": "Som de tambor, com nota.",
+       "som": "percussao-timpanica",
+       "certa": false
+      },
+      {
+       "nome": "Costelas esquerdas, embaixo",
+       "x": 0.8,
+       "y": 0.33,
+       "resposta": "Som de tambor, com nota.",
+       "som": "percussao-timpanica",
+       "certa": false
+      },
+      {
+       "nome": "Em volta do umbigo",
+       "x": 0.49,
+       "y": 0.6,
+       "resposta": "Som de tambor, com nota.",
+       "som": "percussao-timpanica",
+       "certa": false
+      },
+      {
+       "nome": "Embaixo, à direita",
+       "x": 0.24,
+       "y": 0.79,
+       "resposta": "Som de tambor, com nota.",
+       "som": "percussao-timpanica",
+       "certa": false
+      },
+      {
+       "nome": "Embaixo, à esquerda",
+       "x": 0.76,
+       "y": 0.79,
+       "resposta": "Som de tambor, com nota.",
+       "som": "percussao-timpanica",
+       "certa": false
+      },
+      {
+       "nome": "Acima do púbis",
+       "x": 0.5,
+       "y": 0.9,
+       "resposta": "Som de tambor, com nota.",
+       "som": "percussao-timpanica",
+       "certa": false
+      }
+     ],
+     "minimo": 4,
+     "botao": "É aqui que fica surdo",
+     "perto": "Aqui há nota de tambor. Procure um som seco, que morre logo.",
+     "explica": "**Tambor é ar, e o intestino está cheio de ar.** Surdo é tudo o que não é ar: aqui, o fígado. A cada batida, pergunte: este som está no lugar certo?",
+     "depois": [
+      {
+       "forma": "letra",
+       "x": 0.24,
+       "y": 0.25,
+       "texto": "A",
+       "cor": "neutra",
+       "rotulo": "Fígado: surdo"
+      },
+      {
+       "forma": "letra",
+       "x": 0.56,
+       "y": 0.29,
+       "texto": "B",
+       "cor": "neutra",
+       "rotulo": "Estômago: tambor"
+      },
+      {
+       "forma": "letra",
+       "x": 0.48,
+       "y": 0.62,
+       "texto": "C",
+       "cor": "neutra",
+       "rotulo": "Intestino: tambor"
+      }
+     ]
+    },
+    {
+     "tipo": "examina",
+     "titulo": "Agora, a barriga dele",
+     "texto": "Comece no umbigo e ande para os lados. Onde o tambor acaba?",
+     "figura": "barriga-batraquio",
+     "gesto": "percutir",
+     "pontos": [
+      {
+       "nome": "Umbigo",
+       "x": 0.44,
+       "y": 0.58,
+       "resposta": "Som de tambor, com nota.",
+       "som": "percussao-timpanica",
+       "certa": false
+      },
+      {
+       "nome": "Um palmo à direita dele",
+       "x": 0.26,
+       "y": 0.58,
+       "resposta": "Ainda há nota de tambor.",
+       "som": "percussao-timpanica",
+       "certa": false
+      },
+      {
+       "nome": "Um palmo à esquerda dele",
+       "x": 0.62,
+       "y": 0.58,
+       "resposta": "Ainda há nota de tambor.",
+       "som": "percussao-timpanica",
+       "certa": false
+      },
+      {
+       "nome": "Flanco direito",
+       "x": 0.08,
+       "y": 0.6,
+       "resposta": "Seco. O dedo sente a parede dura.",
+       "som": "percussao-macica",
+       "certa": true
+      },
+      {
+       "nome": "Flanco esquerdo",
+       "x": 0.82,
+       "y": 0.6,
+       "resposta": "Seco. O dedo sente a parede dura.",
+       "som": "percussao-macica",
+       "certa": true
+      },
+      {
+       "nome": "Boca do estômago",
+       "x": 0.44,
+       "y": 0.3,
+       "resposta": "Som de tambor, com nota.",
+       "som": "percussao-timpanica",
+       "certa": false
+      }
+     ],
+     "minimo": 3,
+     "botao": "O tambor acaba aqui",
+     "perto": "Aqui ainda há nota de tambor. Continue andando para o lado.",
+     "explica": "Tambor no meio, surdo dos **dois** lados. É o desenho do líquido.\n\nMas surdo no flanco não confirma nada: muita gente sem líquido também o tem. Quem ajuda é o contrário. **Tambor nos flancos** diminui um pouco a probabilidade de ascite (RV 0,3).",
+     "depois": [
+      {
+       "forma": "ponto",
+       "x": 0.08,
+       "y": 0.6,
+       "cor": "alerta",
+       "rotulo": "Surdo"
+      },
+      {
+       "forma": "ponto",
+       "x": 0.82,
+       "y": 0.6,
+       "cor": "alerta"
+      },
+      {
+       "forma": "ponto",
+       "x": 0.44,
+       "y": 0.58,
+       "cor": "azul",
+       "rotulo": "Tambor"
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Por que o meio soa como tambor?",
+     "texto": "Esta é a barriga dele, cortada e vista dos pés. Ele está deitado de costas.",
+     "figura": "corte-deitado",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "O líquido do meio é mais fino",
+       "retorno": "O líquido é igual em toda parte. Procure no desenho o que está logo abaixo do umbigo.",
+       "certa": false
+      },
+      {
+       "texto": "As alças com ar boiam",
+       "retorno": "Boias em uma piscina.",
+       "certa": true
+      },
+      {
+       "texto": "O estômago ocupa o centro",
+       "retorno": "Ele fica mais alto, perto das costelas. No umbigo moram as alças do intestino, com ar dentro.",
+       "certa": false
+      }
+     ],
+     "explica": "**O ar sobe, a água desce.** Com ele de costas, o ponto mais alto é o umbigo. O líquido livre na barriga se chama **ascite**.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Você vira o paciente",
+     "texto": "Ele deita sobre o lado direito. O flanco **esquerdo**, que estava surdo, agora ficou em cima. Que som você espera ali?",
+     "figura": "deitado-lado",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Surdo, como estava antes",
+       "retorno": "Assim faria um cisto ou um tumor, que não saem do lugar. Líquido solto escorre.",
+       "certa": false
+      },
+      {
+       "texto": "Tambor",
+       "retorno": "As alças subiram, e a água desceu.",
+       "certa": true
+      },
+      {
+       "texto": "Metade surdo, metade tambor",
+       "retorno": "Isso acontece na fronteira, que fica na horizontal. O flanco de cima é o ponto mais alto de todos.",
+       "certa": false
+      }
+     ],
+     "explica": "A fronteira andou: é a **macicez móvel**. Líquido que muda de lugar é líquido **livre**. Se o surdo não anda, pense em cisto de ovário ou em líquido preso.",
+     "barras": [],
+     "depois": {
+      "figura": "corte-de-lado",
+      "marcas": [
+       {
+        "forma": "letra",
+        "x": 0.41,
+        "y": 0.25,
+        "texto": "A",
+        "cor": "neutra",
+        "rotulo": "Alças com ar: tambor"
+       },
+       {
+        "forma": "letra",
+        "x": 0.46,
+        "y": 0.72,
+        "texto": "B",
+        "cor": "azul",
+        "rotulo": "Líquido: surdo"
+       }
+      ],
+      "ciclos": [],
+      "tracados": []
+     }
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Ache o erro do colega",
+     "texto": "Ele virou o paciente, bateu na mesma hora e ouviu surdo no flanco de cima. Anotou: \"macicez não móvel\".",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Bateu fraco demais",
+       "retorno": "No abdome se bate leve mesmo, porque a parede é macia. O problema foi outro, e envolve o relógio.",
+       "certa": false
+      },
+      {
+       "texto": "Virou para o lado errado",
+       "retorno": "Vale virar para qualquer lado, e depois para o outro. Falta uma coisa entre virar e bater.",
+       "certa": false
+      },
+      {
+       "texto": "Não esperou a água descer",
+       "retorno": "O líquido não é rápido.",
+       "certa": true
+      }
+     ],
+     "explica": "**Vire, espere alguns segundos e só então bata.** Uma dica: marque a fronteira com caneta antes de virar. Assim você vê a linha mudar de lugar.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "São três mãos. Para que serve a do meio?",
+     "texto": "Uma mão dá um peteleco no flanco. A outra espera a onda do lado oposto. A terceira é de um auxiliar.",
+     "figura": "piparote",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Segurar a gordura da parede",
+       "retorno": "Senão, é ela que leva a onda.",
+       "certa": true
+      },
+      {
+       "texto": "Empurrar o líquido para o lado",
+       "retorno": "A borda da mão não move litros de líquido. Ela aperta só a parede, e é isso que interessa.",
+       "certa": false
+      },
+      {
+       "texto": "Sentir a onda passar pelo meio",
+       "retorno": "Quem sente é a mão espalmada, do outro lado. A do meio está ali para impedir um engano.",
+       "certa": false
+      }
+     ],
+     "explica": "É o **piparote**. Com a mão no meio, a onda sentida aumenta bastante a probabilidade de ascite (RV 5,0). Ele só aparece com **muito** líquido, em geral mais de 3 litros.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Agora, olhe para longe da barriga",
+     "texto": "Um achado simples, quando falta, torna a ascite bem menos provável. Qual?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Flancos saltados",
+       "retorno": "Ajudam um pouco quando faltam. Mas gordura também salta nos flancos. Procure mais embaixo no corpo.",
+       "certa": false
+      },
+      {
+       "texto": "Umbigo para fora",
+       "retorno": "Ele aparece com muito líquido, ou em uma hérnia. A falta dele diz pouco. Procure mais embaixo no corpo.",
+       "certa": false
+      },
+      {
+       "texto": "Pernas inchadas",
+       "retorno": "A maioria das pessoas com ascite tem.",
+       "certa": true
+      }
+     ],
+     "explica": "Pernas **sem** inchaço diminuem bastante a probabilidade de ascite (RV 0,2). As dele estão inchadas até o joelho, e isso aumenta um pouco a probabilidade (RV 3,8).",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Surdo só no meio, embaixo",
+     "texto": "Outro paciente: idoso, sonolento, não urina desde ontem. A barriga soa surda **abaixo do umbigo**, e os flancos são tambor. O primeiro passo?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Esvaziar a bexiga e bater de novo",
+       "retorno": "Se o surdo sumir, era urina presa.",
+       "certa": true
+      },
+      {
+       "texto": "Puncionar para colher o líquido",
+       "retorno": "Cuidado. Líquido livre desceria para os flancos. Uma agulha ali pode furar a bexiga.",
+       "certa": false
+      },
+      {
+       "texto": "Pedir uma tomografia por suspeita de tumor",
+       "retorno": "Uma massa também soa surda ali. Mas existe um teste mais simples, feito agora mesmo, ao lado da cama.",
+       "certa": false
+      }
+     ],
+     "explica": "Três coisas imitam ascite: **bexiga cheia**, **alças cheias de líquido** e **cisto de ovário**. A primeira some quando a pessoa urina. O cisto não muda com a posição.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "O teto do fígado está baixo",
+     "texto": "Você desce batendo pelo tórax direito dele. O som claro só vira surdo no **7º espaço**. O normal é no 5º ou no 6º. O que isso diz do fígado?",
+     "figura": "figado-costelas",
+     "marcas": [
+      {
+       "forma": "linha",
+       "x1": 0.2,
+       "y1": 0.32,
+       "x2": 0.62,
+       "y2": 0.32,
+       "cor": "ok",
+       "rotulo": "Limite normal"
+      },
+      {
+       "forma": "linha",
+       "x1": 0.2,
+       "y1": 0.5,
+       "x2": 0.62,
+       "y2": 0.5,
+       "cor": "alerta",
+       "rotulo": "Limite dele"
+      }
+     ],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Cresceu para baixo",
+       "retorno": "É a ideia mais tentadora. Mas o que desceu foi o teto. Fígado que cresce empurra a borda de baixo.",
+       "certa": false
+      },
+      {
+       "texto": "Encolheu",
+       "retorno": "Ou caiu, em gente muito magra.",
+       "certa": true
+      },
+      {
+       "texto": "Está normal, só mais fundo",
+       "retorno": "Um fígado fundo soaria mais fraco, na mesma altura de sempre. O que mudou foi onde o surdo começa.",
+       "certa": false
+      }
+     ],
+     "explica": "Na cirrose, isso pesa muito. A mão pode sentir uma borda dura, e só a percussão descobre que o fígado **encolheu**. O limite de cima se acha batendo, e o de baixo, palpando.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "O tambor que sumiu à esquerda",
+     "texto": "Na pessoa saudável, este ponto é tambor: a bolha de ar do estômago. Nele, soa **surdo**. Quem ocupou o lugar?",
+     "figura": "traube-livre",
+     "marcas": [
+      {
+       "forma": "ponto",
+       "x": 0.64,
+       "y": 0.44,
+       "cor": "alerta",
+       "rotulo": "Surdo nele"
+      }
+     ],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "O fígado, que aumentou",
+       "retorno": "O dele encolheu, você acabou de ver. E o fígado mora do outro lado.",
+       "certa": false
+      },
+      {
+       "texto": "O líquido da barriga",
+       "retorno": "Deitado, o líquido desce para o fundo, e o ar do estômago fica em cima. Algo sólido chegou ali.",
+       "certa": false
+      },
+      {
+       "texto": "O baço, que cresceu",
+       "retorno": "Ele cresce nessa direção.",
+       "certa": true
+      }
+     ],
+     "explica": "É o **Traube ocupado**. Aumenta um pouco a probabilidade de baço grande (RV 2,1). Confirme com a mão: estômago cheio e excesso de peso também calam esse tambor.",
+     "barras": [],
+     "depois": {
+      "figura": "traube-baco",
+      "marcas": [],
+      "ciclos": [],
+      "tracados": []
+     }
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Um tambor onde deveria ser surdo",
+     "texto": "Pronto-socorro. Homem com dor súbita, \"uma facada\", e a barriga dura. Você bate **sobre o fígado** dele e ouve isto.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [
+      {
+       "curva": "nota-macica",
+       "rotulo": "O esperado sobre o fígado",
+       "fases": true
+      },
+      {
+       "curva": "nota-timpanica",
+       "rotulo": "O que você ouviu",
+       "fases": true
+      }
+     ],
+     "som": "percussao-timpanica",
+     "opcoes": [
+      {
+       "texto": "Os gases da dor subiram até ali",
+       "retorno": "Uma alça pode se meter na frente do fígado, é verdade. Mas ela não dá facada nem deixa a barriga dura.",
+       "certa": false
+      },
+      {
+       "texto": "Há ar solto na barriga",
+       "retorno": "Uma víscera furou.",
+       "certa": true
+      },
+      {
+       "texto": "O fígado dele encolheu",
+       "retorno": "Fígado muito pequeno também pode soar assim, sem dor nenhuma. A facada conta outra história.",
+       "certa": false
+      }
+     ],
+     "explica": "É o **sinal de Jobert**: ar entre o fígado e o diafragma. **É emergência:** jejum, acesso na veia, analgesia, antibiótico, imagem e cirurgião, agora.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Então, engordou de quê?",
+     "texto": "Volte ao homem do chope. Álcool há anos, líquido livre, fígado pequeno, baço grande, pernas inchadas. O que fazer?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Ultrassom, sangue e punção do líquido",
+       "retorno": "Primeira ascite se analisa.",
+       "certa": true
+      },
+      {
+       "texto": "Diurético, e voltar daqui a um mês",
+       "retorno": "Ele pode até precisar de diurético. Só que antes é preciso saber que líquido é esse, e por que ele está ali.",
+       "certa": false
+      },
+      {
+       "texto": "Dieta, exercício e menos chope",
+       "retorno": "Parar de beber é essencial. Mas os nove quilos são água, e dieta não a tira de lá.",
+       "certa": false
+      }
+     ],
+     "explica": "Pense em **cirrose com hipertensão na veia porta**.\n\n**O que não pode esperar:** febre, dor na barriga ou confusão. O líquido pode estar infectado, e a punção é no mesmo dia.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "Eram nove quilos de água",
+     "desfecho": "O ultrassom mostrou o fígado encolhido e o líquido. Ele começou o tratamento, parou de beber e a calça voltou a fechar.",
+     "linhas": [
+      "**Tambor é ar.** Surdo é tudo o que não é ar.",
+      "**Vire, espere e bata.** Líquido livre muda de lugar.",
+      "**Tambor sobre o fígado, com dor súbita:** perfuração."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Bata leve,** nas nove regiões, e pergunte se o som está no lugar certo.",
+     "**Flancos surdos?** Vire, espere e bata de novo. Olhe as pernas.",
+     "**Surdo embaixo do umbigo?** Peça que urine e repita."
+    ],
+    "imagem": "percussao-do-abdome-1",
+    "gavetas": [
+     {
+      "titulo": "Como percutir a barriga",
+      "resumo": "Mais leve que no tórax, e sempre na mesma ordem",
+      "nivel": "essencial",
+      "passos": [
+       "Só depois de auscultar. Paciente deitado, você à direita.",
+       "Bata leve: a parede é macia, e os órgãos estão perto.",
+       "Olhe o rosto dele. Dor com a batida leve já é um sinal.",
+       "Percorra as nove regiões, sempre na mesma ordem.",
+       "Fígado: desça pelo tórax direito até o som ficar surdo.",
+       "Baço: percuta o espaço de Traube, na base esquerda.",
+       "Barriga grande? Procure líquido.",
+       "Surdo embaixo do umbigo? Peça que urine e repita.",
+       "O que dói fica por último."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Dois sons e uma pergunta",
+       "perola:1",
+       "manobra:Percussão sistemática do abdome",
+       "checklist:Percussão do abdome em 10 passos"
+      ]
+     },
+     {
+      "titulo": "A barriga cresceu de quê?",
+      "resumo": "Gás, líquido, massa ou gordura",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Gás:** tambor por toda parte, alto demais.",
+       "**Líquido:** surdo dos lados, tambor no centro. Muda com a posição.",
+       "**Massa, útero, bexiga:** surdo em uma área com limites. Não muda com a posição.",
+       "**Gordura:** tambor abafado, sem fronteira que ande."
+      ],
+      "sons": [
+       {
+        "arquivo": "percussao-timpanica",
+        "nome": "Tambor"
+       },
+       {
+        "arquivo": "percussao-macica",
+        "nome": "Surdo"
+       }
+      ],
+      "blocos": [
+       "pense:1"
+      ]
+     },
+     {
+      "titulo": "Macicez móvel",
+      "resumo": "A fronteira que anda quando ele vira",
+      "nivel": "essencial",
+      "passos": [
+       "De costas, percuta do ponto mais alto até um flanco. Marque onde o tambor vira surdo.",
+       "Vire o paciente sobre o lado direito.",
+       "Espere alguns segundos.",
+       "Percuta de novo, do lado de cima até o de baixo.",
+       "Repita para o outro lado: o resultado deve se inverter."
+      ],
+      "pontos": [],
+      "imagem": "fig-25-2",
+      "sons": [],
+      "blocos": [
+       "conceito:O que a percussão procura na ascite",
+       "manobra:Pesquisa de macicez móvel",
+       "sinal:Macicez móvel",
+       "ilustracao:fig-25-2",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "Piparote",
+      "resumo": "Três mãos, para muito líquido",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Uma mão** dá o peteleco. **Outra** espera a onda, espalmada no flanco oposto.",
+       "**A do auxiliar** aperta a linha do meio com a borda, para segurar a gordura.",
+       "**Vale para grandes ascites,** em geral mais de 3 litros."
+      ],
+      "imagem": "fig-25-3",
+      "sons": [],
+      "blocos": [
+       "manobra:Sinal do piparote e semicírculo de Skoda",
+       "sinal:Sinal do piparote",
+       "ilustracao:fig-25-3",
+       "perola:2"
+      ]
+     },
+     {
+      "titulo": "O que imita ascite",
+      "resumo": "Bexiga, alças e cisto de ovário",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Bexiga cheia:** surdo no meio, embaixo. Some quando a pessoa urina.",
+       "**Alças cheias de líquido:** na diarreia, imitam até a macicez móvel.",
+       "**Cisto de ovário:** surdo no meio, tambor nos lados. Não muda com a posição."
+      ],
+      "sons": [],
+      "blocos": [
+       "perola:3"
+      ]
+     },
+     {
+      "titulo": "Limites do fígado",
+      "resumo": "O de cima se percute, o de baixo se palpa",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Limite de cima:** 5º ou 6º espaço, à direita. Mais baixo é fígado pequeno ou caído.",
+       "**Medida normal:** 6 a 12 cm na linha hemiclavicular, 4 a 8 cm na linha do esterno.",
+       "**No epigástrio,** a borda normal já fica 3 a 5 cm abaixo das costelas.",
+       "**É estimativa:** examinadores experientes diferem, em média, 8 cm."
+      ],
+      "sons": [],
+      "blocos": [
+       "ilustracao:percussao-do-abdome-1",
+       "conceito:O limite superior",
+       "conceito:A borda inferior e a medida",
+       "entendimento:Por que a hepatimetria é um índice, e não uma medida"
+      ]
+     },
+     {
+      "titulo": "Espaço de Traube e baço",
+      "resumo": "O tambor da base esquerda, e quem o cala",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Traube livre:** tambor. É o normal.",
+       "**Traube ocupado:** surdo. Pense no baço, e também em estômago cheio, derrame e coração grande.",
+       "**Castell e Nixon:** outros pontos de percussão do baço. Ajudam pouco (RV 1,7 e 2,0, quase não mudam a probabilidade).",
+       "**A palpação vale muito mais:** aumenta bastante a probabilidade (RV 8,5)."
+      ],
+      "imagem": "fig-25-4",
+      "sons": [],
+      "blocos": [
+       "conceito:Traube livre, Traube ocupado",
+       "sinal:Traube ocupado",
+       "ilustracao:fig-25-4",
+       "conceito:Percussão do baço, e até onde ela chega"
+      ]
+     },
+     {
+      "titulo": "Tambor sobre o fígado",
+      "resumo": "Sinal de Jobert e os imitadores",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Com dor súbita e barriga dura:** víscera perfurada. Emergência.",
+       "**Sem dor:** uma alça na frente do fígado, ou fígado muito pequeno."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Timpanismo onde deveria haver macicez",
+       "sinal:Sinal de Jobert"
+      ]
+     },
+     {
+      "titulo": "Erros comuns",
+      "resumo": "Seis jeitos de se enganar",
+      "nivel": "essencial",
+      "passos": [
+       "Bater com a força do tórax.",
+       "Diagnosticar fígado grande só pela medida.",
+       "Sentir a borda no epigástrio e chamar de fígado aumentado.",
+       "Percutir assim que o paciente vira.",
+       "Fazer o piparote sem a mão do meio.",
+       "Esquecer a bexiga."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Seis erros que estragam a percussão do abdome"
+      ]
+     },
+     {
+      "titulo": "Quanto vale cada achado",
+      "resumo": "Os números da ascite",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Piparote:** aumenta bastante a probabilidade (RV 5,0). A ausência diminui um pouco (RV 0,5).",
+       "**Edema nas pernas:** aumenta um pouco (RV 3,8). A ausência diminui bastante (RV 0,2).",
+       "**Macicez móvel:** aumenta um pouco (RV 2,3). A ausência diminui um pouco (RV 0,4).",
+       "**Flancos surdos:** não ajudam. A ausência diminui um pouco (RV 0,3)."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:O que cada achado vale na ascite",
+       "conceito:Lendo a tabela da ascite"
+      ]
+     },
+     {
+      "titulo": "Quanto líquido é preciso",
+      "resumo": "O exame não enxerga pouco",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Menos de 500 mL:** o exame falha. Peça ultrassom.",
+       "**De 500 a 1.100 mL:** a macicez móvel começa a aparecer.",
+       "**Mais de 3 litros:** o piparote aparece.",
+       "**Para acompanhar:** circunferência no umbigo, peso e urina de 24 horas, todo dia na mesma hora."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Quanto líquido é preciso para que a percussão perceba"
       ]
      },
      {

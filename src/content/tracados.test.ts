@@ -93,3 +93,18 @@ test('o dedo sente cada batida uma vez, também na volta do fim para o começo',
     expect(sentidas).toEqual([...p.ondas, ...p.ondas].map(([, forca]) => forca));
   }
 });
+
+test('os ruídos da barriga: o normal vem espaçado, o da obstrução vem cheio e termina em pingos, o ausente é reto', () => {
+  const normal = TRACADOS['ruidos-normais'];
+  const metalico = TRACADOS['ruidos-metalicos'];
+  for (const r of [normal, metalico]) {
+    expect(r.surtos.length).toBeGreaterThan(0);
+    for (const [inicio, duracao] of r.surtos) expect(inicio + duracao).toBeLessThanOrEqual(r.segundos);
+  }
+  const ocupado = (r: { segundos: number; surtos: readonly (readonly number[])[] }) => r.surtos.reduce((a, [, d]) => a + d, 0) / r.segundos;
+  expect(ocupado(metalico)).toBeGreaterThan(ocupado(normal));
+  expect('pingos' in metalico).toBe(true);
+  expect(TRACADOS['ruidos-ausentes'].surtos).toEqual([]);
+  expect(TRACADO_DO_SOM['ruidos-normais']).toBe('ruidos-normais');
+  expect(TRACADO_DO_SOM['ruidos-metalicos']).toBe('ruidos-metalicos');
+});

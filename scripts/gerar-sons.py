@@ -100,21 +100,24 @@ def normalizar(y, alvo=0.55):
     return y / (np.max(np.abs(y)) + 1e-9) * alvo
 
 
-def salvar(nome, y):
+def salvar(nome, y, taxa=SR):
     os.makedirs(SAIDA, exist_ok=True)
     # Fades globais de 20 ms nas pontas, contra cliques no loop.
     n_fade = int(0.02 * SR)
     y = y.copy()
     y[:n_fade] *= np.linspace(0, 1, n_fade)
     y[-n_fade:] *= np.linspace(1, 0, n_fade)
+    if taxa != SR:
+        # Já sem agudos acima da metade da taxa nova: basta ficar com uma amostra a cada duas.
+        y = y[:: SR // taxa]
     dados = (np.clip(y, -1, 1) * 32767).astype('<i2')
     caminho = os.path.join(SAIDA, nome)
     with wave.open(caminho, 'wb') as w:
         w.setnchannels(1)
         w.setsampwidth(2)
-        w.setframerate(SR)
+        w.setframerate(taxa)
         w.writeframes(dados.tobytes())
-    print(f'{nome}: {len(y) / SR:.2f}s, {os.path.getsize(caminho) // 1024} KB')
+    print(f'{nome}: {len(y) / taxa:.2f}s, {os.path.getsize(caminho) // 1024} KB')
 
 
 # ---------------------------------------------------------------- coração
@@ -539,6 +542,62 @@ def som_percussao_macica():
 
 # ------------------------------------------------ sons de Korotkoff (2026-12)
 
+# ---------------------------------------------------------------- abdome
+# Ruído hidroaéreo é gás atravessando líquido: cada bolha vibra como um sino
+# minúsculo, mais agudo quanto menor (Minnaert), e sobe de tom ao chegar à
+# superfície (van den Doel, 2005). Um ronco é uma fileira delas.
+
+SR_ABDOME = 8000  # nada aqui passa de 2 kHz: metade da taxa, metade do arquivo
+
+
+def _bolha(raio_mm, sobe, eco=1.0):
+    r = raio_mm / 1000
+    f0 = 3.0 / r
+    queda = (0.13 / r + 0.0072 * r ** -1.5) / eco
+    t = t_axis(min(0.6, 6 / queda))
+    y = np.sin(2 * np.pi * f0 * (t + 0.5 * sobe * queda * t ** 2)) * np.exp(-queda * t)
+    n = int(0.002 * SR)
+    y[:n] *= np.linspace(0, 1, n)
+    return y
+
+
+def _gorgolejo(base, inicio, dur, quantas, raios, sobe, ganho, rng, cresce=False):
+    """Bolhas ao acaso dentro de um trecho: rareiam nas pontas, ou crescem até o fim."""
+    for _ in range(quantas):
+        u = rng.beta(2.4, 1.3) if cresce else rng.beta(1.8, 1.8)
+        raio = rng.uniform(*raios)
+        forca = (raio / raios[1]) ** 0.6 * rng.uniform(0.35, 1) * ganho * ((0.35 + 0.65 * u) if cresce else 1)
+        colocar(base, _bolha(raio, rng.uniform(*sobe)), inicio + u * dur, forca)
+
+
+def _parede(y, corte):
+    """A parede da barriga abafa o agudo."""
+    f = np.fft.rfftfreq(len(y), 1 / SR)
+    return np.fft.irfft(np.fft.rfft(y) / (1 + (f / corte) ** 4) * (f > 60), len(y))
+
+
+def som_ruidos_normais():
+    # Dois roncos curtos em 11 s: um a cada 5 a 6 segundos, de tamanhos diferentes.
+    rng = np.random.default_rng(17)
+    y = np.zeros(int(11 * SR))
+    _gorgolejo(y, 0.15, 0.75, 16, (6, 14), (0.05, 0.3), 1.0, rng)
+    _gorgolejo(y, 1.45, 0.1, 2, (8, 12), (0.05, 0.2), 0.5, rng)
+    _gorgolejo(y, 6.0, 1.15, 24, (6, 15), (0.05, 0.3), 0.85, rng)
+    return normalizar(_parede(y, 700), 0.6)
+
+
+def som_ruidos_metalicos():
+    # O intestino empurra contra o obstáculo: a corredeira cresce e termina em pingos agudos, que ecoam.
+    rng = np.random.default_rng(23)
+    y = np.zeros(int(9 * SR))
+    _gorgolejo(y, 0.3, 3.6, 120, (2.6, 7), (0.1, 0.5), 0.75, rng, cresce=True)
+    for t, raio, g in [(2.9, 2.3, 0.7), (3.45, 2.0, 0.9), (4.05, 2.5, 1.0), (4.32, 2.1, 0.75), (5.0, 2.2, 0.95), (5.75, 2.6, 0.7), (6.05, 2.0, 0.6), (7.2, 2.3, 0.5)]:
+        pingo = _bolha(raio, 0.02, eco=5.5)
+        for atraso, resta in [(0, 1), (0.045, 0.45), (0.1, 0.22)]:
+            colocar(y, pingo, t + atraso, g * resta)
+    return normalizar(_parede(y, 1900), 0.6)
+
+
 def _korotkoff(modos, ataque, estalo, pico):
     """Uma batida por arquivo (0,8 s): em ciclo, 75 por minuto; no medidor de pressão, uma por vez."""
     y = np.zeros(int(0.8 * SR))
@@ -587,6 +646,8 @@ SONS = {
     'percussao-macica.wav': som_percussao_macica,
     'korotkoff.wav': som_korotkoff,
     'korotkoff-abafado.wav': som_korotkoff_abafado,
+    'ruidos-normais.wav': som_ruidos_normais,
+    'ruidos-metalicos.wav': som_ruidos_metalicos,
 }
 
 # Chaves cujo arquivo em assets/sons é uma GRAVAÇÃO REAL (ver
@@ -610,4 +671,4 @@ if __name__ == '__main__':
         if nome in GRAVACOES_REAIS and not forcar:
             print(f'{nome}: gravação real preservada (use --force para sobrescrever)')
             continue
-        salvar(nome, fabrica())
+        salvar(nome, fabrica(), SR_ABDOME if nome.startswith('ruidos-') else SR)

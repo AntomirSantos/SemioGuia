@@ -35,12 +35,13 @@ export function useAusculta(arquivo: ChaveDeSom) {
     };
   }, []);
 
+  function parar() {
+    paradorRef.current();
+    encerrarReproducao(paradorRef);
+  }
+
   function alternar() {
-    if (tocando) {
-      paradorRef.current();
-      encerrarReproducao(paradorRef);
-      return;
-    }
+    if (tocando) return parar();
     assumirReproducao(paradorRef);
     player.loop = true;
     player.play();
@@ -80,5 +81,5 @@ export function useAusculta(arquivo: ChaveDeSom) {
     }
   }
 
-  return { tocando, destravar, fracao: status.duration > 0 ? (status.currentTime ?? 0) / status.duration : 0, alternar, tocarDoInicio };
+  return { tocando, destravar, parar, fracao: status.duration > 0 ? (status.currentTime ?? 0) / status.duration : 0, alternar, tocarDoInicio };
 }

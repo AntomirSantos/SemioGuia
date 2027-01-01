@@ -241,3 +241,38 @@ pedem o seu olhar:
     a glicose de 312 do Seu Renato; a espirometria e a tomografia do Seu Geraldo.
 42. **Falas dos pacientes:** foram escritas para soar como consulta de verdade.
     Veja se alguma parece forçada ou desrespeitosa.
+
+## Aulas do abdome (4)
+
+Mesma regra das anteriores. Depois de ler, troque `revisao: pendente` por
+`revisao: ok` em `content/aulas/`, nos arquivos `inspecao-do-abdome.md`,
+`percussao-do-abdome.md`, `palpacao-do-abdome.md` e `abdome-agudo.md`. Pontos que
+pedem o seu olhar:
+
+43. **Sons da barriga:** os ruídos normais e os metálicos são feitos por
+    computador. As gravações que existem na internet não permitem este uso. Ouça
+    os dois e diga se lembram o que se escuta no leito.
+44. **Inspeção e ausculta:** até 4 minutos de silêncio em pessoa saudável, e mais
+    de 30 ruídos por minuto pouco depois; 24 a 72 horas de silêncio esperadas
+    depois de cirurgia no abdome; obstrução com jejum, soro, imagem e cirurgião no
+    mesmo turno, e sonda se ela vomita; sopro curto em gente jovem sem queixas não
+    se investiga; mancha no flanco ou no umbigo em menos de 3 em cada 100
+    pancreatites.
+45. **Percussão:** a primeira ascite sempre se analisa (ultrassom, sangue e
+    punção); punção no mesmo dia se há febre, dor ou confusão; piparote só com muito
+    líquido, em geral mais de 3 litros; limite de cima do fígado no 7º espaço como
+    fígado encolhido, ou caído em gente muito magra.
+46. **Palpação:** pesquisa de malária no mesmo dia, repetida se vier negativa e a
+    suspeita continuar; confusão, pele amarela e pouca urina como sinais de
+    gravidade; aneurisma que dói (parar de apertar e chamar a cirurgia vascular
+    agora); vesícula palpável sem dor aponta bile entupida, e não só tumor.
+47. **Abdome agudo:** teste de gravidez para quem pode engravidar, sempre;
+    analgésico antes de o cirurgião chegar; perfuração com jejum, acesso na veia,
+    analgésico, antibiótico, cirurgião e eletrocardiograma; na dúvida, repetir o
+    exame em algumas horas; intestino sem sangue com angiotomografia sem esperar o
+    exame de sangue, mais analgésico, anticoagulante e cirurgia avisada.
+48. **Soltar a mão de uma vez (Blumberg):** a aula põe a tosse e a batida leve
+    antes, e diz que o sinal pode ser dispensado se elas já responderam. Veja se é
+    assim que você quer ensinar.
+49. **Finais inventados:** a brida da mulher da "virose"; os nove quilos de água; a
+    malária de Davi; o apêndice de Bia; a artéria de Seu Anselmo aberta a tempo.

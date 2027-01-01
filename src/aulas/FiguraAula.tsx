@@ -132,6 +132,7 @@ export function FiguraAula({
   largura,
   alturaMax,
   desenho,
+  camadas,
   children,
 }: {
   figura: string;
@@ -142,6 +143,8 @@ export function FiguraAula({
   alturaMax: number;
   /** Desenho próprio por cima da figura (a coluna que se move, o dedo que palpa). */
   desenho?: (medida: { w: number; h: number }) => ReactNode;
+  /** Outras imagens no mesmo lugar, por baixo das marcas (os quadros de um filme). */
+  camadas?: (medida: { w: number; h: number }) => ReactNode;
   /** Área de toque, por cima de tudo. */
   children?: (medida: { w: number; h: number }) => ReactNode;
 }) {
@@ -151,6 +154,7 @@ export function FiguraAula({
     <View style={{ alignItems: 'center' }}>
       <View style={{ width: w, height: h, backgroundColor: PAPEL, borderRadius: 14, overflow: 'hidden' }}>
         <Image source={origem} contentFit="contain" accessible accessibilityLabel={descricao} style={{ width: w, height: h }} />
+        {camadas?.({ w, h })}
         <View style={[StyleSheet.absoluteFill, { pointerEvents: 'none' }]}>
           <Svg width={w} height={h}>
             {apagadas.map((m, i) => (m.forma === 'letra' ? <Letra key={`a${i}`} marca={m} w={w} h={h} apagada /> : null))}

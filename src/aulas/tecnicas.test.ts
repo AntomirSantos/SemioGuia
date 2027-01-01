@@ -4,6 +4,7 @@ import { partesDaFala } from './Conversa';
 import { ditasAte } from './Escuta';
 import { ordemDaTela } from './Ordena';
 import { avaliarMedida, temSom } from './Pressao';
+import { semQuebra } from './pecas';
 
 const passos = (conteudo as unknown as { aulas: unknown[] }).aulas.flatMap((a) => aulaSchema.parse(a).passos);
 
@@ -82,11 +83,22 @@ test('a fala certa não mora sempre no mesmo lugar nem é sempre a mais comprida
 });
 
 test('na escuta, o mais importante vem depois do silêncio e depois do tempo que se costuma esperar', () => {
-  const escutas = passos.flatMap((p) => (p.tipo === 'escuta' ? [p] : []));
+  const escutas = passos.flatMap((p) => (p.tipo === 'escuta' && !p.ausculta ? [p] : []));
   expect(escutas.length).toBeGreaterThan(0);
   for (const p of escutas) {
     const i = p.falas.findIndex((f) => f.chave);
     expect(partesDaFala(p.falas[i - 1].texto).every((x) => x.gesto)).toBe(true);
     if (p.media) expect(p.falas[i].aos).toBeGreaterThan(p.media.segundos);
   }
+});
+
+test('no estetoscópio, o primeiro ruído só chega depois de mais de um minuto', () => {
+  const auscultas = passos.flatMap((p) => (p.tipo === 'escuta' && p.ausculta ? [{ p, a: p.ausculta }] : []));
+  expect(auscultas.length).toBeGreaterThan(0);
+  for (const { p, a } of auscultas) expect(p.falas.find((f) => f.chave)!.aos * a.fator).toBeGreaterThan(60);
+});
+
+test('"RV 3,2" e "30 s" não se separam na virada da linha; palavras, sim', () => {
+  expect(semQuebra('aumenta (RV 3,2), em 30 s ou 5 cm')).toBe('aumenta (RV\u00a03,2), em 30\u00a0s ou 5\u00a0cm');
+  expect(semQuebra('um a cada 5 a 10 segundos, por 2 minutos')).toBe('um a cada 5 a 10 segundos, por 2 minutos');
 });

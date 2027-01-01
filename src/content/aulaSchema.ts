@@ -35,7 +35,7 @@ export const cicloSchema = z.object({
 export const tracadoSchema = z.object({
   curva: z.enum(NOMES_DOS_TRACADOS),
   rotulo: frase.optional(),
-  // Escreve "Inspira" e "Expira" embaixo do fôlego.
+  // Escreve "Inspira" e "Expira" embaixo do fôlego, e os segundos embaixo dos ruídos da barriga.
   fases: z.boolean().default(true),
 });
 
@@ -49,8 +49,17 @@ export const ritmoSchema = z.object({
   conta: z.boolean().default(false),
 });
 
+// Desenho que se mexe: os quadros se sucedem no lugar da figura, que é o primeiro.
+export const filmeSchema = z.object({
+  quadros: z.array(nomeDeFigura).min(1).max(8),
+  ms: z.number().int().min(80).max(1500).default(180),
+  // 1, 2, 3, 2, 1... em vez de voltar do último para o primeiro.
+  vaiEVolta: z.boolean().default(false),
+});
+
 const visual = {
   figura: nomeDeFigura.optional(),
+  filme: filmeSchema.optional(),
   // Enquanto o dedo aperta a figura, aparece esta outra: a mancha que some, o reflexo que salta.
   aperta: z.object({ figura: nomeDeFigura, texto: frase }).optional(),
   ritmo: ritmoSchema.optional(),
@@ -249,8 +258,26 @@ const escuta = z
     interrompeu: frase,
     esperou: frase,
     explica: frase,
+    // Com o estetoscópio, em vez da fala: o relógio corre, e o som entra na fala chave.
+    ausculta: z
+      .object({
+        som: arquivoDeSomSchema,
+        x: frac,
+        y: frac,
+        // Quantos segundos do exame vale cada segundo da tela.
+        fator: z.number().int().min(1).max(20).default(10),
+        comecar: frase,
+        // O que o botão propõe escrever antes e depois do primeiro ruído.
+        antes: frase,
+        depois: frase,
+        // "Você escreveu “ausentes” com": a tela completa com "1 min 10 s."
+        desistiu: frase,
+        chave: frase,
+      })
+      .optional(),
   })
   .refine((p) => p.falas.filter((f) => f.chave).length === 1, { message: 'a escuta precisa de exatamente uma fala chave' })
+  .refine((p) => !p.ausculta || p.figura !== undefined, { message: 'a escuta com estetoscópio precisa de figura' })
   .refine((p) => p.falas.every((f, i) => f.aos < p.segundos && (i === 0 || f.aos > p.falas[i - 1].aos)), { message: 'as falas da escuta precisam estar em ordem de tempo e antes do fim' });
 
 // Um achado que só aparece com o tempo: a coluna da jugular sobe e desce.
@@ -312,6 +339,7 @@ export type CorDeMarca = z.infer<typeof cor>;
 export type CicloDesenho = z.infer<typeof cicloSchema>;
 export type TracadoDesenho = z.infer<typeof tracadoSchema>;
 export type RitmoDesenho = z.infer<typeof ritmoSchema>;
+export type FilmeDesenho = z.infer<typeof filmeSchema>;
 export type Visual = z.infer<typeof visualSchema>;
 export type Passo = z.infer<typeof passoSchema>;
 export type PassoDe<T extends Passo['tipo']> = Extract<Passo, { tipo: T }>;
@@ -327,7 +355,7 @@ export function ehPassoDeResposta(p: Passo): boolean {
 /** Nomes de todas as figuras de aula que a aula usa. */
 export function figurasDaAula(aula: Aula): string[] {
   const nomes = new Set<string>([aula.caso.figura]);
-  const guardar = (v?: Partial<Visual>) => [v?.figura, v?.aperta?.figura].forEach((n) => n && nomes.add(n));
+  const guardar = (v?: Partial<Visual>) => [v?.figura, v?.aperta?.figura, ...(v?.filme?.quadros ?? [])].forEach((n) => n && nomes.add(n));
   for (const p of aula.passos) {
     if (p.tipo === 'fim' || p.tipo === 'pressao') continue;
     if (p.tipo === 'compara') p.estados.forEach(guardar);

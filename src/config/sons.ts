@@ -31,6 +31,8 @@ export const FONTES_DE_SOM = {
   'percussao-macica': require('../../assets/sons/percussao-macica.wav'),
   korotkoff: require('../../assets/sons/korotkoff.wav'),
   'korotkoff-abafado': require('../../assets/sons/korotkoff-abafado.wav'),
+  'ruidos-normais': require('../../assets/sons/ruidos-normais.wav'),
+  'ruidos-metalicos': require('../../assets/sons/ruidos-metalicos.wav'),
 } as const;
 
 export type ChaveDeSom = keyof typeof FONTES_DE_SOM;
@@ -84,6 +86,8 @@ export const ORIGEM_DE_SOM: Record<ChaveDeSom, 'sintetizado' | 'gravacao'> = {
   'percussao-macica': 'sintetizado',
   korotkoff: 'sintetizado',
   'korotkoff-abafado': 'sintetizado',
+  'ruidos-normais': 'sintetizado',
+  'ruidos-metalicos': 'sintetizado',
 };
 
 /** O aviso de origem que acompanha todo som na tela. */

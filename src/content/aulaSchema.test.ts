@@ -115,6 +115,26 @@ test('escuta: uma frase chave só, falas em ordem e dentro do tempo; não conta 
   expect(escuta((p) => { p.segundos = 14; }).success).toBe(false);
 });
 
+test('escuta no estetoscópio: precisa da figura onde encostar, e de um som que existe', () => {
+  const ausculta = { som: 'ruidos-normais', x: 0.5, y: 0.7, comecar: 'Encostar', antes: 'Sem ruídos', depois: 'Com ruídos', desistiu: 'Você escreveu com', chave: 'O ronco' };
+  const r = escuta((p) => { p.figura = 'barriga'; p.ausculta = ausculta; });
+  expect(r.success).toBe(true);
+  expect((r.data!.passos[0] as { ausculta: { fator: number } }).ausculta.fator).toBe(10);
+  expect(figurasDaAula(r.data as Aula)).toContain('barriga');
+  expect(escuta((p) => { p.ausculta = ausculta; }).success).toBe(false);
+  expect(escuta((p) => { p.figura = 'barriga'; p.ausculta = { ...ausculta, som: 'som-que-nao-existe' }; }).success).toBe(false);
+});
+
+test('figura em movimento: os quadros entram na lista de figuras, e o ritmo tem limites', () => {
+  const filme = (f: unknown) => com((a) => { a.passos[0].filme = f; });
+  const r = filme({ quadros: ['quadro-dois', 'quadro-tres'] });
+  expect(r.success).toBe(true);
+  expect((r.data!.passos[0] as { filme: unknown }).filme).toEqual({ quadros: ['quadro-dois', 'quadro-tres'], ms: 180, vaiEVolta: false });
+  expect(figurasDaAula(r.data as Aula)).toEqual(expect.arrayContaining(['figura-um', 'quadro-dois', 'quadro-tres']));
+  expect(filme({ quadros: [] }).success).toBe(false);
+  expect(filme({ quadros: ['quadro-dois'], ms: 20 }).success).toBe(false);
+});
+
 const exame = (mudanca: (p: any) => void = () => {}) =>
   com((a) => {
     a.passos[0] = {

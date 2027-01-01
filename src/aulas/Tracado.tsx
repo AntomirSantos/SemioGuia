@@ -2,7 +2,7 @@ import type { ReactNode } from 'react';
 import { Text, View } from 'react-native';
 import Svg, { Circle, G, Line, Path, Rect, Text as TextoSvg } from 'react-native-svg';
 import type { TracadoDesenho } from '../content/aulaSchema';
-import { TRACADOS, enchimento, pontosDaNota, pontosDoPulso, type Fase, type Febre, type Folego, type NomeDoTracado, type Nota, type Pulso, type Respiracao } from '../content/tracados';
+import { TRACADOS, enchimento, pontosDaNota, pontosDoPulso, type Fase, type Febre, type Folego, type NomeDoTracado, type Nota, type Pulso, type Respiracao, type Ruidos } from '../content/tracados';
 import { PAPEL } from '../blocos/Ilustracao';
 import { fonte } from '../design/tokens';
 
@@ -214,13 +214,50 @@ function DesenhoDaFebre({ f }: { f: Febre }) {
   );
 }
 
-const ALTURA = { nota: 60, folego: 68, pulso: 70, respiracao: 70, febre: 118 } as const;
+/** Cada ronco é um feixe de riscos; o pingo é um risco fino com uma gota. O chão marca os segundos. */
+function DesenhoDosRuidos({ r, fases }: { r: Ruidos; fases: boolean }) {
+  const x0 = 10;
+  const px = (s: number) => x0 + (s / r.segundos) * (L - 2 * x0);
+  return (
+    <G>
+      <Line x1={8} y1={BASE} x2={L - 8} y2={BASE} stroke={r.surtos.length === 0 ? TINTA : LINHA} strokeWidth={r.surtos.length === 0 ? 2.4 : 1.4} />
+      {r.surtos.flatMap(([inicio, duracao, forca]) => {
+        const n = Math.max(6, Math.round((px(inicio + duracao) - px(inicio)) / 5));
+        return Array.from({ length: n + 1 }, (_, i) => {
+          const u = i / n;
+          const corpo = r.cresce ? 0.18 + 0.82 * u : Math.sin(Math.PI * (0.12 + 0.76 * u));
+          const h = 4 + forca * 38 * corpo * (0.62 + 0.38 * ((i * 5) % 7) * (1 / 6));
+          const x = px(inicio + u * duracao);
+          return <Line key={`${inicio}-${i}`} x1={x} y1={BASE} x2={x} y2={BASE - h} stroke={TINTA} strokeWidth={2.4} strokeLinecap="round" />;
+        });
+      })}
+      {r.pingos?.map((s) => (
+        <G key={s}>
+          <Line x1={px(s)} y1={BASE} x2={px(s)} y2={BASE - 30} stroke={CORAL} strokeWidth={2} strokeLinecap="round" />
+          <Circle cx={px(s)} cy={BASE - 33} r={3.6} fill={CORAL} />
+        </G>
+      ))}
+      {fases
+        ? Array.from({ length: Math.floor(r.segundos / 5) }, (_, i) => (i + 1) * 5).map((s) => (
+            <G key={s}>
+              <Line x1={px(s)} y1={BASE} x2={px(s)} y2={BASE + 5} stroke={ESCURO} strokeWidth={1.4} />
+              <TextoSvg x={px(s)} y={BASE + 17} textAnchor="middle" fontFamily={fonte.corpoMedio} fontSize={12} fill={ESCURO}>
+                {`${s} s`}
+              </TextoSvg>
+            </G>
+          ))
+        : null}
+    </G>
+  );
+}
+
+const ALTURA = { nota: 60, folego: 68, pulso: 70, respiracao: 70, febre: 118, ruidos: 68 } as const;
 
 type Sobreposicao = (medida: { w: number; h: number }) => ReactNode;
 
 export function LinhaDoTracado({ tracado, largura, sobre, momento }: { tracado: TracadoDesenho; largura: number; sobre?: Sobreposicao; momento?: Momento }) {
-  const forma: Nota | Folego | Pulso | Respiracao | Febre = TRACADOS[tracado.curva];
-  const altura = forma.tipo === 'folego' && !tracado.fases ? 56 : ALTURA[forma.tipo];
+  const forma: Nota | Folego | Pulso | Respiracao | Febre | Ruidos = TRACADOS[tracado.curva];
+  const altura = (forma.tipo === 'folego' || forma.tipo === 'ruidos') && !tracado.fases ? 56 : ALTURA[forma.tipo];
   const h = (altura * largura) / L;
   // Antes de o dedo encostar não há o que ver, nem o que ler.
   const escondido = momento !== undefined && !momento.resto && momento.ate === 0;
@@ -234,6 +271,7 @@ export function LinhaDoTracado({ tracado, largura, sobre, momento }: { tracado: 
           {forma.tipo === 'pulso' ? <DesenhoDoPulso p={forma} momento={momento} /> : null}
           {forma.tipo === 'respiracao' ? <DesenhoDaRespiracao r={forma} momento={momento} /> : null}
           {forma.tipo === 'febre' ? <DesenhoDaFebre f={forma} /> : null}
+          {forma.tipo === 'ruidos' ? <DesenhoDosRuidos r={forma} fases={tracado.fases} /> : null}
         </Svg>
         {sobre?.({ w: largura, h })}
       </View>

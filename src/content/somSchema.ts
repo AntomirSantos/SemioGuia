@@ -30,4 +30,6 @@ export const arquivoDeSomSchema = z.enum([
   'percussao-macica',
   'korotkoff',
   'korotkoff-abafado',
+  'ruidos-normais',
+  'ruidos-metalicos',
 ]);

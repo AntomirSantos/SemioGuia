@@ -13,6 +13,17 @@ export interface EntradaChangelog {
 
 export const CHANGELOG: EntradaChangelog[] = [
   {
+    versao: '1.8.0',
+    data: '2027-01-01',
+    linhas: [
+      'Exame do abdome em aulas: olhar e ouvir, percutir, palpar e a barriga que dói agora, cada uma com um paciente do começo ao fim',
+      'Figuras que se mexem: a onda que anda pela barriga, a aorta que empurra as duas mãos e a mão que afunda e solta',
+      'Ouça os ruídos da barriga e descubra quanto tempo de silêncio é preciso para escrever "ausentes"',
+      'Duas pessoas chegam juntas com dor forte: descubra qual das duas barrigas é a mais grave',
+      'São 23 aulas agora, todas ainda em revisão pelo autor: conte no fim de cada uma onde ela travou',
+    ],
+  },
+  {
     versao: '1.7.0',
     data: '2026-12-29',
     linhas: [

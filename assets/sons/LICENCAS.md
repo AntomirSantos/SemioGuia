@@ -83,7 +83,7 @@ preservada.
 
 ## Sons sintetizados
 
-Os demais 17 sons são **inteiramente sintetizados** por
+Os demais 19 sons são **inteiramente sintetizados** por
 `scripts/gerar-sons.py` (numpy → WAV). Não derivam de nenhuma gravação;
 não há direitos de terceiros envolvidos.
 
@@ -97,6 +97,11 @@ Outros dois são os sons de Korotkoff da aula de pressão arterial
 (`korotkoff.wav` e `korotkoff-abafado.wav`, 2026-12): uma batida seca e uma
 batida mais grave e fraca, que a tela repete a cada 0,8 segundo entre a máxima
 e a mínima.
+
+Mais dois são os ruídos da barriga (`ruidos-normais.wav` e
+`ruidos-metalicos.wav`, 2027-01): bolhas de gás em líquido, graves e soltas no
+primeiro, agudas e com pingos no segundo. As gravações abertas encontradas não têm
+licença ou proíbem uso comercial, por isso nenhuma entrou aqui.
 
 ## Notas de curadoria
 
