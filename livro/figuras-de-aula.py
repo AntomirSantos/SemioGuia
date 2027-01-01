@@ -240,6 +240,65 @@ FIGURAS = {
     'palpar-tireoide': ('fig-15-2', 0, 'O médico, de pé atrás da paciente sentada, apoia os dedos das duas mãos no pescoço dela'),
     'bracos-abaixados': ('fig-15-4', 0, 'Homem com os braços para baixo e o rosto de cor normal'),
     'bracos-erguidos': ('fig-15-4', 1, 'O mesmo homem com os braços erguidos ao lado da cabeça: o rosto arroxeado e as veias do pescoço e do peito cheias'),
+    # Veias e artérias
+    'pe-dorso': ('pe-dorso', None, 'Pé direito visto de frente e de cima, sem nenhuma marca'),
+    'pulso-pedioso': ('fig-28-2', 3, 'O mesmo pé com a artéria que desce pelo dorso, e três dedos do examinador sobre ela'),
+    'tornozelo-dentro': ('tornozelo-dentro', None, 'Tornozelo direito visto pelo lado de dentro, com o osso saltado no meio'),
+    'pulso-tibial': ('fig-28-2', 2, 'O mesmo tornozelo com a artéria que passa atrás do osso saltado, e três dedos do examinador sobre ela'),
+    'pernas-de-frente': ('pernas-de-frente', None, 'As duas pernas de um homem de bermuda, de frente, da virilha aos pés'),
+    'arterias-das-pernas': ('pulsos-arteriais-perifericos-1', 0, 'Da cintura aos pés, com as artérias das duas pernas à mostra'),
+    'allen-fechada': ('fig-28-3', 0, 'Mão bem fechada, com o polegar do examinador apertando a artéria do lado do polegar'),
+    'allen-normal': ('fig-28-3', 1, 'A mão abriu, com uma artéria ainda apertada: a palma inteira está corada'),
+    'allen-alterada': ('fig-28-3', 2, 'A mão abriu, com uma artéria ainda apertada: a palma está pálida, com ilhas coradas'),
+    'arteria-livre': ('fig-29-3', 0, 'Artéria cortada ao comprido, lisa e larga, cheia de sangue'),
+    'arteria-placa': ('fig-29-3', 1, 'A artéria com uma placa amarela na parede, que deixa só um canal estreito'),
+    'arteria-tampada': ('fig-29-3', 2, 'A artéria com a placa e um coágulo que fecha o que restava, e ramos finos que contornam o lugar'),
+    'perna-erguida-1': ('perna-erguida-1', None, 'Homem deitado com as duas pernas para cima, da mesma cor'),
+    'perna-erguida-2': ('perna-erguida-2', None, 'O mesmo homem: a perna direita começa a ficar pálida'),
+    'perna-erguida-3': ('insuficiencia-arterial-cronica-1', 0, 'Homem deitado com as duas pernas para cima: a direita está branca'),
+    'perna-pendente-1': ('perna-pendente-1', None, 'Homem sentado na maca com as pernas penduradas, da mesma cor'),
+    'perna-pendente-2': ('perna-pendente-2', None, 'O mesmo homem: a perna direita começa a avermelhar'),
+    'perna-pendente-3': ('insuficiencia-arterial-cronica-1', 1, 'Homem sentado na maca com as pernas penduradas: a direita está vermelho-escura'),
+    'ferida-arterial': ('insuficiencia-arterial-cronica-2', 0, 'Pé visto de fora, com feridas escuras no calcanhar, na borda e na ponta do dedão'),
+    'ferida-venosa': ('insuficiencia-arterial-cronica-2', 1, 'Perna vista por dentro, com uma ferida rasa e vermelha acima do tornozelo, cercada de pele castanha'),
+    'planta-ferida': ('planta-ferida', None, 'Planta do pé com um furo redondo cercado de calo grosso, embaixo do dedão'),
+    'gangrena-seca': ('fig-29-5', 0, 'Pé com dois dedos pretos e murchos, separados da pele sadia por um limite nítido'),
+    'gangrena-umida': ('fig-29-5', 1, 'Pé inchado, com a frente escura e bolhas, e uma vermelhidão que sobe pelo dorso'),
+    'raynaud-branco': ('fig-29-4', 0, 'Mão com quatro dedos brancos até o meio, com limite nítido'),
+    'raynaud-azul': ('fig-29-4', 1, 'A mesma mão com os quatro dedos azulados'),
+    'raynaud-vermelho': ('fig-29-4', 2, 'A mesma mão com os quatro dedos vermelhos'),
+    'livedo': ('fig-29-6', 0, 'Pernas com uma rede arroxeada na pele, de centros pálidos'),
+    'acrocianose': ('fig-29-6', 1, 'Duas mãos arroxeadas por igual, até o punho'),
+    'pernas-uma-fria': ('pernas-uma-fria', None, 'As duas pernas de frente: a direita está pálida do meio da canela para baixo'),
+    'embolia': ('fig-31-2', 0, 'Artéria de parede lisa que se divide em duas, com um coágulo encaixado na divisão'),
+    'trombose-na-placa': ('fig-31-2', 1, 'Artéria com placas na parede e um coágulo formado em cima delas'),
+    'perna-que-mexe': ('perna-que-mexe', None, 'Perna pálida do joelho para baixo, com o desenho do pé se movendo para cima e para baixo'),
+    'perna-perdida': ('perna-perdida', None, 'Perna com uma rede roxa que sobe até perto do joelho, e dedos escuros'),
+    'perna-perdida-dedo': ('perna-perdida-dedo', None, 'Um polegar aperta a mancha roxa da perna, e a cor em volta dele continua igual'),
+    'perna-azul': ('perna-azul', None, 'Perna arroxeada por igual do meio para baixo'),
+    'perna-azul-dedo': ('perna-azul-dedo', None, 'Um polegar aperta a perna arroxeada, e a pele em volta dele fica clara'),
+    'dedo-azul': ('dedo-azul', None, 'Perna vista por trás, de cor normal, com o dedão do pé azul'),
+    'aneurisma-popliteo': ('fig-31-3', 0, 'A mesma perna com a artéria à mostra: atrás do joelho ela incha como uma bola e solta pedaços de coágulo'),
+    'aneurisma-coagulos': ('fig-31-3', 1, 'De perto: a artéria alargada, com coágulos grudados na parede, e pedaços deles descendo com o sangue'),
+    'panturrilhas': ('panturrilhas', None, 'As duas pernas de frente, do joelho aos pés: a esquerda está mais grossa e avermelhada'),
+    'panturrilhas-fita': ('doenca-venosa-cronica-e-trombose-1', 0, 'As mesmas pernas com uma fita métrica em volta de cada panturrilha, no mesmo nível'),
+    'veia-aperta': ('fig-30-1', 0, 'Veia entre músculos contraídos: a válvula de cima se abre e o sangue sobe'),
+    'veia-solta': ('fig-30-1', 1, 'O músculo relaxou: a válvula se fechou e segura o sangue'),
+    'veia-doente': ('fig-30-1', 2, 'Veia larga, com a válvula que não fecha: o sangue volta para baixo'),
+    'perna-vasinhos': ('fig-30-2', 0, 'Perna por dentro, com vasinhos finos em teia'),
+    'perna-varizes': ('fig-30-2', 1, 'Perna por dentro, com veias grossas e tortas saltadas na pele'),
+    'perna-edema': ('fig-30-2', 2, 'Perna por dentro, inchada, com a marca do elástico da meia acima do tornozelo'),
+    'perna-castanha': ('fig-30-2', 3, 'Perna por dentro, com a pele castanha e apertada acima do tornozelo'),
+    'perna-ulcera': ('fig-30-2', 4, 'Perna por dentro, com a pele castanha e uma ferida vermelha acima do tornozelo'),
+    'trombo-solto': ('fig-30-4', 1, 'De perto: a veia aberta, com um coágulo grudado embaixo e uma ponta fina solta no sangue'),
+    'homans': ('fig-30-5', 0, 'Uma mão empurra a planta do pé em direção à canela'),
+    'bandeira': ('fig-30-5', 1, 'Joelho dobrado: uma mão segura a panturrilha por trás e a balança'),
+    'olow': ('fig-30-5', 2, 'Uma mão aperta a panturrilha por baixo, contra o osso'),
+    'denecke': ('fig-30-5', 3, 'Um polegar aperta o meio da planta do pé'),
+    'flegmasia-branca': ('fig-30-6', 0, 'Da cintura aos pés: a perna esquerda está inchada inteira e branca'),
+    'flegmasia-azul': ('fig-30-6', 1, 'Da cintura aos pés: a perna esquerda está inchada inteira e azul-arroxeada, com bolhas e pé escuro'),
+    'perna-por-dentro': ('perna-por-dentro', None, 'Perna direita vista por dentro, do joelho ao pé, sem nenhuma marca'),
+    'tornozelo-crescente': ('tornozelo-crescente', None, 'A mesma perna com uma mancha roxa em meia-lua embaixo do osso do tornozelo'),
 }
 JS = r"""
 const { chromium } = require('playwright'); const fs = require('fs');
@@ -309,6 +368,18 @@ AJUSTES = {
     'olhos-terceiro-erguida': {'espelho': True},
     **{f'gole-fora-{k}': {'mexe': ('engole-fora', t)} for k, t in ((1, 0.4), (2, 0.8), (3, 1))},
     **{f'gole-dentro-{k}': {'mexe': ('engole-dentro', t)} for k, t in ((0, 0), (1, 0.4), (2, 0.8), (3, 1))},
+    'pernas-de-frente': {'corte': (0.14, 0, 0.86, 1)},
+    'pernas-uma-fria': {'corte': (0.14, 0, 0.86, 1)},
+    **{f'perna-erguida-{k}': {'corte': (0, 0, 0.8, 1), 'grisalho': [(0.05, 0.60, 0.20, 0.79)]} for k in (1, 2, 3)},
+    'perna-edema': {'meia': 0.70},
+    **{f'perna-pendente-{k}': {'corte': (0.28, 0, 0.88, 1), 'grisalho': [(0.40, 0.0, 0.57, 0.113), (0.40, 0.113, 0.458, 0.17)]} for k in (1, 2, 3)},
+    'pe-dorso': {'corte': (0, 0, 0.74, 1)},
+    'pulso-pedioso': {'corte': (0, 0, 0.74, 1)},
+    'arterias-das-pernas': {'corte': (0.22, 0.42, 0.78, 1)},
+    'planta-ferida': {'corte': (0.12, 0.08, 0.72, 1)},
+    **{n: {'corte': (0.2, 0, 1, 1)} for n in ('perna-que-mexe', 'perna-perdida', 'perna-perdida-dedo', 'perna-azul', 'perna-azul-dedo')},
+    **{n: {'corte': (0.12, 0, 1, 1)} for n in ('panturrilhas', 'panturrilhas-fita')},
+    **{n: {'corte': (0.04, 0, 0.78, 1)} for n in ('gangrena-seca', 'gangrena-umida')},
 }
 
 
@@ -354,7 +425,35 @@ def agrisalhar(im, caixas):
     return Image.fromarray(a.round().clip(0, 255).astype('uint8'))
 
 
-def quadro(figura, i, corte=None, espelho=False, verde=None, grisalho=None, mexe=None, iguais=False, pupilas=None, vermelho=None, difteria=False, fechado=False, noite=False, folga=0, largura=860):
+def marcar_meia(im, y):
+    # O elástico da meia na perna inchada: a pele afunda num anel e salta logo acima.
+    a = np.array(im, dtype=float)
+    h, w = a.shape[:2]
+    papel = np.median(a[:, :6], axis=(0, 1))
+    sai = a.copy()
+    for k in range(round((y - 0.12) * h), round((y + 0.09) * h)):
+        pele = np.flatnonzero(np.abs(a[k] - papel).max(-1) > 24)
+        esq, dir_ = pele[0], pele[-1]
+        meio, raio = (esq + dir_) / 2, (dir_ - esq) / 2
+        d = (k / h - y) / 0.014
+        afunda = np.exp(-d * d)
+        salta = np.exp(-(((k / h) - y + 0.05) / 0.03) ** 2)
+        x = np.arange(w)
+        origem = meio + (x - meio) * (1 + 0.10 * afunda - 0.06 * salta)
+        linha = np.stack([np.interp(origem, x, a[k, :, c]) for c in range(3)], -1)
+        u = (x - meio) / (raio / (1 + 0.10 * afunda - 0.06 * salta))
+        dentro = np.clip((1 - np.abs(u)) * 12, 0, 1)
+        # O anel desce um pouco no meio, porque a perna é redonda.
+        e = (k / h - y - 0.008 * (1 - np.clip(u, -1, 1) ** 2)) / 0.011
+        fundo = np.exp(-e * e)
+        borda = np.exp(-((e - 1.9) / 0.55) ** 2) + np.exp(-((e + 1.9) / 0.55) ** 2)
+        trama = (0.5 + 0.5 * np.cos(x * 2 * np.pi / max(5, w * 0.011))) * np.exp(-e ** 4)
+        som = dentro * (0.20 * fundo + 0.13 * trama - 0.06 * borda)
+        sai[k] = linha * (1 - som[:, None] * np.array([0.75, 1.1, 1.2]))
+    return Image.fromarray(sai.round().clip(0, 255).astype('uint8'))
+
+
+def quadro(figura, i, corte=None, espelho=False, verde=None, meia=None, grisalho=None, mexe=None, iguais=False, pupilas=None, vermelho=None, difteria=False, fechado=False, noite=False, folga=0, largura=860):
     s = '' if i is None else open(f'{AQUI}/figuras/{figura}.svg', encoding='utf-8').read()
     abrir = lambda k: Image.open(io.BytesIO(base64.b64decode(re.findall(r'xlink:href="data:image/\w+;base64,([^"]+)"', s)[k]))).convert('RGB')
     if isinstance(i, tuple):
@@ -395,6 +494,8 @@ def quadro(figura, i, corte=None, espelho=False, verde=None, grisalho=None, mexe
         im = alto
     if verde:
         im = esverdear(im, verde)
+    if meia:
+        im = marcar_meia(im, meia)
     if grisalho:
         im = agrisalhar(im, grisalho)
     if corte:

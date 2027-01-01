@@ -309,3 +309,36 @@ Mesma regra das anteriores. Depois de ler, troque `revisao: pendente` por
 58. **Finais inventados:** a artéria de Seu Otávio confirmada na biópsia; o tumor no
     alto do pulmão de Seu Valter; a rolha de cera de Seu Nelson; o nódulo benigno de
     Marta.
+
+## Aulas de veias e artérias (4)
+
+Mesma regra das anteriores. Depois de ler, troque `revisao: pendente` por
+`revisao: ok` em `content/aulas/`, nos arquivos `pulsos-arteriais-perifericos.md`,
+`insuficiencia-arterial-cronica.md`, `isquemia-aguda-e-aneurismas.md` e
+`doenca-venosa-cronica-e-trombose.md`. Pontos que pedem o seu olhar:
+
+59. **Pulso da virilha atrasado (pulsos):** as duas curvas são esquemas feitos à mão.
+    A aula pensa em coarctação da aorta no jovem com pressão alta e manda medir a
+    pressão nas pernas. Com dor ao andar e pulso cheio em repouso, ela pede que a
+    pessoa ande e sente o pulso de novo.
+60. **Dor que para a caminhada (insuficiência arterial):** parar de fumar, caminhada
+    orientada, estatina e um antiagregante. Dor de repouso, ferida ou gangrena vão à
+    cirurgia vascular sem demora. Índice de 1,4 pede a pressão do dedo do pé.
+61. **Perna que esfriou de repente (isquemia aguda):** chamar a cirurgia vascular e
+    começar heparina, se nada a contraindica, sem esperar a angiotomografia. Entre 4
+    e 6 horas a lesão pode ficar sem volta.
+62. **De onde vem o coágulo:** perna fria de repente com pulso sem ordem leva à
+    fibrilação atrial. A aula diz que coágulo de veia vai para o pulmão e não fala da
+    exceção, a passagem por um furo entre os lados do coração.
+63. **Dedo azul com pulso cheio:** procurar aneurisma atrás do joelho e na barriga. A
+    poplítea de 2 cm é aneurisma, e a aorta de 2 cm é normal.
+64. **Perna inchada depois da viagem (veias):** ultrassom no mesmo dia e, se ele
+    demorar, anticoagulante antes do resultado. Helena vai para casa andando. As
+    barras, de 20 a 25% para 34 a 41%, são conta feita com os números do guia.
+65. **Perna azul, fria e muito inchada:** cirurgia vascular na hora.
+66. **Antes de comprimir:** pulsos e índice tornozelo-braço. As diretrizes não usam o
+    mesmo corte do índice (0,5, 0,6 ou 0,8). Por isso a aula não dá número: veja se
+    quer escolher um.
+67. **Finais inventados:** a ferida de Seu Ademar que voltou a fechar; as cinco
+    quadras de Seu Jair; a artéria de Seu Arlindo aberta às 17h; a trombose de Helena
+    atrás do joelho; a ferida de Dona Neide.

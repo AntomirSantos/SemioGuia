@@ -3,6 +3,14 @@
 Uma entrada por publicação em gh-pages, a mais recente primeiro.
 Gerado de `src/versao/changelog.ts` por `npm run changelog`: edite lá.
 
+## 1.10.0 (2027-01-01)
+
+- Veias e artérias em aulas: os pulsos, a artéria que estreita, a perna que esfria de repente e as veias, cada uma com um paciente do começo ao fim
+- Desça pelos pulsos das duas pernas e ache onde o sangue para de chegar
+- Erga e pendure as pernas do paciente e veja qual delas muda de cor
+- Aperte a mancha roxa e descubra qual perna ainda se salva
+- São 31 aulas agora, todas ainda em revisão pelo autor: conte no fim de cada uma onde ela travou
+
 ## 1.9.0 (2027-01-01)
 
 - Cabeça e pescoço em aulas: crânio e face, olhos, boca, nariz e ouvidos, e tireoide, cada uma com um paciente do começo ao fim

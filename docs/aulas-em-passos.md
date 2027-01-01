@@ -17,7 +17,8 @@ dois modos:
 | Anamnese | 4 de 4 |
 | Exame do abdome | 4 de 4 |
 | Cabeça e pescoço | 4 de 4 |
-| Os outros seis | seguem na leitura por seções |
+| Veias e artérias | 4 de 4 |
+| Os outros cinco | seguem na leitura por seções |
 
 Um tópico passa para o novo formato assim que existe um arquivo dele em
 `content/aulas/`.

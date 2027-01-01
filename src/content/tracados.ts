@@ -137,6 +137,10 @@ export const TRACADOS = {
     descricao: 'as ondas enfraquecem a cada inspiração',
   },
 
+  // Retardo radiofemoral: os dois dedos ao mesmo tempo, um no punho e outro na virilha.
+  'radial-de-perto': { tipo: 'pulso', segundos: 3, ondas: [[0.03, 0.9], [0.31, 0.9], [0.59, 0.9], [0.87, 0.9]], descricao: 'quatro ondas fortes, em intervalos iguais' },
+  'femoral-atrasado': { tipo: 'pulso', segundos: 3, ondas: [[0.075, 0.34], [0.355, 0.34], [0.635, 0.34], [0.915, 0.34]], descricao: 'quatro ondas fracas, cada uma um pouco depois da onda do punho' },
+
   'respiracao-normal': { tipo: 'respiracao', segundos: 20, incursoes: incursoes(20, 18, 0.45, 0.12), descricao: 'seis incursões iguais em vinte segundos' },
   // 14 incursões em 30 segundos: 28 por minuto.
   'respiracao-rapida': { tipo: 'respiracao', segundos: 30, incursoes: incursoes(30, 28, 0.5, 0.08), descricao: 'catorze incursões em trinta segundos' },

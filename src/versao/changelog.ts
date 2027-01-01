@@ -13,6 +13,17 @@ export interface EntradaChangelog {
 
 export const CHANGELOG: EntradaChangelog[] = [
   {
+    versao: '1.10.0',
+    data: '2027-01-01',
+    linhas: [
+      'Veias e artérias em aulas: os pulsos, a artéria que estreita, a perna que esfria de repente e as veias, cada uma com um paciente do começo ao fim',
+      'Desça pelos pulsos das duas pernas e ache onde o sangue para de chegar',
+      'Erga e pendure as pernas do paciente e veja qual delas muda de cor',
+      'Aperte a mancha roxa e descubra qual perna ainda se salva',
+      'São 31 aulas agora, todas ainda em revisão pelo autor: conte no fim de cada uma onde ela travou',
+    ],
+  },
+  {
     versao: '1.9.0',
     data: '2027-01-01',
     linhas: [

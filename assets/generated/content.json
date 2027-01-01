@@ -42615,6 +42615,737 @@
    }
   },
   {
+   "topicoId": "sistema-vascular-periferico/exame-vascular-periferico/doenca-venosa-cronica-e-trombose",
+   "revisao": "pendente",
+   "minutos": 10,
+   "caso": {
+    "titulo": "A perna inchou depois da viagem",
+    "texto": "Helena, 38 anos, desceu do ônibus depois de 12 horas sentada. No dia seguinte, a perna esquerda amanheceu inchada e dolorida. A direita está normal.",
+    "figura": "panturrilhas"
+   },
+   "passos": [
+    {
+     "tipo": "pergunta",
+     "titulo": "“Homans negativo, trombose improvável”",
+     "texto": "Um colega dobrou o pé de Helena para cima. A panturrilha não doeu, e ele escreveu essa frase na ficha. O que você faz?",
+     "figura": "homans",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Confio, porque o sinal clássico deu negativo",
+       "retorno": "Ele falha nos dois sentidos. Há trombose sem dor, e dor sem trombose.",
+       "certa": false
+      },
+      {
+       "texto": "Repito a manobra, com mais força",
+       "retorno": "Mais força só traz mais dor. O sinal continua sem dizer se há coágulo.",
+       "certa": false
+      },
+      {
+       "texto": "Não me apoio nisso, e examino a perna toda",
+       "retorno": "O sinal de Homans não decide nada sozinho.",
+       "certa": true
+      }
+     ],
+     "explica": "**Nenhum sinal, sozinho, afasta a trombose.** Metade das pessoas com trombose não sente nada. O que ajuda é **medir**, **somar** os achados e pedir o exame certo.",
+     "barras": []
+    },
+    {
+     "tipo": "toque",
+     "titulo": "Onde passa a fita?",
+     "texto": "Para comparar, a fita passa na mesma altura nas duas pernas. Ache o osso saltado abaixo do joelho e desça **10 cm**. Toque nessa altura, na perna inchada.",
+     "figura": "panturrilhas",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "figuraDepois": "panturrilhas-fita",
+     "alvo": {
+      "x0": 0.42,
+      "y0": 0.31,
+      "x1": 0.68,
+      "y1": 0.48
+     },
+     "zonas": [
+      {
+       "x0": 0.4,
+       "y0": 0,
+       "x1": 0.68,
+       "y1": 0.28,
+       "texto": "No joelho, a fita mede osso. Desça 10 cm a partir do osso saltado."
+      },
+      {
+       "x0": 0.42,
+       "y0": 0.55,
+       "x1": 0.68,
+       "y1": 1,
+       "texto": "Aqui a perna já afinou. Suba até a parte mais cheia da panturrilha."
+      },
+      {
+       "x0": 0.05,
+       "y0": 0,
+       "x1": 0.36,
+       "y1": 1,
+       "texto": "Esta é a direita. Ela também será medida. Comece pela inchada."
+      }
+     ],
+     "perto": "Procure a parte mais cheia da panturrilha.",
+     "explica": "Dez centímetros abaixo da **tuberosidade da tíbia**, o osso saltado na frente. Meça as **duas** pernas e anote os dois números.",
+     "depois": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "36 e 39 centímetros",
+     "texto": "A direita mede 36 cm, e a esquerda, 39. O que esses números dizem?",
+     "figura": "panturrilhas-fita",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Nada, toda perna tem uma diferença dessas",
+       "retorno": "Uma pequena diferença é comum. Acima de **1,5 cm**, já é anormal.",
+       "certa": false
+      },
+      {
+       "texto": "A suspeita subiu, e falta confirmar",
+       "retorno": "São 3 cm de diferença.",
+       "certa": true
+      },
+      {
+       "texto": "É trombose, com certeza",
+       "retorno": "Outras doenças também incham uma perna só. A fita aumenta a suspeita, e não fecha o caso.",
+       "certa": false
+      }
+     ],
+     "explica": "As barras mostram quantas, em cada 100 pessoas com a suspeita, têm mesmo trombose. Nenhum outro sinal da perna pesa mais do que a fita, e nem ela decide sozinha.",
+     "barras": [
+      {
+       "nome": "Com a perna inchada e dolorida",
+       "de": 20,
+       "ate": 25
+      },
+      {
+       "nome": "Com 2 cm ou mais de diferença",
+       "de": 34,
+       "ate": 41
+      }
+     ]
+    },
+    {
+     "tipo": "compara",
+     "titulo": "As outras três manobras",
+     "texto": "Você vai encontrar estes nomes nas provas e nas fichas.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Olow",
+       "texto": "A mão aperta a panturrilha **contra o osso**. Dor forte é a resposta positiva.",
+       "figura": "olow",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Denecke",
+       "texto": "O polegar aperta a **planta do pé**. Dor forte fala das veias do pé.",
+       "figura": "denecke",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Bandeira",
+       "texto": "Com o joelho dobrado, balance a panturrilha. A normal **balança solta**. A empastada não se mexe.",
+       "figura": "bandeira",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "toque",
+     "titulo": "O perigo está na ponta",
+     "texto": "Este é o coágulo, dentro da veia. O sangue sobe em direção ao coração. Toque na parte que pode ir parar no **pulmão**.",
+     "figura": "trombo-solto",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "alvo": {
+      "x0": 0.38,
+      "y0": 0.08,
+      "x1": 0.62,
+      "y1": 0.43
+     },
+     "zonas": [
+      {
+       "x0": 0.28,
+       "y0": 0.5,
+       "x1": 0.62,
+       "y1": 1,
+       "texto": "Esta parte está colada na parede. Procure a que balança no sangue."
+      },
+      {
+       "x0": 0,
+       "y0": 0,
+       "x1": 0.26,
+       "y1": 1,
+       "texto": "Este é o músculo em volta. O coágulo está dentro da veia."
+      },
+      {
+       "x0": 0.75,
+       "y0": 0,
+       "x1": 1,
+       "y1": 1,
+       "texto": "Este é o músculo em volta. O coágulo está dentro da veia."
+      }
+     ],
+     "perto": "Procure a parte mais fina e mais solta.",
+     "explica": "A **ponta solta** balança. Se quebrar, ela sobe pelo coração e entala no pulmão: é a **embolia pulmonar**. Por isso a trombose tem pressa. Perna inchada com **falta de ar**? Pense nela primeiro.",
+     "depois": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "A mancha em meia-lua",
+     "texto": "Outro paciente, outra panturrilha inchada de repente. Mas olhe perto do tornozelo. O que é essa mancha?",
+     "figura": "tornozelo-crescente",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "O coágulo, que desceu pela veia",
+       "retorno": "O coágulo fica dentro da veia, e o sangue dela sobe. Ele não mancha o tornozelo.",
+       "certa": false
+      },
+      {
+       "texto": "A pele castanha das varizes antigas",
+       "retorno": "A castanha leva anos, e se espalha em volta do tornozelo. Esta é roxa e apareceu agora.",
+       "certa": false
+      },
+      {
+       "texto": "Sangue que escorreu da panturrilha",
+       "retorno": "Algo se rompeu lá em cima.",
+       "certa": true
+      }
+     ],
+     "explica": "É a pista do **cisto de Baker roto**: uma bolsa de líquido atrás do joelho que estourou. Um músculo rasgado faz igual. De cada cinco pessoas com suspeita de trombose, **cerca de quatro** têm outra coisa. Procure a outra coisa.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Qual perna não pode esperar?",
+     "texto": "As duas incharam desde a raiz da coxa. Nas duas há trombose numa veia grande.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Branca e quente",
+       "retorno": "Também é grave, e se trata hoje. Mas nela ainda passa sangue de volta. Olhe a cor da outra.",
+       "certa": false,
+       "figura": "flegmasia-branca"
+      },
+      {
+       "texto": "Azul e fria",
+       "retorno": "Quase nenhum sangue consegue sair dela.",
+       "certa": true,
+       "figura": "flegmasia-azul"
+      }
+     ],
+     "explica": "Com a saída fechada, o sangue novo também para de entrar. Surgem bolhas, e a perna pode **morrer**. Azul, fria e muito inchada: **cirurgia vascular agora**. O nome é **flegmasia cerulea dolens**.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Agora, as veias que adoecem devagar",
+     "texto": "Como o sangue sobe, se não há um coração na perna?",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Andando",
+       "texto": "O músculo **aperta**, e o sangue sobe. O músculo solta, e as válvulas **fecham**, para ele não voltar. É a bomba da panturrilha.",
+       "figura": "veia-solta",
+       "filme": {
+        "quadros": [
+         "veia-aperta",
+         "veia-solta"
+        ],
+        "ms": 800,
+        "vaiEVolta": false
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Válvula doente",
+       "texto": "A veia alargou, e as válvulas não se encontram. O sangue **desce** e fica parado. A perna pesa e incha no fim da tarde.",
+       "figura": "veia-doente",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Como você olha as veias dela?",
+     "texto": "Dona Neide, 58 anos, cozinheira, passa o dia em pé. À tarde, as pernas pesam e incham. Como você a examina?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Deitada, com boa luz",
+       "retorno": "Deitada, as veias se esvaziam, e as varizes quase somem.",
+       "certa": false
+      },
+      {
+       "texto": "Em pé, primeiro a dois metros",
+       "retorno": "Em pé, as veias enchem e aparecem.",
+       "certa": true
+      },
+      {
+       "texto": "Sentada, com as pernas esticadas",
+       "retorno": "Com as pernas esticadas, as veias ficam meio vazias, e a coxa se esconde.",
+       "certa": false
+      }
+     ],
+     "explica": "De longe, você vê o conjunto. De perto, os detalhes. Depois, toque: a variz **murcha** sob o dedo. Um cordão duro, vermelho e dolorido é outra coisa: **flebite**.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Os degraus da doença",
+     "texto": "Toque em cada um. De um para o outro, a doença avança.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Vasinhos",
+       "texto": "Linhas finas, vermelhas ou azuis. Podem arder, mas quase sempre só incomodam pela aparência.",
+       "figura": "perna-vasinhos",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Varizes",
+       "texto": "Veias largas e tortas, que não voltam ao normal.",
+       "figura": "perna-varizes",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Inchaço",
+       "texto": "Vem à tarde, e a **meia deixa marca**. Some depois de uma noite de sono. Costuma ser maior de um lado.",
+       "figura": "perna-edema",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Pele",
+       "texto": "O sangue parado escapa e deixa **ferro** na pele. Ela fica castanha, seca e dura.",
+       "figura": "perna-castanha",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Ferida",
+       "texto": "A pele doente se abre com qualquer batida, e demora meses para fechar.",
+       "figura": "perna-ulcera",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Onde o nome muda?",
+     "texto": "As três pernas têm **doença venosa crônica**. Só uma já tem **insuficiência** venosa crônica, o nome da fase avançada. Qual?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Com vasinhos",
+       "retorno": "Há veias visíveis, e mais nada. A perna ainda dá conta do sangue.",
+       "certa": false,
+       "figura": "perna-vasinhos"
+      },
+      {
+       "texto": "Com varizes",
+       "retorno": "A veia está doente, mas a perna ainda não mostra as consequências. Nem toda variz é insuficiência.",
+       "certa": false,
+       "figura": "perna-varizes"
+      },
+      {
+       "texto": "Com a marca da meia",
+       "retorno": "Ela está inchada. A perna já não devolve o sangue.",
+       "certa": true,
+       "figura": "perna-edema"
+      }
+     ],
+     "explica": "Do **inchaço** em diante, o nome é **insuficiência venosa crônica**. Entram aí a pele castanha e a ferida.",
+     "barras": []
+    },
+    {
+     "tipo": "toque",
+     "titulo": "O endereço da ferida",
+     "texto": "A ferida da veia abre quase sempre no mesmo lugar. Esta é a face de dentro da perna. Toque nele.",
+     "figura": "perna-por-dentro",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "figuraDepois": "perna-ulcera",
+     "alvo": {
+      "x0": 0.54,
+      "y0": 0.6,
+      "x1": 0.88,
+      "y1": 0.83
+     },
+     "zonas": [
+      {
+       "x0": 0.33,
+       "y0": 0,
+       "x1": 0.95,
+       "y1": 0.45,
+       "texto": "Ferida acima do meio da perna raramente é da veia. Desça."
+      },
+      {
+       "x0": 0.02,
+       "y0": 0.87,
+       "x1": 0.48,
+       "y1": 1,
+       "texto": "Na ponta do pé, pense primeiro na artéria."
+      },
+      {
+       "x0": 0.76,
+       "y0": 0.9,
+       "x1": 0.92,
+       "y1": 1,
+       "texto": "No calcanhar, pense na artéria ou na pressão do apoio."
+      }
+     ],
+     "perto": "Procure logo acima do osso saltado do tornozelo.",
+     "explica": "Logo **acima do tornozelo, por dentro**. Ali passam as veias que ligam a rede de fora à de dentro, e elas são as primeiras a falhar.",
+     "depois": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Antes de enfaixar",
+     "texto": "Meses depois, Dona Neide tem uma ferida nesse lugar. O tratamento é **apertar** a perna. O que você confere antes?",
+     "figura": "perna-ulcera",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Os pulsos dos pés",
+       "retorno": "Apertar só ajuda se chega sangue.",
+       "certa": true
+      },
+      {
+       "texto": "A largura da panturrilha",
+       "retorno": "Serve para escolher a meia. Mas não diz se a perna aguenta ser apertada.",
+       "certa": false
+      },
+      {
+       "texto": "Se as varizes somem com ela deitada",
+       "retorno": "Isso confirma que são veias. O risco do aperto está em outro vaso.",
+       "certa": false
+      }
+     ],
+     "explica": "Perna com **artéria estreita** já recebe pouco sangue. Apertar pode tirar o resto e matar a pele. Sinta os pulsos e peça o **índice tornozelo-braço** antes de comprimir.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "A fita valeu mais que o sinal",
+     "desfecho": "Helena fez o ultrassom no mesmo dia. Havia trombose na veia de trás do joelho. Começou o anticoagulante naquela tarde e foi para casa andando. Se o exame fosse demorar, o remédio começaria antes dele.",
+     "linhas": [
+      "**Nenhum sinal afasta a trombose.** Meça as duas pernas e some os achados.",
+      "**Ultrassom no mesmo dia.** A ponta solta do coágulo vai para o pulmão.",
+      "**Veia se examina em pé.** E, antes de apertar, sinta os pulsos."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Uma perna inchou de repente:** meça as duas e peça ultrassom. Não confie no Homans.",
+     "**Azul, fria e muito inchada:** emergência.",
+     "**Inchaço, pele castanha ou ferida:** já é insuficiência venosa. Sinta os pulsos antes de comprimir."
+    ],
+    "imagem": "fig-30-1",
+    "gavetas": [
+     {
+      "titulo": "A perna inchou de repente",
+      "resumo": "O que procurar, comparando os lados",
+      "nivel": "essencial",
+      "passos": [
+       "Meça as duas panturrilhas, 10 cm abaixo do osso saltado.",
+       "Veja se a perna inteira inchou, ou só a panturrilha.",
+       "Procure veias cheias na pele, que ontem não apareciam.",
+       "Sinta se ela está mais quente que a outra.",
+       "Pergunte por câncer, cirurgia, imobilização e viagem longa.",
+       "**Ultrassom no mesmo dia.**"
+      ],
+      "pontos": [],
+      "imagem": "doenca-venosa-cronica-e-trombose-1",
+      "sons": [],
+      "blocos": [
+       "ilustracao:doenca-venosa-cronica-e-trombose-1",
+       "conceito:O que se procura na perna aguda",
+       "perola:2"
+      ]
+     },
+     {
+      "titulo": "Pode não ser trombose",
+      "resumo": "De cada cinco suspeitas, cerca de quatro são outra coisa",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Cisto de Baker roto:** mancha roxa em meia-lua perto do tornozelo.",
+       "**Infecção:** pele vermelha, quente e dolorida, com febre.",
+       "**Músculo rasgado:** dor súbita durante um esforço."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:A pergunta que vem antes dos sinais: quem realmente tem trombose",
+       "ilustracao:fig-30-4"
+      ]
+     },
+     {
+      "titulo": "As quatro manobras",
+      "resumo": "Conheça pelo nome, e não decida por elas",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Homans:** dobrar o pé para cima.",
+       "**Olow:** apertar a panturrilha contra o osso.",
+       "**Denecke-Payr:** apertar a planta do pé com o polegar.",
+       "**Bandeira:** balançar a panturrilha. A empastada não se mexe."
+      ],
+      "imagem": "fig-30-5",
+      "sons": [],
+      "blocos": [
+       "ilustracao:fig-30-5",
+       "sinal:Sinal de Homans",
+       "conceito:As outras três manobras da panturrilha",
+       "sinal:Manobra de Olow",
+       "sinal:Manobra de Denecke-Payr",
+       "sinal:Sinal da bandeira"
+      ]
+     },
+     {
+      "titulo": "Perna branca e perna azul",
+      "resumo": "Trombose de veia grande",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Branca e quente:** inchaço desde a raiz da coxa. Trate hoje.",
+       "**Azul e fria:** bolhas e risco de perder a perna. Emergência.",
+       "**Cordão vermelho e dolorido na pele:** flebite. Não diz nada sobre as veias fundas."
+      ],
+      "imagem": "fig-30-6",
+      "sons": [],
+      "blocos": [
+       "conceito:Tromboflebite superficial, flebite e as duas flegmasias",
+       "sinal:Phlegmasia alba e cerulea dolens",
+       "ilustracao:fig-30-6"
+      ]
+     },
+     {
+      "titulo": "Como examinar as veias",
+      "resumo": "Em pé, de longe e depois de perto",
+      "nivel": "essencial",
+      "passos": [
+       "A pessoa em pé, com as pernas e as coxas à mostra.",
+       "A dois metros, olhe de frente, de lado e de costas.",
+       "De perto, procure vasinhos, varizes, manchas e feridas.",
+       "Passe os dedos. A variz murcha, e o cordão duro dói.",
+       "Deitada, compare a temperatura e meça as panturrilhas.",
+       "**Sinta os pulsos dos pés.**"
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "perola:1",
+       "manobra:Exame venoso dos membros inferiores",
+       "checklist:Exame venoso em 10 passos"
+      ]
+     },
+     {
+      "titulo": "Os degraus, do vasinho à ferida",
+      "resumo": "O nome muda no inchaço",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Vasinhos e varizes:** doença venosa crônica.",
+       "**Do inchaço em diante:** insuficiência venosa crônica.",
+       "**Leque de vasinhos no tornozelo:** aviso de que a pele vem a seguir.",
+       "**Pele castanha:** ferro do sangue que escapou.",
+       "**Gargalo de garrafa:** perna dura e fina embaixo, larga em cima."
+      ],
+      "imagem": "fig-30-2",
+      "sons": [],
+      "blocos": [
+       "ilustracao:fig-30-2",
+       "conceito:O vocabulário da inspeção, do menor ao maior",
+       "sinal:Coroa flebectásica",
+       "sinal:Dermatite ocre",
+       "sinal:Lipodermatoesclerose",
+       "pense:1"
+      ]
+     },
+     {
+      "titulo": "Por que pesa à tarde",
+      "resumo": "A bomba da panturrilha",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Andar aciona a bomba. Ficar em pé, parado, não.",
+       "A dor da veia melhora **andando** e com as **pernas para cima**.",
+       "Na artéria é o contrário: andar dói, e erguer piora."
+      ],
+      "sons": [],
+      "blocos": [
+       "entendimento:Por que doer à tarde e melhorar andando",
+       "ilustracao:fig-30-1",
+       "conceito:Duas doenças no mesmo membro, e uma delas tem pressa"
+      ]
+     },
+     {
+      "titulo": "O inchaço da veia",
+      "resumo": "À tarde, mais de um lado",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Some com uma noite de repouso. Se não some, procure outra causa.",
+       "**Dos dois lados por igual:** olhe as veias do pescoço, a urina e os remédios."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O edema venoso: o que é próprio dele"
+      ]
+     },
+     {
+      "titulo": "A ferida da veia",
+      "resumo": "Acima do tornozelo, por dentro",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Rasa, com pele castanha em volta. Melhora com a perna para cima.",
+       "Abre depois de uma batida pequena ou de coçar.",
+       "**Antes de comprimir:** pulsos e índice tornozelo-braço."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:A úlcera venosa e o endereço que ela escolhe",
+       "sinal:Úlcera venosa"
+      ]
+     },
+     {
+      "titulo": "Erros comuns",
+      "resumo": "Seis enganos com as veias",
+      "nivel": "essencial",
+      "passos": [
+       "Procurar varizes com a pessoa deitada.",
+       "Afastar trombose porque o Homans deu negativo.",
+       "Comparar as pernas no olho, sem fita.",
+       "Esperar sempre uma perna quente. Nas primeiras horas, ela esfria.",
+       "Achar que a flebite da pele fala das veias fundas.",
+       "Mandar comprimir sem sentir os pulsos."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Seis erros no exame venoso",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "O que pesa e o que engana",
+      "resumo": "Os sinais de trombose, com números",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Pesam um pouco:** 2 cm de diferença, veias cheias na pele, perna toda inchada e mais quente.",
+       "**Não pesam:** Homans, vermelhidão, dor ao apertar, perna fria e cordão.",
+       "**Nenhum afasta** a doença quando falta."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Acurácia dos sinais físicos na trombose venosa profunda",
+       "conceito:Lendo a tabela: quatro achados fracos e nenhum achado excludente"
+      ]
+     },
+     {
+      "titulo": "Escore de Wells",
+      "resumo": "Somar vale mais que procurar um sinal",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "Junta fatores de risco, achados e a chance de ser outra doença.",
+       "Usa 3 cm de diferença entre as panturrilhas.",
+       "Chance baixa ou alta ajuda. A do meio, não."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O escore de Wells: o que ele é e o que ele não é"
+      ]
+     },
+     {
+      "titulo": "A história do sinal de Homans",
+      "resumo": "Nem o autor gostava dele",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "Anote o que você fez e o que aconteceu, e não só “Homans positivo”."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:A história do sinal de Homans, que o próprio Homans não quis"
+      ]
+     },
+     {
+      "titulo": "Testes antigos das varizes",
+      "resumo": "Trendelenburg, Perthes, percussão e tosse",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "O ultrassom com Doppler tomou o lugar deles.",
+       "Dois quase nunca dão negativo. Por isso, o resultado positivo diz pouco."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Testes clínicos venosos comparados ao duplex scan",
+       "conceito:Lendo a tabela: o que restou das manobras venosas clássicas"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "conceito:Onde este tópico encontra os outros",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "topicoId": "exame-fisico-geral/avaliacao-geral/ectoscopia",
    "revisao": "pendente",
    "minutos": 8,
@@ -46138,6 +46869,755 @@
    }
   },
   {
+   "topicoId": "sistema-vascular-periferico/exame-vascular-periferico/insuficiencia-arterial-cronica",
+   "revisao": "pendente",
+   "minutos": 10,
+   "caso": {
+    "titulo": "Ele para a cada duas quadras",
+    "texto": "Seu Jair, 61 anos, fuma desde os 20. Há um ano, a perna direita trava quando ele anda. Ele para, a dor passa, e ele segue. Duas quadras depois, trava de novo.",
+    "figura": "arterias-das-pernas"
+   },
+   "passos": [
+    {
+     "tipo": "conversa",
+     "titulo": "Três perguntas antes de tocar na perna",
+     "paciente": "Seu Jair",
+     "abre": "Dou umas duas quadras e a perna trava. Paro um pouco, passa, e sigo.",
+     "turnos": [
+      {
+       "opcoes": [
+        {
+         "voce": "Deve ser a idade, não é?",
+         "paciente": "É, já são 61.",
+         "retorno": "Você respondeu no lugar dele. Dor que volta sempre na mesma distância não é idade.",
+         "certa": false
+        },
+        {
+         "voce": "Onde dói, exatamente?",
+         "paciente": "Aqui, na batata da perna direita.",
+         "retorno": "**O músculo que dói é uma pista.** O problema fica acima dele.",
+         "certa": true
+        },
+        {
+         "voce": "O senhor tem dor nas costas também?",
+         "paciente": "Às vezes. Quem não tem?",
+         "retorno": "Pode importar, mas você ainda não sabe onde a perna dói. Comece pelo lugar.",
+         "certa": false
+        }
+       ]
+      },
+      {
+       "opcoes": [
+        {
+         "voce": "Para passar, o senhor precisa sentar?",
+         "paciente": "Não. Fico em pé mesmo, olhando uma vitrine, e passa.",
+         "retorno": "**Parar em pé basta.** Guarde isso: daqui a pouco, vai separar a artéria do nervo.",
+         "certa": true
+        },
+        {
+         "voce": "O senhor toma algum remédio para a dor?",
+         "paciente": "Não precisa. Ela passa sozinha.",
+         "retorno": "Sozinha como? Em pé, sentado ou com as pernas para cima? É isso que muda o diagnóstico.",
+         "certa": false
+        }
+       ]
+      },
+      {
+       "opcoes": [
+        {
+         "voce": "De zero a dez, quanto dói?",
+         "paciente": "Uns sete, na hora que trava.",
+         "retorno": "A nota não diz se a doença avança. Falta comparar com o ano passado.",
+         "certa": false
+        },
+        {
+         "voce": "Já pensou em andar menos?",
+         "paciente": "Já. Quase não saio mais de casa.",
+         "retorno": "Nesta doença, caminhar faz parte do tratamento. E você ainda não sabe se ela piorou.",
+         "certa": false
+        },
+        {
+         "voce": "E no ano passado, quantas quadras o senhor andava?",
+         "paciente": "Umas seis. Hoje, só duas.",
+         "retorno": "**A distância encurtou:** a doença está avançando.",
+         "certa": true
+        }
+       ]
+      }
+     ],
+     "explica": "Dor que vem **com os passos**, na mesma distância, e passa parado é **claudicação**. Mas metade das pessoas com a doença não sente nada. Por isso, o exame vale também para quem não se queixa."
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Ela também para a cada duas quadras",
+     "texto": "Uma vizinha conta quase a mesma história. Só que ela precisa **sentar** para melhorar. Apoiada no carrinho do mercado, anda bem mais. De onde vem a dor dela?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Da artéria da perna",
+       "retorno": "Na artéria, parar em pé já basta, e o carrinho não muda nada.",
+       "certa": false
+      },
+      {
+       "texto": "Das veias da perna",
+       "retorno": "Na veia, o alívio vem com as pernas para cima. E a dor raramente obriga a parar.",
+       "certa": false
+      },
+      {
+       "texto": "Dos nervos, apertados na coluna",
+       "retorno": "Dobrar o corpo para a frente abre espaço para eles.",
+       "certa": true
+      }
+     ],
+     "explica": "O que alivia diz quem dói. **Parar em pé:** artéria. **Sentar:** nervo. **Pernas para cima:** veia.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "A artéria por dentro",
+     "texto": "Por que só dói andando?",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Livre",
+       "texto": "O músculo pede mais sangue no esforço, e a artéria entrega.",
+       "figura": "arteria-livre",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Com placa",
+       "texto": "Parado, o pouco que passa basta. Andando, o músculo pede mais e **não recebe**. Dói. É o caso de Seu Jair.",
+       "figura": "arteria-placa",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Fechada",
+       "texto": "Um coágulo fechou o que restava. Falta sangue **até em repouso**. Só os caminhos finos em volta ainda ajudam.",
+       "figura": "arteria-tampada",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "toque",
+     "titulo": "Onde está o aperto?",
+     "texto": "A panturrilha direita dói. O pulso da **virilha** está cheio, e o de **trás do joelho** sumiu. Toque no trecho doente.",
+     "figura": "arterias-das-pernas",
+     "marcas": [
+      {
+       "forma": "letra",
+       "x": 0.39,
+       "y": 0.25,
+       "texto": "2+",
+       "cor": "ok",
+       "rotulo": "Cheio"
+      },
+      {
+       "forma": "letra",
+       "x": 0.31,
+       "y": 0.58,
+       "texto": "0",
+       "cor": "alerta",
+       "rotulo": "Ausente"
+      }
+     ],
+     "ciclos": [],
+     "tracados": [],
+     "alvo": {
+      "x0": 0.17,
+      "y0": 0.29,
+      "x1": 0.49,
+      "y1": 0.54
+     },
+     "zonas": [
+      {
+       "x0": 0.17,
+       "y0": 0.62,
+       "x1": 0.49,
+       "y1": 1,
+       "texto": "É aqui que dói, mas o pulso já faltava antes, no joelho. O aperto está mais acima."
+      },
+      {
+       "x0": 0.17,
+       "y0": 0,
+       "x1": 0.49,
+       "y1": 0.21,
+       "texto": "Até aqui o sangue passa bem: logo abaixo, o pulso da virilha está cheio."
+      },
+      {
+       "x0": 0.52,
+       "y0": 0,
+       "x1": 0.95,
+       "y1": 1,
+       "texto": "Esta é a perna esquerda dele, a que não dói."
+      }
+     ],
+     "perto": "Fica entre o último pulso cheio e o primeiro que falta.",
+     "explica": "O aperto está na **coxa**, e a dor aparece no músculo **abaixo** dele. Se doessem também a nádega e a coxa, e o pulso da virilha faltasse, o aperto estaria mais em cima: na **aorta ou nas ilíacas**.",
+     "depois": [
+      {
+       "forma": "letra",
+       "x": 0.35,
+       "y": 0.42,
+       "texto": "!",
+       "cor": "alerta",
+       "rotulo": "Trecho doente"
+      }
+     ]
+    },
+    {
+     "tipo": "compara",
+     "titulo": "A gravidade mostra o que falta",
+     "texto": "Deitada, a perna de Seu Jair parece normal. Mude a altura dela.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Para cima",
+       "texto": "Um minuto assim. A direita **empalidece**: o pouco sangue que chega não consegue subir. A outra quase não muda.",
+       "figura": "perna-erguida-1",
+       "filme": {
+        "quadros": [
+         "perna-erguida-1",
+         "perna-erguida-2",
+         "perna-erguida-3",
+         "perna-erguida-3",
+         "perna-erguida-3"
+        ],
+        "ms": 700,
+        "vaiEVolta": false,
+        "pausa": 1200
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Pendurada",
+       "texto": "Agora, sentado. A direita fica **vermelho-escura**: os vasos, com falta de sangue, se abriram ao máximo, e a gravidade os enche de uma vez.",
+       "figura": "perna-pendente-1",
+       "filme": {
+        "quadros": [
+         "perna-pendente-1",
+         "perna-pendente-2",
+         "perna-pendente-3",
+         "perna-pendente-3",
+         "perna-pendente-3"
+        ],
+        "ms": 700,
+        "vaiEVolta": false,
+        "pausa": 1200
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "O truque para dormir",
+     "texto": "Um amigo dele tem a mesma doença, mais avançada. Acorda toda noite com dor no pé, e descobriu sozinho um jeito de dormir. Qual?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Com dois travesseiros embaixo das pernas",
+       "retorno": "Isso alivia a veia. Na artéria doente, erguer o pé tira o pouco sangue que chega.",
+       "certa": false
+      },
+      {
+       "texto": "Com a perna para fora da cama",
+       "retorno": "A gravidade leva o sangue até o pé.",
+       "certa": true
+      },
+      {
+       "texto": "De lado, com os joelhos dobrados",
+       "retorno": "Pode ser confortável, mas não muda a altura do pé. Pense no que você acabou de ver.",
+       "certa": false
+      }
+     ],
+     "explica": "É a **dor de repouso**, sinal de extrema gravidade. O truque tem um preço: o pé pendurado **incha**, e o inchaço piora a falta de sangue.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Qual ferida é da artéria?",
+     "texto": "Duas feridas que não fecham. Olhe o endereço de cada uma.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Acima do tornozelo, por dentro",
+       "retorno": "Este é o endereço da **veia**, com a pele castanha em volta. É rasa e melhora com a perna para cima.",
+       "certa": false,
+       "figura": "ferida-venosa"
+      },
+      {
+       "texto": "No calcanhar, na borda e no dedo",
+       "retorno": "Nas pontas e nos apoios, onde o sangue chega por último.",
+       "certa": true,
+       "figura": "ferida-arterial"
+      }
+     ],
+     "explica": "A da artéria tem fundo **preto**, dói muito e piora deitado. A da veia dói menos e piora com a perna pendurada. Na dúvida, **sinta os pulsos**.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "A ferida que não dói",
+     "texto": "Um furo redondo na sola, cercado de calo grosso. A pessoa **não sente nada**, e nem sabia dele. O que falta neste pé?",
+     "figura": "planta-ferida",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Sensibilidade",
+       "retorno": "O pé não avisou.",
+       "certa": true
+      },
+      {
+       "texto": "Sangue",
+       "retorno": "Ferida por falta de sangue dói muito. Esta não dói nada, e é isso que chama a atenção.",
+       "certa": false
+      },
+      {
+       "texto": "Veias que funcionem",
+       "retorno": "A ferida da veia fica acima do tornozelo, e não no apoio da sola.",
+       "certa": false
+      }
+     ],
+     "explica": "É o **mal perfurante plantar**. O nervo não avisa, e a pessoa pisa na ferida. Pense em **diabetes** e em hanseníase. E sinta os pulsos mesmo assim: no diabético, os dois problemas andam juntos.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Uma garrafa gelada",
+     "texto": "Ela pega uma garrafa gelada, e quatro dedos mudam de cor, três vezes seguidas. Qual destas mãos vem **primeiro**?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Azul",
+       "retorno": "O azul é o sangue parado, já sem oxigênio. Antes, algo fechou a entrada.",
+       "certa": false,
+       "figura": "raynaud-azul"
+      },
+      {
+       "texto": "Vermelha",
+       "retorno": "O vermelho é o fim da crise, quando o sangue volta de uma vez.",
+       "certa": false,
+       "figura": "raynaud-vermelho"
+      },
+      {
+       "texto": "Branca",
+       "retorno": "O frio fecha a artéria, e o sangue não entra.",
+       "certa": true,
+       "figura": "raynaud-branco"
+      }
+     ],
+     "explica": "**Fechou, parou, voltou:** branco, azul, vermelho. É o **fenômeno de Raynaud**. Vem com frio ou emoção, e nem sempre mostra as três cores.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Roxas o ano todo",
+     "texto": "Moça de 20 anos, com as mãos roxas e suadas **o tempo todo**, há anos. Não há dor nem ferida, e os pulsos estão cheios. O que você diz a ela?",
+     "figura": "acrocianose",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "“É falta de sangue, vamos ao cirurgião”",
+       "retorno": "Falta de sangue dói, e o pulso some. Os dela estão cheios.",
+       "certa": false
+      },
+      {
+       "texto": "“É Raynaud, fuja do frio”",
+       "retorno": "O Raynaud vem em crises, e as cores mudam. A dela não vai embora.",
+       "certa": false
+      },
+      {
+       "texto": "“Não é artéria fechada, e é benigno”",
+       "retorno": "É a **acrocianose**.",
+       "certa": true
+      }
+     ],
+     "explica": "Três cores sem artéria entupida. **Constante** e só até o punho: acrocianose. Em **crises**: Raynaud. Em **rede**, com centros pálidos: livedo.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Qual destes pés é a emergência?",
+     "texto": "Nos dois, parte do tecido morreu. Um deles pode matar a pessoa.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Dois dedos pretos e murchos",
+       "retorno": "É grave. Mas aqui há uma fronteira nítida entre o morto e o vivo. Compare com o outro.",
+       "certa": false,
+       "figura": "gangrena-seca"
+      },
+      {
+       "texto": "Pé inchado, com bolhas",
+       "retorno": "Sem fronteira, e a vermelhidão já sobe.",
+       "certa": true,
+       "figura": "gangrena-umida"
+      }
+     ],
+     "explica": "Na gangrena **úmida** há infecção: inchaço, secreção e mau cheiro. Ela se espalha e **pode matar**. Na **seca**, o tecido ficou duro e preto, com limite nítido.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "84 no tornozelo, 140 no braço",
+     "texto": "O **índice tornozelo-braço** é uma divisão: a pressão do tornozelo sobre a do braço. Seu Jair tem 84 e 140. O que o número diz?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "0,6. A artéria está estreita",
+       "retorno": "84 dividido por 140 dá 0,6. Abaixo de **0,9** já é doença.",
+       "certa": true
+      },
+      {
+       "texto": "1,7. A artéria está dura",
+       "retorno": "A conta saiu ao contrário. O tornozelo vai em cima, e o braço embaixo.",
+       "certa": false
+      },
+      {
+       "texto": "56 de diferença. Está normal",
+       "retorno": "O índice é uma divisão, e não uma subtração. No normal, o tornozelo iguala o braço ou passa dele.",
+       "certa": false
+      }
+     ],
+     "explica": "De **0,5 a 0,8**, a pessoa costuma ter dor ao andar, como Seu Jair. Abaixo de **0,5**, a perna está ameaçada.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "E se o índice der 1,4?",
+     "texto": "Mulher com diabetes há vinte anos. O índice dá **1,4**, mas o pé está frio e sem pulso. Em quem você acredita?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "No número, que é exato",
+       "retorno": "Ele é exato, e está medindo outra coisa. Pense no que o diabetes faz com a parede da artéria.",
+       "certa": false
+      },
+      {
+       "texto": "No pé frio e sem pulso",
+       "retorno": "A artéria endureceu, e o aparelho não consegue fechá-la.",
+       "certa": true
+      },
+      {
+       "texto": "Em nenhum dos dois, e repete em um ano",
+       "retorno": "Pé frio e sem pulso em quem tem diabetes não espera um ano.",
+       "certa": false
+      }
+     ],
+     "explica": "Com cálcio na parede, a pressão do tornozelo sai **falsa e alta**. É comum no **diabetes** e na **doença dos rins**. Índice alto demais não tranquiliza. Nesse caso, mede-se a pressão do **dedo do pé**.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "Duas quadras contam a história",
+     "desfecho": "Seu Jair parou de fumar e entrou num programa de caminhada. Toma uma estatina e um antiagregante. Três meses depois, já anda cinco quadras.",
+     "linhas": [
+      "**Pergunte:** onde dói, o que alivia e quantas quadras.",
+      "**O aperto fica acima do músculo que dói.** Os pulsos dizem em que trecho.",
+      "**Dor de repouso, ferida ou gangrena:** cirurgia vascular sem demora."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Dói andando e passa em pé, parado:** artéria estreita.",
+     "**Pálida erguida, vermelho-escura pendurada:** falta sangue nesta perna.",
+     "**Dor de repouso, ferida ou índice abaixo de 0,5:** a perna está ameaçada."
+    ],
+    "imagem": "fig-29-3",
+    "gavetas": [
+     {
+      "titulo": "O que perguntar",
+      "resumo": "Quatro perguntas que fazem o diagnóstico",
+      "nivel": "essencial",
+      "passos": [
+       "Onde dói? O aperto fica acima do músculo que dói.",
+       "O que alivia: parar em pé, sentar ou erguer as pernas?",
+       "Quantas quadras hoje? E há um ano?",
+       "Onde a pessoa põe a perna para dormir?"
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:A doença que se diagnostica pela história e se localiza pelo exame",
+       "ilustracao:fig-29-3",
+       "conceito:A dor que anda com o paciente",
+       "perola:2"
+      ]
+     },
+     {
+      "titulo": "Artéria, nervo ou veia?",
+      "resumo": "O que alivia responde",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Artéria:** parar em pé já basta.",
+       "**Nervo:** precisa sentar ou dobrar o corpo para a frente.",
+       "**Veia:** melhora com as pernas para cima, e raramente obriga a parar."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Três claudicações que se separam pela pergunta certa",
+       "entendimento:Por que a diferença entre parar de pé e precisar sentar"
+      ]
+     },
+     {
+      "titulo": "Como examinar a perna",
+      "resumo": "Olhar, tocar, erguer e pendurar",
+      "nivel": "essencial",
+      "passos": [
+       "As duas pernas à mostra, lado a lado.",
+       "Olhe a pele, as unhas, os calos, a sola e o espaço entre os dedos.",
+       "Compare a temperatura com o dorso dos seus dedos.",
+       "Sinta todos os pulsos e procure sopros.",
+       "**Erga as duas a 90 graus por 1 minuto:** a doente empalidece.",
+       "**Volte a deitar:** a cor retorna em 5 a 12 segundos no normal.",
+       "**Pendure:** a doente fica vermelho-escura."
+      ],
+      "pontos": [],
+      "imagem": "insuficiencia-arterial-cronica-1",
+      "sons": [],
+      "blocos": [
+       "manobra:Exame do membro na suspeita de insuficiência arterial",
+       "checklist:Membro isquêmico em 10 passos",
+       "ilustracao:insuficiencia-arterial-cronica-1",
+       "sinal:Palidez à elevação e rubor pendente"
+      ]
+     },
+     {
+      "titulo": "Dor de repouso",
+      "resumo": "Extrema gravidade",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Dói deitado, à noite, sobretudo no pé.",
+       "A pessoa dorme com a perna para fora da cama.",
+       "O pé pendurado incha, e o inchaço piora a dor.",
+       "**Sem demora:** cirurgia vascular."
+      ],
+      "sons": [],
+      "blocos": [
+       "perola:1"
+      ]
+     },
+     {
+      "titulo": "O que a pele mostra",
+      "resumo": "Vale comparar, e não olhar um lado só",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Não servem sozinhos:** pele fina, perna sem pelos e demora da cor no dedo apertado.",
+       "**Serve:** um pé mais frio que o **outro**.",
+       "**É normal:** pé mais frio que a panturrilha do mesmo lado."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O que a inspeção do membro isquêmico mostra",
+       "conceito:Uma divergência que muda o que se escreve no prontuário"
+      ]
+     },
+     {
+      "titulo": "Feridas: de quem são?",
+      "resumo": "O endereço, a dor e os pulsos",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Da artéria:** pontas, bordas e calcanhar. Fundo preto, dói muito, pior deitado, sem pulso.",
+       "**Da veia:** acima do tornozelo, por dentro. Rasa, dói menos, pele castanha em volta, com pulso.",
+       "**Do nervo:** no apoio da sola, com calo em volta. Não dói.",
+       "**Da pressão alta antiga:** por fora da perna, perto do tornozelo. Dói muito.",
+       "**Acima do meio da perna:** raramente é da veia."
+      ],
+      "imagem": "insuficiencia-arterial-cronica-2",
+      "sons": [],
+      "blocos": [
+       "ilustracao:insuficiencia-arterial-cronica-2",
+       "tabela:Úlcera arterial × úlcera venosa",
+       "conceito:Duas úlceras que não são nem uma nem outra"
+      ]
+     },
+     {
+      "titulo": "Gangrena seca e úmida",
+      "resumo": "Procure a fronteira",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Seca:** dura, preta, murcha, com limite nítido.",
+       "**Úmida:** inchada, com secreção e mau cheiro, sem limite. Emergência."
+      ],
+      "imagem": "fig-29-5",
+      "sons": [],
+      "blocos": [
+       "sinal:Gangrena seca e gangrena úmida",
+       "ilustracao:fig-29-5"
+      ]
+     },
+     {
+      "titulo": "Cores sem artéria entupida",
+      "resumo": "Raynaud, acrocianose e livedo",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Raynaud:** em crises, com frio ou emoção. Branco, azul e vermelho.",
+       "**Acrocianose:** roxo constante, até o punho ou o tornozelo. Benigna.",
+       "**Livedo:** rede arroxeada com centros pálidos. Se não some no calor, procure uma doença."
+      ],
+      "imagem": "fig-29-4",
+      "sons": [],
+      "blocos": [
+       "conceito:Mudanças de cor que não são isquemia: Raynaud, acrocianose e livedo",
+       "sinal:Fenômeno de Raynaud",
+       "ilustracao:fig-29-4",
+       "sinal:Acrocianose",
+       "sinal:Livedo reticular",
+       "ilustracao:fig-29-6"
+      ]
+     },
+     {
+      "titulo": "O pé do diabético",
+      "resumo": "Vaso, nervo e osso no mesmo exame",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Sinta os pulsos, teste a sensibilidade e olhe a forma do pé.",
+       "Abra os dedos. Micose entre eles é porta de entrada.",
+       "**Ferida sem dor** é falta de sensibilidade, e não sinal de bom estado."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O pé em risco"
+      ]
+     },
+     {
+      "titulo": "Índice tornozelo-braço",
+      "resumo": "Pressão do tornozelo dividida pela do braço",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Abaixo de 0,9:** doença.",
+       "**De 0,5 a 0,8:** costuma doer ao andar.",
+       "**Abaixo de 0,5:** perna ameaçada.",
+       "**Acima de 1,2 a 1,3:** artéria dura. Não tranquiliza."
+      ],
+      "imagem": "insuficiencia-arterial-cronica-3",
+      "sons": [],
+      "blocos": [
+       "pense:1",
+       "entendimento:O número que fecha o raciocínio, e por que ele não é o exame",
+       "ilustracao:insuficiencia-arterial-cronica-3"
+      ]
+     },
+     {
+      "titulo": "Erros comuns",
+      "resumo": "Seis enganos na perna sem sangue",
+      "nivel": "essencial",
+      "passos": [
+       "Afastar a doença porque há pulso no pé.",
+       "Confiar em pele fina e falta de pelos.",
+       "Anotar “pés frios” sem comparar os lados.",
+       "Achar que toda ferida é de artéria ou de veia.",
+       "Medir o enchimento das veias em quem tem varizes.",
+       "Relaxar com um índice alto."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Seis erros na avaliação do membro isquêmico",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "O que pesa e o que engana",
+      "resumo": "Os achados, com números",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Pesam muito:** os dois pulsos do pé ausentes, ferida no pé, femoral ausente, um pé mais frio que o outro e sopro.",
+       "**Quase não pesam:** pele fina, perna sem pelos e demora da cor no dedo apertado.",
+       "**Um pulso do pé presente** diminui a chance de doença, mas não a afasta."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Achados físicos na doença vascular periférica",
+       "conceito:Lendo a tabela: os cinco que rendem e os quatro que não"
+      ]
+     },
+     {
+      "titulo": "Em que trecho está o aperto?",
+      "resumo": "A dor e os pulsos dão o endereço",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Aorta e ilíacas:** dói a nádega, a coxa e a panturrilha. Femoral ausente. Pode haver impotência.",
+       "**Coxa:** dói a panturrilha. Femoral presente, poplíteo ausente.",
+       "**Abaixo do joelho:** quase sempre diabetes ou tromboangiite. Costuma não doer ao andar.",
+       "**Mais de um trecho:** dor de repouso e perna ameaçada."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Localizar a doença: os três segmentos"
+      ]
+     },
+     {
+      "titulo": "Teste de Buerger",
+      "resumo": "Pálida em cima, vermelha embaixo",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "Positivo aponta doença mais extensa, com mais dor de repouso e mais gangrena.",
+       "Há versões com 1 e com 2 minutos. Anote a que você usou."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O teste de Buerger e o que ele mede além do diagnóstico"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "conceito:Onde este tópico encontra os outros",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "topicoId": "anamnese/entrevista-clinica/interrogatorio-sintomatologico",
    "revisao": "pendente",
    "minutos": 7,
@@ -46817,6 +48297,692 @@
       "sons": [],
       "blocos": [
        "cena:1",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "topicoId": "sistema-vascular-periferico/exame-vascular-periferico/isquemia-aguda-e-aneurismas",
+   "revisao": "pendente",
+   "minutos": 9,
+   "caso": {
+    "titulo": "A perna esfriou de repente",
+    "texto": "Seu Arlindo, 74 anos, almoçava quando a perna direita formigou, doeu forte e esfriou. Ele nunca teve dor ao andar. Chega de cadeira de rodas, com o pé branco.",
+    "figura": "pernas-uma-fria"
+   },
+   "passos": [
+    {
+     "tipo": "pergunta",
+     "titulo": "O que você pergunta antes de tudo?",
+     "figura": "pernas-uma-fria",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "“O senhor tem pressão alta?”",
+       "retorno": "Vai ser útil, e pode esperar cinco minutos. Há um relógio correndo nesta perna.",
+       "certa": false
+      },
+      {
+       "texto": "“A que horas começou?”",
+       "retorno": "Anote em horas, e não “hoje cedo”.",
+       "certa": true
+      },
+      {
+       "texto": "“De zero a dez, quanto dói?”",
+       "retorno": "A dor engana aqui. Ela pode ser fraca numa perna em perigo.",
+       "certa": false
+      }
+     ],
+     "explica": "Sem sangue, a perna aguenta poucas horas. Entre **4 e 6 horas**, a lesão pode ficar sem volta. A de Seu Arlindo começou às 14h. São 16h.",
+     "barras": []
+    },
+    {
+     "tipo": "examina",
+     "titulo": "Até onde o sangue chega?",
+     "texto": "Sinta o pulso e a temperatura, de cima para baixo, nos dois lados. Responda com o **primeiro ponto sem pulso**. A perna direita fica à sua esquerda.",
+     "figura": "pernas-uma-fria",
+     "gesto": "sentir",
+     "pontos": [
+      {
+       "nome": "Virilha direita",
+       "x": 0.35,
+       "y": 0.18,
+       "resposta": "Pulso cheio. Pele morna.",
+       "forca": 0.75,
+       "certa": false
+      },
+      {
+       "nome": "Virilha esquerda",
+       "x": 0.65,
+       "y": 0.18,
+       "resposta": "Pulso cheio. Pele morna.",
+       "forca": 0.8,
+       "certa": false
+      },
+      {
+       "nome": "Joelho direito",
+       "x": 0.36,
+       "y": 0.55,
+       "resposta": "Nenhum pulso atrás do joelho. A pele ainda está morna.",
+       "forca": 0,
+       "certa": true
+      },
+      {
+       "nome": "Joelho esquerdo",
+       "x": 0.64,
+       "y": 0.55,
+       "resposta": "Pulso fundo, presente. Pele morna.",
+       "forca": 0.5,
+       "certa": false
+      },
+      {
+       "nome": "Pé direito",
+       "x": 0.32,
+       "y": 0.93,
+       "resposta": "Nenhum pulso. Pele gelada.",
+       "forca": 0,
+       "certa": false,
+       "retorno": "Aqui também falta, mas não é o primeiro ponto. Suba e confira o joelho."
+      },
+      {
+       "nome": "Pé esquerdo",
+       "x": 0.68,
+       "y": 0.93,
+       "resposta": "Pulso cheio. Pele morna.",
+       "forca": 0.6,
+       "certa": false
+      }
+     ],
+     "minimo": 4,
+     "botao": "Some aqui",
+     "perto": "Aqui há pulso. Continue descendo pela perna direita.",
+     "explica": "Pulso na virilha e nada no joelho: a artéria fechou **na coxa**. Repare que o joelho ainda está morno. O frio e a palidez começam **vários centímetros abaixo** do fechamento. Procure sempre mais acima.",
+     "depois": [
+      {
+       "forma": "letra",
+       "x": 0.35,
+       "y": 0.18,
+       "texto": "2+",
+       "cor": "ok",
+       "rotulo": "Último pulso"
+      },
+      {
+       "forma": "letra",
+       "x": 0.36,
+       "y": 0.55,
+       "texto": "0",
+       "cor": "alerta",
+       "rotulo": "Primeiro sem pulso"
+      }
+     ]
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Dois jeitos de fechar de repente",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Embolia",
+       "texto": "O coágulo **veio de longe** e entalou onde a artéria se divide. A parede é lisa. Não havia nenhum desvio pronto, e a dor é súbita e forte.",
+       "figura": "embolia",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Trombose",
+       "texto": "O coágulo **nasceu ali**, em cima de uma placa antiga. O caminho já era estreito havia anos, e o corpo tinha aberto desvios.",
+       "figura": "trombose-na-placa",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "De onde veio o coágulo dele?",
+     "texto": "Ele andava sem dor nenhuma. Agora, sinta o punho.",
+     "figura": "pulso-radial",
+     "ritmo": {
+      "curva": "pulso-fibrilacao",
+      "x": 0.7,
+      "y": 0.66,
+      "conta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "De uma placa na coxa",
+       "retorno": "Placa antiga costuma avisar antes, com dor ao andar. Ele andava bem.",
+       "certa": false
+      },
+      {
+       "texto": "De uma veia da perna",
+       "retorno": "Coágulo de veia sobe para o **pulmão**. Ele não chega à artéria da perna.",
+       "certa": false
+      },
+      {
+       "texto": "Do coração",
+       "retorno": "O pulso não tem ordem nenhuma.",
+       "certa": true
+      }
+     ],
+     "explica": "É **fibrilação atrial**. O sangue fica parado num canto do coração e coagula. Um pedaço se solta e segue a corrente até entalar. Perna fria de repente: **dedos no punho e estetoscópio no peito**.",
+     "barras": []
+    },
+    {
+     "tipo": "ordena",
+     "titulo": "Quem sofre primeiro?",
+     "texto": "Sem sangue, cada parte da perna aguenta um tempo. Toque na ordem em que elas sofrem.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "itens": [
+      {
+       "texto": "Nervo: o pé formiga e adormece"
+      },
+      {
+       "texto": "Músculo: dói e perde a força",
+       "cedo": "Antes dele, outro tecido já reclamou. Foi com formigamento que tudo começou."
+      },
+      {
+       "texto": "Pele: manchas que não somem e bolhas",
+       "cedo": "A pele aguenta mais que o nervo e o músculo. Quando ela mostra, já é tarde."
+      },
+      {
+       "texto": "Osso",
+       "cedo": "O osso é o que aguenta mais tempo sem sangue."
+      }
+     ],
+     "explica": "A **dormência** é o primeiro relógio, e a **fraqueza** é o segundo. Manchas e bolhas são o aviso de que o tempo está acabando, ou já acabou."
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Ainda dá tempo?",
+     "texto": "Você toca os dedos dele, e ele não sente nada até o **meio do pé**. O tornozelo ainda se mexe, com pouca força.",
+     "figura": "perna-que-mexe",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Sim, com calma, porque ele mexe",
+       "retorno": "O nervo já falhou além dos dedos, e a força está caindo. Isso não espera.",
+       "certa": false
+      },
+      {
+       "texto": "Sim, se for agora",
+       "retorno": "É a perna que se salva, se ninguém esperar.",
+       "certa": true
+      },
+      {
+       "texto": "Não, esta perna está perdida",
+       "retorno": "Perna perdida não sente nem mexe nada. A dele ainda responde.",
+       "certa": false
+      }
+     ],
+     "explica": "Três perguntas valem mais que um aparelho: **ele sente? Ele mexe? Há pulso acima?** Dormência que passa dos dedos, com fraqueza, é **ameaça imediata**.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "E esta outra perna?",
+     "texto": "Ela está assim desde ontem. Mantenha o dedo na figura e olhe a cor.",
+     "figura": "perna-perdida",
+     "aperta": {
+      "figura": "perna-perdida-dedo",
+      "texto": "Aperte a figura para pôr o dedo na mancha"
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "A cor não some, e isso é muito ruim",
+       "retorno": "O tecido já morreu ali.",
+       "certa": true
+      },
+      {
+       "texto": "A cor some e volta devagar",
+       "retorno": "Aperte de novo e compare. Em volta do dedo, a mancha continua igual.",
+       "certa": false
+      },
+      {
+       "texto": "É só um hematoma, vai clarear",
+       "retorno": "Hematoma fica num lugar só. Aqui, a perna inteira está manchada, e os dedos, pretos.",
+       "certa": false
+      }
+     ],
+     "explica": "Cor que não some é **cianose fixa**: o sangue coagulou nos vasos pequenos, e não há volta. No alto da tela há agora outra perna. Aperte: a pele dela **clareia** em volta do dedo. Ali ainda há sangue andando.",
+     "barras": [],
+     "depois": {
+      "figura": "perna-azul",
+      "aperta": {
+       "figura": "perna-azul-dedo",
+       "texto": "Aperte para comparar com uma perna que ainda tem sangue"
+      },
+      "marcas": [],
+      "ciclos": [],
+      "tracados": []
+     }
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "A angiotomografia fica a 40 minutos",
+     "texto": "São 16h15, e Seu Arlindo está na sua frente. O que você faz?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Faz o exame e decide com o resultado",
+       "retorno": "O diagnóstico já está na sua mão. Esperar o resultado custa músculo.",
+       "certa": false
+      },
+      {
+       "texto": "Aquece a perna e observa por uma hora",
+       "retorno": "O problema não é o frio, é a falta de sangue. Uma hora parada é uma hora perdida.",
+       "certa": false
+      },
+      {
+       "texto": "Chama a cirurgia vascular e começa heparina",
+       "retorno": "O exame de imagem só entra se não atrasar.",
+       "certa": true
+      }
+     ],
+     "explica": "A **heparina** impede que o coágulo cresça, se nada a contraindica. Quem resolve é a cirurgia vascular, reabrindo a artéria. Isquemia aguda se diagnostica com **os olhos, as mãos e o relógio**.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "No leito ao lado, dói pouco",
+     "texto": "Senhora que há anos para de andar por dor na panturrilha. Hoje a perna esfriou, e a dor é leve. O que você faz?",
+     "figura": "arteria-tampada",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Examina com a mesma pressa",
+       "retorno": "A dor fraca engana.",
+       "certa": true
+      },
+      {
+       "texto": "Deixa para amanhã, porque quase não dói",
+       "retorno": "Olhe os vasos finos em volta da artéria. Eles escondem a dor, e não o perigo.",
+       "certa": false
+      },
+      {
+       "texto": "Trata como a dor ao andar de sempre",
+       "retorno": "A de sempre passa quando ela para. Esta começou hoje, com a perna fria.",
+       "certa": false
+      }
+     ],
+     "explica": "Anos de artéria estreita abriram **desvios**, e eles ainda levam algum sangue. Por isso dói menos. Nela, confie no **pulso, na sensibilidade e na força**, e não na queixa.",
+     "barras": []
+    },
+    {
+     "tipo": "toque",
+     "titulo": "O dedo azul",
+     "texto": "O dedão ficou azul de repente, e dói. Os pulsos do pé estão **cheios**. O problema não está no dedo. Toque de onde ele pode ter vindo.",
+     "figura": "dedo-azul",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "figuraDepois": "aneurisma-popliteo",
+     "alvo": {
+      "x0": 0.4,
+      "y0": 0.15,
+      "x1": 0.68,
+      "y1": 0.35
+     },
+     "zonas": [
+      {
+       "x0": 0.3,
+       "y0": 0.84,
+       "x1": 0.47,
+       "y1": 1,
+       "texto": "O dedo é a vítima. Procure a fonte mais acima."
+      },
+      {
+       "x0": 0.48,
+       "y0": 0.78,
+       "x1": 0.7,
+       "y1": 1,
+       "texto": "Os pulsos do pé estão cheios. A artéria daqui está aberta. Suba mais."
+      },
+      {
+       "x0": 0.45,
+       "y0": 0.4,
+       "x1": 0.76,
+       "y1": 0.76,
+       "texto": "Aqui a artéria é só o caminho. Continue subindo, até a dobra."
+      },
+      {
+       "x0": 0.32,
+       "y0": 0,
+       "x1": 0.68,
+       "y1": 0.12,
+       "texto": "Pode vir de mais alto, até da barriga. Mas há um lugar bem conhecido logo abaixo."
+      }
+     ],
+     "perto": "Siga a perna para cima, até a dobra de trás.",
+     "explica": "A artéria de trás do joelho, a **poplítea**, está dilatada: é um **aneurisma**. Dentro dele se formam coágulos, e pedaços descem até o dedo. Dedo azul de repente: **suba** e procure a fonte, no joelho e na barriga.",
+     "depois": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Dois centímetros é muito?",
+     "texto": "O ultrassom mediu a poplítea dele. Tem **2 cm** de largura. É aneurisma?",
+     "figura": "aneurisma-coagulos",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Não, só a partir de 3 cm",
+       "retorno": "Esse número é da **aorta**, que é bem mais larga. Cada artéria tem a sua medida.",
+       "certa": false
+      },
+      {
+       "texto": "Sim, ela passou muito do esperado",
+       "retorno": "O que conta é a medida daquela artéria.",
+       "certa": true
+      },
+      {
+       "texto": "Só se doer ou pulsar",
+       "retorno": "Quase todo aneurisma é silencioso. O nome depende da largura, e não do sintoma.",
+       "certa": false
+      }
+     ],
+     "explica": "Aneurisma é a artéria **mais de 50% mais larga** que o esperado para ela. Uma aorta de 2 cm é normal. Uma poplítea de 2 cm **é aneurisma**.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "O som que não para",
+     "texto": "Mulher, dois dias depois de um **cateterismo** pela virilha. Ausculte o lugar da punção. O que aconteceu ali?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "som": "sopro-continuo",
+     "opcoes": [
+      {
+       "texto": "A artéria fechou",
+       "retorno": "Artéria fechada não faz barulho nenhum. Aqui há sangue passando o tempo todo.",
+       "certa": false
+      },
+      {
+       "texto": "A artéria se ligou à veia",
+       "retorno": "É uma **fístula arteriovenosa**.",
+       "certa": true
+      },
+      {
+       "texto": "Nada, é o som normal da artéria",
+       "retorno": "O normal é silêncio, ou um som curto em cada batida. Este não descansa entre elas.",
+       "certa": false
+      }
+     ],
+     "explica": "O sangue passa da artéria para a veia **sem parar**, e o sopro também não para. E se você sentir uma bola que **se abre para os lados** a cada batida? Pense em **falso aneurisma**: sangue que escapou pela parede.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "O relógio da perna",
+     "desfecho": "Às 17h, Seu Arlindo entrou no centro cirúrgico, e o coágulo saiu. A perna voltou a esquentar. A fibrilação também passou a ser tratada, para que não aconteça de novo.",
+     "linhas": [
+      "**Pergunte a hora.** Entre 4 e 6 horas, a lesão pode ficar sem volta.",
+      "**Sente? Mexe? Há pulso acima?** As respostas dizem quanto tempo resta.",
+      "**Dedo azul de repente:** suba e procure a fonte, atrás do joelho e na barriga."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Fria, pálida e sem pulso, de repente:** emergência. Não espere a imagem.",
+     "**Dormência além dos dedos, com fraqueza:** ainda se salva, se for agora.",
+     "**Não sente, não mexe, e a mancha não some:** já não há volta."
+    ],
+    "imagem": "isquemia-aguda-e-aneurismas-1",
+    "gavetas": [
+     {
+      "titulo": "Como examinar a perna que esfriou",
+      "resumo": "Hora, cor, temperatura, pulso, sensibilidade e força",
+      "nivel": "essencial",
+      "passos": [
+       "Pergunte a que horas começou. Anote em horas.",
+       "Descubra as duas pernas e compare.",
+       "Veja a cor. Há mancha roxa? Aperte e veja se some.",
+       "Marque até onde a pele está fria.",
+       "Sinta os pulsos, de cima para baixo, nos dois lados.",
+       "Toque o pé de leve, começando pelos dedos. Ele sente?",
+       "Peça que mexa os dedos e o tornozelo.",
+       "Aperte a panturrilha. Dói? Está dura?",
+       "**Chame a cirurgia vascular.** A imagem não pode atrasar."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:O único tópico deste capítulo em que o relógio faz parte do exame",
+       "perola:1",
+       "manobra:Avaliação do membro agudamente isquêmico",
+       "checklist:Membro agudamente isquêmico em 10 passos"
+      ]
+     },
+     {
+      "titulo": "Dá tempo?",
+      "resumo": "Quatro degraus, pela sensibilidade e pela força",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Viável:** sente e mexe tudo.",
+       "**Ameaçada:** dormência só nos dedos.",
+       "**Ameaça imediata:** dormência além dos dedos, com alguma fraqueza.",
+       "**Sem volta:** não sente, não mexe, mancha que não some, músculo encurtado."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Os achados que separam o membro que espera do membro que não espera",
+       "conceito:Lendo a tabela, e o que ela deliberadamente não traz",
+       "ilustracao:isquemia-aguda-e-aneurismas-1"
+      ]
+     },
+     {
+      "titulo": "Em que ordem a perna sofre",
+      "resumo": "Nervo, músculo, pele e osso",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Formigamento ou dormência costuma vir antes da dor.",
+       "Palidez e frio começam vários centímetros abaixo do fechamento.",
+       "Depois vêm o roxo, a perda de sensibilidade e a perda de força.",
+       "**Bolhas:** isquemia grave e avançada."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O que acontece, na ordem em que acontece"
+      ]
+     },
+     {
+      "titulo": "Embolia ou trombose?",
+      "resumo": "Veio de longe, ou nasceu ali",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Embolia:** de repente, sem dor ao andar antes. Procure fibrilação atrial.",
+       "**Trombose:** em cima de placa antiga. Já havia dor ao andar.",
+       "**A dor fraca engana:** os desvios escondem a dor, e não o perigo."
+      ],
+      "imagem": "fig-31-2",
+      "sons": [],
+      "blocos": [
+       "ilustracao:fig-31-2",
+       "entendimento:Por que a mesma oclusão dói mais em quem nunca teve claudicação"
+      ]
+     },
+     {
+      "titulo": "Onde a artéria fechou?",
+      "resumo": "Acima de onde o frio começa",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Ache o último pulso presente e o primeiro ausente.",
+       "**Cuidado:** logo acima do fechamento, o pulso pode estar até mais forte.",
+       "O frio marca o limite de baixo, e não o lugar."
+      ],
+      "sons": [],
+      "blocos": [
+       "pense:1"
+      ]
+     },
+     {
+      "titulo": "O que é um aneurisma",
+      "resumo": "Artéria mais de 50% mais larga que o esperado",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Verdadeiro:** as três camadas da parede se alargaram.",
+       "**Falso:** o sangue escapou por um furo e pulsa do lado de fora.",
+       "**Onde:** aorta na barriga, aorta no tórax e atrás do joelho.",
+       "**Quem:** homens, pessoas idosas e quem fuma.",
+       "**Micótico:** apesar do nome, é de bactéria. Parece um abscesso."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O vocabulário, que aqui é o conteúdo"
+      ]
+     },
+     {
+      "titulo": "Como o aneurisma aparece",
+      "resumo": "Quase sempre em silêncio",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Na barriga:** pulsação que se abre para os lados. Visível abaixo do umbigo, levanta suspeita.",
+       "**No tórax:** rouquidão, tosse ou dificuldade de engolir.",
+       "**Atrás do joelho:** uma bola que pulsa, ou um dedo azul.",
+       "**Rompeu:** dor nas costas ou na barriga, e choque."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O que o exame encontra, e onde este guia já ensinou cada parte"
+      ]
+     },
+     {
+      "titulo": "Dedo azul de repente",
+      "resumo": "O dedo é a vítima, a fonte está acima",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Os pulsos do pé podem estar cheios.",
+       "Procure atrás do joelho e na barriga.",
+       "Placas em qualquer ponto do caminho também soltam pedaços."
+      ],
+      "imagem": "fig-31-3",
+      "sons": [],
+      "blocos": [
+       "sinal:Aneurisma poplíteo e síndrome do artelho azul",
+       "ilustracao:fig-31-3",
+       "perola:2"
+      ]
+     },
+     {
+      "titulo": "Erros comuns",
+      "resumo": "Seis enganos com a perna fria",
+      "nivel": "essencial",
+      "passos": [
+       "Relaxar porque dói pouco.",
+       "Achar que a artéria fechou onde o frio começa.",
+       "Anotar “perna roxa” sem apertar a mancha.",
+       "Testar a sensibilidade e a força uma vez só.",
+       "Chamar de aneurisma toda pulsação visível na barriga.",
+       "Ver o dedo azul e examinar só o dedo."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Seis erros na isquemia aguda e nos aneurismas",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "Depois de um cateterismo",
+      "resumo": "Ausculte e apalpe o lugar da punção",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Sopro que não para:** fístula entre artéria e veia. Quase fecha o diagnóstico.",
+       "**Bola que se abre a cada batida:** falso aneurisma."
+      ],
+      "sons": [
+       {
+        "arquivo": "sopro-continuo",
+        "nome": "Sopro contínuo"
+       }
+      ],
+      "blocos": [
+       "conceito:Dois sinais que decidem uma complicação iatrogênica"
+      ]
+     },
+     {
+      "titulo": "E os “cinco P” da isquemia?",
+      "resumo": "Por que este guia não usa a lista",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "A lista muda de um livro para outro, com cinco ou seis palavras.",
+       "Aqui, você segue o exame em ordem e dá peso à sensibilidade e à força."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:A lista dos P: o que este guia faz com ela"
+      ]
+     },
+     {
+      "titulo": "A partir de que tamanho?",
+      "resumo": "Duas definições de aneurisma",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Por proporção:** mais de 50% do esperado. Vale para qualquer artéria.",
+       "**Por medida:** mais de 3 a 4 cm. Vale só para a aorta da barriga.",
+       "Anote a largura e o nome da artéria."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Duas definições de aneurisma que não medem a mesma coisa"
+      ]
+     },
+     {
+      "titulo": "Dois examinadores concordam?",
+      "resumo": "Na busca do aneurisma da aorta, mais ou menos",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "A concordância é média. Anote como foi o exame, e não só o resultado."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:A concordância do achado de aneurisma"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "conceito:Onde este tópico encontra os outros",
        "resumo:1"
       ]
      }
@@ -53682,6 +55848,751 @@
       "sons": [],
       "blocos": [
        "cena:1",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "topicoId": "sistema-vascular-periferico/exame-vascular-periferico/pulsos-arteriais-perifericos",
+   "revisao": "pendente",
+   "minutos": 9,
+   "caso": {
+    "titulo": "A ferida que não fecha",
+    "texto": "Seu Ademar, 63 anos, tem diabetes e uma ferida na sola do pé direito há dois meses. Os curativos são bem feitos, e ela não fecha.",
+    "figura": "pe-dorso"
+   },
+   "passos": [
+    {
+     "tipo": "toque",
+     "titulo": "O sangue chega até aqui?",
+     "texto": "Antes do curativo, sinta o pulso do pé direito. Toque onde você poria os dedos.",
+     "figura": "pe-dorso",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "figuraDepois": "pulso-pedioso",
+     "alvo": {
+      "x0": 0.58,
+      "y0": 0.46,
+      "x1": 0.75,
+      "y1": 0.76
+     },
+     "zonas": [
+      {
+       "x0": 0.5,
+       "y0": 0,
+       "x1": 0.86,
+       "y1": 0.42,
+       "texto": "Aqui é o tornozelo. Desça até o peito do pé."
+      },
+      {
+       "x0": 0.4,
+       "y0": 0.44,
+       "x1": 0.56,
+       "y1": 0.78,
+       "texto": "Aqui você está do lado dos dedos menores. Vá mais para dentro, na direção do dedão."
+      },
+      {
+       "x0": 0.4,
+       "y0": 0.79,
+       "x1": 0.8,
+       "y1": 0.97,
+       "texto": "Aqui já são os dedos. Suba um pouco, para o peito do pé."
+      }
+     ],
+     "perto": "Procure no peito do pé, perto do osso do dedão.",
+     "explica": "É o **pulso pedioso**. Ele passa entre o osso do dedão e o do segundo dedo. Muda um pouco de lugar de uma pessoa para outra: se não achar, passe os dedos por **todo o peito do pé**.",
+     "depois": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Um fio",
+     "texto": "Ali, o pulso de Seu Ademar é fraco, quase um fio. O que você faz agora?",
+     "figura": "pulso-pedioso",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Anota “pulso fraco” e faz o curativo",
+       "retorno": "Fraco comparado a quê? Sozinho, esse achado diz pouco. Falta a outra metade do exame.",
+       "certa": false
+      },
+      {
+       "texto": "Sente o mesmo ponto no outro pé",
+       "retorno": "Comparar não é um detalhe, é o exame.",
+       "certa": true
+      },
+      {
+       "texto": "Pede logo um ultrassom das artérias",
+       "retorno": "Ele pode vir depois. Antes, dez segundos de mão dizem se há algo a procurar.",
+       "certa": false
+      }
+     ],
+     "explica": "Cada artéria se compara com **a sua igual do outro lado**. Quando uma é mais fraca, quase sempre há um aperto, ou um fechamento, naquele lado.",
+     "barras": []
+    },
+    {
+     "tipo": "examina",
+     "titulo": "Em que ponto o sangue começa a faltar?",
+     "texto": "Sinta os pares, de cima para baixo. A perna direita dele fica à sua esquerda. Responda com o primeiro ponto diferente.",
+     "figura": "pernas-de-frente",
+     "gesto": "sentir",
+     "pontos": [
+      {
+       "nome": "Virilha direita",
+       "x": 0.35,
+       "y": 0.18,
+       "resposta": "Cheio, fácil de achar.",
+       "forca": 0.85,
+       "certa": false
+      },
+      {
+       "nome": "Virilha esquerda",
+       "x": 0.65,
+       "y": 0.18,
+       "resposta": "Cheio, fácil de achar.",
+       "forca": 0.85,
+       "certa": false
+      },
+      {
+       "nome": "Joelho direito",
+       "x": 0.36,
+       "y": 0.55,
+       "resposta": "Fundo, atrás do joelho. Você usa as duas mãos e sente.",
+       "forca": 0.5,
+       "certa": false
+      },
+      {
+       "nome": "Joelho esquerdo",
+       "x": 0.64,
+       "y": 0.55,
+       "resposta": "Fundo, atrás do joelho. Você usa as duas mãos e sente.",
+       "forca": 0.5,
+       "certa": false
+      },
+      {
+       "nome": "Pé direito",
+       "x": 0.32,
+       "y": 0.93,
+       "resposta": "Um fio. Some se você aperta um pouco mais.",
+       "forca": 0.1,
+       "certa": true
+      },
+      {
+       "nome": "Pé esquerdo",
+       "x": 0.68,
+       "y": 0.93,
+       "resposta": "Cheio.",
+       "forca": 0.65,
+       "certa": false,
+       "retorno": "Este está cheio. É com ele que você compara o outro pé."
+      }
+     ],
+     "minimo": 4,
+     "botao": "É aqui",
+     "perto": "Aqui os dois lados são iguais. Continue descendo.",
+     "explica": "O último par igual é o do **joelho**. O primeiro diferente é o do **pé**. O aperto está entre os dois, abaixo do joelho direito. Doença só nesse trecho é incomum, **exceto** no diabetes.",
+     "depois": [
+      {
+       "forma": "letra",
+       "x": 0.36,
+       "y": 0.55,
+       "texto": "2+",
+       "cor": "ok",
+       "rotulo": "Cheio"
+      },
+      {
+       "forma": "letra",
+       "x": 0.32,
+       "y": 0.93,
+       "texto": "1+",
+       "cor": "alerta",
+       "rotulo": "Fraco"
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Como você escreve isso?",
+     "texto": "Amanhã, outra pessoa vai ler a sua anotação.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "“Pulsos dos pés presentes”",
+       "retorno": "É verdade, e esconde o problema. Quem ler vai achar que está tudo bem.",
+       "certa": false
+      },
+      {
+       "texto": "“Pedioso fraco”",
+       "retorno": "De que lado? E fraco quanto? Quem ler não consegue comparar com o de amanhã.",
+       "certa": false
+      },
+      {
+       "texto": "“Pedioso 1+ à direita, 2+ à esquerda, de 0 a 3+”",
+       "retorno": "Os dois lados e a escala.",
+       "certa": true
+      }
+     ],
+     "explica": "Pulso se escreve **aos pares**. Aqui, 0 é ausente, 1+ é fraco, **2+ é normal** e 3+ é aumentado. Existe outra escala, em que duas cruzes são o máximo. Por isso, diga qual você usou.",
+     "barras": []
+    },
+    {
+     "tipo": "toque",
+     "titulo": "O outro pulso do pé",
+     "texto": "O pé tem dois pulsos. O segundo passa pelo **lado de dentro** do tornozelo. Toque onde ele fica.",
+     "figura": "tornozelo-dentro",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "figuraDepois": "pulso-tibial",
+     "alvo": {
+      "x0": 0.385,
+      "y0": 0.46,
+      "x1": 0.53,
+      "y1": 0.82
+     },
+     "zonas": [
+      {
+       "x0": 0.26,
+       "y0": 0.58,
+       "x1": 0.375,
+       "y1": 0.84,
+       "texto": "Aqui você está em cima do osso saltado. A artéria passa logo atrás dele."
+      },
+      {
+       "x0": 0.26,
+       "y0": 0,
+       "x1": 0.6,
+       "y1": 0.42,
+       "texto": "Aqui ela corre funda, entre os músculos. Desça até a altura do osso saltado."
+      },
+      {
+       "x0": 0.38,
+       "y0": 0.84,
+       "x1": 0.56,
+       "y1": 1,
+       "texto": "Aqui já é o calcanhar. Suba um pouco."
+      },
+      {
+       "x0": 0,
+       "y0": 0.7,
+       "x1": 0.25,
+       "y1": 1,
+       "texto": "Aqui é o arco do pé. Volte para perto do osso saltado."
+      }
+     ],
+     "perto": "Ache primeiro o osso saltado do tornozelo.",
+     "explica": "É o **tibial posterior**. Ele passa atrás do osso saltado, o maléolo, a meio caminho do tendão do calcanhar.",
+     "depois": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "É ele ou é você?",
+     "texto": "Atrás do osso, você sente uma batida muito leve. Pode ser o pulso dele. Pode ser o do **seu próprio dedo**. Como tirar a dúvida?",
+     "figura": "pulso-tibial",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Trocar pelo polegar, que sente melhor",
+       "retorno": "O polegar tem pulso próprio, e forte. Ele engana ainda mais.",
+       "certa": false
+      },
+      {
+       "texto": "Apertar com mais força",
+       "retorno": "Apertar fecha a artéria fina do pé, e o pulso dele some de vez.",
+       "certa": false
+      },
+      {
+       "texto": "Sentir o seu punho ao mesmo tempo",
+       "retorno": "Se os dois batem juntos, é você.",
+       "certa": true
+      }
+     ],
+     "explica": "Batiam juntos: era você. O tibial posterior direito dele **não aparece**. Para errar menos, use as polpas do indicador, do médio e do anular, **de leve**.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Onde os dois juntos são um perigo?",
+     "texto": "Sentir os dois lados **ao mesmo tempo** é a melhor forma de comparar. Em um par de artérias, isso é proibido. Qual?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Nos punhos",
+       "retorno": "Nos punhos pode, e ajuda. É assim que você nota qual dos dois é menor.",
+       "certa": false
+      },
+      {
+       "texto": "No pescoço",
+       "retorno": "Carótidas, uma de cada vez.",
+       "certa": true
+      },
+      {
+       "texto": "Nas virilhas",
+       "retorno": "Nas virilhas pode, e ajuda. Os dois pulsos devem chegar juntos.",
+       "certa": false
+      }
+     ],
+     "explica": "Se uma carótida já está fechada, apertar a outra **corta o sangue do cérebro**. O aperto ali também pode frear o coração e soltar um pedaço de placa. Um lado por vez, de leve. No idoso, ausculte antes.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "A mão tem duas entradas",
+     "texto": "O teste de Allen fecha uma para ver se a outra dá conta.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "1. Fecha",
+       "texto": "Você aperta a **radial**, do lado do polegar. A pessoa fecha a mão com força, e a palma perde a cor.",
+       "figura": "allen-fechada",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "2. Abre",
+       "texto": "Ela abre a mão, e você **não solta** a radial. A cor volta rápido e por igual: a **ulnar**, do outro lado, deu conta sozinha.",
+       "figura": "allen-normal",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "E quando a cor volta assim?",
+     "texto": "Nesta mão, a radial também está apertada. A cor demora e volta **em manchas**.",
+     "figura": "allen-alterada",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "A ulnar não dá conta sozinha",
+       "retorno": "Ela está estreita ou fechada.",
+       "certa": true
+      },
+      {
+       "texto": "A radial está doente",
+       "retorno": "Quem fechou a radial foi o seu dedo. O teste fala da outra artéria.",
+       "certa": false
+      },
+      {
+       "texto": "Está tudo bem, a cor voltou",
+       "retorno": "Voltou tarde e em ilhas. No normal, a palma cora por inteiro, de uma vez.",
+       "certa": false
+      }
+     ],
+     "explica": "O teste mostra a artéria que você **não** apertou. Para testar a radial, faça igual, apertando a ulnar.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "O sopro que sumiu",
+     "texto": "Há dois anos, uma senhora tinha um **sopro** na coxa: o barulho do sangue passando por um aperto. Hoje você ausculta o mesmo ponto e não ouve nada.",
+     "figura": "arteria-placa",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "A artéria melhorou",
+       "retorno": "Seria bom. Mas pense no que acontece com o barulho quando não passa mais nada.",
+       "certa": false
+      },
+      {
+       "texto": "A artéria pode ter fechado",
+       "retorno": "Sem sangue passando, não há sopro.",
+       "certa": true
+      },
+      {
+       "texto": "Você precisa apertar o estetoscópio",
+       "retorno": "Apertar cria sopro onde não existe. O toque é leve.",
+       "certa": false
+      }
+     ],
+     "explica": "O silêncio tem dois sentidos: artéria boa ou artéria **fechada**. Quem separa os dois é o pulso abaixo daquele ponto.",
+     "barras": [],
+     "depois": {
+      "figura": "arteria-tampada",
+      "marcas": [],
+      "ciclos": [],
+      "tracados": []
+     }
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Dois dedos, dois pulsos",
+     "texto": "Rapaz de 22 anos, pressão de **170 por 100** no braço. Você sente o punho e a virilha ao mesmo tempo. O que você faz agora?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [
+      {
+       "curva": "radial-de-perto",
+       "rotulo": "No punho",
+       "fases": true
+      },
+      {
+       "curva": "femoral-atrasado",
+       "rotulo": "Na virilha",
+       "fases": true
+      }
+     ],
+     "opcoes": [
+      {
+       "texto": "Mede a pressão nas pernas",
+       "retorno": "E compara com a dos braços.",
+       "certa": true
+      },
+      {
+       "texto": "Receita um remédio e revê em um mês",
+       "retorno": "O remédio baixaria o número sem achar o motivo. A virilha já mostra onde procurar.",
+       "certa": false
+      },
+      {
+       "texto": "Nada, porque a virilha fica mais longe",
+       "retorno": "Fica mais longe, mas na pessoa sadia não dá para dizer qual pulso chega primeiro.",
+       "certa": false
+      }
+     ],
+     "explica": "Pulso da virilha **atrasado e fraco**, em jovem com pressão alta: pense em **coarctação da aorta**. É um aperto na aorta. O sangue chega forte aos braços, e tarde às pernas.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Qual ausência preocupa mais?",
+     "texto": "Às vezes você procura bem e não acha um pulso do pé. Em qual caso você pensa em doença?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Falta só o pedioso, no peito do pé",
+       "retorno": "Sozinho, costuma ser só o jeito daquele pé. Falta em muita gente sadia.",
+       "certa": false
+      },
+      {
+       "texto": "Falta só o tibial, atrás do osso",
+       "retorno": "Sozinho, também pode ser normal. Veja se o pedioso do mesmo pé está cheio.",
+       "certa": false
+      },
+      {
+       "texto": "Faltam os dois no mesmo pé",
+       "retorno": "Em gente sadia, isso quase não acontece.",
+       "certa": true
+      }
+     ],
+     "explica": "As barras são de gente **sadia**. Quando uma artéria do pé nasce pequena, a outra cresce e compensa. Faltarem as duas por acaso é raro. Os dois pulsos ausentes são o melhor sinal de artéria doente na perna.",
+     "barras": [
+      {
+       "nome": "Falta o pedioso",
+       "de": 3,
+       "ate": 14
+      },
+      {
+       "nome": "Falta o tibial posterior",
+       "de": 0,
+       "ate": 10
+      },
+      {
+       "nome": "Faltam os dois",
+       "de": 0,
+       "ate": 2
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Pulso cheio, dor ao andar",
+     "texto": "Uma mulher sente a panturrilha doer a cada duas quadras. Deitada na maca, os dois pulsos do pé estão cheios. E agora?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Não é artéria, os pulsos estão aí",
+       "retorno": "Até 1 em cada 3 pessoas com a doença tem pulso no pé em repouso. Falta procurar na hora certa.",
+       "certa": false
+      },
+      {
+       "texto": "Sentir de novo com o joelho bem esticado",
+       "retorno": "O joelho todo esticado aperta a artéria e apaga o pulso até de gente sadia.",
+       "certa": false
+      },
+      {
+       "texto": "Pedir que ela ande e sentir de novo",
+       "retorno": "Na hora da dor, o pulso pode sumir.",
+       "certa": true
+      }
+     ],
+     "explica": "O pulso é uma **onda de pressão**. Em repouso, ela ainda atravessa o aperto. Com o esforço, o músculo pede mais sangue, e a onda some no pé.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "Dez segundos de mão",
+     "desfecho": "Seu Ademar mediu a pressão do tornozelo e foi logo à cirurgia vascular. Sem sangue, nenhum curativo resolve. Com o sangue de volta, a ferida começou a fechar.",
+     "linhas": [
+      "**Compare sempre:** cada artéria com a sua igual do outro lado.",
+      "**Desça em ordem:** virilha, joelho, tornozelo e pé. O aperto fica entre o último cheio e o primeiro fraco.",
+      "**Faltam os dois pulsos do mesmo pé:** pense em artéria doente."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Sempre aos pares:** de cima para baixo, os dois lados ao mesmo tempo.",
+     "**Menos no pescoço:** uma carótida de cada vez.",
+     "**Alarme:** os dois pulsos do mesmo pé ausentes, ou virilha atrasada em relação ao punho."
+    ],
+    "imagem": "pulsos-arteriais-perifericos-1",
+    "gavetas": [
+     {
+      "titulo": "Como examinar os pulsos",
+      "resumo": "De cima para baixo, sempre os dois lados",
+      "nivel": "essencial",
+      "passos": [
+       "A pessoa deitada e relaxada, com braços, pernas e pescoço à mostra. Mãos aquecidas.",
+       "Use as polpas do indicador, do médio e do anular. Nunca o polegar.",
+       "**Pescoço:** uma carótida de cada vez, de leve.",
+       "**Braços:** braquial, radial e ulnar.",
+       "**Barriga:** aorta e ilíacas, com as coxas um pouco dobradas.",
+       "**Pernas:** femoral, poplíteo, tibial posterior e pedioso, nessa ordem.",
+       "Sinta cada par ao mesmo tempo e anote os dois lados.",
+       "Sinta o punho e a virilha juntos.",
+       "Ausculte os trajetos sem apertar.",
+       "**Diga entre quais dois pontos o pulso se perde.**"
+      ],
+      "pontos": [],
+      "imagem": "fig-28-2",
+      "sons": [],
+      "blocos": [
+       "manobra:Sequência dos pulsos arteriais periféricos",
+       "checklist:Exame dos pulsos periféricos em 10 passos",
+       "ilustracao:fig-28-2"
+      ]
+     },
+     {
+      "titulo": "Onde pôr os dedos",
+      "resumo": "Procure primeiro o osso vizinho",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Femoral:** logo abaixo da prega da virilha, no meio dela.",
+       "**Poplíteo:** atrás do joelho um pouco dobrado, com as duas mãos. É o mais difícil.",
+       "**Tibial posterior:** atrás do maléolo de dentro.",
+       "**Pedioso:** peito do pé, entre o primeiro e o segundo osso. Muda de lugar: varra tudo.",
+       "**Joelho todo esticado** apaga os pulsos do pé."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Onde encostar os dedos",
+       "ilustracao:pulsos-arteriais-perifericos-1",
+       "conceito:Quais desses entram na rotina"
+      ]
+     },
+     {
+      "titulo": "Comparar é o exame",
+      "resumo": "Um lado contra o outro",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Mais fraco de um lado:** artéria estreita ou fechada naquele lado.",
+       "**Pulso é onda de pressão.** Ele pode passar por um aperto, só que menor.",
+       "**Cuidado:** às vezes o dedo sente a onda de um pulso de cima, trazida pelos tecidos."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Dez segundos de mão que substituem um exame",
+       "perola:1",
+       "entendimento:Por que a amplitude vale mais que a presença"
+      ]
+     },
+     {
+      "titulo": "Como anotar",
+      "resumo": "Os dois lados e a escala",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**0** ausente, **1+** fraco, **2+** normal, **3+** aumentado.",
+       "Em outra escala, duas cruzes são o máximo. Diga qual você usou.",
+       "Na dúvida, descreva com palavras."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Três escalas para a mesma coisa, e por que isso importa no prontuário"
+      ]
+     },
+     {
+      "titulo": "Carótidas: uma de cada vez",
+      "resumo": "O único par que não se aperta junto",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Apertar as duas pode cortar o sangue do cérebro.",
+       "O aperto pode frear o coração, causar desmaio ou soltar placa.",
+       "**No idoso:** ausculte antes de apalpar."
+      ],
+      "sons": [],
+      "blocos": [
+       "pense:1"
+      ]
+     },
+     {
+      "titulo": "Frêmito e sopro",
+      "resumo": "O que vibra e o que faz barulho",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Frêmito:** a artéria vibra sob os dedos. É aperto, ou ligação direta com uma veia.",
+       "**Sopro só na batida:** aperto ou dilatação.",
+       "**Sopro sem parar:** fístula, a ligação direta de uma artéria com uma veia.",
+       "**Sopro que some** pode ser artéria que fechou.",
+       "Anemia e esforço também dão sopro, sem doença da artéria."
+      ],
+      "sons": [],
+      "blocos": [
+       "sinal:Frêmito arterial",
+       "conceito:A parede e o sopro"
+      ]
+     },
+     {
+      "titulo": "Punho e virilha ao mesmo tempo",
+      "resumo": "O teste do jovem com pressão alta",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Normal:** não dá para dizer qual chega primeiro.",
+       "**Virilha atrasada e fraca:** pense em coarctação da aorta.",
+       "Meça a pressão nos dois braços e nas duas pernas."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Duas mãos, dois pulsos, uma pergunta"
+      ]
+     },
+     {
+      "titulo": "Teste de Allen",
+      "resumo": "A mão vive com uma artéria só?",
+      "nivel": "essencial",
+      "passos": [
+       "Aperte a radial.",
+       "Peça que feche a mão com força.",
+       "Peça que abra, sem soltar a radial.",
+       "**Normal:** a cor volta rápido e por igual.",
+       "**Alterado:** demora e volta em manchas. A ulnar não dá conta."
+      ],
+      "pontos": [],
+      "imagem": "fig-28-3",
+      "sons": [],
+      "blocos": [
+       "sinal:Manobra de Allen alterada",
+       "ilustracao:fig-28-3"
+      ]
+     },
+     {
+      "titulo": "Erros comuns",
+      "resumo": "Seis enganos ao sentir os pulsos",
+      "nivel": "essencial",
+      "passos": [
+       "Usar o polegar.",
+       "Apertar as duas carótidas juntas.",
+       "Anotar “pedioso ausente” sem varrer todo o peito do pé.",
+       "Chamar de doença um único pulso ausente no pé.",
+       "Escrever cruzes sem dizer a escala.",
+       "Ficar tranquilo porque há pulso em repouso."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Seis erros na palpação dos pulsos",
+       "perola:2",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "Quando falta um pulso do pé",
+      "resumo": "Um só costuma ser normal, os dois não",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Falta o pedioso:** 3 a 14 em cada 100 pessoas sadias.",
+       "**Falta o tibial posterior:** até 10 em cada 100.",
+       "**Faltam os dois:** no máximo 2 em cada 100."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O pulso pedioso ausente na pessoa saudável"
+      ]
+     },
+     {
+      "titulo": "Dois examinadores concordam?",
+      "resumo": "Sobre ter pulso, sim; sobre estar fraco, quase nunca",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Tem ou não tem:** boa concordância.",
+       "**Normal ou diminuído, um lado só:** quase um sorteio.",
+       "Por isso, sinta os dois lados juntos e pergunte qual é o menor."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Concordância entre observadores para o exame dos pulsos",
+       "conceito:Lendo a tabela: o achado que se reproduz e o que não se reproduz"
+      ]
+     },
+     {
+      "titulo": "Pulsos fora do lugar",
+      "resumo": "Falta em cima e aparece embaixo",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Sinal de Cowie:** falta o femoral, e os de baixo estão lá. Uma artéria do embrião ficou no lugar da outra.",
+       "**Em volta do joelho ou do cotovelo:** pulsos novos podem ser caminhos que contornam um fechamento."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Pulsos que não estão onde deveriam",
+       "sinal:Sinal de Cowie"
+      ]
+     },
+     {
+      "titulo": "O pulso que some com a posição",
+      "resumo": "Adson e as manobras do ombro",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "Sinta a radial, mude a posição do braço ou da cabeça e veja se ela some.",
+       "**Some e aparece sopro acima da clavícula:** a artéria está sendo apertada ali.",
+       "Só vale se acontecer de novo, várias vezes."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Manobras que dependem do pulso: o desfiladeiro e a mão",
+       "sinal:Manobra de Adson"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "conceito:Onde este tópico encontra os outros",
        "resumo:1"
       ]
      }
