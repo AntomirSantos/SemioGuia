@@ -618,6 +618,24 @@ def som_korotkoff_abafado():
     return _korotkoff(((82, 0.05, 1.0), (150, 0.04, 0.8), (235, 0.026, 0.4)), 0.016, 0.0, 0.42)
 
 
+def _diapasao(pico):
+    """Diapasão de 512 Hz batido em algo macio: um tom puro, que some devagar."""
+    y = np.zeros(int(3.4 * SR))
+    tom = damped_sine(512, 3.0, 1.25, ataque=0.04) + 0.05 * damped_sine(1024, 3.0, 0.3, ataque=0.04)
+    tom[-int(0.3 * SR):] *= np.linspace(1, 0, int(0.3 * SR))
+    colocar(y, tom, 0.1)
+    return normalizar(y, pico)
+
+
+def som_diapasao_forte():
+    return _diapasao(0.6)
+
+
+def som_diapasao_fraco():
+    # Cerca de 16 dB a menos: a mesma nota, ouvida de longe.
+    return _diapasao(0.095)
+
+
 SONS = {
     'bulhas-normais.wav': som_bulhas_normais,
     'galope-b3.wav': som_galope_b3,
@@ -648,6 +666,8 @@ SONS = {
     'korotkoff-abafado.wav': som_korotkoff_abafado,
     'ruidos-normais.wav': som_ruidos_normais,
     'ruidos-metalicos.wav': som_ruidos_metalicos,
+    'diapasao-forte.wav': som_diapasao_forte,
+    'diapasao-fraco.wav': som_diapasao_fraco,
 }
 
 # Chaves cujo arquivo em assets/sons é uma GRAVAÇÃO REAL (ver

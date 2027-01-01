@@ -16,7 +16,8 @@ dois modos:
 | Exame físico geral | 7 de 7 |
 | Anamnese | 4 de 4 |
 | Exame do abdome | 4 de 4 |
-| Os outros sete | seguem na leitura por seções |
+| Cabeça e pescoço | 4 de 4 |
+| Os outros seis | seguem na leitura por seções |
 
 Um tópico passa para o novo formato assim que existe um arquivo dele em
 `content/aulas/`.
@@ -106,6 +107,8 @@ perguntas, confira a olho antes de fechar a aula.
   aparece depois da resposta. Ou todas têm figura, ou nenhuma.
 - `filme: { quadros: [aorta-2, aorta-3], ms: 190, vaiEVolta: true }`: a figura se
   mexe, trocando de quadro (1 a 8 quadros além do primeiro, de 80 a 1500 ms cada).
+  Um quadro repetido na lista faz o movimento parar ali um instante, e `pausa: 1100`
+  (200 a 3000) diz quanto a figura espera antes de recomeçar.
   Use só quando o achado **é** o movimento. Embaixo há sempre "Parar o movimento",
   e quem pediu menos movimento no celular vê a figura parada, com "Ver o movimento".
 - `figuraDepois` no `toque`: a figura troca quando o aluno acerta o lugar.
@@ -114,7 +117,8 @@ perguntas, confira a olho antes de fechar a aula.
 Na figura da pergunta não pode haver nada que entregue a resposta. Os ajustes
 (cortar, espelhar, repintar de verde o linfonodo vermelho) ficam em `AJUSTES`,
 em `livro/figuras-de-aula.py`. Para refazer só algumas figuras:
-`python3 livro/figuras-de-aula.py nome-da-figura`.
+`python3 livro/figuras-de-aula.py nome-da-figura`. Os quadros do movimento saem de
+`livro/movimento.py`.
 
 Texto com vírgula dentro de `{ }` precisa de aspas. Sem elas o fim da frase
 sumiria da tela; agora o `build:content` recusa o arquivo e aponta o trecho.

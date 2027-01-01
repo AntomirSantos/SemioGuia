@@ -276,3 +276,36 @@ pedem o seu olhar:
     assim que você quer ensinar.
 49. **Finais inventados:** a brida da mulher da "virose"; os nove quilos de água; a
     malária de Davi; o apêndice de Bia; a artéria de Seu Anselmo aberta a tempo.
+
+## Aulas de cabeça e pescoço (4)
+
+Mesma regra das anteriores. Depois de ler, troque `revisao: pendente` por
+`revisao: ok` em `content/aulas/`, nos arquivos `cranio-e-face.md`, `olhos.md`,
+`boca-nariz-e-ouvidos.md` e `tireoide-e-pescoco.md`. Pontos que pedem o seu olhar:
+
+50. **Artéria temporal (crânio e face):** corticoide em dose alta no mesmo dia da
+    suspeita, sem esperar a biópsia, que entra nas duas semanas seguintes; cansaço
+    na mandíbula ao mastigar e perda breve da visão como sinais de alarme.
+51. **Pálpebra caída com pupila pequena (olhos):** imagem do tórax quando há dor no
+    ombro, por causa do tumor no alto do pulmão; imagem dos vasos na hora quando
+    surge com dor no pescoço ou na cabeça; colírio que dilata imita a lesão do
+    terceiro nervo.
+52. **Sinal de Romaña (olhos):** pálpebra que não dói, caroço na frente da orelha,
+    procurar o parasita no sangue e perguntar do barbeiro. O guia diz que o sinal
+    "dura poucos dias". As fontes consultadas não dão o número de dias: veja se
+    mantém a frase. A aula não fala em duração.
+53. **Placa na garganta (boca):** na suspeita de difteria, soro no hospital sem
+    esperar o exame, isolamento e aviso à vigilância no mesmo dia.
+54. **Boca e nariz:** o câncer de boca pode não doer no começo; objeto no nariz
+    melhora com antibiótico e o cheiro volta; alergia dá secreção clara dos dois
+    lados.
+55. **Nódulo da tireoide:** TSH e ultrassom antes, e eles dizem se o nódulo precisa
+    de punção. O guia fala só da punção: veja se quer acrescentar lá também.
+56. **Rouquidão que não passa:** além de apalpar a tireoide, alguém precisa olhar as
+    cordas vocais. A diretriz americana marca 4 semanas, ou antes se há suspeita de
+    causa grave.
+57. **Sons do diapasão:** são sintetizados, um forte e um fraco. Ouça os dois e diga
+    se a diferença ensina o que deveria.
+58. **Finais inventados:** a artéria de Seu Otávio confirmada na biópsia; o tumor no
+    alto do pulmão de Seu Valter; a rolha de cera de Seu Nelson; o nódulo benigno de
+    Marta.

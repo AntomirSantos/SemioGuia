@@ -83,7 +83,7 @@ preservada.
 
 ## Sons sintetizados
 
-Os demais 19 sons são **inteiramente sintetizados** por
+Os demais 21 sons são **inteiramente sintetizados** por
 `scripts/gerar-sons.py` (numpy → WAV). Não derivam de nenhuma gravação;
 não há direitos de terceiros envolvidos.
 
@@ -102,6 +102,10 @@ Mais dois são os ruídos da barriga (`ruidos-normais.wav` e
 `ruidos-metalicos.wav`, 2027-01): bolhas de gás em líquido, graves e soltas no
 primeiro, agudas e com pingos no segundo. As gravações abertas encontradas não têm
 licença ou proíbem uso comercial, por isso nenhuma entrou aqui.
+
+Mais dois são o diapasão de 512 Hz (`diapasao-forte.wav` e `diapasao-fraco.wav`,
+2027-01): o mesmo tom, forte e fraco, como a pessoa o ouve pelo osso e pelo ar
+quando a entrada do ouvido está tapada.
 
 ## Notas de curadoria
 

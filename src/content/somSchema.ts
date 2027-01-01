@@ -32,4 +32,6 @@ export const arquivoDeSomSchema = z.enum([
   'korotkoff-abafado',
   'ruidos-normais',
   'ruidos-metalicos',
+  'diapasao-forte',
+  'diapasao-fraco',
 ]);

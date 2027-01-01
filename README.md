@@ -34,10 +34,10 @@ o uso offline.
 | Verbetes do modo plantão | **186** blocos `sinal`, também usados como flashcards na revisão |
 | Camada didática | **220** textos: uma `cena`, um `pense`, um `resumo` e um caso-relâmpago por tópico |
 | Ilustrações | **217** pranchas pintadas, em WebP com a marca SemioGuia (cobertura em `npm run relatorio:ilustracoes`) |
-| Sons do exame | **29** (19 sintetizados por script, entre eles as 5 notas da percussão, a batida da pressão e os ruídos da barriga, e 10 gravações clínicas reais: HF_Lung_V1 CC BY 4.0 e CirCor DigiScope ODC-BY 1.0), com fonocardiograma sincronizado |
+| Sons do exame | **31** (21 sintetizados por script, entre eles as 5 notas da percussão, a batida da pressão, os ruídos da barriga e o diapasão, e 10 gravações clínicas reais: HF_Lung_V1 CC BY 4.0 e CirCor DigiScope ODC-BY 1.0), com fonocardiograma sincronizado |
 | Acesso | Anamnese e Exame físico geral abertos; os outros dez abrem com um anúncio, por aba e por sessão. R$ 24,90 uma vez tiram os anúncios e liberam o uso offline |
-| Aulas em passos | **23**, da anamnese, do exame físico geral, do coração, do tórax e do abdome (em revisão pelo autor): `docs/aulas-em-passos.md` |
-| Testes | **83 suítes / 651 testes** verdes |
+| Aulas em passos | **27**, da anamnese, do exame físico geral, da cabeça e do pescoço, do coração, do tórax e do abdome (em revisão pelo autor): `docs/aulas-em-passos.md` |
+| Testes | **83 suítes / 660 testes** verdes |
 
 ## Como o app se sustenta
 
@@ -204,7 +204,7 @@ npx expo start          # i = iOS, a = Android, w = web
 Antes de qualquer publicação, os gates:
 
 ```bash
-npm test                # 83 suítes / 651 testes
+npm test                # 83 suítes / 660 testes
 npx tsc --noEmit
 npm run checar:contraste
 npm run checar:rv

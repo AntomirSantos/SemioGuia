@@ -3,6 +3,14 @@
 Uma entrada por publicação em gh-pages, a mais recente primeiro.
 Gerado de `src/versao/changelog.ts` por `npm run changelog`: edite lá.
 
+## 1.9.0 (2027-01-01)
+
+- Cabeça e pescoço em aulas: crânio e face, olhos, boca, nariz e ouvidos, e tireoide, cada uma com um paciente do começo ao fim
+- Apague e acenda a luz da sala para descobrir qual das duas pupilas está doente
+- Dê um gole de água à paciente e veja o caroço subir, por fora e por dentro do pescoço
+- Ouça o diapasão no osso e no ar, como a pessoa ouve, e ache onde o som se perde
+- São 27 aulas agora, todas ainda em revisão pelo autor: conte no fim de cada uma onde ela travou
+
 ## 1.8.0 (2027-01-01)
 
 - Exame do abdome em aulas: olhar e ouvir, percutir, palpar e a barriga que dói agora, cada uma com um paciente do começo ao fim

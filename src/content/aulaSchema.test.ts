@@ -133,6 +133,9 @@ test('figura em movimento: os quadros entram na lista de figuras, e o ritmo tem 
   expect(figurasDaAula(r.data as Aula)).toEqual(expect.arrayContaining(['figura-um', 'quadro-dois', 'quadro-tres']));
   expect(filme({ quadros: [] }).success).toBe(false);
   expect(filme({ quadros: ['quadro-dois'], ms: 20 }).success).toBe(false);
+  // O mesmo quadro pode se repetir, para o movimento parar um instante, e a pausa também tem limites.
+  expect(filme({ quadros: ['quadro-dois', 'quadro-dois'], pausa: 900 }).success).toBe(true);
+  expect(filme({ quadros: ['quadro-dois'], pausa: 50 }).success).toBe(false);
 });
 
 const exame = (mudanca: (p: any) => void = () => {}) =>

@@ -43,6 +43,7 @@ const ENTREVISTA = achar('a-entrevista-clinica');
 const INTERROGATORIO = achar('interrogatorio-sintomatologico');
 const INSPECAO_DO_ABDOME = achar('inspecao-e-ausculta-do-abdome');
 const PALPACAO_DO_ABDOME = achar('palpacao-do-abdome');
+const TIREOIDE = achar('tireoide-e-pescoco');
 
 const rotuloDoPonto = { percutir: 'Percutir', sentir: 'Sentir', auscultar: 'Auscultar', apertar: 'Apertar', tocar: 'Testar', olhar: 'Olhar', perguntar: 'Perguntar' };
 // O botão da fala é lido sem os parênteses do gesto.
@@ -434,26 +435,28 @@ test('escuta longa no estetoscópio: desistir cedo mostra o ruído que faltou; e
   }
 });
 
+/** Os quadros ficam por cima da figura; só o da vez é opaco. */
+const quadrosAcesos = (tela: { toJSON: () => unknown }, quantos: number) => {
+  const opacidades: number[] = [];
+  const andar = (no: unknown): void => {
+    if (Array.isArray(no)) return no.forEach(andar);
+    if (!no || typeof no !== 'object') return;
+    const { type, props, children } = no as { type?: string; props?: { style?: unknown }; children?: unknown };
+    const estilo = Object.assign({}, ...[props?.style].flat(4).filter(Boolean)) as { opacity?: number };
+    if (type?.includes('ExpoImage') && estilo.opacity !== undefined) opacidades.push(estilo.opacity);
+    andar(children);
+  };
+  andar(tela.toJSON());
+  expect(opacidades).toHaveLength(quantos);
+  return opacidades.flatMap((o, i) => (o === 1 ? [i] : []));
+};
+
 test('figura em movimento: quem pediu menos movimento a vê parada, e o aluno liga e desliga', async () => {
   const pediuMenos = jest.spyOn(AccessibilityInfo, 'isReduceMotionEnabled').mockResolvedValue(true);
   _resetReducedMotionCacheParaTeste();
   const { tela, p } = await abrirEm(PALPACAO_DO_ABDOME, 'pergunta', (x) => Boolean(x.filme));
   const { ms, quadros } = p.filme!;
-  // Os quadros ficam por cima da figura; só o da vez é opaco.
-  const acesos = () => {
-    const opacidades: number[] = [];
-    const andar = (no: unknown): void => {
-      if (Array.isArray(no)) return no.forEach(andar);
-      if (!no || typeof no !== 'object') return;
-      const { type, props, children } = no as { type?: string; props?: { style?: unknown }; children?: unknown };
-      const estilo = Object.assign({}, ...[props?.style].flat(4).filter(Boolean)) as { opacity?: number };
-      if (type?.includes('ExpoImage') && estilo.opacity !== undefined) opacidades.push(estilo.opacity);
-      andar(children);
-    };
-    andar(tela.toJSON());
-    expect(opacidades).toHaveLength(quadros.length);
-    return opacidades.flatMap((o, i) => (o === 1 ? [i] : []));
-  };
+  const acesos = () => quadrosAcesos(tela, quadros.length);
   jest.useFakeTimers();
   try {
     await act(async () => { jest.advanceTimersByTime(3000); });
@@ -470,6 +473,32 @@ test('figura em movimento: quem pediu menos movimento a vê parada, e o aluno li
     jest.useRealTimers();
     // No jest-expo esta função já é um mock: restaurar deixaria os outros testes sem resposta.
     pediuMenos.mockResolvedValue(false);
+    _resetReducedMotionCacheParaTeste();
+  }
+});
+
+test('o gole de água: a figura espera, sobe, para um instante em cima e volta', async () => {
+  jest.spyOn(AccessibilityInfo, 'isReduceMotionEnabled').mockResolvedValue(true);
+  _resetReducedMotionCacheParaTeste();
+  const { tela, p } = await abrirEm(TIREOIDE, 'pergunta', (x) => Boolean(x.filme?.pausa));
+  const { ms, pausa, quadros } = p.filme!;
+  // Quadro repetido é a mesma imagem por mais tempo: ela entra uma vez só na tela.
+  const unicos = [...new Set(quadros)];
+  expect(unicos.length).toBeLessThan(quadros.length);
+  jest.useFakeTimers();
+  try {
+    await fireEvent.press(tela.getByText('Ver o movimento'));
+    await act(async () => { jest.advanceTimersByTime(pausa! - 20); });
+    expect(quadrosAcesos(tela, unicos.length)).toEqual([]);
+    await act(async () => { jest.advanceTimersByTime(20); });
+    for (const q of quadros) {
+      expect(quadrosAcesos(tela, unicos.length)).toEqual([unicos.indexOf(q)]);
+      await act(async () => { jest.advanceTimersByTime(ms); });
+    }
+    expect(quadrosAcesos(tela, unicos.length)).toEqual([]);
+  } finally {
+    jest.useRealTimers();
+    jest.mocked(AccessibilityInfo.isReduceMotionEnabled).mockResolvedValue(false);
     _resetReducedMotionCacheParaTeste();
   }
 });

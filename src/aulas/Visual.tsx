@@ -94,9 +94,9 @@ function FiguraQueMexe({
 
   useEffect(() => {
     if (!andando) return;
-    const relogio = setInterval(() => setI((n) => (n + 1) % ordem.length), filme.ms);
-    return () => clearInterval(relogio);
-  }, [andando, ordem.length, filme.ms]);
+    const relogio = setTimeout(() => setI((i + 1) % ordem.length), i === 0 ? (filme.pausa ?? filme.ms) : filme.ms);
+    return () => clearTimeout(relogio);
+  }, [andando, i, ordem.length, filme.ms, filme.pausa]);
 
   return (
     <View>
@@ -107,7 +107,7 @@ function FiguraQueMexe({
         largura={largura}
         alturaMax={alturaMax}
         camadas={({ w, h }) =>
-          filme.quadros.map((q) => (
+          [...new Set(filme.quadros)].map((q) => (
             <Image key={q} source={FIGURAS_DE_AULA[q].fonte} contentFit="contain" style={{ position: 'absolute', left: 0, top: 0, width: w, height: h, opacity: ordem[i] === q ? 1 : 0 }} />
           ))
         }

@@ -55,6 +55,8 @@ export const filmeSchema = z.object({
   ms: z.number().int().min(80).max(1500).default(180),
   // 1, 2, 3, 2, 1... em vez de voltar do último para o primeiro.
   vaiEVolta: z.boolean().default(false),
+  // Quanto o primeiro quadro espera antes de tudo recomeçar (sem isso, o mesmo que os outros).
+  pausa: z.number().int().min(200).max(3000).optional(),
 });
 
 const visual = {

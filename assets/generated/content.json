@@ -41128,6 +41128,1493 @@
    }
   },
   {
+   "topicoId": "cabeca-e-pescoco/exame-de-cabeca-e-pescoco/boca-nariz-e-ouvidos",
+   "revisao": "pendente",
+   "minutos": 9,
+   "caso": {
+    "titulo": "“Ouço, sim”",
+    "texto": "Seu Nelson, 70 anos. Você pergunta se ele ouve bem. “Ouço, sim”, ele responde, baixinho. A filha balança a cabeça: em casa, a televisão grita.",
+    "figura": "homem-conta"
+   },
+   "passos": [
+    {
+     "tipo": "pergunta",
+     "titulo": "Em quem você acredita?",
+     "texto": "Você tem dois minutos e nenhum aparelho.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Nele: conversou e respondeu a tudo",
+       "retorno": "De frente, ele lê os seus lábios. Só conversando, o examinador deixa passar cerca de metade das perdas.",
+       "certa": false
+      },
+      {
+       "texto": "Em nenhum dos dois: fico atrás dele e sussurro",
+       "retorno": "O teste responde pelos dois.",
+       "certa": true
+      },
+      {
+       "texto": "Na filha: encaminho para a audiometria e espero",
+       "retorno": "A audiometria pode vir depois. Antes, dá para testar aqui, agora.",
+       "certa": false
+      }
+     ],
+     "explica": "Depois dos 65 anos, cerca de **1 em cada 3 pessoas** ouve mal, e muitas não percebem. O **teste do sussurro** não pede aparelho. Quem passa nele quase certamente ouve bem.",
+     "barras": []
+    },
+    {
+     "tipo": "ordena",
+     "titulo": "Como sussurrar",
+     "texto": "Ponha os gestos em ordem.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "itens": [
+      {
+       "texto": "Fique atrás dele, a um braço de distância"
+      },
+      {
+       "texto": "Tape o outro ouvido e esfregue o trago",
+       "cedo": "De frente, ele lê os seus lábios. Vá primeiro para trás."
+      },
+      {
+       "texto": "Solte o ar dos pulmões",
+       "cedo": "Falta calar o outro ouvido. Sem isso, ele escuta pelo lado bom."
+      },
+      {
+       "texto": "Sussurre três letras ou números",
+       "cedo": "De peito cheio, o sussurro sai forte demais. Solte o ar antes."
+      },
+      {
+       "texto": "Peça que ele repita",
+       "cedo": "Ele ainda não ouviu nada para repetir."
+      }
+     ],
+     "explica": "Esfregar o trago faz barulho no ouvido que fica de fora do teste. **Só tapar não basta.** Depois, faça tudo de novo do outro lado."
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Ele errou uma",
+     "texto": "No ouvido direito, você sussurra “4, K, 2”. Ele repete “4, A, 2”. E agora?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Está normal: ele acertou dois dos três",
+       "retorno": "Para encerrar como normal, ele precisa acertar **os três**.",
+       "certa": false
+      },
+      {
+       "texto": "Ele não ouve deste lado: anoto e encaminho",
+       "retorno": "Um erro só pode ser distração. Falta repetir o teste.",
+       "certa": false
+      },
+      {
+       "texto": "Ainda não sei: sussurro outro trio",
+       "retorno": "Um erro, sozinho, não fecha nada.",
+       "certa": true
+      }
+     ],
+     "explica": "**Acertou os três?** Normal, e acabou. **Errou algum?** Repita com um ou dois trios novos. É anormal quando a pessoa erra **metade ou mais**. Seu Nelson errou sete de nove.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Ouça como se você fosse ele",
+     "texto": "Você bate o **diapasão de 512 Hz** em algo macio e testa o ouvido direito. O som é o que **ele** ouve.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "No osso",
+       "texto": "O cabo apoiado atrás da orelha. Ele diz que ouve **forte**.",
+       "figura": "diapasao-osso",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": [],
+       "som": "diapasao-forte"
+      },
+      {
+       "nome": "No ar",
+       "texto": "O diapasão na frente do ouvido, sem encostar. Ele diz que ouve **bem fraquinho**.",
+       "figura": "diapasao-ar",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": [],
+       "som": "diapasao-fraco"
+      }
+     ]
+    },
+    {
+     "tipo": "toque",
+     "titulo": "Onde o som se perde?",
+     "texto": "Pelo osso, o som chega bem. Pelo ar, quase não chega. Toque na parte do ouvido que está falhando.",
+     "figura": "ouvido-por-dentro",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "alvo": {
+      "x0": 0.33,
+      "y0": 0.3,
+      "x1": 0.6,
+      "y1": 0.68
+     },
+     "zonas": [
+      {
+       "x0": 0.61,
+       "y0": 0.15,
+       "x1": 1,
+       "y1": 0.75,
+       "texto": "A cóclea e o nervo receberam o som pelo osso, e ele ouviu bem. A falha está antes daqui."
+      },
+      {
+       "x0": 0.03,
+       "y0": 0.15,
+       "x1": 0.32,
+       "y1": 0.88,
+       "texto": "A orelha só recolhe o som. Siga o caminho para dentro."
+      }
+     ],
+     "perto": "Siga o som que vem do ar. Por onde ele entra?",
+     "explica": "O som do ar entra pelo **canal, pelo tímpano e pelos ossinhos**. O do osso pega um atalho até a cóclea. Se o osso ganha do ar, a falha está na entrada: é a perda **condutiva**. No ouvido normal, o ar ganha.",
+     "depois": [
+      {
+       "forma": "letra",
+       "x": 0.42,
+       "y": 0.52,
+       "texto": "E",
+       "cor": "alerta",
+       "rotulo": "Entrada: canal, tímpano e ossinhos"
+      },
+      {
+       "forma": "letra",
+       "x": 0.735,
+       "y": 0.57,
+       "texto": "C",
+       "cor": "ok",
+       "rotulo": "Cóclea, e depois o nervo"
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "A falha está na entrada",
+     "texto": "O osso ganhou do ar. Qual é o seu próximo passo?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Olhar dentro do canal do ouvido",
+       "retorno": "Era uma **rolha de cera**.",
+       "certa": true
+      },
+      {
+       "texto": "Indicar um aparelho auditivo",
+       "retorno": "O aparelho aumenta o som, mas a porta continua fechada. Veja antes o que há nela.",
+       "certa": false
+      },
+      {
+       "texto": "Pedir uma ressonância do nervo da audição",
+       "retorno": "O nervo ouviu bem pelo osso. A falha está antes dele.",
+       "certa": false
+      }
+     ],
+     "explica": "Se ele ouvisse mal, e mesmo assim o ar ganhasse, a falha estaria na **cóclea ou no nervo**. Aí, sim, audiometria.\n\nA voz dele já era uma pista. Com falha na entrada, a pessoa tende a **falar baixo**. No nervo, a **falar alto**.",
+     "barras": []
+    },
+    {
+     "tipo": "examina",
+     "titulo": "Três gestos para a dor de ouvido",
+     "texto": "Moça de 22 anos. O ouvido dói há dois dias, depois da piscina. Teste cada lugar. Onde está o achado?",
+     "figura": "orelha",
+     "gesto": "apertar",
+     "pontos": [
+      {
+       "nome": "Orelha, puxando",
+       "x": 0.5,
+       "y": 0.3,
+       "resposta": "Você puxa a orelha para cima. “Ai! Aí dói.”",
+       "certa": true
+      },
+      {
+       "nome": "Trago",
+       "x": 0.355,
+       "y": 0.555,
+       "resposta": "Você aperta, e ela afasta a cabeça: “Aí dói muito!”",
+       "certa": true
+      },
+      {
+       "nome": "Osso atrás da orelha",
+       "x": 0.585,
+       "y": 0.69,
+       "resposta": "Osso firme, sem inchaço. “Aí não dói.”",
+       "certa": false
+      },
+      {
+       "nome": "Articulação da mandíbula",
+       "x": 0.19,
+       "y": 0.53,
+       "resposta": "Ela abre e fecha a boca. Não dói.",
+       "certa": false
+      }
+     ],
+     "minimo": 3,
+     "botao": "O achado está aqui",
+     "perto": "Aqui não dói. Teste os outros lugares.",
+     "explica": "Dor ao **puxar a orelha** ou **apertar o trago**: otite externa, no canal. Dor no **osso de trás** pede pressa, porque pode ser mastoidite. Nada dói? Lembre da articulação da mandíbula.",
+     "depois": [
+      {
+       "forma": "letra",
+       "x": 0.5,
+       "y": 0.3,
+       "texto": "1",
+       "cor": "ok",
+       "rotulo": "Orelha: otite externa"
+      },
+      {
+       "forma": "letra",
+       "x": 0.355,
+       "y": 0.555,
+       "texto": "2",
+       "cor": "ok",
+       "rotulo": "Trago: otite externa"
+      },
+      {
+       "forma": "letra",
+       "x": 0.585,
+       "y": 0.69,
+       "texto": "3",
+       "cor": "alerta",
+       "rotulo": "Mastoide: mastoidite"
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Até onde vai a placa?",
+     "texto": "Duas crianças com febre e dor de garganta. Qual delas **não** volta para casa?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "A placa passa da amígdala",
+       "retorno": "Ela cobre os arcos e chega à úvula.",
+       "certa": true,
+       "figura": "garganta-placa"
+      },
+      {
+       "texto": "O pus fica só na amígdala",
+       "retorno": "Pontos que **não passam da amígdala** são da amigdalite comum, que se trata em casa.",
+       "certa": false,
+       "figura": "garganta-pus"
+      }
+     ],
+     "explica": "Placa acinzentada que **avança sobre os arcos e a úvula** pode ser **difteria**. Pergunte das vacinas, isole e avise a vigilância. O soro começa no hospital, **sem esperar o exame**.",
+     "barras": []
+    },
+    {
+     "tipo": "toque",
+     "titulo": "Puxe a língua para o lado",
+     "texto": "Homem de 58 anos, que fuma. Você pede que ele tire a dentadura, segura a ponta da língua com gaze e olha a borda. Toque no que não devia estar ali.",
+     "figura": "lingua-gaze",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "alvo": {
+      "x": 0.294,
+      "y": 0.518,
+      "raio": 0.075
+     },
+     "zonas": [
+      {
+       "x0": 0.66,
+       "y0": 0.15,
+       "x1": 1,
+       "y1": 0.98,
+       "texto": "Esta é a gaze, que segura a ponta. Olhe a borda da língua."
+      },
+      {
+       "x0": 0.1,
+       "y0": 0.14,
+       "x1": 0.62,
+       "y1": 0.33,
+       "texto": "Aqui são os dentes de cima e o céu da boca. Desça para a borda da língua."
+      }
+     ],
+     "perto": "Siga a borda da língua até o fundo.",
+     "explica": "É uma **úlcera**: uma ferida funda, de borda elevada. Ela só aparece para quem puxa a língua até ver o fundo, **dos dois lados**.",
+     "depois": [
+      {
+       "forma": "linha",
+       "x1": 0.294,
+       "y1": 0.97,
+       "x2": 0.294,
+       "y2": 0.63,
+       "cor": "alerta",
+       "rotulo": "Úlcera na borda da língua"
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Quase não dói",
+     "texto": "Ele conta que a ferida apareceu **há dois meses**, e que quase não incomoda. O que você faz?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Passo uma pomada e reavalio em um mês",
+       "retorno": "Ela já teve dois meses para fechar. Mais um só atrasa a resposta.",
+       "certa": false
+      },
+      {
+       "texto": "Peço que volte se começar a doer",
+       "retorno": "Ferida de câncer pode não doer no começo. A dor não serve de alarme.",
+       "certa": false
+      },
+      {
+       "texto": "Encaminho para biópsia",
+       "retorno": "Dois meses já passam do prazo.",
+       "certa": true
+      }
+     ],
+     "explica": "Úlcera na boca que não fecha em **4 a 6 semanas** vai para **biópsia**, doendo ou não. O fumo aumenta o risco. E o jovem que não fuma não está livre: o **HPV** também causa câncer na garganta.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Mancha branca: raspe",
+     "texto": "Outra pessoa tem uma placa branca na bochecha, por dentro. Você passa a espátula, e ela **não sai**. O que isso muda?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "É candidíase, e começo o antifúngico",
+       "retorno": "A candidíase **sai** com a espátula, e deixa a mucosa vermelha embaixo.",
+       "certa": false
+      },
+      {
+       "texto": "Não é candidíase, e precisa de investigação",
+       "retorno": "Placa que não sai pode virar câncer.",
+       "certa": true
+      },
+      {
+       "texto": "É resto de comida, e oriento a escovação",
+       "retorno": "Resto de comida sai com a espátula, ou até com um gole de água.",
+       "certa": false
+      }
+     ],
+     "explica": "Placa que não sai, e que nenhuma outra doença explica, é a **leucoplasia**. Só não confunda com o normal: muita gente tem uma **linha branca** na bochecha, bem na altura da mordida.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "De uma narina só",
+     "texto": "Menina de 3 anos. Há dez dias, sai catarro **de um lado só** do nariz, com cheiro ruim. O que você procura?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Um objeto dentro do nariz",
+       "retorno": "Um feijão, uma conta, um pedaço de espuma.",
+       "certa": true
+      },
+      {
+       "texto": "Uma sinusite, para dar antibiótico",
+       "retorno": "O antibiótico melhora por uns dias, e o cheiro volta. A causa continua lá dentro.",
+       "certa": false
+      },
+      {
+       "texto": "Uma alergia, para lavar com soro",
+       "retorno": "A alergia dá catarro claro, dos dois lados, e sem mau cheiro.",
+       "certa": false
+      }
+     ],
+     "explica": "Em criança, catarro **fedido de um lado só** é corpo estranho até prova em contrário. Tape uma narina de cada vez e peça para puxar o ar. O lado que não passa mostra onde olhar.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "Um sussurro, uma gaze e uma lanterna",
+     "desfecho": "Seu Nelson tirou a rolha de cera e acertou o trio seguinte, sem errar nenhum. Em casa, a televisão voltou ao volume da família.",
+     "linhas": [
+      "**Ouve mal?** Sussurre por trás. Osso mais forte que o ar: a falha está na entrada.",
+      "**Ferida na boca** que não fecha em 4 a 6 semanas: biópsia.",
+      "**Placa que passa da amígdala:** pense em difteria."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Audição:** sussurre três letras ou números, atrás da pessoa. Acertou todos, ouve bem.",
+     "**Dor de ouvido:** puxe a orelha, aperte o trago e aperte o osso de trás.",
+     "**Boca:** tire a dentadura, puxe a língua com gaze e raspe a placa branca."
+    ],
+    "imagem": "boca-nariz-e-ouvidos-1",
+    "gavetas": [
+     {
+      "titulo": "Como examinar a boca",
+      "resumo": "Do lábio à garganta, sempre na mesma ordem",
+      "nivel": "essencial",
+      "passos": [
+       "Boa luz, luvas, gaze e espátula. **A dentadura sai primeiro.**",
+       "Lábios: puxe cada um até o fundo.",
+       "Bochechas, um lado e depois o outro.",
+       "Céu da boca: cabeça para trás.",
+       "Garganta: aperte só os **dois terços da frente** da língua.",
+       "Língua: segure com gaze. Em cima, dos lados até o fundo, embaixo.",
+       "Assoalho: um dedo dentro e a outra mão por fora, sob o queixo.",
+       "Gengivas e dentes, por fora e por dentro."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Três cavidades, uma lanterna e um abaixador",
+       "perola:1",
+       "manobra:Exame da boca e da orofaringe",
+       "checklist:Boca, nariz e ouvidos em 10 passos",
+       "conceito:A sequência que não deixa nada de fora"
+      ]
+     },
+     {
+      "titulo": "Lábios e bochechas",
+      "resumo": "O que é normal e o que não é",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Canto da boca rachado (queilite angular):** dentadura ruim, fungo ou falta de riboflavina.",
+       "**Lábio de baixo endurecido e esbranquiçado:** dano do sol. Pode virar câncer.",
+       "**Normal:** o carocinho em frente ao segundo molar de cima, por onde sai a saliva.",
+       "**Normal:** a linha branca na altura da mordida, e pontinhos amarelados."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Lábios e mucosa jugal"
+      ]
+     },
+     {
+      "titulo": "Língua, céu da boca e assoalho",
+      "resumo": "Três faces, com a gaze na mão",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Lisa, com o canto da boca rachado:** falta de nutrientes.",
+       "**Grande, com marca dos dentes:** hipotireoidismo, acromegalia ou amiloidose.",
+       "**Branca por cima (saburra):** não é doença do estômago nem do fígado.",
+       "**Com mapas que mudam de lugar (geográfica):** sem importância.",
+       "**Caroço duro no meio do céu da boca (toro):** osso normal."
+      ],
+      "imagem": "fig-14-4",
+      "sons": [],
+      "blocos": [
+       "conceito:Palatos, língua e assoalho",
+       "ilustracao:fig-14-4"
+      ]
+     },
+     {
+      "titulo": "Gengivas, dentes e saliva",
+      "resumo": "Pistas de doenças que estão longe da boca",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Gengiva crescida:** remédios ou leucemia.",
+       "**Linha escura na gengiva:** chumbo.",
+       "**Dentes de cima gastos por dentro:** ácido do estômago, por refluxo ou vômitos.",
+       "**Boca seca:** aperte a parótida e a submandibular, e veja se sai saliva."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Gengivas, dentes e glândulas salivares"
+      ]
+     },
+     {
+      "titulo": "Garganta",
+      "resumo": "Até onde vai a placa?",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Pontos de pus só na amígdala:** amigdalite comum.",
+       "**Placa que passa para os arcos e a úvula:** difteria, até prova em contrário.",
+       "**Pus escorrendo na parede do fundo:** sinusite.",
+       "**Uma amígdala bem maior que a outra:** lembre do linfoma."
+      ],
+      "imagem": "fig-14-3",
+      "sons": [],
+      "blocos": [
+       "conceito:O abaixador, e o que ele revela",
+       "ilustracao:fig-14-3"
+      ]
+     },
+     {
+      "titulo": "Nariz",
+      "resumo": "Uma narina de cada vez",
+      "nivel": "essencial",
+      "passos": [
+       "Olhe a forma, a pele e o risco no dorso de quem coça o nariz (rinite).",
+       "Tape uma narina e peça para puxar o ar. Repita do outro lado.",
+       "Levante a ponta com cuidado e ilumine cada narina.",
+       "Criança com catarro fedido de um lado só: procure um objeto."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Inspeção externa, narinas e permeabilidade"
+      ]
+     },
+     {
+      "titulo": "Dor de ouvido",
+      "resumo": "Três gestos antes do otoscópio",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Puxar a orelha ou apertar o trago dói:** otite externa.",
+       "**Apertar o osso de trás dói:** pense em mastoidite.",
+       "**Nada disso dói:** teste a articulação da mandíbula."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Pavilhão, trago e mastoide",
+       "ilustracao:boca-nariz-e-ouvidos-1",
+       "pense:1",
+       "perola:2"
+      ]
+     },
+     {
+      "titulo": "Teste do sussurro",
+      "resumo": "Nenhum aparelho, dois minutos",
+      "nivel": "essencial",
+      "passos": [
+       "Atrás da pessoa, a um braço de distância.",
+       "Tape o outro ouvido e esfregue o trago.",
+       "Solte o ar e sussurre três letras ou números.",
+       "Acertou os três: normal.",
+       "Errou algum: mais um ou dois trios. Metade ou mais errada é anormal."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Rastrear a audição sem aparelho"
+      ]
+     },
+     {
+      "titulo": "Diapasão",
+      "resumo": "A falha é na entrada ou no nervo?",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Rinne, no mesmo ouvido:** osso mais forte que o ar, falha na entrada (condutiva).",
+       "**Ar mais forte que o osso:** normal, ou falha na cóclea e no nervo (neurossensorial).",
+       "**Weber, na testa:** só vale em quem já ouve mal de um lado. O som vai para o lado **ruim** na condutiva, e para o **bom** na do nervo.",
+       "Use o de 512 Hz, batido em algo macio."
+      ],
+      "imagem": "fig-14-2",
+      "sons": [
+       {
+        "arquivo": "diapasao-forte",
+        "nome": "Como ele ouve pelo osso"
+       },
+       {
+        "arquivo": "diapasao-fraco",
+        "nome": "Como ele ouve pelo ar"
+       }
+      ],
+      "blocos": [
+       "conceito:Os testes com diapasão, e uma divergência de técnica",
+       "ilustracao:fig-14-1",
+       "sinal:Teste de Rinne alterado (via óssea maior que a aérea)",
+       "sinal:Teste de Weber lateralizado",
+       "ilustracao:fig-14-2"
+      ]
+     },
+     {
+      "titulo": "Feridas e manchas que mudam a conduta",
+      "resumo": "O que não pode esperar",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Úlcera que não fecha em 4 a 6 semanas:** biópsia.",
+       "**Placa branca que não sai:** leucoplasia. Pode virar câncer.",
+       "**Placa branca que sai e deixa vermelho:** candidíase.",
+       "**Mancha vermelha aveludada:** também pode virar câncer.",
+       "**Mancha escura:** lembre do melanoma e do sarcoma de Kaposi.",
+       "**Aftas que sempre voltam:** pense em doença de Behçet."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Lesões orais que mudam a conduta"
+      ]
+     },
+     {
+      "titulo": "Erros comuns",
+      "resumo": "Seis enganos com a lanterna na mão",
+      "nivel": "essencial",
+      "passos": [
+       "Examinar a boca com a dentadura no lugar.",
+       "Apertar o fundo da língua.",
+       "Chamar toda mancha branca de leucoplasia.",
+       "Fazer o Weber em quem ouve bem.",
+       "Tapar o outro ouvido sem esfregar.",
+       "Chamar de resfriado o catarro fedido de um lado só."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Seis erros no exame da boca, do nariz e dos ouvidos",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "Quem tem câncer de boca hoje",
+      "resumo": "O perfil mudou com o HPV",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "O fumo continua sendo o grande risco, em todas as formas.",
+       "Cresceram os casos ligados ao **HPV 16**, em pessoas mais jovens e que não fumam.",
+       "Um caroço no pescoço pode ser o primeiro sinal, e pode parecer um cisto."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O câncer de boca está mudando de paciente"
+      ]
+     },
+     {
+      "titulo": "Mau hálito",
+      "resumo": "Quase sempre, a causa está na boca",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Cerca de 9 em cada 10 casos:** a causa é na própria boca.",
+       "Procure gengiva doente, cárie e língua branca."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Halitose como dado de exame"
+      ]
+     },
+     {
+      "titulo": "O que o otoscópio mostra",
+      "resumo": "Só para saber o que pedir",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Tímpano normal:** cor de pérola, brilhante, um pouco fundo no meio.",
+       "**Abaulado:** otite média aguda.",
+       "**Furado:** perfuração.",
+       "A cera pode esconder tudo isso."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:A otoscopia como moldura"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "conceito:Onde este tópico encontra os outros",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "topicoId": "cabeca-e-pescoco/exame-de-cabeca-e-pescoco/cranio-e-face",
+   "revisao": "pendente",
+   "minutos": 9,
+   "caso": {
+    "titulo": "Ninguém tocou nele",
+    "texto": "Seu Otávio, 74 anos. Dor de cabeça há três semanas. Já tomou de tudo. A tomografia veio normal, e ele volta com o mesmo laudo e a mesma dor.",
+    "figura": "senhor-perfil"
+   },
+   "passos": [
+    {
+     "tipo": "pergunta",
+     "titulo": "O que ainda falta?",
+     "texto": "Você já ouviu a história inteira. O que vem agora?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Repetir a tomografia, agora com contraste",
+       "retorno": "Talvez um dia. Antes, há um exame que ninguém fez nele, não custa nada e leva um minuto.",
+       "certa": false
+      },
+      {
+       "texto": "Trocar o remédio da dor",
+       "retorno": "Ele já tomou de tudo. Outro remédio cala a dor, e você continua sem saber de onde ela vem.",
+       "certa": false
+      },
+      {
+       "texto": "Passar as mãos na cabeça dele",
+       "retorno": "Em três semanas, ninguém fez isso.",
+       "certa": true
+      }
+     ],
+     "explica": "Caroço, afundamento e ponto que dói **só a mão acha**. Peça para tirar óculos e chapéu. Afaste o cabelo por partes e apalpe em círculos, contra o osso.",
+     "barras": []
+    },
+    {
+     "tipo": "examina",
+     "titulo": "Agora, os seus dedos",
+     "texto": "Ele diz que dói “a cabeça toda”. Aperte cada região, em círculos, e compare. Onde está o achado?",
+     "figura": "senhor-perfil",
+     "gesto": "apertar",
+     "pontos": [
+      {
+       "nome": "Testa",
+       "x": 0.19,
+       "y": 0.27,
+       "resposta": "Osso liso. “Aí não dói.”",
+       "certa": false
+      },
+      {
+       "nome": "Alto da cabeça",
+       "x": 0.55,
+       "y": 0.13,
+       "resposta": "Osso liso, sem caroço nem afundamento. Não dói.",
+       "certa": false
+      },
+      {
+       "nome": "Têmpora",
+       "x": 0.3,
+       "y": 0.38,
+       "resposta": "Um cordão grosso e duro sob a pele. Ele recua: “Aí! Dói muito.”",
+       "certa": true
+      },
+      {
+       "nome": "Nuca",
+       "x": 0.8,
+       "y": 0.42,
+       "resposta": "Osso liso. Não dói.",
+       "certa": false
+      },
+      {
+       "nome": "À frente da orelha",
+       "x": 0.395,
+       "y": 0.505,
+       "resposta": "Ele abre e fecha a boca. A articulação desliza, sem dor.",
+       "certa": false,
+       "retorno": "Aqui está a articulação da mandíbula, e ela se mexe sem dor. Procure onde ele recua."
+      },
+      {
+       "nome": "Maçã do rosto",
+       "x": 0.21,
+       "y": 0.53,
+       "resposta": "Você aperta de baixo para cima. Não dói.",
+       "certa": false
+      }
+     ],
+     "minimo": 4,
+     "botao": "O achado está aqui",
+     "perto": "Aqui está liso, e não dói. Continue.",
+     "explica": "Pela têmpora passa a **artéria temporal**. A normal é mole, e mal se sente. A dele está **grossa, dura e dolorida**: a parede dela está inflamada.",
+     "depois": [
+      {
+       "forma": "letra",
+       "x": 0.3,
+       "y": 0.38,
+       "texto": "T",
+       "cor": "alerta",
+       "rotulo": "Artéria temporal"
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "O que essa artéria muda hoje?",
+     "texto": "Você pergunta mais. A mandíbula cansa quando ele mastiga. E ontem a vista **escureceu por um minuto**.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Peço a biópsia e trato quando o resultado chegar",
+       "retorno": "A biópsia entra no plano. Mas o resultado demora dias, e a visão dele talvez não espere.",
+       "certa": false
+      },
+      {
+       "texto": "Trato hoje, e a biópsia vem logo depois",
+       "retorno": "Primeiro, a visão.",
+       "certa": true
+      },
+      {
+       "texto": "Encaminho ao dentista, por causa da mastigação",
+       "retorno": "A articulação dele não doeu, nem com a boca aberta. Quem cansa é o músculo, que recebe pouco sangue.",
+       "certa": false
+      }
+     ],
+     "explica": "É a **arterite temporal**. A mesma inflamação pode fechar a artéria do olho, e a visão perdida quase nunca volta. **Corticoide em dose alta hoje**, exame de sangue e biópsia nas duas semanas seguintes.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Na cabeça do bebê, a mão vai mais longe",
+     "texto": "Dois bebês de sete meses, com diarreia. Você olha e passa o dedo na **moleira**. Qual deles está ficando sem água?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "A moleira está quase plana",
+       "retorno": "Moleira quase plana e olhos no lugar. Por enquanto, este está bem hidratado.",
+       "certa": false,
+       "figura": "moleira-normal"
+      },
+      {
+       "texto": "A moleira está funda",
+       "retorno": "Ela afundou, e os olhos também.",
+       "certa": true,
+       "figura": "moleira-funda"
+      }
+     ],
+     "explica": "O mesmo ponto fala em dois sentidos. **Moleira funda:** falta água. **Moleira alta e tensa:** há pressão demais no crânio, como na meningite e na hidrocefalia.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "E quando o rosto entorta?",
+     "texto": "O rosto só se mexe quando a ordem chega. Veja de onde ela vem.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Testa",
+       "texto": "Cada metade recebe ordem dos **dois lados** do cérebro. Se um deles falha, o outro ainda enruga a testa.",
+       "figura": "rosto-normal",
+       "marcas": [
+        {
+         "forma": "linha",
+         "x1": 0.2,
+         "y1": 0.01,
+         "x2": 0.67,
+         "y2": 0.2,
+         "cor": "azul",
+         "rotulo": "Ordem do outro lado do cérebro"
+        },
+        {
+         "forma": "linha",
+         "x1": 0.84,
+         "y1": 0.01,
+         "x2": 0.67,
+         "y2": 0.2,
+         "cor": "ok",
+         "rotulo": "Ordem do mesmo lado"
+        },
+        {
+         "forma": "ponto",
+         "x": 0.67,
+         "y": 0.2,
+         "cor": "ok"
+        }
+       ],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Boca",
+       "texto": "Cada metade recebe ordem de **um lado só**, o oposto. Se ele falha, esse canto da boca para.",
+       "figura": "rosto-normal",
+       "marcas": [
+        {
+         "forma": "linha",
+         "x1": 0.2,
+         "y1": 0.01,
+         "x2": 0.62,
+         "y2": 0.7,
+         "cor": "azul",
+         "rotulo": "Ordem do outro lado do cérebro"
+        },
+        {
+         "forma": "ponto",
+         "x": 0.62,
+         "y": 0.7,
+         "cor": "azul"
+        }
+       ],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Nervo",
+       "texto": "O **nervo facial** é o último fio, e leva todas as ordens juntas. Se ele falha, para tudo daquele lado.",
+       "figura": "rosto-normal",
+       "marcas": [
+        {
+         "forma": "linha",
+         "x1": 0.87,
+         "y1": 0.52,
+         "x2": 0.67,
+         "y2": 0.2,
+         "cor": "alerta",
+         "rotulo": "Nervo facial"
+        },
+        {
+         "forma": "linha",
+         "x1": 0.87,
+         "y1": 0.52,
+         "x2": 0.66,
+         "y2": 0.42,
+         "cor": "alerta"
+        },
+        {
+         "forma": "linha",
+         "x1": 0.87,
+         "y1": 0.52,
+         "x2": 0.62,
+         "y2": 0.7,
+         "cor": "alerta"
+        }
+       ],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Em quem a lesão é no cérebro?",
+     "texto": "Os dois fazem força para fechar os olhos. Olhe de cima para baixo.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "A testa parou junto",
+       "retorno": "Aqui parou tudo do mesmo lado, e o olho nem fecha. Quem falhou foi o último fio, o nervo.",
+       "certa": false,
+       "figura": "rosto-periferico"
+      },
+      {
+       "texto": "A testa ainda enruga",
+       "retorno": "Só o andar de baixo caiu.",
+       "certa": true,
+       "figura": "rosto-central"
+      }
+     ],
+     "explica": "**Testa que enruga: cérebro.** Pense em AVC, e o relógio já está correndo.\n\n**Testa lisa: nervo.** Cerca de 8 em cada 10 casos são a forma benigna, atribuída a vírus. Mas o olho que não fecha resseca: proteja a córnea.",
+     "barras": []
+    },
+    {
+     "tipo": "toque",
+     "titulo": "Benigna? Falta uma coisa",
+     "texto": "Neste rosto, o nervo falhou. Antes de chegar aos músculos, ele atravessa uma **glândula**. Toque onde você vai apalpar.",
+     "figura": "rosto-periferico",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "alvo": {
+      "x0": 0.11,
+      "y0": 0.48,
+      "x1": 0.3,
+      "y1": 0.78
+     },
+     "zonas": [
+      {
+       "x0": 0.7,
+       "y0": 0.48,
+       "x1": 0.92,
+       "y1": 0.78,
+       "texto": "Este é o lado que funciona. O nervo que parou passa pelo outro."
+      },
+      {
+       "x0": 0.32,
+       "y0": 0.82,
+       "x1": 0.68,
+       "y1": 0.97,
+       "texto": "Aí ficam outras glândulas de saliva, e o nervo facial não passa por dentro delas."
+      },
+      {
+       "x0": 0.12,
+       "y0": 0.14,
+       "x1": 0.5,
+       "y1": 0.37,
+       "texto": "Aí está o músculo que não enruga. Procure no caminho do nervo, perto da orelha."
+      }
+     ],
+     "perto": "Siga o nervo de trás para a frente. Ele sai de perto da orelha.",
+     "explica": "É a **parótida**, na frente e embaixo da orelha. Um tumor ali pode apertar o nervo. **Todo rosto paralisado pede a mão na parótida.**",
+     "depois": [
+      {
+       "forma": "letra",
+       "x": 0.2,
+       "y": 0.64,
+       "texto": "P",
+       "cor": "ok",
+       "rotulo": "Parótida"
+      }
+     ]
+    },
+    {
+     "tipo": "toque",
+     "titulo": "Quatro seios da face, quatro anos",
+     "texto": "Você vai apertar os seios da face de uma criança de 4 anos, com dor no rosto. Só que **dois destes ainda não existem** nela. Toque em um deles.",
+     "figura": "seios-da-face",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "alvo": {
+      "x0": 0.32,
+      "y0": 0.29,
+      "x1": 0.69,
+      "y1": 0.47
+     },
+     "zonas": [
+      {
+       "x0": 0.22,
+       "y0": 0.52,
+       "x1": 0.45,
+       "y1": 0.73,
+       "texto": "Estes são os maxilares, e o bebê já nasce com eles."
+      },
+      {
+       "x0": 0.55,
+       "y0": 0.52,
+       "x1": 0.78,
+       "y1": 0.73,
+       "texto": "Estes são os maxilares, e o bebê já nasce com eles."
+      }
+     ],
+     "perto": "Escolha um dos quatro espaços rosados.",
+     "explica": "Os **frontais** só se formam depois dos 6 anos. No adulto, aperte os dois pares, de baixo para cima: o osso da sobrancelha, sem encostar no olho, e a maçã do rosto.",
+     "depois": [
+      {
+       "forma": "letra",
+       "x": 0.42,
+       "y": 0.4,
+       "texto": "F",
+       "cor": "alerta",
+       "rotulo": "Seios frontais"
+      },
+      {
+       "forma": "letra",
+       "x": 0.34,
+       "y": 0.62,
+       "texto": "M",
+       "cor": "ok",
+       "rotulo": "Seios maxilares"
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Doeu. É sinusite?",
+     "texto": "Mulher de 30 anos. Dói quando você aperta a maçã do rosto. Sem tosse, sem catarro, sem nada escorrendo pela garganta.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Ainda não: falta o resto do quadro",
+       "retorno": "Dor sozinha é só uma suspeita.",
+       "certa": true
+      },
+      {
+       "texto": "Sim: doeu bem em cima do seio da face",
+       "retorno": "A dor ali levanta a suspeita. Sozinha, ela não fecha o diagnóstico.",
+       "certa": false
+      },
+      {
+       "texto": "Só dá para saber com uma tomografia",
+       "retorno": "O diagnóstico é clínico, e quase sempre dispensa imagem. O que falta aqui é história.",
+       "certa": false
+      }
+     ],
+     "explica": "Sinusite pede dor **e** tosse, catarro ou secreção que escorre pela garganta. Sem isso, procure outra origem: dente, articulação da mandíbula ou uma dor de cabeça que se sente no rosto.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "O dedo acompanha a mandíbula",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Por fora",
+       "texto": "Dois dedos, **1 cm à frente da orelha**. Peça que a pessoa abra e feche a boca, devagar.",
+       "figura": "atm-dedos-fechada",
+       "filme": {
+        "quadros": [
+         "atm-dedos-aberta"
+        ],
+        "ms": 1100,
+        "vaiEVolta": false
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Por dentro",
+       "texto": "A cabeça da mandíbula **desliza para a frente**, e o disco vai junto. É esse passeio que o dedo sente.",
+       "figura": "atm-fechada",
+       "filme": {
+        "quadros": [
+         "atm-meio-1",
+         "atm-meio-2",
+         "atm-aberta",
+         "atm-aberta",
+         "atm-aberta",
+         "atm-meio-2",
+         "atm-meio-1"
+        ],
+        "ms": 190,
+        "vaiEVolta": false,
+        "pausa": 800
+       },
+       "marcas": [
+        {
+         "forma": "letra",
+         "x": 0.93,
+         "y": 0.43,
+         "texto": "O",
+         "cor": "azul",
+         "rotulo": "Canal do ouvido"
+        }
+       ],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Estalou. E agora?",
+     "texto": "Rapaz de 20 anos. A mandíbula estala quando ele abre a boca. Não dói, e a boca abre inteira.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "A articulação dele está doente",
+       "retorno": "A doença junta três coisas: dor, boca que abre pouco e ruído. Ele só tem uma.",
+       "certa": false
+      },
+      {
+       "texto": "Ele precisa de uma ressonância",
+       "retorno": "Sem dor e com a boca abrindo bem, o resultado não mudaria nada para ele.",
+       "certa": false
+      },
+      {
+       "texto": "É só um ruído",
+       "retorno": "Muita gente saudável estala.",
+       "certa": true
+      }
+     ],
+     "explica": "O que preocupa é o trio: **dor, boca que abre pouco e ruído**. E guarde um engano comum: a dor do músculo que mastiga **imita dor de dente**.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Duas feridas, uma linha",
+     "texto": "Duas pessoas, cada uma com uma ferida no rosto que não cicatriza. A linha vai da orelha à narina. Qual ferida tem mais chance de **se espalhar**?",
+     "figura": "senhor-perfil",
+     "marcas": [
+      {
+       "forma": "linha",
+       "x1": 0.455,
+       "y1": 0.5,
+       "x2": 0.085,
+       "y2": 0.55,
+       "cor": "azul"
+      },
+      {
+       "forma": "letra",
+       "x": 0.27,
+       "y": 0.43,
+       "texto": "A",
+       "cor": "neutra"
+      },
+      {
+       "forma": "letra",
+       "x": 0.24,
+       "y": 0.68,
+       "texto": "B",
+       "cor": "neutra"
+      }
+     ],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "A, acima da linha",
+       "retorno": "Acima predomina o **basocelular**. Ele cresce devagar e raramente se espalha.",
+       "certa": false
+      },
+      {
+       "texto": "B, abaixo da linha",
+       "retorno": "Abaixo predomina o **espinocelular**.",
+       "certa": true
+      },
+      {
+       "texto": "As duas igualmente",
+       "retorno": "O lugar muda a conta. De cada lado da linha, predomina um tumor diferente.",
+       "certa": false
+      }
+     ],
+     "explica": "O espinocelular é mais agressivo: **apalpe também os linfonodos** do pescoço. A linha só mede a pressa. Quem dá o nome é a **biópsia**, nas duas.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "Um minuto e duas mãos",
+     "desfecho": "Seu Otávio começou o corticoide no mesmo dia, e a dor passou em poucos dias. A biópsia confirmou a arterite. Ele continua enxergando.",
+     "linhas": [
+      "**Dor de cabeça?** Toque a cabeça, região por região.",
+      "**Testa que enruga:** cérebro. **Testa lisa:** nervo.",
+      "**Dor no rosto sozinha** não é sinusite. **Estalo sozinho** não é doença."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Apalpe** testa, têmporas, lados e nuca. Caroço, afundamento e ponto que dói só a mão acha.",
+     "**Rosto torto:** olhe a testa. Se ela enruga, o problema é no cérebro.",
+     "**Seios da face:** só os frontais e os maxilares se alcançam. Dor ali é suspeita, e não diagnóstico."
+    ],
+    "imagem": "cranio-e-face-1",
+    "gavetas": [
+     {
+      "titulo": "Como examinar a cabeça e o rosto",
+      "resumo": "Do cabelo à mandíbula",
+      "nivel": "essencial",
+      "passos": [
+       "Sente-se de frente, com boa luz. Peça para tirar óculos, chapéu e peruca.",
+       "Olhe o tamanho e a forma do crânio.",
+       "Afaste o cabelo por partes e olhe a pele embaixo dele.",
+       "Apalpe em círculos: testa, têmporas, lados e nuca.",
+       "Veja a posição da cabeça e se ela se mexe sozinha.",
+       "Compare os dois lados do rosto, parado e com força.",
+       "Aperte de baixo para cima o osso da sobrancelha e a maçã do rosto.",
+       "Ponha dois dedos 1 cm à frente da orelha, com a boca fechada e depois aberta.",
+       "Deixe para o fim o lugar que dói."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:O primeiro segmento, e o mais exposto",
+       "perola:1",
+       "manobra:Exame do crânio e da face",
+       "checklist:Crânio e face em 10 passos"
+      ]
+     },
+     {
+      "titulo": "Tamanho e forma do crânio",
+      "resumo": "Grande, pequeno, em torre, achatado",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Grande em tudo (macrocefalia):** a causa mais comum é a hidrocefalia.",
+       "**Pequeno em tudo (microcefalia):** de nascença ou depois de doença do cérebro.",
+       "**Cresceu no idoso:** pense em doença de Paget.",
+       "**Em torre (acrocefalia):** uma sutura fechou cedo demais. É a forma mais frequente.",
+       "**Achatado de um lado (plagiocefalia):** pode ser só a posição de dormir."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Tamanho, forma e o que eles denunciam"
+      ]
+     },
+     {
+      "titulo": "O que a mão procura",
+      "resumo": "Quatro achados e a moleira",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Saliência:** caroço, hematoma ou tumor.",
+       "**Afundamento:** o olho não vê, o dedo sente.",
+       "**Ponto que dói:** é o que costuma explicar a queixa.",
+       "**Osso que cede ao dedo:** raquitismo, osteomalacia ou sífilis.",
+       "**Moleira:** alta e tensa, pressão no crânio. Funda, falta de água."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O que a mão encontra"
+      ]
+     },
+     {
+      "titulo": "Rosto torto, parado",
+      "resumo": "Três causas para procurar",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Volume ou afundamento de um lado:** abscesso de dente, tumor ou defeito de nascença.",
+       "**Parótida crescida:** caxumba, megaesôfago ou álcool.",
+       "**Paralisia do nervo facial:** aparece melhor com força."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Simetria em repouso",
+       "pense:1"
+      ]
+     },
+     {
+      "titulo": "Rosto em movimento",
+      "resumo": "Peça força, e não educação",
+      "nivel": "essencial",
+      "passos": [
+       "Enrugue a testa.",
+       "Feche os olhos com força.",
+       "Mostre os dentes.",
+       "Assobie.",
+       "Encha as bochechas de ar.",
+       "Olho que não fecha e gira para cima, mostrando o branco: é o sinal de Bell."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Mímica, e a assimetria que só aparece em movimento",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "Paralisia: nervo ou cérebro?",
+      "resumo": "Quem decide é a testa",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Nervo:** para tudo do mesmo lado da lesão. Testa, olho e boca.",
+       "**Cérebro:** para só a parte de baixo, do lado oposto à lesão.",
+       "**No nervo:** cerca de 80% são a forma benigna. Lembre também de diabetes, otite, zóster, hanseníase, trauma e tumor.",
+       "**Sempre:** apalpe a parótida e proteja o olho que não fecha."
+      ],
+      "sons": [],
+      "blocos": [
+       "entendimento:Periférica ou central: a pergunta que muda tudo"
+      ]
+     },
+     {
+      "titulo": "Seios da face",
+      "resumo": "Só dois pares a mão alcança",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Frontais:** aperte o osso da sobrancelha, de baixo para cima. Só existem depois dos 6 anos.",
+       "**Maxilares:** aperte a maçã do rosto, de baixo para cima.",
+       "**Sinusite:** dor, mais tosse, catarro ou secreção que escorre pela garganta."
+      ],
+      "sons": [],
+      "blocos": [
+       "ilustracao:cranio-e-face-1",
+       "conceito:Os pontos sinusais"
+      ]
+     },
+     {
+      "titulo": "Articulação da mandíbula (ATM)",
+      "resumo": "Dois lugares, com a boca fechada e aberta",
+      "nivel": "essencial",
+      "passos": [
+       "Dois dedos, 1 cm à frente da orelha. Dor ali sugere inflamação da cápsula ou do tendão.",
+       "Dedo mínimo na entrada do ouvido, com a polpa para a frente. Dor ali sugere inflamação atrás do disco.",
+       "Repita os dois com a boca aberta.",
+       "Veja uma abertura inteira: quanto abre, se desvia, se estala."
+      ],
+      "pontos": [],
+      "imagem": "fig-12-2",
+      "sons": [],
+      "blocos": [
+       "conceito:A articulação temporomandibular",
+       "ilustracao:fig-12-2",
+       "perola:2"
+      ]
+     },
+     {
+      "titulo": "Erros comuns",
+      "resumo": "Seis enganos na cabeça e no rosto",
+      "nivel": "essencial",
+      "passos": [
+       "Examinar só com os olhos.",
+       "Dar o nome de sinusite a qualquer dor no rosto.",
+       "Procurar seio frontal em criança pequena.",
+       "Esquecer a testa na paralisia.",
+       "Pedir o sorriso sem pedir força.",
+       "Tratar um estalo que não dói."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Seis erros no exame do crânio e da face",
+       "perola:3"
+      ]
+     },
+     {
+      "titulo": "Dor no rosto e boca que não abre",
+      "resumo": "Articulação, músculo, dente ou nervo",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Articulação:** dói na frente da orelha e piora ao mastigar.",
+       "**Músculo:** apertar um ponto faz doer longe, até em um dente.",
+       "**Boca que não abre (trismo):** abscesso de dente, parotidite, tétano, fratura, articulação travada ou tumor."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Disfunção temporomandibular por dentro",
+       "conceito:Dor na face: um roteiro de origem"
+      ]
+     },
+     {
+      "titulo": "Lesões na pele do rosto",
+      "resumo": "Da asa de borboleta às feridas que não fecham",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Asa de borboleta nas bochechas:** lúpus.",
+       "**Bolhinhas de um lado só:** zóster. Elas param na linha do meio.",
+       "**Vermelho, quente e inchado em horas, com febre:** celulite.",
+       "**Ferida acima da linha da orelha à narina:** em geral, basocelular.",
+       "**Ferida abaixo da linha:** em geral, espinocelular. Apalpe os linfonodos."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Sinais na face fora da lista das fácies",
+       "conceito:A linha do trago à narina"
+      ]
+     },
+     {
+      "titulo": "Dois examinadores concordam?",
+      "resumo": "Quanto cada achado se repete",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Atrito dos dedos, para a audição:** concordância alta.",
+       "**Bócio e rigidez de nuca:** varia muito entre examinadores.",
+       "**Voz sussurrada:** vai de quase nada a perfeita. Depende de fazer sempre igual."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Quanto dois examinadores concordam neste capítulo"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "conceito:Onde este tópico encontra os outros",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "topicoId": "exame-fisico-geral/avaliacao-geral/ectoscopia",
    "revisao": "pendente",
    "minutos": 8,
@@ -46577,6 +48064,757 @@
       "blocos": [
        "conceito:Síndromes com nome e imitadores de linfonodo",
        "conceito:Localizada × generalizada: duas definições em uso"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "conceito:Onde este tópico encontra os outros",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "topicoId": "cabeca-e-pescoco/exame-de-cabeca-e-pescoco/olhos",
+   "revisao": "pendente",
+   "minutos": 10,
+   "caso": {
+    "titulo": "O olho dele está caído",
+    "texto": "Seu Valter, 58 anos, fuma há quarenta. Ele veio por causa de uma dor no ombro. Antes de você começar, a esposa avisa: “o olho esquerdo dele está caído”.",
+    "figura": "olhos-horner"
+   },
+   "passos": [
+    {
+     "tipo": "toque",
+     "titulo": "Há dois achados neste olho",
+     "texto": "Um é a pálpebra, e a esposa já viu. O outro está logo abaixo dela, e aponta a causa. Toque nele.",
+     "figura": "olhos-horner",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "alvo": {
+      "x": 0.774,
+      "y": 0.606,
+      "raio": 0.075
+     },
+     "zonas": [
+      {
+       "x0": 0.08,
+       "y0": 0.4,
+       "x1": 0.38,
+       "y1": 0.85,
+       "texto": "Este é o olho direito dele, e serve de régua. Procure o que mudou no outro."
+      },
+      {
+       "x0": 0.62,
+       "y0": 0.06,
+       "x1": 0.97,
+       "y1": 0.48,
+       "texto": "A pálpebra a esposa já achou. Olhe dentro da fenda."
+      }
+     ],
+     "perto": "Compare um olho com o outro. O que mais mudou?",
+     "explica": "A **pupila** esquerda está menor. Leia sempre as duas coisas juntas: a pálpebra avisa que há um problema, e a pupila diz onde ele está.",
+     "depois": [
+      {
+       "forma": "linha",
+       "x1": 0.226,
+       "y1": 0.97,
+       "x2": 0.226,
+       "y2": 0.74,
+       "cor": "ok",
+       "rotulo": "Pupila normal"
+      },
+      {
+       "forma": "linha",
+       "x1": 0.774,
+       "y1": 0.97,
+       "x2": 0.774,
+       "y2": 0.72,
+       "cor": "alerta",
+       "rotulo": "Pupila pequena"
+      }
+     ]
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Três jeitos de a pálpebra cair",
+     "texto": "Quem falhou foi um nervo, ou o próprio músculo?",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Simpático",
+       "texto": "Este nervo **abre a pupila** e dá uma ajuda pequena à pálpebra. Sem ele, ela cai **pouco**, e a pupila fica **pequena**.",
+       "figura": "olhos-horner",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Terceiro nervo",
+       "texto": "Este **fecha a pupila** e levanta quase toda a pálpebra. Sem ele, ela cai **muito**, e a pupila costuma ficar **grande**.",
+       "figura": "olhos-terceiro",
+       "filme": {
+        "quadros": [
+         "olhos-terceiro-erguida"
+        ],
+        "ms": 1500,
+        "vaiEVolta": false
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Miastenia",
+       "texto": "Aqui os nervos estão bons, e o **músculo cansa**. Caem os dois lados, mais no fim do dia. As pupilas ficam **iguais**.",
+       "figura": "olhos-duas-caidas",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Qual pupila está doente?",
+     "texto": "Você apaga e acende a luz da sala. Olhe as duas pupilas ao mesmo tempo.",
+     "figura": "olhos-horner-luz",
+     "filme": {
+      "quadros": [
+       "olhos-horner-escuro"
+      ],
+      "ms": 1500,
+      "vaiEVolta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "A maior, porque abriu demais no escuro",
+       "retorno": "Abrir no escuro é o trabalho dela. Esta fez o que toda pupila faz.",
+       "certa": false
+      },
+      {
+       "texto": "A menor, porque quase não abriu no escuro",
+       "retorno": "No escuro, ela ficou para trás.",
+       "certa": true
+      },
+      {
+       "texto": "Nenhuma, porque as duas fecharam na luz",
+       "retorno": "As duas fecham, sim. Mas no escuro só uma abriu, e a outra é a do olho caído.",
+       "certa": false
+      }
+     ],
+     "explica": "Falta quem **abre** a pupila: o simpático. Pálpebra um pouco caída e pupila pequena, do mesmo lado, formam a **síndrome de Horner**. Às vezes, aquela metade do rosto também para de suar.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Agora é outra pessoa",
+     "texto": "Moça de 24 anos. É o mesmo teste. Qual pupila está doente nela?",
+     "figura": "olhos-midriase-escuro",
+     "filme": {
+      "quadros": [
+       "olhos-midriase-luz"
+      ],
+      "ms": 1500,
+      "vaiEVolta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "A maior, que não fechou na luz",
+       "retorno": "Desta vez, quem ficou para trás foi a grande.",
+       "certa": true
+      },
+      {
+       "texto": "A menor, que encolheu na luz",
+       "retorno": "Encolher na luz é o certo. A pequena respondeu, e a grande ficou parada.",
+       "certa": false
+      },
+      {
+       "texto": "As duas, porque estão diferentes",
+       "retorno": "Diferentes, sim. Mas a luz mostra que só uma delas não obedece.",
+       "certa": false
+      }
+     ],
+     "explica": "Falta quem **fecha** a pupila: o terceiro nervo. Um colírio que dilata faz o mesmo. Com pálpebra caída ou dor de cabeça, pense em aneurisma: **imagem dos vasos agora**.\n\nA regra serve para as duas: **a doente é a que não acompanha a luz**.",
+     "barras": []
+    },
+    {
+     "tipo": "toque",
+     "titulo": "Onde está a causa, no Seu Valter?",
+     "texto": "O simpático desce até o tórax, faz uma curva sobre um órgão e só então sobe para o olho, **do mesmo lado**. Toque nesse órgão.",
+     "figura": "torax-visceras",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "alvo": {
+      "x0": 0.52,
+      "y0": 0.04,
+      "x1": 0.73,
+      "y1": 0.25
+     },
+     "zonas": [
+      {
+       "x0": 0.27,
+       "y0": 0.04,
+       "x1": 0.48,
+       "y1": 0.25,
+       "texto": "Este é o alto do pulmão direito dele. O olho caído é o esquerdo, e o nervo não troca de lado."
+      },
+      {
+       "x0": 0.41,
+       "y0": 0.27,
+       "x1": 0.69,
+       "y1": 0.54,
+       "texto": "O coração fica abaixo do caminho. Procure mais alto."
+      },
+      {
+       "x0": 0.18,
+       "y0": 0.56,
+       "x1": 0.82,
+       "y1": 0.95,
+       "texto": "Aí já é o abdome. A curva é no alto do tórax."
+      }
+     ],
+     "perto": "Procure bem no alto, atrás da clavícula, do lado do olho caído.",
+     "explica": "É o **ápice do pulmão**. Um tumor ali dói no ombro e aperta o simpático. Apalpe acima da clavícula e peça a **imagem do tórax**.\n\nE se o Horner surge **com dor no pescoço ou na cabeça**? A parede da carótida pode ter se aberto: imagem dos vasos, na hora.",
+     "depois": [
+      {
+       "forma": "letra",
+       "x": 0.61,
+       "y": 0.115,
+       "texto": "A",
+       "cor": "alerta",
+       "rotulo": "Ápice do pulmão esquerdo"
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Uma luz, duas pupilas",
+     "texto": "Sala escura. Você ilumina **só o olho direito**. O que faz a pupila do esquerdo?",
+     "figura": "olhos-escuro",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Continua aberta, porque ali não chegou luz",
+       "retorno": "A luz não chegou, mas a ordem chegou. O cérebro manda fechar as duas.",
+       "certa": false
+      },
+      {
+       "texto": "Fecha um pouco, menos que a outra",
+       "retorno": "O cérebro soma a luz dos dois olhos e manda uma ordem só, igual para os dois lados.",
+       "certa": false
+      },
+      {
+       "texto": "Fecha junto, na mesma medida",
+       "retorno": "As duas recebem a mesma ordem.",
+       "certa": true
+      }
+     ],
+     "explica": "É o **reflexo consensual**. Dele sai uma regra: olho que não enxerga **não deixa as pupilas diferentes**. Pupilas desiguais são defeito **na saída**, no nervo ou na própria íris.",
+     "barras": [],
+     "depois": {
+      "figura": "olhos-lanterna",
+      "marcas": [],
+      "ciclos": [],
+      "tracados": []
+     }
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "A luz no olho bom",
+     "texto": "Mulher com o olho esquerdo vermelho. Você ilumina **o direito**, que está bom, e quem dói é o vermelho. Por quê?",
+     "figura": "olhos-lanterna-vermelho",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "A luz atravessou e chegou ao olho doente",
+       "retorno": "A luz ficou de um lado só. O que atravessou foi a ordem de fechar a pupila.",
+       "certa": false
+      },
+      {
+       "texto": "A pupila do olho doente fechou junto",
+       "retorno": "A íris inflamada se mexeu, e doeu.",
+       "certa": true
+      },
+      {
+       "texto": "O olho bom também está inflamado",
+       "retorno": "Ele está branco e não dói. Quem doeu foi o vizinho, que recebeu a mesma ordem.",
+       "certa": false
+      }
+     ],
+     "explica": "No olho vermelho, **nenhum teste pesa tanto** a favor de doença grave. Se doer, oftalmologista **hoje**. Se não doer, não libere só por isso: muitos casos graves não têm essa dor.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Onde o vermelho é mais forte?",
+     "texto": "Dois olhos vermelhos. Qual deles precisa do oftalmologista hoje?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "O vermelho forte nos cantos, longe da íris",
+       "retorno": "Vermelho espalhado, mais forte longe da íris, é da **conjuntiva**. É a conjuntivite.",
+       "certa": false,
+       "figura": "olho-vermelho-longe"
+      },
+      {
+       "texto": "O vermelho em anel, colado na íris",
+       "retorno": "O problema é mais fundo que a conjuntiva.",
+       "certa": true,
+       "figura": "olho-vermelho-anel"
+      }
+     ],
+     "explica": "O anel é a **congestão ciliar**. Ele aparece na córnea inflamada, na íris inflamada e no glaucoma agudo. E cuidado: **enxergar bem não libera**. Até metade das pessoas com a íris inflamada ainda lê bem.",
+     "barras": []
+    },
+    {
+     "tipo": "ordena",
+     "titulo": "Um cisco que você não acha",
+     "texto": "Falta olhar o **avesso da pálpebra de cima**. Ponha os gestos em ordem.",
+     "figura": "eversao-3",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "itens": [
+      {
+       "texto": "Peça que a pessoa olhe para baixo"
+      },
+      {
+       "texto": "Segure os cílios",
+       "cedo": "Se ela olha para a frente, pisca e a pálpebra foge. O olhar vem antes."
+      },
+      {
+       "texto": "Puxe a pálpebra para fora e para baixo",
+       "cedo": "Puxar por onde? Primeiro, os cílios na mão."
+      },
+      {
+       "texto": "Apoie a haste 1 cm acima da borda e dobre",
+       "cedo": "Sem puxar a pálpebra antes, ela não dobra."
+      },
+      {
+       "texto": "Peça que ela olhe para cima",
+       "cedo": "Olhar para cima desfaz a dobra. Isso fica para o fim."
+      }
+     ],
+     "explica": "Apoie a haste na pálpebra, **nunca no olho**. E só faça isso quando há suspeita de cisco."
+    },
+    {
+     "tipo": "toque",
+     "titulo": "O que sobra neste olho?",
+     "texto": "Moça de 28 anos, agitada, com as mãos tremendo. Ela olha para a frente. A pálpebra normal **cobre a beira de cima da íris**. Toque no que está diferente.",
+     "figura": "olho-retracao",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "alvo": {
+      "x0": 0.3,
+      "y0": 0.3,
+      "x1": 0.62,
+      "y1": 0.45
+     },
+     "zonas": [
+      {
+       "x0": 0.34,
+       "y0": 0.47,
+       "x1": 0.59,
+       "y1": 0.75,
+       "texto": "A íris e a pupila estão normais. Suba até a borda da pálpebra."
+      },
+      {
+       "x0": 0.62,
+       "y0": 0.47,
+       "x1": 0.8,
+       "y1": 0.75,
+       "texto": "O branco do lado é normal. Procure branco onde a pálpebra devia estar."
+      },
+      {
+       "x0": 0.12,
+       "y0": 0.47,
+       "x1": 0.33,
+       "y1": 0.75,
+       "texto": "O branco do lado é normal. Procure branco onde a pálpebra devia estar."
+      }
+     ],
+     "perto": "Olhe a beira de cima da íris. A pálpebra devia passar por cima dela.",
+     "explica": "Há uma **faixa branca** entre a íris e a pálpebra, que subiu demais. É o sinal de **Dalrymple**. No exame do **hipertireoidismo**, nenhum outro achado pesa tanto.",
+     "depois": [
+      {
+       "forma": "linha",
+       "x1": 0.46,
+       "y1": 0.04,
+       "x2": 0.46,
+       "y2": 0.34,
+       "cor": "alerta",
+       "rotulo": "Faixa branca acima da íris"
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Agora ela olha para baixo",
+     "texto": "Ela segue o seu dedo. O que está fora do normal?",
+     "figura": "olho-retracao",
+     "filme": {
+      "quadros": [
+       "olho-graefe"
+      ],
+      "ms": 1300,
+      "vaiEVolta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "O olho não consegue descer",
+       "retorno": "Ele desceu bem. Compare onde a íris estava e onde ela parou.",
+       "certa": false
+      },
+      {
+       "texto": "A pupila muda de tamanho",
+       "retorno": "A pupila é a mesma nos dois momentos. Olhe o que aparece acima da íris.",
+       "certa": false
+      },
+      {
+       "texto": "A pálpebra fica para trás",
+       "retorno": "O olho desce, ela demora, e a faixa branca cresce.",
+       "certa": true
+      }
+     ],
+     "explica": "É o sinal de **von Graefe**, que também aponta a tireoide. Os dois só funcionam em um sentido. **Quando aparecem, decidem. Quando faltam, não liberam ninguém.**",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Inchou de um lado só",
+     "texto": "Menino de 9 anos, da zona rural. Uma pálpebra amanheceu inchada e avermelhada. Não dói. Você apalpa na frente da orelha desse lado e acha um caroço.",
+     "figura": "palpebra-inchada",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Os rins estão segurando líquido",
+       "retorno": "Líquido retido incha **as duas** pálpebras, e a pele não fica vermelha.",
+       "certa": false
+      },
+      {
+       "texto": "Chagas, que entrou pelo olho",
+       "retorno": "É o **sinal de Romaña**.",
+       "certa": true
+      },
+      {
+       "texto": "Alergia a alguma coisa que ele comeu",
+       "retorno": "A alergia costuma pegar os dois lados, e não cria caroço na frente da orelha.",
+       "certa": false
+      }
+     ],
+     "explica": "Na **doença de Chagas aguda**, o parasita pode entrar pela conjuntiva. Pergunte se há **barbeiro** na casa e procure o parasita no sangue. Se houver dor e febre, pense em infecção da pele em volta do olho.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "E quando não é nada?",
+     "texto": "Homem de 30 anos, sem queixa nenhuma. Uma pupila é **um pouco** maior. As duas obedecem à luz, e as pálpebras estão no lugar.",
+     "figura": "olhos-pouco-diferentes",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Anoto no prontuário e explico a ele",
+       "retorno": "É comum em gente saudável.",
+       "certa": true
+      },
+      {
+       "texto": "Peço uma tomografia, para garantir",
+       "retorno": "Ele está bem, e as duas pupilas obedecem. O exame não teria o que procurar.",
+       "certa": false
+      },
+      {
+       "texto": "Não comento, para ele não se assustar",
+       "retorno": "Um dia, outro examinador vai ver a mesma pupila. Sem registro, ela parece nova.",
+       "certa": false
+      }
+     ],
+     "explica": "Até **4 em cada 10** pessoas saudáveis têm uma diferença pequena. O alarme é outro: pupilas diferentes com **sonolência, batida na cabeça ou dor súbita**. Aí, é emergência.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "Uma lanterna e uma sala escura",
+     "desfecho": "A imagem mostrou um tumor no alto do pulmão esquerdo do Seu Valter. A dor no ombro vinha do mesmo lugar. Ele já está com a equipe que trata, e foi a pálpebra que mostrou o caminho.",
+     "linhas": [
+      "**Pálpebra caída?** Olhe a pupila antes de dar um nome.",
+      "**Pupilas diferentes?** A doente é a que não acompanha a luz.",
+      "**Vermelho em anel**, ou dor com a luz no olho bom: oftalmologista hoje."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Pálpebra caída:** pupila pequena, simpático. Pupila grande, terceiro nervo. Iguais, e pior à noite: miastenia.",
+     "**Apague e acenda a luz:** a pupila doente é a que fica para trás.",
+     "**Branco acima da íris:** pense na tireoide."
+    ],
+    "imagem": "olhos-1",
+    "gavetas": [
+     {
+      "titulo": "Como examinar os olhos",
+      "resumo": "Uma lanterna e uma sala que escurece",
+      "nivel": "essencial",
+      "passos": [
+       "Compare as duas fendas, de frente e de perfil.",
+       "Veja onde a pálpebra de cima corta a íris.",
+       "Peça para fechar os olhos com força. Fecham por completo?",
+       "Puxe a pálpebra de baixo e olhe a conjuntiva.",
+       "Diga onde o vermelho é mais forte.",
+       "Escureça a sala e compare as pupilas.",
+       "Traga a lanterna de lado, um olho de cada vez. Olhe as duas pupilas.",
+       "Aproxime o dedo até 10 cm do nariz.",
+       "Peça para seguir o dedo para os lados, para cima e para baixo."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:O que o clínico geral examina nos olhos",
+       "perola:1",
+       "manobra:Exame externo dos olhos e das pupilas",
+       "checklist:Exame externo dos olhos em 10 passos"
+      ]
+     },
+     {
+      "titulo": "Pálpebra: três perguntas",
+      "resumo": "Onde está, fecha, está inchada?",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Onde está:** a de cima cobre a beira da íris, e nunca a pupila.",
+       "**Caída (ptose):** terceiro nervo, Horner ou miastenia.",
+       "**Não fecha (lagoftalmia):** a córnea seca e pode ferir.",
+       "**Inchada dos dois lados:** líquido retido, alergia ou mixedema. Pior de manhã.",
+       "**Inchada de um lado, com inflamação:** blefarite, celulite ou Romaña."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:A moldura do olho"
+      ]
+     },
+     {
+      "titulo": "Sinal de Romaña",
+      "resumo": "Um olho inchado que não dói",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Inchaço inflamado das pálpebras, **de um lado só**.",
+       "É a porta de entrada da **doença de Chagas aguda**.",
+       "Ele some sozinho, e a pista vai embora com ele."
+      ],
+      "imagem": "fig-13-5",
+      "sons": [],
+      "blocos": [
+       "sinal:Sinal de Romaña",
+       "ilustracao:fig-13-5"
+      ]
+     },
+     {
+      "titulo": "Olho saltado ou olho fundo",
+      "resumo": "Um lado ou os dois?",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Saltado dos dois lados:** pense na doença de Graves.",
+       "**Saltado de um lado só:** tumor, hematoma ou trombose atrás do olho.",
+       "**Fundo dos dois lados:** falta água no corpo.",
+       "Olhe de perfil. Diferença maior que 2 mm entre os olhos é suspeita."
+      ],
+      "imagem": "fig-13-2",
+      "sons": [],
+      "blocos": [
+       "conceito:A fenda, e o globo por trás dela",
+       "sinal:Exoftalmia",
+       "ilustracao:fig-13-2"
+      ]
+     },
+     {
+      "titulo": "Olho vermelho",
+      "resumo": "Onde o vermelho é mais forte?",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Longe da íris, espalhado:** conjuntivite.",
+       "**Em anel, colado na íris:** ceratite, irite ou glaucoma agudo. Oftalmologista hoje.",
+       "**Mancha vermelha lisa, de borda nítida:** sangue sob a conjuntiva. Some em alguns dias.",
+       "**Enxergar bem não libera.**"
+      ],
+      "imagem": "fig-13-4",
+      "sons": [],
+      "blocos": [
+       "conceito:O que se vê na superfície do olho",
+       "ilustracao:fig-13-4"
+      ]
+     },
+     {
+      "titulo": "Como virar a pálpebra",
+      "resumo": "Só quando há suspeita de cisco",
+      "nivel": "essencial",
+      "passos": [
+       "Peça que a pessoa olhe para baixo.",
+       "Segure os cílios. Puxe para fora e para baixo.",
+       "Apoie uma haste 1 cm acima da borda, e dobre. Nunca aperte o olho.",
+       "Para desfazer, peça que ela olhe para cima."
+      ],
+      "pontos": [],
+      "imagem": "fig-13-6",
+      "sons": [],
+      "blocos": [
+       "ilustracao:fig-13-6"
+      ]
+     },
+     {
+      "titulo": "Pupilas: o que observar",
+      "resumo": "Forma, lugar, tamanho e reflexos",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Forma:** redonda. Torta, pense em cirurgia ou trauma.",
+       "**Tamanho:** sem corte fixo. Ela diminui com a idade e com a luz. Compare os dois lados.",
+       "**Direto:** a pupila iluminada fecha.",
+       "**Consensual:** a outra fecha junto.",
+       "**Para perto:** as duas fecham, e os olhos se juntam."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Forma, posição, tamanho e reflexos",
+       "ilustracao:olhos-1",
+       "pense:1",
+       "entendimento:Por que anisocoria é sempre um problema de saída"
+      ]
+     },
+     {
+      "titulo": "Pupilas diferentes (anisocoria)",
+      "resumo": "Claro ou escuro?",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**As duas reagem, e piora no escuro:** a doente é a pequena. Horner ou variação normal.",
+       "**A grande reage mal, e piora na luz:** a doente é a grande. Terceiro nervo, colírio, pupila tônica ou íris.",
+       "**Variação normal:** em geral até 1 mm, e as duas reagem bem. Anote.",
+       "**Com sonolência, trauma ou dor súbita:** emergência."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:A pergunta que ordena a anisocoria: claro ou escuro",
+       "conceito:Anisocoria: quanta gente tem, e o que ela significa",
+       "perola:2",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "Síndrome de Horner",
+      "resumo": "Pálpebra, pupila e suor do mesmo lado",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Pálpebra um pouco caída, pupila pequena, metade do rosto sem suor.",
+       "O problema quase nunca está no olho. Procure no pescoço e no alto do pulmão.",
+       "**Nova e com dor no pescoço ou na cabeça:** imagem dos vasos agora."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Síndrome de Claude Bernard-Horner"
+      ]
+     },
+     {
+      "titulo": "Os olhos da tireoide",
+      "resumo": "Branco acima da íris",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Olhando para a frente:** sinal de Dalrymple.",
+       "**Olhando para baixo:** sinal de von Graefe.",
+       "Os dois aparecem em qualquer hipertireoidismo. Quando faltam, não liberam ninguém.",
+       "Só a doença de Graves incha o que está atrás do olho."
+      ],
+      "imagem": "fig-13-1",
+      "sons": [],
+      "blocos": [
+       "conceito:Os dois sinais palpebrais do hipertireoidismo",
+       "sinal:Lid lag (sinal de von Graefe)",
+       "sinal:Sinal de Dalrymple (retração palpebral)",
+       "ilustracao:fig-13-1"
+      ]
+     },
+     {
+      "titulo": "Erros comuns",
+      "resumo": "Seis enganos com a lanterna na mão",
+      "nivel": "essencial",
+      "passos": [
+       "Ver as pupilas com a sala clara.",
+       "Apontar a luz bem no meio do olho.",
+       "Tratar toda pupila desigual como doença.",
+       "Liberar o olho vermelho porque a pessoa enxerga bem.",
+       "Apertar o olho ao virar a pálpebra.",
+       "Chamar bolsa de gordura de inchaço."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Seis erros no exame dos olhos",
+       "perola:3"
+      ]
+     },
+     {
+      "titulo": "O peso de cada achado no olho vermelho",
+      "resumo": "Os números, e como ler cada um",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Dor no olho vermelho com a luz no olho bom:** é o que mais pesa.",
+       "**Dor ao olhar o dedo chegar perto do nariz:** vem logo atrás.",
+       "**Não ter nenhum deles:** não afasta doença grave."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Olho vermelho: o que aumenta a probabilidade de doença grave",
+       "conceito:Lendo a tabela do olho vermelho"
+      ]
+     },
+     {
+      "titulo": "Medir o olho saltado",
+      "resumo": "Por que os números não batem",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "Mede-se da beira do osso, do lado de fora, até a frente da córnea.",
+       "Os valores normais mudam de uma fonte para outra.",
+       "Use a medida para **acompanhar** a pessoa, sempre com o mesmo aparelho."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Medir a exoftalmia, e por que o número não fecha"
       ]
      },
      {
@@ -53353,6 +55591,740 @@
       "sons": [],
       "blocos": [
        "cena:1",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "topicoId": "cabeca-e-pescoco/exame-de-cabeca-e-pescoco/tireoide-e-pescoco",
+   "revisao": "pendente",
+   "minutos": 9,
+   "caso": {
+    "titulo": "Apareceu um caroço",
+    "texto": "Marta, 42 anos, sentiu um caroço no pescoço ao passar um creme, há dois meses. Não dói. Ela quer saber uma coisa só: “é ruim?”.",
+    "figura": "pescoco-curvo"
+   },
+   "passos": [
+    {
+     "tipo": "toque",
+     "titulo": "Primeiro, os olhos",
+     "texto": "Olhe o pescoço dela **de perfil**. Da garganta até o osso do peito, a linha deveria descer reta. Toque onde ela sai do caminho.",
+     "figura": "pescoco-curvo",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "alvo": {
+      "x0": 0.36,
+      "y0": 0.52,
+      "x1": 0.64,
+      "y1": 0.72
+     },
+     "zonas": [
+      {
+       "x0": 0.5,
+       "y0": 0.08,
+       "x1": 1,
+       "y1": 0.32,
+       "texto": "Este é o queixo, e ele é assim mesmo. Desça pela frente do pescoço."
+      },
+      {
+       "x0": 0.3,
+       "y0": 0.76,
+       "x1": 0.75,
+       "y1": 1,
+       "texto": "Aqui já começa o peito. Suba um pouco."
+      }
+     ],
+     "perto": "Siga a linha da frente do pescoço, de cima para baixo.",
+     "explica": "Ali a linha **faz barriga**. Quando a tireoide cresce, ela empurra a pele para a frente, e o perfil mostra o que de frente passa despercebido.",
+     "depois": [
+      {
+       "forma": "linha",
+       "x1": 0.9,
+       "y1": 0.62,
+       "x2": 0.56,
+       "y2": 0.62,
+       "cor": "alerta",
+       "rotulo": "A linha faz barriga"
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "De quem é esse caroço?",
+     "texto": "Pode ser tireoide, linfonodo, cisto ou vaso. O que você pede agora?",
+     "figura": "pescoco-curvo",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Que ela deite, para você apalpar",
+       "retorno": "A palpação é com ela sentada. E antes da mão ainda há uma prova para os olhos.",
+       "certa": false
+      },
+      {
+       "texto": "Um gole de água",
+       "retorno": "Veja o que ele faz quando ela engole.",
+       "certa": true
+      },
+      {
+       "texto": "Um ultrassom, e espera o laudo",
+       "retorno": "Ele ajuda depois. Antes, dá para saber aqui mesmo de onde o caroço vem.",
+       "certa": false
+      }
+     ],
+     "explica": "Ele **sobe, para um instante e desce** junto com a garganta. O que sobe com o gole é tireoide, ou está preso a ela. O que fica parado é outra coisa.",
+     "barras": [],
+     "depois": {
+      "figura": "pescoco-curvo",
+      "filme": {
+       "quadros": [
+        "gole-fora-1",
+        "gole-fora-2",
+        "gole-fora-3",
+        "gole-fora-3",
+        "gole-fora-3",
+        "gole-fora-3",
+        "gole-fora-2",
+        "gole-fora-1"
+       ],
+       "ms": 130,
+       "vaiEVolta": false,
+       "pausa": 1100
+      },
+      "marcas": [],
+      "ciclos": [],
+      "tracados": []
+     }
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Por que ele sobe?",
+     "texto": "Agora por dentro, no mesmo gole.",
+     "figura": "gole-dentro-0",
+     "filme": {
+      "quadros": [
+       "gole-dentro-1",
+       "gole-dentro-2",
+       "gole-dentro-3",
+       "gole-dentro-3",
+       "gole-dentro-3",
+       "gole-dentro-3",
+       "gole-dentro-2",
+       "gole-dentro-1"
+      ],
+      "ms": 130,
+      "vaiEVolta": false,
+      "pausa": 1100
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "A água que passa empurra o caroço",
+       "retorno": "A água passa por trás da traqueia, sem encostar nele. Veja o que sobe junto.",
+       "certa": false
+      },
+      {
+       "texto": "Os músculos do pescoço apertam a pele",
+       "retorno": "A pele fica no lugar. Quem anda são a laringe e a glândula.",
+       "certa": false
+      },
+      {
+       "texto": "A tireoide está amarrada à laringe",
+       "retorno": "A laringe sobe para engolir, e leva a glândula.",
+       "certa": true
+      }
+     ],
+     "explica": "Ligamentos prendem a tireoide à laringe e à traqueia. Por isso as duas andam **juntas**. O caroço dela anda com a glândula: é um **nódulo da tireoide**.",
+     "barras": []
+    },
+    {
+     "tipo": "toque",
+     "titulo": "Onde seus dedos procuram?",
+     "texto": "Na vida real, o pescoço vem fechado. O **1** é o pomo de Adão, e o **2** é o osso do peito. Toque onde fica o meio da tireoide.",
+     "figura": "pescoco-fechado",
+     "marcas": [
+      {
+       "forma": "letra",
+       "x": 0.5,
+       "y": 0.41,
+       "texto": "1",
+       "cor": "azul",
+       "rotulo": "Pomo de Adão"
+      },
+      {
+       "forma": "letra",
+       "x": 0.5,
+       "y": 0.8,
+       "texto": "2",
+       "cor": "azul",
+       "rotulo": "Osso do peito"
+      }
+     ],
+     "ciclos": [],
+     "tracados": [],
+     "figuraDepois": "pescoco-tireoide",
+     "alvo": {
+      "x0": 0.35,
+      "y0": 0.5,
+      "x1": 0.65,
+      "y1": 0.7
+     },
+     "zonas": [
+      {
+       "x0": 0.25,
+       "y0": 0.2,
+       "x1": 0.75,
+       "y1": 0.49,
+       "texto": "Aí está a laringe. Muita gente procura a tireoide alto demais. Desça."
+      },
+      {
+       "x0": 0.2,
+       "y0": 0.72,
+       "x1": 0.8,
+       "y1": 0.95,
+       "texto": "Aí já é o osso do peito. Suba um pouco."
+      },
+      {
+       "x0": 0.1,
+       "y0": 0.4,
+       "x1": 0.34,
+       "y1": 0.71,
+       "texto": "Dos lados passam os músculos e os vasos. O meio dela fica na linha do meio."
+      },
+      {
+       "x0": 0.66,
+       "y0": 0.4,
+       "x1": 0.9,
+       "y1": 0.71,
+       "texto": "Dos lados passam os músculos e os vasos. O meio dela fica na linha do meio."
+      }
+     ],
+     "perto": "Procure entre os dois números, na linha do meio.",
+     "explica": "Desça do pomo de Adão até um anel duro, a **cricoide**. Logo abaixo dela está o **istmo**, a ponte entre os dois lados da tireoide.",
+     "depois": [
+      {
+       "forma": "linha",
+       "x1": 0.88,
+       "y1": 0.5,
+       "x2": 0.56,
+       "y2": 0.5,
+       "cor": "azul"
+      },
+      {
+       "forma": "linha",
+       "x1": 0.88,
+       "y1": 0.6,
+       "x2": 0.52,
+       "y2": 0.585,
+       "cor": "ok"
+      },
+      {
+       "forma": "letra",
+       "x": 0.92,
+       "y": 0.5,
+       "texto": "C",
+       "cor": "azul",
+       "rotulo": "Cricoide"
+      },
+      {
+       "forma": "letra",
+       "x": 0.92,
+       "y": 0.6,
+       "texto": "I",
+       "cor": "ok",
+       "rotulo": "Istmo"
+      }
+     ]
+    },
+    {
+     "tipo": "ordena",
+     "titulo": "Agora, as mãos",
+     "texto": "A palpação por trás, passo a passo.",
+     "figura": "palpar-tireoide",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "itens": [
+      {
+       "texto": "Avise, e fique de pé atrás dela"
+      },
+      {
+       "texto": "Peça que ela baixe um pouco o queixo",
+       "cedo": "Primeiro o seu lugar. Mãos no pescoço sem aviso assustam."
+      },
+      {
+       "texto": "Ache a cricoide e o istmo",
+       "cedo": "Com o queixo alto, os músculos ficam duros e escondem tudo."
+      },
+      {
+       "texto": "Empurre a traqueia e procure o lobo",
+       "cedo": "Sem achar o istmo, você não sabe onde o lobo começa."
+      },
+      {
+       "texto": "Peça outro gole de água",
+       "cedo": "O gole serve para sentir a glândula passar. Ponha os dedos nela antes."
+      }
+     ],
+     "explica": "Uma mão empurra a traqueia, e a outra procura o lobo desse lado. A tireoide normal quase nunca se acha, e isso é **bom sinal**. A da Marta tem um nódulo de 3 cm."
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Ela trabalha demais?",
+     "texto": "A tireoide da Marta está grande. O que isso diz sobre a função?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Nada, só pelo pescoço não dá para saber",
+       "retorno": "Tamanho e função são perguntas diferentes.",
+       "certa": true
+      },
+      {
+       "texto": "Trabalha demais, porque cresceu",
+       "retorno": "Parece lógico, mas a glândula também cresce quando falta iodo e ela não dá conta.",
+       "certa": false
+      },
+      {
+       "texto": "Trabalha normalmente, porque não dói",
+       "retorno": "Dor fala de inflamação ou sangramento. Ela não mede a função.",
+       "certa": false
+      }
+     ],
+     "explica": "Cerca de **8 em cada 10** pessoas com bócio têm a função normal. A mão mede o **tamanho**. Quem conta a **função** é o resto do corpo.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Quem tem o pulso a 120?",
+     "texto": "Duas pessoas com bócio do mesmo tamanho. Olhe o rosto.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "A do rosto inchado",
+       "retorno": "Aqui a glândula faz **de menos**. Pulso lento, pele fria e seca, voz lenta e rouca.",
+       "certa": false,
+       "figura": "rosto-mixedema"
+      },
+      {
+       "texto": "A do olhar assustado",
+       "retorno": "Aqui a glândula faz **demais**.",
+       "certa": true,
+       "figura": "rosto-basedow"
+      }
+     ],
+     "explica": "**Demais:** pulso rápido, tremor fino, pele quente e úmida, branco acima da íris. Marta não tem nada disso: pulso 76, mãos firmes, pele normal. Falta só o exame de sangue para confirmar.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "E se subir com a língua?",
+     "texto": "Menino de 7 anos, com um caroço redondo no meio do pescoço. Ele sobe com o gole, e sobe **também quando o menino põe a língua para fora**. O que é?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Um linfonodo inflamado",
+       "retorno": "Linfonodo não é preso à língua nem à laringe. Ele fica parado nas duas provas.",
+       "certa": false
+      },
+      {
+       "texto": "Um cisto do caminho da tireoide",
+       "retorno": "É o **cisto tireoglosso**.",
+       "certa": true
+      },
+      {
+       "texto": "Um nódulo, como o da Marta",
+       "retorno": "O nódulo da tireoide sobe com o gole. Com a língua para fora, ele fica no lugar.",
+       "certa": false
+      }
+     ],
+     "explica": "Antes do nascimento, a tireoide desce da língua até o pescoço. O cisto é um resto desse caminho. Às vezes, ali está **toda a tireoide** da criança: ninguém retira sem conferir antes.",
+     "barras": []
+    },
+    {
+     "tipo": "examina",
+     "titulo": "Qual caroço preocupa mais?",
+     "texto": "Três pessoas, um caroço em cada uma. O desenho junta os três. Sinta todos: qual você investiga primeiro?",
+     "figura": "pescoco-fechado",
+     "gesto": "sentir",
+     "pontos": [
+      {
+       "nome": "Embaixo da mandíbula",
+       "x": 0.34,
+       "y": 0.16,
+       "resposta": "Mole e solto. Dói, e a garganta dói junto, desde ontem.",
+       "certa": false,
+       "retorno": "Dor e infecção por perto apontam inflamação. Ele deve sumir em poucas semanas."
+      },
+      {
+       "nome": "Do lado do pescoço",
+       "x": 0.66,
+       "y": 0.38,
+       "resposta": "Mole, escorrega sob a pele. Está igual há dez anos.",
+       "certa": false,
+       "retorno": "Mole, solto e parado há anos. Combina com um lipoma, que é gordura."
+      },
+      {
+       "nome": "Acima da clavícula",
+       "x": 0.69,
+       "y": 0.68,
+       "resposta": "Duro, e não sai do lugar. Não dói. Há um mês era menor.",
+       "certa": true
+      }
+     ],
+     "minimo": 3,
+     "botao": "É este",
+     "perto": "Este pode esperar. Compare os três.",
+     "explica": "Aqui o silêncio pesa mais que a dor: **indolor, preso e crescendo**. Caroço **acima da clavícula** é suspeito sempre, porque pode vir do tórax, da mama ou do abdome. E qualquer um que passe de **4 semanas** merece uma resposta.",
+     "depois": [
+      {
+       "forma": "letra",
+       "x": 0.69,
+       "y": 0.68,
+       "texto": "!",
+       "cor": "alerta",
+       "rotulo": "Sempre suspeito"
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "“É de tanto gritar”",
+     "texto": "Feirante de 60 anos, **rouco há dois meses**. Ele diz que é do trabalho e pede um remédio para a voz. O que você examina?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "O pescoço, à procura da tireoide",
+       "retorno": "O nervo da voz passa colado nela.",
+       "certa": true
+      },
+      {
+       "texto": "Só a garganta, e receita repouso da voz",
+       "retorno": "Rouquidão do grito melhora em dias. Esta já dura dois meses.",
+       "certa": false
+      },
+      {
+       "texto": "Os pulmões, porque a voz sai com o ar",
+       "retorno": "O ar empurra, mas quem faz a voz são as cordas vocais. Siga o nervo que manda nelas.",
+       "certa": false
+      }
+     ],
+     "explica": "Um tumor da tireoide pode apertar esse nervo, e uma corda vocal **para**. Nódulo com rouquidão, com linfonodo ou preso ao que está em volta: pense em câncer. E alguém precisa **olhar as cordas vocais** dele.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "“É ruim?”",
+     "texto": "Marta espera a resposta. O nódulo dela se move, e a voz está normal. O que responde à pergunta?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "A dureza do nódulo nos seus dedos",
+       "retorno": "Parece um bom guia, mas os estudos não confirmam. Dureza sozinha não separa um do outro.",
+       "certa": false
+      },
+      {
+       "texto": "Retirar o nódulo e mandar analisar",
+       "retorno": "Quase todos são benignos. Você operaria muita gente sem precisar. Há um caminho menor.",
+       "certa": false
+      },
+      {
+       "texto": "A punção com agulha fina",
+       "retorno": "É ela que responde, e não a sua mão.",
+       "certa": true
+      }
+     ],
+     "explica": "Antes dela vêm o **TSH e o ultrassom**: eles dizem se este nódulo precisa da agulha. Mais de **95 em cada 100** são benignos. Mas **menos de 1 em cada 3** cânceres mostra algum sinal ao exame. Mão tranquila não libera ninguém.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "A rolha no gargalo",
+     "texto": "Homem de 66 anos, bócio antigo, com falta de ar ao se deitar. Você pede que ele **erga os braços** até encostar na cabeça, por 1 a 2 minutos. O que você teme ver?",
+     "figura": "bracos-abaixados",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "As mãos pálidas e sem pulso",
+       "retorno": "Isso seria falta de sangue nos braços. O aperto do bócio pega as veias do pescoço.",
+       "certa": false
+      },
+      {
+       "texto": "O rosto roxo e as veias saltadas",
+       "retorno": "O sangue do rosto não consegue descer.",
+       "certa": true
+      },
+      {
+       "texto": "O bócio inteiro à mostra",
+       "retorno": "O que desceu para o tórax continua lá. Com os braços para cima, ele só aperta mais.",
+       "certa": false
+      }
+     ],
+     "explica": "O bócio que desce para o tórax é a **rolha**, e a entrada do tórax é o **gargalo**. Braços para cima apertam os dois. É o **sinal de Pemberton**. Pergunte também de tosse e de comida que entala.",
+     "barras": [],
+     "depois": {
+      "figura": "bracos-erguidos",
+      "marcas": [],
+      "ciclos": [],
+      "tracados": []
+     }
+    },
+    {
+     "tipo": "fim",
+     "titulo": "Um copo de água e dez dedos",
+     "desfecho": "O exame de sangue da Marta veio normal, e a punção mostrou um nódulo benigno. Ela vai acompanhar com ultrassom. Saiu da consulta sabendo o que é o caroço.",
+     "linhas": [
+      "**Sobe com o gole?** É tireoide, ou está preso a ela.",
+      "**A mão mede o tamanho.** A função está no pulso, na pele e nos olhos.",
+      "**Indolor, preso ou crescendo:** agulha fina, e sem demora."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Veja antes de pegar:** de perfil, e durante um gole de água.",
+     "**O istmo** fica logo abaixo da cricoide, abaixo do pomo de Adão.",
+     "**Caroço há mais de 4 semanas**, ou com sinal de alerta: punção com agulha fina."
+    ],
+    "imagem": "tireoide-e-pescoco-1",
+    "gavetas": [
+     {
+      "titulo": "Como examinar a tireoide",
+      "resumo": "Olhar, dar água, apalpar",
+      "nivel": "essencial",
+      "passos": [
+       "Sentada, com o pescoço à mostra. Um copo de água ao lado.",
+       "Olhe de frente e de perfil, com o queixo um pouco alto.",
+       "Peça um gole e veja o que sobe.",
+       "Avise antes de tocar. Fique atrás ou na frente, como for melhor para você.",
+       "Peça que baixe um pouco o queixo.",
+       "Ache o pomo de Adão, depois a cricoide, e logo abaixo o istmo.",
+       "Empurre a traqueia para um lado e procure o lobo do outro. Repita.",
+       "Peça outro gole com os dedos no lugar.",
+       "Se estiver grande, ponha o estetoscópio em cima e procure um sopro."
+      ],
+      "pontos": [],
+      "imagem": "fig-15-2",
+      "sons": [],
+      "blocos": [
+       "manobra:Inspeção e palpação da tireoide",
+       "checklist:Pescoço e tireoide em 10 passos",
+       "conceito:A palpação: duas abordagens, e uma divergência de dedos",
+       "ilustracao:fig-15-2"
+      ]
+     },
+     {
+      "titulo": "O pescoço inteiro",
+      "resumo": "Pele, forma, posição e movimento",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Compare os dois lados e veja se a cabeça se mexe bem.",
+       "**Traqueia fora do meio:** massa, ar ou líquido que empurra, ou pulmão que puxa.",
+       "Veias, linfonodos e nuca dura têm assunto próprio."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Um pescoço, muitos donos",
+       "conceito:Pele, forma, posição e mobilidade"
+      ]
+     },
+     {
+      "titulo": "Onde fica a tireoide",
+      "resumo": "Quatro marcos na linha do meio",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**De cima para baixo:** hioide, pomo de Adão, cricoide, anéis da traqueia.",
+       "O istmo fica logo abaixo da cricoide, uns 4 cm abaixo do pomo de Adão.",
+       "**Alta demais, em gente magra:** parece bócio, e não é.",
+       "**Baixa, no idoso:** esconde-se atrás da clavícula."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Os reparos da linha média",
+       "ilustracao:tireoide-e-pescoco-1",
+       "conceito:Onde ela está, e por que às vezes não se acha"
+      ]
+     },
+     {
+      "titulo": "O gole de água",
+      "resumo": "Sobe, para e desce",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "A tireoide sobe de 1,5 a 3,5 cm, para um instante e volta.",
+       "**Provavelmente não é tireoide:** o que fica parado, o que não faz a pausa e o que volta antes."
+      ],
+      "sons": [],
+      "blocos": [
+       "perola:1",
+       "conceito:A inspeção, e o gole de água",
+       "pense:1"
+      ]
+     },
+     {
+      "titulo": "Bócio",
+      "resumo": "Como descrever o que você achou",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Anote:** tamanho, superfície, consistência, se se move, se dói, se está quente, se treme ou sopra.",
+       "**Achou um nódulo?** TSH e ultrassom. Eles dizem se precisa de agulha.",
+       "**Dói:** inflamação, infecção ou sangramento.",
+       "**Grande, com a função de menos:** falta de iodo.",
+       "**Grande, com a função demais:** doença de Graves.",
+       "**Cerca de 8 em 10:** função normal."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O que descrever, e o que a palpação normal encontra",
+       "conceito:O vocabulário do bócio",
+       "sinal:Bócio"
+      ]
+     },
+     {
+      "titulo": "Função: demais ou de menos?",
+      "resumo": "A resposta está no resto do corpo",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Demais:** pulso rápido, tremor, pele quente e úmida, emagrece, não suporta calor.",
+       "**De menos:** pulso lento, pele fria e seca, voz lenta e rouca, ganha peso, não suporta frio."
+      ],
+      "sons": [],
+      "blocos": [
+       "entendimento:A palpação não diz se a glândula está funcionando"
+      ]
+     },
+     {
+      "titulo": "Caroço no pescoço",
+      "resumo": "Três perguntas e uma lista de alerta",
+      "nivel": "essencial",
+      "passos": [
+       "Está no meio ou de lado?",
+       "Sobe quando a pessoa engole?",
+       "Sobe quando ela põe a língua para fora?",
+       "**Alerta:** não dói, está preso, cresce, a voz ficou rouca, a comida entala, a pessoa emagrece ou passou dos 40.",
+       "**Sempre suspeito:** acima da clavícula.",
+       "**Passou de 4 semanas:** punção com agulha fina, e não retirada."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:O que mais existe no pescoço, e como não confundir",
+       "perola:2",
+       "perola:3"
+      ]
+     },
+     {
+      "titulo": "Sinal de Pemberton",
+      "resumo": "Braços para cima, rosto roxo",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Braços erguidos, encostados na cabeça, por 1 a 2 minutos.",
+       "**Positivo:** o rosto fica cheio ou roxo, e as veias do pescoço saltam.",
+       "Aponta um bócio que desceu para o tórax e aperta as veias."
+      ],
+      "imagem": "fig-15-4",
+      "sons": [],
+      "blocos": [
+       "conceito:O bócio que desce para o tórax e o sinal de Pemberton",
+       "sinal:Sinal de Pemberton",
+       "ilustracao:fig-15-4"
+      ]
+     },
+     {
+      "titulo": "Erros comuns",
+      "resumo": "Seis enganos no pescoço",
+      "nivel": "essencial",
+      "passos": [
+       "Chamar de bócio o que só se sente com o pescoço esticado.",
+       "Dizer que é normal porque não achou.",
+       "Confundir pescoço largo com bócio.",
+       "Apalpar sem pedir o gole.",
+       "Ler a função pelo tamanho.",
+       "Achar que todo sopro na tireoide é doença de Graves."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Seis erros no exame do pescoço e da tireoide",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "O quanto cada achado pesa no bócio",
+      "resumo": "Ver e sentir, com o pescoço em posição normal",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Vê e sente, com o pescoço normal:** o bócio é quase certo.",
+       "**Só aparece com o pescoço esticado:** não decide nada."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Detecção de bócio pelo exame físico",
+       "conceito:Lendo a tabela do bócio, e o que a palpação confunde"
+      ]
+     },
+     {
+      "titulo": "O que pesa a favor de câncer",
+      "resumo": "Três achados, e a falta deles não libera",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Pesam muito:** linfonodo no pescoço, corda vocal parada e nódulo preso.",
+       "**Pesa pouco:** ter 4 cm ou mais.",
+       "**Menos de 1 em cada 3** cânceres mostra algum destes sinais."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Achados que predizem carcinoma",
+       "conceito:Lendo a tabela do carcinoma"
+      ]
+     },
+     {
+      "titulo": "Os sinais do corpo, com números",
+      "resumo": "O que mais pesa em cada lado",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Função demais:** branco acima da íris é o que mais pesa. Depois vem o tremor fino.",
+       "**Função de menos:** voz lenta e rouca, pele fria e seca, pulso lento. Nenhum afasta a doença quando falta."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Os achados corporais do hipo e do hipertireoidismo, com números"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "conceito:Onde este tópico encontra os outros",
        "resumo:1"
       ]
      }

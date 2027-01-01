@@ -33,6 +33,8 @@ export const FONTES_DE_SOM = {
   'korotkoff-abafado': require('../../assets/sons/korotkoff-abafado.wav'),
   'ruidos-normais': require('../../assets/sons/ruidos-normais.wav'),
   'ruidos-metalicos': require('../../assets/sons/ruidos-metalicos.wav'),
+  'diapasao-forte': require('../../assets/sons/diapasao-forte.wav'),
+  'diapasao-fraco': require('../../assets/sons/diapasao-fraco.wav'),
 } as const;
 
 export type ChaveDeSom = keyof typeof FONTES_DE_SOM;
@@ -88,6 +90,8 @@ export const ORIGEM_DE_SOM: Record<ChaveDeSom, 'sintetizado' | 'gravacao'> = {
   'korotkoff-abafado': 'sintetizado',
   'ruidos-normais': 'sintetizado',
   'ruidos-metalicos': 'sintetizado',
+  'diapasao-forte': 'sintetizado',
+  'diapasao-fraco': 'sintetizado',
 };
 
 /** O aviso de origem que acompanha todo som na tela. */

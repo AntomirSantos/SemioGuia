@@ -11,7 +11,7 @@ from PIL import Image, ImageDraw
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(AQUI)
 sys.path.insert(0, AQUI)
-from movimento import MOVIMENTOS  # noqa: E402
+from movimento import MOVIMENTOS, avermelhar, escurecer, espelhar_metade, fechar_janela, mudar_pupilas, placa  # noqa: E402
 spec = importlib.util.spec_from_file_location('para_o_app', AQUI + '/para-o-app.py')
 app = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(app)
@@ -193,6 +193,53 @@ FIGURAS = {
     'moca-deitada': ('fig-27-4', 0, 'Mulher deitada na maca, parada, de olhos fechados e testa franzida'),
     'heredograma': ('heredograma', None, 'Heredograma de três gerações. Lado do pai: avô com morte súbita aos 49 anos, avó saudável aos 88, pai com infarto aos 52. Lado da mãe: avô morto em acidente aos 60, avó com AVC aos 84, mãe com pressão alta aos 74. O paciente tem 46 anos, uma irmã saudável e um irmão com colesterol alto'),
     'heredograma-coracao': ('heredograma-coracao', None, 'O mesmo heredograma, com o avô paterno e o pai pintados de vermelho: morreram do coração aos 49 e aos 52 anos'),
+    # Cabeça e pescoço
+    'senhor-perfil': ('senhor-perfil', None, 'Cabeça de um homem de cabelo grisalho, de perfil, virada para a esquerda'),
+    'rosto-periferico': ('rosto-periferico', None, 'Homem tenta fechar os olhos com força: de um lado do rosto a testa está lisa, o olho não fecha e a boca não se mexe'),
+    'rosto-central': ('rosto-central', None, 'Homem tenta fechar os olhos com força: a testa enruga e os olhos fecham dos dois lados, e só a boca puxa para um lado'),
+    'seios-da-face': ('cranio-e-face-1', 0, 'Rosto de mulher, de frente, com dois espaços desenhados acima das sobrancelhas e dois nas maçãs do rosto'),
+    'atm-dedos-fechada': ('fig-12-2', 0, 'Homem de perfil, de boca fechada, com os dedos do examinador logo à frente da orelha'),
+    'atm-dedos-aberta': ('fig-12-2', 2, 'O mesmo homem de boca bem aberta, com os dedos no mesmo lugar'),
+    'atm-fechada': ('fig-12-2', 1, 'A articulação da mandíbula em corte, de boca fechada: a cabeça da mandíbula está encaixada no osso'),
+    'atm-meio-1': ('atm-meio-1', None, 'A boca começa a abrir: a cabeça da mandíbula desce e vai para a frente'),
+    'atm-meio-2': ('atm-meio-2', None, 'A boca abre mais: a cabeça da mandíbula já está embaixo da saliência do osso'),
+    'atm-aberta': ('fig-12-2', 3, 'De boca aberta, a cabeça da mandíbula deslizou para a frente, com o disco junto'),
+    'moleira-normal': ('fig-54-2', 0, 'Bebê com a moleira plana, os olhos cheios e a boca úmida'),
+    'moleira-funda': ('fig-54-2', 1, 'O mesmo bebê com a moleira funda, os olhos encovados e a boca seca'),
+    'olhos-horner': ('fig-44-4', 0, 'Par de olhos: à direita da imagem, a pálpebra de cima está mais baixa, e a pupila é menor'),
+    'olhos-horner-luz': ('fig-44-4', 0, 'Os mesmos olhos em sala clara: as duas pupilas estão pequenas, quase do mesmo tamanho'),
+    'olhos-horner-escuro': ('fig-44-4', 0, 'Os mesmos olhos em sala escura: uma pupila abriu muito, e a do olho de pálpebra caída continua pequena'),
+    'olhos-midriase-luz': ('fig-13-1', 0, 'Par de olhos em sala clara: uma pupila pequena, e a outra bem grande'),
+    'olhos-midriase-escuro': ('fig-13-1', 0, 'Os mesmos olhos em sala escura: as duas pupilas grandes, quase do mesmo tamanho'),
+    'olhos-terceiro': ('fig-44-4', 1, 'Par de olhos: um deles está com a pálpebra de cima totalmente fechada'),
+    'olhos-terceiro-erguida': ('fig-44-4', 2, 'Um dedo ergue a pálpebra caída: por baixo, o olho está virado para fora e para baixo, com a pupila grande'),
+    'olhos-duas-caidas': ('fig-44-4', 0, 'Par de olhos com as duas pálpebras de cima mais baixas, e as pupilas iguais'),
+    'olhos-lanterna-vermelho': ('olhos-1', 1, 'A lanterna ilumina o olho bom, e o outro está vermelho em volta da íris'),
+    'olho-retracao': ('fig-13-1', 1, 'De perto: um olho que olha para a frente, com uma faixa branca entre a íris e a pálpebra de cima'),
+    'olho-graefe': ('fig-13-1', 2, 'De perto: o mesmo olho olhando para baixo, e a faixa branca acima da íris ficou mais larga'),
+    'olhos-pouco-diferentes': ('fig-13-1', 0, 'Par de olhos abertos, com uma pupila só um pouco maior que a outra'),
+    'olhos-escuro': ('olhos-1', 0, 'Par de olhos em sala escura, com as duas pupilas grandes'),
+    'olhos-lanterna': ('olhos-1', 1, 'Uma lanterna ilumina um olho só, e as duas pupilas estão pequenas'),
+    'olho-vermelho-longe': ('fig-13-4', 0, 'Olho vermelho: os vasos são mais fortes nos cantos, longe da íris'),
+    'olho-vermelho-anel': ('fig-13-4', 1, 'Olho vermelho: o vermelho forma um anel em volta da íris'),
+    'palpebra-inchada': ('fig-13-5', 0, 'Rosto de um homem com as duas pálpebras de um olho só inchadas e vermelhas'),
+    'eversao-3': ('fig-13-6', 2, 'A pálpebra virada mostra o lado de dentro, com um cisco grudado'),
+    'orelha': ('boca-nariz-e-ouvidos-1', 0, 'Orelha vista de lado, com o osso de trás dela desenhado por transparência'),
+    'ouvido-por-dentro': ('fig-14-1', 0, 'O ouvido em corte: o canal, o tímpano, os ossinhos e o caracol'),
+    'diapasao-osso': ('fig-14-2', 0, 'O cabo do diapasão apoiado no osso atrás da orelha'),
+    'diapasao-ar': ('fig-14-2', 1, 'As pontas do diapasão no ar, em frente à orelha'),
+    'garganta-placa': ('fig-14-3', 1, 'Boca aberta com a garganta vermelha: uma placa acinzentada cobre as amígdalas, passa pelos arcos e chega à úvula'),
+    'garganta-pus': ('fig-14-3', 1, 'Boca aberta com a garganta vermelha e as amígdalas grandes, com placas amareladas'),
+    'lingua-gaze': ('fig-14-4', 0, 'Língua puxada para o lado com gaze, mostrando a borda'),
+    'pescoco-fechado': ('tireoide-e-pescoco-1', 0, 'Pescoço de frente, só com a pele: o pomo de Adão em cima e a fúrcula embaixo'),
+    'pescoco-tireoide': ('tireoide-e-pescoco-1', 0, 'Pescoço de frente, com a laringe, a traqueia e a tireoide à mostra'),
+    'pescoco-curvo': ('tireoide-e-pescoco-1', 2, 'Pescoço de perfil: a linha da laringe até o osso do peito faz uma curva para a frente'),
+    **{f'gole-fora-{k}': ('tireoide-e-pescoco-1', 2, 'De perfil: o volume do pescoço sobe durante o gole') for k in (1, 2, 3)},
+    'gole-dentro-0': ('tireoide-e-pescoco-1', 0, 'Pescoço de frente, com um nódulo em um dos lados da tireoide'),
+    **{f'gole-dentro-{k}': ('tireoide-e-pescoco-1', 0, 'Durante o gole, a tireoide e o nódulo sobem junto com a laringe') for k in (1, 2, 3)},
+    'palpar-tireoide': ('fig-15-2', 0, 'O médico, de pé atrás da paciente sentada, apoia os dedos das duas mãos no pescoço dela'),
+    'bracos-abaixados': ('fig-15-4', 0, 'Homem com os braços para baixo e o rosto de cor normal'),
+    'bracos-erguidos': ('fig-15-4', 1, 'O mesmo homem com os braços erguidos ao lado da cabeça: o rosto arroxeado e as veias do pescoço e do peito cheias'),
 }
 JS = r"""
 const { chromium } = require('playwright'); const fs = require('fs');
@@ -245,6 +292,23 @@ AJUSTES = {
     'barriga-batraquio': {'corte': (0, 0.16, 1, 0.64)},
     'barriga-avental': {'corte': (0, 0.2, 1, 0.66)},
     'mao-na-fossa': {'corte': (0, 0, 1, 0.98)},
+    # Pupilas: x, y, raio da íris, raio de agora, raio novo e, no olho caído, a borda da pálpebra (px do quadro).
+    'olhos-horner': {'espelho': True},
+    'olhos-horner-luz': {'espelho': True, 'pupilas': [(280, 303, 66, 10.5, 13, 284), (960, 304, 66, 23, 17)]},
+    'olhos-horner-escuro': {'espelho': True, 'pupilas': [(280, 303, 66, 10.5, 17, 284), (960, 304, 66, 23, 34)], 'noite': True},
+    'olhos-midriase-luz': {'pupilas': [(280, 250, 66, 23.4, 15), (960, 251, 66, 23.1, 34)]},
+    'olhos-pouco-diferentes': {'pupilas': [(280, 250, 66, 23.4, 20), (960, 251, 66, 23.1, 26)]},
+    'olhos-midriase-escuro': {'pupilas': [(280, 250, 66, 23.4, 33), (960, 251, 66, 23.1, 37)], 'noite': True},
+    'garganta-placa': {'difteria': True},
+    'pescoco-fechado': {'fechado': True},
+    'olhos-duas-caidas': {'iguais': True, 'pupilas': [(280, 303, 66, 10.5, 21, 284), (959, 303, 66, 10.5, 21, 284)]},
+    'olhos-lanterna-vermelho': {'vermelho': (1003, 150, 58)},
+    'olho-retracao': {'corte': (0.03, 0.08, 0.455, 1)},
+    'olho-graefe': {'corte': (0.03, 0.08, 0.455, 1)},
+    'olhos-terceiro': {'espelho': True},
+    'olhos-terceiro-erguida': {'espelho': True},
+    **{f'gole-fora-{k}': {'mexe': ('engole-fora', t)} for k, t in ((1, 0.4), (2, 0.8), (3, 1))},
+    **{f'gole-dentro-{k}': {'mexe': ('engole-dentro', t)} for k, t in ((0, 0), (1, 0.4), (2, 0.8), (3, 1))},
 }
 
 
@@ -290,7 +354,7 @@ def agrisalhar(im, caixas):
     return Image.fromarray(a.round().clip(0, 255).astype('uint8'))
 
 
-def quadro(figura, i, corte=None, espelho=False, verde=None, grisalho=None, mexe=None, folga=0, largura=860):
+def quadro(figura, i, corte=None, espelho=False, verde=None, grisalho=None, mexe=None, iguais=False, pupilas=None, vermelho=None, difteria=False, fechado=False, noite=False, folga=0, largura=860):
     s = '' if i is None else open(f'{AQUI}/figuras/{figura}.svg', encoding='utf-8').read()
     abrir = lambda k: Image.open(io.BytesIO(base64.b64decode(re.findall(r'xlink:href="data:image/\w+;base64,([^"]+)"', s)[k]))).convert('RGB')
     if isinstance(i, tuple):
@@ -311,6 +375,18 @@ def quadro(figura, i, corte=None, espelho=False, verde=None, grisalho=None, mexe
         # Depois do quanto podem vir outros quadros da mesma figura.
         nome, quanto, *outros = mexe
         im = MOVIMENTOS[nome](im, quanto, *(abrir(k) for k in outros))
+    if iguais:
+        im = espelhar_metade(im)
+    if pupilas:
+        im = mudar_pupilas(im, pupilas)
+    if vermelho:
+        im = avermelhar(im, *vermelho)
+    if difteria:
+        im = placa(im)
+    if fechado:
+        im = fechar_janela(im)
+    if noite:
+        im = escurecer(im)
     if folga:
         # Papel a mais em cima, para o que se mexe não encostar na borda.
         alto = Image.new('RGB', (im.width, im.height + folga))
@@ -337,18 +413,20 @@ if __name__ == '__main__':
     os.makedirs(sai, exist_ok=True)
     nunito = next(f for f in os.listdir(AQUI + '/fontes') if re.match(r'Nunito_800\w*\.ttf', f) and 'Italic' not in f)
     with tempfile.TemporaryDirectory() as t:
-        itens = [[n, *quadro(f, i, **AJUSTES.get(n, {}))] for n, (f, i, _) in FIGURAS.items()]
-        for x in itens:
-            x.append(marca_de(x[0], x[1], x[2]))
         # Com nomes na linha de comando, só essas imagens são refeitas (o índice sai sempre inteiro).
-        refazer = [x for x in itens if not sys.argv[1:] or x[0] in sys.argv[1:]]
+        quais = [n for n in FIGURAS if not sys.argv[1:] or n in sys.argv[1:] or not os.path.exists(f'{sai}/{n}.webp')]
+        refazer = [[n, *quadro(*FIGURAS[n][:2], **AJUSTES.get(n, {}))] for n in quais]
+        for x in refazer:
+            x.append(marca_de(x[0], x[1], x[2]))
+        medidas = {n: Image.open(f'{sai}/{n}.webp').size for n in FIGURAS if n not in quais} | {x[0]: x[1:3] for x in refazer}
         json.dump({'itens': refazer, 'sai': t, 'fonte': base64.b64encode(open(f'{AQUI}/fontes/{nunito}', 'rb').read()).decode()}, open(t + '/a.json', 'w'))
         open(t + '/a.js', 'w').write(JS)
         subprocess.run(['node', t + '/a.js', t + '/a.json'], check=True)
         with open(os.path.join(RAIZ, 'src/content/figurasDeAula.ts'), 'w', encoding='utf-8') as g:
             g.write('// Gerado por livro/figuras-de-aula.py: não edite à mão.\n// Quadros do livro sem nomes, para as aulas em passos, com a proporção largura/altura.\n')
             g.write('export const FIGURAS_DE_AULA: Record<string, { fonte: number; razao: number; descricao: string }> = {\n')
-            for n, w, h, *_ in itens:
+            for n in FIGURAS:
+                w, h = medidas[n]
                 if os.path.exists(f'{t}/{n}.png'):
                     Image.open(f'{t}/{n}.png').convert('RGB').save(f'{sai}/{n}.webp', 'WEBP', quality=80, method=5)
                 g.write(f"  '{n}': {{ fonte: require('../../assets/aulas/{n}.webp'), razao: {w / h:.4f}, descricao: '{FIGURAS[n][2]}' }},\n")
