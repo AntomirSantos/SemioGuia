@@ -41832,6 +41832,670 @@
    }
   },
   {
+   "topicoId": "sistema-nervoso/exame-neurologico/consciencia-e-estado-mental",
+   "revisao": "pendente",
+   "minutos": 12,
+   "caso": {
+    "titulo": "“Ele só está com sono”",
+    "texto": "Caio, 26 anos, caiu da bicicleta no fim da tarde. Desmaiou, acordou e veio andando ao pronto-socorro. Ficou em observação. São 21 h, e a mãe acha que ele dorme pesado demais.",
+    "figura": "acordar-olhar"
+   },
+   "passos": [
+    {
+     "tipo": "pergunta",
+     "titulo": "Ele piorou?",
+     "texto": "Às 20 h, um colega anotou **sonolento**. Às 21 h, outro anotou **torporoso**.",
+     "figura": "acordar-olhar",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Sim, torporoso é pior do que sonolento",
+       "retorno": "No livro, é. Mas cada pessoa usa essas palavras de um jeito, e os dois podem ter visto a mesma coisa.",
+       "certa": false
+      },
+      {
+       "texto": "Não, são dois nomes para o mesmo sono",
+       "retorno": "Pode ser, e pode não ser. Se ele piorou, a dúvida atrasa o socorro.",
+       "certa": false
+      },
+      {
+       "texto": "Não dá para saber",
+       "retorno": "Os dois escreveram o que acharam, e não o que viram.",
+       "certa": true
+      }
+     ],
+     "explica": "Escreva o que ele **faz**, e o que **você** precisou fazer para conseguir. É o que a escala de **Glasgow** organiza. Hoje você monta uma, com o Caio.",
+     "barras": []
+    },
+    {
+     "tipo": "ordena",
+     "titulo": "Como se acorda alguém?",
+     "texto": "Ponha em ordem, do mais leve ao mais forte.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "itens": [
+      {
+       "texto": "Olhar, sem falar nada"
+      },
+      {
+       "texto": "Falar em tom normal",
+       "cedo": "Antes de falar, olhe. Ele pode já estar de olhos abertos, ou mexer um lado só."
+      },
+      {
+       "texto": "Chamar alto, pelo nome",
+       "cedo": "Fale em tom normal primeiro. Se ele acordar com isso, você já tem a resposta."
+      },
+      {
+       "texto": "Tocar e sacudir o ombro",
+       "cedo": "Ainda falta a voz alta. O toque vem depois dela."
+      },
+      {
+       "texto": "Apertar a unha com uma caneta",
+       "cedo": "A dor é o último degrau. Ainda há um mais leve antes dela."
+      }
+     ],
+     "explica": "Pare no primeiro que funcionar. **É ele que vai para o papel**: “abre os olhos quando chamo alto”. Assim, o próximo colega repete igual."
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Onde você aperta?",
+     "texto": "Em outro paciente, nem a voz nem o ombro funcionaram. Chegou a vez da dor.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "No osso, acima do olho",
+       "retorno": "Dói, mas pode fazer a pessoa **fechar** os olhos. E você quer justamente ver se eles abrem.",
+       "certa": false
+      },
+      {
+       "texto": "Na unha, com uma caneta",
+       "retorno": "Ela dói sem ferir, e dá para repetir igual nas duas mãos.",
+       "certa": true
+      },
+      {
+       "texto": "Na sola do pé, com um risco",
+       "retorno": "O pé pode fugir por um reflexo da medula, sem o cérebro saber.",
+       "certa": false
+      }
+     ],
+     "explica": "Aumente a pressão aos poucos, e solte assim que houver resposta. Depois, repita na **outra mão**. Um lado pode responder, e o outro não.",
+     "barras": [],
+     "depois": {
+      "figura": "acordar-apertar",
+      "marcas": [],
+      "ciclos": [],
+      "tracados": []
+     }
+    },
+    {
+     "tipo": "compara",
+     "titulo": "O que a mão faz com a dor",
+     "texto": "Agora aperte o **músculo do ombro**, perto do pescoço. Quanto mais certeiro o movimento, mais cérebro está no comando.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Acha a dor",
+       "texto": "Nota **5**. A outra mão **vai até lá** e tenta tirar a sua. Ele sabe onde dói.",
+       "figura": "dor-repouso",
+       "filme": {
+        "quadros": [
+         "dor-localiza",
+         "dor-localiza"
+        ],
+        "ms": 900,
+        "vaiEVolta": false
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Foge",
+       "texto": "Nota **4**. O braço só **se afasta**. Ele sente, mas não acha o lugar.",
+       "figura": "dor-repouso",
+       "filme": {
+        "quadros": [
+         "dor-retira",
+         "dor-retira"
+        ],
+        "ms": 900,
+        "vaiEVolta": false
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Fecha",
+       "texto": "Nota **3**. Os dois braços **se dobram** sobre o peito. É a **decorticação**.",
+       "figura": "dor-repouso",
+       "filme": {
+        "quadros": [
+         "dor-flexao",
+         "dor-flexao"
+        ],
+        "ms": 900,
+        "vaiEVolta": false
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Estica",
+       "texto": "Nota **2**. Os braços **se esticam** e giram para dentro. É a **descerebração**.",
+       "figura": "dor-repouso",
+       "filme": {
+        "quadros": [
+         "dor-extensao",
+         "dor-extensao"
+        ],
+        "ms": 900,
+        "vaiEVolta": false
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Três perguntas, três notas",
+     "texto": "O movimento tem mais duas notas: **6**, quando obedece ao seu pedido, e **1**, quando nada se mexe.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Olhos",
+       "texto": "**4** já estavam abertos. **3** abrem com a voz. **2** abrem com a dor. **1** não abrem.",
+       "figura": "acordar-falar",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Fala",
+       "texto": "**5** sabe quem é, onde está e que dia é. **4** conversa, mas confuso. **3** solta palavras. **2** só geme. **1** nada.",
+       "figura": "acordar-falar",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Movimento",
+       "texto": "**6** obedece. **5** acha a dor. **4** foge dela. **3** fecha os braços. **2** estica. **1** nada.",
+       "figura": "acordar-apertar",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Dê as três notas ao Caio",
+     "texto": "Você chama alto, e ele abre os olhos. Pergunta onde está, e ele diz “bola... casa...”. Você aperta o ombro, e a mão vem tirar a sua.",
+     "figura": "acordar-falar",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Olhos 4, fala 3, movimento 5",
+       "retorno": "O 4 é de quem já está com os olhos abertos quando você chega. Ele precisou da sua voz.",
+       "certa": false
+      },
+      {
+       "texto": "Olhos 3, fala 4, movimento 5",
+       "retorno": "O 4 é de quem monta frases, mesmo errando o dia ou o lugar. Ele só soltou palavras.",
+       "certa": false
+      },
+      {
+       "texto": "Olhos 3, fala 3, movimento 5",
+       "retorno": "Voz, palavras soltas e a mão que acha a dor.",
+       "certa": true
+      }
+     ],
+     "explica": "Escreva as **três notas**, e só depois a soma: O3 V3 M5, total **11**, às 21 h. Duas pessoas com o mesmo total podem estar muito diferentes.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Uma mão vem, a outra não",
+     "texto": "Você aperta o ombro direito, e a mão **esquerda** vem tirar a sua. Aperta o esquerdo, e a mão direita **nem se mexe**. Que nota vai para o movimento?",
+     "figura": "dor-localiza",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "5, a do melhor lado",
+       "retorno": "A escala pergunta quanto o cérebro ainda consegue.",
+       "certa": true
+      },
+      {
+       "texto": "1, a do pior lado",
+       "retorno": "O 1 diria que ele não mexe nada. Uma das mãos acabou de provar o contrário.",
+       "certa": false
+      },
+      {
+       "texto": "3, a média dos dois",
+       "retorno": "O 3 é o nome de uma postura, com os dois braços dobrados. Ele não fez isso.",
+       "certa": false
+      }
+     ],
+     "explica": "O braço parado é **outra notícia**, e vai escrita ao lado: “não mexe a mão direita”. Um lado que falha aponta para um **lado do cérebro**.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "São 22 h, e você voltou",
+     "texto": "Estes são os totais do Caio, de hora em hora.",
+     "figura": "glasgow-caindo",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "É tarde, e ele está dormindo mais fundo",
+       "retorno": "Quem só dorme acorda com a voz e volta a conversar. Sono não tira pontos.",
+       "certa": false
+      },
+      {
+       "texto": "Ele está piorando, e chamo ajuda já",
+       "retorno": "Perdeu 4 pontos em duas horas.",
+       "certa": true
+      },
+      {
+       "texto": "Ainda espero, porque coma é 8 ou menos",
+       "retorno": "Ele ainda não chegou lá, mas está **descendo**. Você quer agir antes do 8, e não depois.",
+       "certa": false
+      }
+     ],
+     "explica": "Um total sozinho diz pouco. **A queda** diz muito. Por isso, repita sempre do mesmo jeito, e anote a hora.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Você abre os olhos dele",
+     "texto": "A pupila grande não fecha com a luz. O que está acontecendo?",
+     "figura": "olhos-midriase-luz",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Algo empurra o cérebro de um lado",
+       "retorno": "Um lado do corpo parou, e uma pupila abriu.",
+       "certa": true
+      },
+      {
+       "texto": "Ele bebeu, ou tomou algum remédio",
+       "retorno": "Bebida e remédio pegam os **dois** olhos por igual. Aqui, um está diferente do outro.",
+       "certa": false
+      },
+      {
+       "texto": "O olho bateu no chão na queda",
+       "retorno": "Uma pancada no olho pode abrir a pupila. Mas não faz ninguém parar de conversar.",
+       "certa": false
+      }
+     ],
+     "explica": "É sangue entre o osso e o cérebro, o **hematoma epidural**. Ele desmaiou, acordou e apagou de novo: é o **intervalo lúcido**, que aparece em até metade dos casos.\n\n**Agora, tudo junto:** cuidar da respiração, pedir a tomografia e chamar a neurocirurgia.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "O que vem primeiro?",
+     "texto": "Dona Nair, 66 anos, usa insulina. A filha a encontrou **suada** e sem acordar. O braço direito está fraco.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "A tomografia, porque um lado fraco é AVC",
+       "retorno": "Parece mesmo. Mas existe um exame de um minuto que vem antes, e pode resolver tudo.",
+       "certa": false
+      },
+      {
+       "texto": "Anotar o Glasgow, e repetir em uma hora",
+       "retorno": "Anotar é preciso, mas vigiar não trata. Sem açúcar, o cérebro dela não pode esperar.",
+       "certa": false
+      },
+      {
+       "texto": "A glicemia, na ponta do dedo",
+       "retorno": "Falta de açúcar imita um AVC, até com um lado fraco.",
+       "certa": true
+      }
+     ],
+     "explica": "**Todo mundo que não acorda** faz glicemia capilar na chegada. Baixa: glicose na veia, já. Normal: siga para a tomografia, sem parar no caminho.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Acordado, e pensando direito?",
+     "texto": "Seu Ari, 81 anos, trata uma pneumonia. Está de olhos abertos, quieto, e responde “sim” para tudo. A filha diz: “ele não é assim”. Por onde você começa?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Por nada, porque ele está acordado e calmo",
+       "retorno": "Acordado é uma coisa. Pensar direito é outra. Quieto demais também é sinal.",
+       "certa": false
+      },
+      {
+       "texto": "Pela memória, perguntando o almoço",
+       "retorno": "Sem atenção, ele erra a memória mesmo que ela esteja boa.",
+       "certa": false
+      },
+      {
+       "texto": "Pela atenção, com os dias da semana de trás para a frente",
+       "retorno": "Se a atenção falha, nenhum outro teste vale.",
+       "certa": true
+      }
+     ],
+     "explica": "**Nível** é estar acordado. **Conteúdo** é pensar direito. Confusão que chega em dias, com a atenção ruim, é **delirium**. Procure a causa: a infecção, um remédio novo, a glicose.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Confusa, ou sem palavras?",
+     "texto": "Dona Ester, 70 anos, fala estranho há uma hora. “Levante a mão esquerda.” Ela levanta. “Como se chama isto?” Ela olha a caneta: “é a... a coisa... de escrever”.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Ela está confusa",
+       "retorno": "Quem está confuso se perde na ordem. Ela entendeu, e cumpriu.",
+       "certa": false
+      },
+      {
+       "texto": "Ela perdeu as palavras",
+       "retorno": "A ideia está lá. O que não sai é o nome.",
+       "certa": true
+      },
+      {
+       "texto": "Ela não está ouvindo bem",
+       "retorno": "Ela cumpriu uma ordem que só ouviu. O ouvido está bom.",
+       "certa": false
+      }
+     ],
+     "explica": "É **afasia**. Ela aponta o lado do cérebro que cuida da fala, quase sempre o **esquerdo**. Começou há uma hora: protocolo de **AVC** agora.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "A soma deu 6. É coma?",
+     "texto": "Homem de 52 anos. Olhos abertos sozinho, nenhuma palavra, nenhum movimento, nem com dor. O que você faz antes de escrever “coma”?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Peço que ele olhe para cima",
+       "retorno": "Ele olhou. Estava ouvindo tudo.",
+       "certa": true
+      },
+      {
+       "texto": "Aperto a unha com mais força",
+       "retorno": "A dor já foi testada. Se ele estiver acordado, você só o machuca.",
+       "certa": false
+      },
+      {
+       "texto": "Nada, porque 6 já é coma",
+       "retorno": "Quem está em coma não abre os olhos sozinho. A soma esconde isso.",
+       "certa": false
+      }
+     ],
+     "explica": "É a **síndrome do cativeiro**. A lesão corta os fios do corpo inteiro, e quase só sobra o olhar para cima. Cuide do que fala perto dele, e combine um sinal para o “sim”.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "A queda falou mais do que o número",
+     "desfecho": "A tomografia mostrou o sangue, do mesmo lado da pupila grande. O Caio foi operado naquela noite, e acordou perguntando da bicicleta. Três notas, com a hora ao lado, mostraram o que “torporoso” escondia.",
+     "linhas": [
+      "**Escreva o que ele faz**, e o que você fez para conseguir.",
+      "**Três notas, com a hora.** O que assusta é a queda.",
+      "**Um lado diferente do outro:** imagem agora. Glicemia, sempre."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Acordar:** olhar, falar, chamar alto, sacudir, apertar a unha. Pare no que funcionar.",
+     "**Glasgow:** olhos até 4, fala até 5, movimento até 6, sempre do melhor lado.",
+     "**Acordado não é lúcido.** Teste a atenção antes de qualquer outra coisa."
+    ],
+    "imagem": "fig-43-2",
+    "gavetas": [
+     {
+      "titulo": "Como examinar",
+      "resumo": "Do olhar à unha, sem pular degrau",
+      "nivel": "essencial",
+      "passos": [
+       "Olhe antes de tocar. Postura, respiração, olhos, e se um lado mexe menos.",
+       "Fale em tom normal. Depois, chame alto.",
+       "Toque e sacuda o ombro, com firmeza.",
+       "Aperte a unha com uma caneta, nas duas mãos.",
+       "Anote as três notas, o que você usou e a hora.",
+       "Compare pupilas, face, braços e pernas.",
+       "Faça a glicemia na ponta do dedo.",
+       "Se ele responde, teste a atenção, a orientação e a fala."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "manobra:Nível de consciência e triagem do estado mental",
+       "checklist:Consciência e estado mental em 10 passos",
+       "ilustracao:fig-43-2"
+      ]
+     },
+     {
+      "titulo": "Escala de Glasgow",
+      "resumo": "Olhos 4, fala 5, movimento 6",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Olhos:** 4 abertos, 3 com a voz, 2 com a dor, 1 não abrem.",
+       "**Fala:** 5 orientada, 4 confusa, 3 palavras soltas, 2 sons, 1 nada.",
+       "**Movimento:** 6 obedece, 5 acha a dor, 4 foge, 3 dobra, 2 estica, 1 nada.",
+       "O total vai de **3 a 15**. Perto de **8 ou menos**, é coma."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Escala de coma de Glasgow: os três componentes",
+       "conceito:Lendo a tabela, e as pequenas discordâncias entre as fontes",
+       "pense:1"
+      ]
+     },
+     {
+      "titulo": "Por que não só o total",
+      "resumo": "A mesma soma, duas pessoas diferentes",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Escreva os **três números** e o estímulo que usou.",
+       "O total serve para comparar a **mesma pessoa** ao longo do tempo.",
+       "Se uma nota não pode ser testada, o total perde o sentido. Diga o motivo."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Por que se abandonou o adjetivo",
+       "entendimento:Por que o total sozinho engana"
+      ]
+     },
+     {
+      "titulo": "As duas posturas",
+      "resumo": "Braços que se dobram, braços que se esticam",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Dobram sobre o peito:** decorticação, nota 3.",
+       "**Esticam e giram para dentro:** descerebração, nota 2.",
+       "Passar da primeira para a segunda é piora."
+      ],
+      "imagem": "consciencia-e-estado-mental-1",
+      "sons": [],
+      "blocos": [
+       "ilustracao:consciencia-e-estado-mental-1"
+      ]
+     },
+     {
+      "titulo": "Acordado ou pensando direito?",
+      "resumo": "Nível e conteúdo são duas perguntas",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Nível:** quanto ele está acordado. Depende do tronco do cérebro.",
+       "**Conteúdo:** se ele pensa com ordem. Depende do córtex.",
+       "Um pode falhar sem o outro."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Duas perguntas, não uma",
+       "perola:1"
+      ]
+     },
+     {
+      "titulo": "Conversa de três minutos",
+      "resumo": "Atenção, orientação, memória e fala",
+      "nivel": "essencial",
+      "passos": [
+       "**Atenção,** antes de tudo: os dias da semana, de trás para a frente.",
+       "**Orientação:** onde está, e que dia é.",
+       "**Memória:** o que aconteceu hoje.",
+       "**Fala:** voz rouca, fala arrastada ou falta de palavras?"
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:A triagem que cabe em três minutos",
+       "perola:2"
+      ]
+     },
+     {
+      "titulo": "Um lado diferente do outro",
+      "resumo": "O achado que tem endereço",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Fraqueza, campo de visão perdido ou afasia:** um lado do cérebro.",
+       "**Nervo da face ou do olho:** tronco do cérebro.",
+       "Falta de açúcar e doença do fígado também podem dar um lado fraco.",
+       "Dois lados iguais **não afastam** doença do cérebro."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O que muda quando o achado tem endereço"
+      ]
+     },
+     {
+      "titulo": "A respiração de quem não acorda",
+      "resumo": "O ritmo também é exame",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Muito lenta:** pense em opioide, e olhe as pupilas.",
+       "**Funda e rápida, sem parar:** acidose, como no diabetes.",
+       "**Sobe, desce e para:** Cheyne-Stokes. Vem do cérebro ou do coração."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O padrão respiratório como dado neurológico"
+      ]
+     },
+     {
+      "titulo": "Delirium",
+      "resumo": "Chega em dias, e a atenção falha",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Pode ser agitado, ou **quieto demais**.",
+       "As causas comuns têm tratamento. Infecção, remédio, glicose, coração e pulmão.",
+       "**Demência** chega em meses ou anos, e no começo a atenção se mantém."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Rebaixamento não é delirium, e os dois convivem"
+      ]
+     },
+     {
+      "titulo": "Pressão alta dentro da cabeça",
+      "resumo": "Pressão sobe, pulso desce",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Dor de cabeça que só cresce, vômito pela manhã, sono demais.",
+       "**Pressão que sobe com pulso que desce:** reflexo de Cushing. É urgência.",
+       "Olhe o fundo do olho, mas não espere por ele."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O que a hipertensão intracraniana acrescenta ao exame",
+       "sinal:Reflexo de Cushing"
+      ]
+     },
+     {
+      "titulo": "Erros comuns",
+      "resumo": "Seis enganos ao lado da cama",
+      "nivel": "essencial",
+      "passos": [
+       "Anotar só o total.",
+       "Dar a nota do lado fraco.",
+       "Chamar de sonolento quem está confuso, ou sem palavras.",
+       "Apertar acima do olho para ver se ele abre.",
+       "Esquecer que a respiração em ciclos muda o exame.",
+       "Terminar sem comparar os dois lados."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Seis erros na avaliação da consciência",
+       "perola:3",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "O peso de cada achado",
+      "resumo": "Os números, e como ler cada um",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Uma pupila maior que a outra, em coma:** aponta lesão dentro do crânio.",
+       "**As duas reagem à luz:** pesa a favor de glicose, sódio, fígado ou remédio.",
+       "**Pressão de 160 ou mais, sem pancada:** também aponta lesão."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Três achados que separam lesão estrutural de causa metabólica",
+       "conceito:Lendo a tabela: a pressão arterial e as pupilas como sinais neurológicos",
+       "conceito:Quanto os examinadores concordam"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "conceito:Onde este tópico encontra os outros",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "topicoId": "cabeca-e-pescoco/exame-de-cabeca-e-pescoco/cranio-e-face",
    "revisao": "pendente",
    "minutos": 9,
@@ -44697,6 +45361,936 @@
       "sons": [],
       "blocos": [
        "cena:1",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "topicoId": "sistema-nervoso/exame-neurologico/forca-tonus-e-reflexos",
+   "revisao": "pendente",
+   "minutos": 13,
+   "caso": {
+    "titulo": "“Quero uma ressonância”",
+    "texto": "Tomás, 44 anos. “Minha perna direita está fraca há duas semanas.” Você pega o pedido de exame e para na primeira linha: ressonância **de quê**?",
+    "figura": "homem-de-frente"
+   },
+   "passos": [
+    {
+     "tipo": "pergunta",
+     "titulo": "O que você escreve no papel?",
+     "texto": "Tomás está à sua frente, com a perna fraca. Só um exame vai ser liberado.",
+     "figura": "homem-de-frente",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Coluna lombar, de onde saem os nervos da perna",
+       "retorno": "É o pedido mais comum, e pode errar o andar. Antes da lombar, a ordem passa pela cabeça, pelo pescoço e pelo tórax.",
+       "certa": false
+      },
+      {
+       "texto": "Ainda não sei, o exame vai me dizer",
+       "retorno": "O martelo custa menos que a máquina, e vem antes dela.",
+       "certa": true
+      },
+      {
+       "texto": "Cérebro, de onde sai a ordem de mexer",
+       "retorno": "Pode ser. Mas o caminho do cérebro até a perna é longo, e a lesão pode estar em qualquer ponto.",
+       "certa": false
+      }
+     ],
+     "explica": "A fraqueza só diz **que** há um problema. Quem diz **onde** são o tônus, o músculo e os reflexos. No fim da aula, você volta a este papel.",
+     "barras": []
+    },
+    {
+     "tipo": "ordena",
+     "titulo": "Que nota tem essa força?",
+     "texto": "Ponha em ordem, da mais fraca à mais forte.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "itens": [
+      {
+       "texto": "O músculo não se contrai"
+      },
+      {
+       "texto": "Ele endurece, mas nada sai do lugar",
+       "cedo": "Endurecer já é alguma força. Há um degrau antes deste."
+      },
+      {
+       "texto": "A perna desliza na cama, mas não sobe",
+       "cedo": "Aqui já há movimento. Antes dele, o músculo só endurece."
+      },
+      {
+       "texto": "Ela sobe, mas cede ao seu toque",
+       "cedo": "Para subir, ela vence o próprio peso. Antes disso, ela só desliza."
+      },
+      {
+       "texto": "Ela resiste à sua mão, mas perde",
+       "cedo": "Resistir à mão é mais do que vencer o peso. Ainda falta um degrau."
+      },
+      {
+       "texto": "Ela vence a sua mão",
+       "cedo": "Esta é a força normal, e fica por último."
+      }
+     ],
+     "explica": "São os graus **0 a 5**. O grau 4 é enorme, e vai de quase nada a quase normal. Por isso, **compare os dois lados, um logo depois do outro**. Tomás tem **4** na perna direita e **5** na esquerda."
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Dois fios até o músculo",
+     "texto": "Toda ordem passa por dois neurônios, um depois do outro. Toque em cada um.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Primeiro fio",
+       "texto": "O vermelho, do **cérebro à medula**: neurônio motor **superior**. Ele também **freia** os reflexos. Cortado, o músculo fica fraco e **duro**, e os reflexos se soltam.",
+       "figura": "caminho-da-ordem",
+       "marcas": [
+        {
+         "forma": "ponto",
+         "x": 0.452,
+         "y": 0.55,
+         "cor": "alerta",
+         "rotulo": "Neurônio motor superior"
+        }
+       ],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Segundo fio",
+       "texto": "O amarelo, da **medula ao músculo**: neurônio motor **inferior**. É o único que chega lá. Cortado, o músculo fica fraco, **mole e fino**, e o reflexo se apaga.",
+       "figura": "caminho-da-ordem",
+       "marcas": [
+        {
+         "forma": "ponto",
+         "x": 0.6,
+         "y": 0.882,
+         "cor": "azul",
+         "rotulo": "Neurônio motor inferior"
+        }
+       ],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "compara",
+     "titulo": "O braço está duro. Duro como?",
+     "texto": "O paciente relaxa, e **você** estica o cotovelo dele. Vá devagar, depois depressa.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Canivete",
+       "texto": "Depressa, ele **trava**, e depois solta de uma vez. Devagar, quase não trava. É **espasticidade**: falta o freio do primeiro fio. Aparece mais no joelho.",
+       "figura": "cotovelo-1",
+       "filme": {
+        "quadros": [
+         "cotovelo-2",
+         "cotovelo-2",
+         "cotovelo-2",
+         "cotovelo-2",
+         "cotovelo-4",
+         "cotovelo-6",
+         "cotovelo-6",
+         "cotovelo-6"
+        ],
+        "ms": 170,
+        "vaiEVolta": false,
+        "pausa": 600
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Roda denteada",
+       "texto": "Ele cede aos **trancos**, como uma catraca, em qualquer velocidade. É **rigidez**, a dureza do parkinsonismo. Procure no punho também, bem devagar.",
+       "figura": "cotovelo-1",
+       "filme": {
+        "quadros": [
+         "cotovelo-1",
+         "cotovelo-3",
+         "cotovelo-3",
+         "cotovelo-4",
+         "cotovelo-4",
+         "cotovelo-6",
+         "cotovelo-6"
+        ],
+        "ms": 210,
+        "vaiEVolta": false
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Cera",
+       "texto": "A dureza é **igual** do começo ao fim, como quem dobra cera. Também é rigidez. Repare: aqui **não há fraqueza**.",
+       "figura": "cotovelo-1",
+       "filme": {
+        "quadros": [
+         "cotovelo-2",
+         "cotovelo-3",
+         "cotovelo-4",
+         "cotovelo-5",
+         "cotovelo-6"
+        ],
+        "ms": 330,
+        "vaiEVolta": true
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "toque",
+     "titulo": "Onde o martelo bate?",
+     "texto": "Joelho dobrado, perna solta. Toque no ponto do golpe.",
+     "figura": "joelho-1",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "figuraDepois": "joelho-2",
+     "alvo": {
+      "x": 0.512,
+      "y": 0.395,
+      "raio": 0.055
+     },
+     "zonas": [
+      {
+       "x0": 0.47,
+       "y0": 0.18,
+       "x1": 0.62,
+       "y1": 0.325,
+       "texto": "Aqui é a patela, e ela é osso. O tendão fica logo abaixo."
+      },
+      {
+       "x0": 0.62,
+       "y0": 0.16,
+       "x1": 0.97,
+       "y1": 0.45,
+       "texto": "Aqui é a coxa. O músculo está aqui, mas o tendão dele passa pela frente do joelho."
+      },
+      {
+       "x0": 0.47,
+       "y0": 0.5,
+       "x1": 0.64,
+       "y1": 0.8,
+       "texto": "Aqui já é a canela. Suba até logo abaixo da patela."
+      }
+     ],
+     "perto": "Procure logo abaixo da patela, antes do osso da canela.",
+     "explica": "O golpe estica o **tendão**, o músculo sente e responde sozinho. O recado só vai até a medula e volta. Por isso o reflexo mostra se **aquele andar** da medula está vivo.",
+     "depois": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "O mesmo golpe, quatro respostas",
+     "texto": "A nota vai de 0 a ++++. Duas pessoas normais podem ter notas diferentes.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Normal",
+       "texto": "Nota **++**. Um chute curto, **igual** ao do outro lado.",
+       "figura": "joelho-1",
+       "filme": {
+        "quadros": [
+         "joelho-2",
+         "joelho-3",
+         "joelho-4",
+         "joelho-3",
+         "joelho-1"
+        ],
+        "ms": 130,
+        "vaiEVolta": false,
+        "pausa": 900
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Exaltado",
+       "texto": "Nota **++++**. O chute é largo e vem com um toque leve. O **freio** se perdeu em algum ponto acima.",
+       "figura": "joelho-1",
+       "filme": {
+        "quadros": [
+         "joelho-2",
+         "joelho-4",
+         "joelho-5",
+         "joelho-5",
+         "joelho-4",
+         "joelho-3",
+         "joelho-1"
+        ],
+        "ms": 110,
+        "vaiEVolta": false,
+        "pausa": 900
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Clônus",
+       "texto": "Empurre o pé para cima e **segure**. Ele bate sozinho enquanto a sua mão fica ali. É o exaltado no grau máximo.",
+       "figura": "clonus-1",
+       "filme": {
+        "quadros": [
+         "clonus-2",
+         "clonus-3",
+         "clonus-2"
+        ],
+        "ms": 90,
+        "vaiEVolta": false
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Ausente",
+       "texto": "Nota **0**. O martelo bate, e nada acontece. O arco se abriu em algum ponto, ou o teste saiu mal feito.",
+       "figura": "joelho-1",
+       "filme": {
+        "quadros": [
+         "joelho-2",
+         "joelho-1"
+        ],
+        "ms": 260,
+        "vaiEVolta": false,
+        "pausa": 1100
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Nada aconteceu. Você escreve “0”?",
+     "texto": "Você bateu no tendão certo, com a perna solta. Nenhum movimento.",
+     "figura": "joelho-1",
+     "filme": {
+      "quadros": [
+       "joelho-2",
+       "joelho-1"
+      ],
+      "ms": 260,
+      "vaiEVolta": false,
+      "pausa": 1100
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Sim, porque o tendão estava certo",
+       "retorno": "O lugar estava certo. Mas há gente saudável com o reflexo escondido, e dá para tirá-lo de lá.",
+       "certa": false
+      },
+      {
+       "texto": "Bato mais forte, até ele aparecer",
+       "retorno": "Mais força dói e prende a perna. O que falta não é pancada.",
+       "certa": false
+      },
+      {
+       "texto": "Peço que ele prenda os dedos e puxe, e bato de novo",
+       "retorno": "A força das mãos solta o reflexo das pernas.",
+       "certa": true
+      }
+     ],
+     "explica": "É a manobra de **Jendrassik**: uma mão engancha na outra e puxa, na hora do golpe. Em idosos, ela fez aparecer **7 de cada 10** reflexos do calcanhar que pareciam ausentes. Zero só se escreve depois dela.",
+     "barras": []
+    },
+    {
+     "tipo": "toque",
+     "titulo": "Por onde começa o risco?",
+     "texto": "Agora a sola do pé, com um objeto sem ponta. Toque no ponto de partida.",
+     "figura": "sola-limpa",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "figuraDepois": "sola-5",
+     "alvo": {
+      "x": 0.545,
+      "y": 0.84,
+      "raio": 0.09
+     },
+     "zonas": [
+      {
+       "x0": 0.42,
+       "y0": 0.1,
+       "x1": 0.8,
+       "y1": 0.31,
+       "texto": "Os dedos são o fim do risco. Comece pela outra ponta do pé."
+      },
+      {
+       "x0": 0.66,
+       "y0": 0.36,
+       "x1": 0.8,
+       "y1": 0.92,
+       "texto": "Este é o lado do dedão, o de dentro. O risco sobe pelo lado de fora."
+      },
+      {
+       "x0": 0.54,
+       "y0": 0.36,
+       "x1": 0.66,
+       "y1": 0.72,
+       "texto": "No meio da sola vem cócega, e o pé foge."
+      },
+      {
+       "x0": 0.42,
+       "y0": 0.31,
+       "x1": 0.54,
+       "y1": 0.72,
+       "texto": "O risco passa por aqui, mas começa mais embaixo."
+      }
+     ],
+     "perto": "Comece embaixo, do lado do dedo mínimo.",
+     "explica": "Suba **devagar**, uns 5 segundos, pela borda de fora. Perto dos dedos, faça a curva para dentro, como um taco de hóquei. No pé normal, como este, os dedos **descem**.",
+     "depois": [
+      {
+       "forma": "ponto",
+       "x": 0.56,
+       "y": 0.85,
+       "cor": "ok",
+       "rotulo": "Começo do risco"
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "O que conta aqui?",
+     "texto": "Agora, a sola direita do Tomás.",
+     "figura": "sola-1",
+     "filme": {
+      "quadros": [
+       "sola-2",
+       "sola-3",
+       "sola-4",
+       "sola-4",
+       "sola-4"
+      ],
+      "ms": 480,
+      "vaiEVolta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Os dedos, que se abriram em leque",
+       "retorno": "Abriram mesmo, mas isso acontece em gente normal. O próprio Babinski avisou que o leque não conta.",
+       "certa": false
+      },
+      {
+       "texto": "O dedão, que subiu",
+       "retorno": "No normal, ele desce com os outros.",
+       "certa": true
+      },
+      {
+       "texto": "O pé, que fugiu da sua mão",
+       "retorno": "Fugir é cócega. Recomece devagar, e olhe só para o dedão.",
+       "certa": false
+      }
+     ],
+     "explica": "É o sinal de **Babinski**: o **primeiro fio** está lesado, entre o cérebro e a medula. Então não é a raiz lombar do Tomás. Falta saber a altura.",
+     "barras": []
+    },
+    {
+     "tipo": "examina",
+     "titulo": "Agora, os outros reflexos do Tomás",
+     "texto": "Toque em cada círculo para bater naquele tendão. Compare os lados. **Qual reflexo diz a altura da lesão?**",
+     "figura": "reflexos-em-branco",
+     "figuraDepois": "reflexos-anotados",
+     "gesto": "tocar",
+     "pontos": [
+      {
+       "nome": "Bíceps direito",
+       "x": 0.098,
+       "y": 0.37,
+       "resposta": "++ O antebraço dobra um pouco.",
+       "certa": false,
+       "retorno": "Está igual ao do outro lado. A lesão fica **abaixo** dele."
+      },
+      {
+       "nome": "Tríceps direito",
+       "x": 0.184,
+       "y": 0.212,
+       "resposta": "0 Nada se move, nem com o reforço.",
+       "certa": true
+      },
+      {
+       "nome": "Punho direito",
+       "x": 0.098,
+       "y": 0.53,
+       "resposta": "++ O antebraço dobra um pouco.",
+       "certa": false,
+       "retorno": "Também está normal, e divide o andar com o bíceps. Procure um que **falhou**."
+      },
+      {
+       "nome": "Joelho direito",
+       "x": 0.24,
+       "y": 0.718,
+       "resposta": "++++ A perna dá um chute largo.",
+       "certa": false,
+       "retorno": "Solto assim, ele diz que o freio se perdeu **acima**. Continue subindo."
+      },
+      {
+       "nome": "Calcanhar direito",
+       "x": 0.24,
+       "y": 0.882,
+       "resposta": "++++ O pé desce com força e continua batendo.",
+       "certa": false,
+       "retorno": "Ele também perdeu o freio, e é o mais baixo de todos. A lesão está **bem acima**."
+      },
+      {
+       "nome": "Bíceps esquerdo",
+       "x": 0.902,
+       "y": 0.37,
+       "resposta": "++ O antebraço dobra um pouco.",
+       "certa": false,
+       "retorno": "É o lado bom, e o bíceps direito está igual a ele. Siga para o próximo par."
+      },
+      {
+       "nome": "Tríceps esquerdo",
+       "x": 0.816,
+       "y": 0.212,
+       "resposta": "++ O antebraço estica um pouco.",
+       "certa": false,
+       "retorno": "É o lado bom. Agora compare com o direito."
+      },
+      {
+       "nome": "Punho esquerdo",
+       "x": 0.902,
+       "y": 0.53,
+       "resposta": "++ O antebraço dobra um pouco.",
+       "certa": false,
+       "retorno": "Aqui o punho responde bem. O do lado direito também: não é neste par."
+      },
+      {
+       "nome": "Joelho esquerdo",
+       "x": 0.76,
+       "y": 0.718,
+       "resposta": "++ A perna dá um chute curto.",
+       "certa": false,
+       "retorno": "Este é o chute normal dele. O joelho direito passou muito disso."
+      },
+      {
+       "nome": "Calcanhar esquerdo",
+       "x": 0.76,
+       "y": 0.882,
+       "resposta": "++ O pé desce um pouco.",
+       "certa": false,
+       "retorno": "Deste lado o pé desce uma vez e para. Do outro, ele continua batendo."
+      }
+     ],
+     "minimo": 5,
+     "botao": "A lesão está nesta altura",
+     "perto": "Procure o reflexo que **sumiu**. Os que se soltaram ficam abaixo da lesão.",
+     "explica": "O tríceps depende do andar **C7**, no pescoço. **Na altura** da lesão, o reflexo some. **Abaixo**, sem freio, eles se soltam. **Acima**, nada muda.",
+     "depois": []
+    },
+    {
+     "tipo": "toque",
+     "titulo": "Onde os dois fios se encontram?",
+     "texto": "No tríceps, falhou o **segundo** fio. Na perna, falhou o **primeiro**. Um lugar só explica os dois. Toque nele.",
+     "figura": "caminho-da-ordem",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "alvo": {
+      "x0": 0.37,
+      "y0": 0.47,
+      "x1": 0.54,
+      "y1": 0.87
+     },
+     "zonas": [
+      {
+       "x0": 0.1,
+       "y0": 0.05,
+       "x1": 0.82,
+       "y1": 0.45,
+       "texto": "No cérebro só passa o primeiro fio. O reflexo do tríceps não sumiria."
+      },
+      {
+       "x0": 0.55,
+       "y0": 0.77,
+       "x1": 0.73,
+       "y1": 0.95,
+       "texto": "No nervo só passa o segundo fio. Os reflexos da perna não se soltariam."
+      },
+      {
+       "x0": 0.74,
+       "y0": 0.6,
+       "x1": 0.92,
+       "y1": 0.97,
+       "texto": "No músculo, o reflexo apaga e pronto. A perna não ficaria com reflexos soltos."
+      }
+     ],
+     "perto": "Siga o fio vermelho até onde ele entrega a ordem ao amarelo.",
+     "explica": "Na **medula**. E, pelo tríceps, na altura do **pescoço**. No papel do Tomás vai escrito: **ressonância da coluna cervical, urgente**.\n\nA queixa era na perna. Uma imagem da lombar não mostraria nada.",
+     "depois": [
+      {
+       "forma": "ponto",
+       "x": 0.46,
+       "y": 0.822,
+       "cor": "alerta",
+       "rotulo": "Medula: o encontro dos dois neurônios"
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "A fraqueza que a sua mão não pega",
+     "texto": "Lívia, 38 anos, diz que o braço **direito** está “estranho” desde cedo. Contra a sua mão, a força parece igual. Você pede palmas para cima e **olhos fechados**. Onde está a lesão?",
+     "figura": "bracos-1",
+     "filme": {
+      "quadros": [
+       "bracos-2",
+       "bracos-3",
+       "bracos-4",
+       "bracos-4",
+       "bracos-4"
+      ],
+      "ms": 600,
+      "vaiEVolta": false,
+      "pausa": 900
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "No ombro direito, que cansou",
+       "retorno": "Ombro cansado desce reto. Olhe a palma dela, que **virou** para dentro.",
+       "certa": false
+      },
+      {
+       "texto": "No lado direito do cérebro",
+       "retorno": "O fio cruza no caminho. O lado direito do cérebro comanda o braço esquerdo.",
+       "certa": false
+      },
+      {
+       "texto": "No lado esquerdo do cérebro",
+       "retorno": "O fio cruza, e o braço que falhou é o do outro lado.",
+       "certa": true
+      }
+     ],
+     "explica": "O braço **cai e vira a palma para dentro**. É o **desvio em pronação**, e pega a fraqueza que a mão não sente. Começou hoje, de repente? É **AVC** até prova em contrário.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Mole pode ser do cérebro?",
+     "texto": "Homem de 70 anos. Há **duas horas**, o braço e a perna esquerdos pararam. Estão **moles**, e os reflexos desse lado sumiram.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Sim, porque no começo tudo se apaga",
+       "retorno": "O endurecimento só chega dias ou semanas depois.",
+       "certa": true
+      },
+      {
+       "texto": "Não, mole e sem reflexo é sempre o segundo fio",
+       "retorno": "É a regra, mas ela falha nas primeiras horas. E um nervo só não pega braço **e** perna.",
+       "certa": false
+      },
+      {
+       "texto": "Não, porque o certo é esperar o Babinski",
+       "retorno": "Ele também pode faltar no começo. Esperar um sinal aqui custa tempo de cérebro.",
+       "certa": false
+      }
+     ],
+     "explica": "O que localiza é o **desenho**: braço e perna do **mesmo lado** apontam o primeiro fio. Acione o protocolo de **AVC** agora. Músculo mole não manda ninguém para a fila.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "A queixa era na perna. A lesão, no pescoço",
+     "desfecho": "A ressonância do Tomás mostrou um disco apertando a medula na altura de C7. A equipe de coluna foi chamada no mesmo dia. Um martelo, dez tendões e dois minutos escolheram a imagem certa.",
+     "linhas": [
+      "**Duro, com reflexos soltos:** primeiro fio, do cérebro à medula.",
+      "**Mole, com reflexo apagado:** segundo fio, da medula ao músculo.",
+      "**Apagado em cima e solto embaixo:** medula, na altura do que apagou."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Força:** compare os lados, um logo depois do outro, e dê a nota de 0 a 5.",
+     "**Tônus:** mude a velocidade. Se trava só depressa, é espasticidade.",
+     "**Reflexos:** um sozinho diz pouco. Vale a diferença entre os lados, ou entre braço e perna."
+    ],
+    "imagem": "forca-tonus-e-reflexos-2",
+    "gavetas": [
+     {
+      "titulo": "Como examinar",
+      "resumo": "Olhar, mexer, empurrar e bater",
+      "nivel": "essencial",
+      "passos": [
+       "Olhe os músculos dos dois lados. Afinaram? Tremulam sozinhos?",
+       "Peça movimentos amplos, sem resistência.",
+       "Repita contra a sua mão, um músculo de cada vez, e compare na hora com o outro lado.",
+       "Peça que se levante da cadeira **sem usar as mãos**.",
+       "Com a pessoa relaxada, dobre e estique cotovelos e joelhos, devagar e depressa.",
+       "Bata nos cinco tendões de cada lado.",
+       "Empurre o pé para cima e segure, à procura de clônus.",
+       "Risque a sola e olhe o dedão."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Três perguntas, nesta ordem",
+       "perola:1",
+       "manobra:Exame da força, do tônus e dos reflexos",
+       "checklist:O exame motor em 10 passos"
+      ]
+     },
+     {
+      "titulo": "Primeiro ou segundo fio?",
+      "resumo": "Neurônio motor superior ou inferior",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Superior:** fraco, duro, reflexos soltos, Babinski. O músculo quase não afina.",
+       "**Inferior:** fraco, mole, reflexo apagado, músculo fino que tremula.",
+       "**Os dois juntos:** medula.",
+       "**Logo no começo,** o superior também é mole e sem reflexo.",
+       "Quando o sinal falta, ele não afasta nada."
+      ],
+      "imagem": "fig-46-5",
+      "sons": [],
+      "blocos": [
+       "tabela:Quadro-síntese das duas síndromes",
+       "ilustracao:fig-46-5",
+       "conceito:Lendo o quadro, e por que ele quase nunca aparece completo"
+      ]
+     },
+     {
+      "titulo": "Olhar e medir os músculos",
+      "resumo": "Afinou? Tremula?",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Compare os dois lados, com a pele à mostra.",
+       "Meça as duas panturrilhas no mesmo ponto. Até 1,5 cm de diferença é normal.",
+       "**Tremulação sem fraqueza nem perda de músculo** costuma ser benigna."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:O que a musculatura mostra antes de ser tocada"
+      ]
+     },
+     {
+      "titulo": "Tônus: mole ou duro",
+      "resumo": "Duro como canivete, catraca ou cera?",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Espasticidade:** trava quando você vai depressa. Flexores do braço e extensores da perna. Há fraqueza.",
+       "**Rigidez:** igual em toda velocidade e direção. Não há fraqueza.",
+       "**Roda denteada:** rigidez que cede aos trancos.",
+       "**Mole:** segundo fio, cerebelo ou primeiras horas de uma lesão central."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Como se examina o tônus, e o que se procura",
+       "conceito:Espasticidade × rigidez: a diferença que muda o diagnóstico",
+       "sinal:Fenômeno do canivete",
+       "sinal:Sinal da roda denteada",
+       "tabela:As duas hipertonias lado a lado",
+       "conceito:Hipotonia, paratonia e as demais alterações"
+      ]
+     },
+     {
+      "titulo": "Força: a nota de 0 a 5",
+      "resumo": "O que cada grau quer dizer",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**0:** nada. **1:** o músculo endurece.",
+       "**2:** mexe, sem vencer o peso. **3:** vence o peso.",
+       "**4:** vence o peso e parte da sua mão. **5:** normal.",
+       "Quadril e joelho vencem quase qualquer mão. Use a cadeira."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:A técnica e o vocabulário",
+       "conceito:Graduar a força, e por que as escalas não se equivalem"
+      ]
+     },
+     {
+      "titulo": "Qual músculo, qual raiz",
+      "resumo": "Um movimento para cada andar",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**C5:** dobrar o cotovelo. **C6:** levantar o punho.",
+       "**C7:** esticar o cotovelo. **C8:** fechar a mão. **T1:** abrir o dedo mínimo.",
+       "**L2:** dobrar o quadril. **L3:** esticar o joelho. **L4:** levantar o pé.",
+       "**L5:** levantar o dedão. **S1:** ficar na ponta do pé."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Que músculo testar para que raiz",
+       "tabela:Inervação segmentar dos músculos (quase todo músculo recebe fibras de mais de uma raiz; ver texto)"
+      ]
+     },
+     {
+      "titulo": "Fraqueza discreta",
+      "resumo": "Olhos fechados, e o tempo mostra",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Braços:** palmas para cima, olhos fechados, 45 segundos. O lado fraco cai e vira a palma.",
+       "**Pernas:** no ar, com o joelho dobrado. O lado fraco desce antes.",
+       "**Antebraços que giram:** o doente para, e o outro roda em volta dele."
+      ],
+      "imagem": "forca-tonus-e-reflexos-1",
+      "sons": [],
+      "blocos": [
+       "conceito:As manobras deficitárias",
+       "sinal:Desvio em pronação (braços estendidos)",
+       "ilustracao:forca-tonus-e-reflexos-1",
+       "pense:1"
+      ]
+     },
+     {
+      "titulo": "Reflexos: onde bater",
+      "resumo": "Cinco tendões, cinco alturas da medula",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Bíceps e punho:** C5 e C6.",
+       "**Tríceps:** C7.",
+       "**Joelho:** L2 a L4.",
+       "**Calcanhar:** S1.",
+       "Músculo solto, golpe leve, e o outro lado logo em seguida."
+      ],
+      "sons": [],
+      "blocos": [
+       "ilustracao:forca-tonus-e-reflexos-2",
+       "conceito:A técnica, e um nome que atrapalha",
+       "ilustracao:fig-46-1",
+       "tabela:Os cinco reflexos profundos do exame de rotina"
+      ]
+     },
+     {
+      "titulo": "Reflexos: que nota dar",
+      "resumo": "E quando a nota quer dizer doença",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**0** ausente, **+** fraco, **++** normal, **+++** vivo, **++++** exaltado.",
+       "Há outras escalas. Escreva qual você usou, ou escreva por extenso.",
+       "Reflexo alterado **sozinho** não é doença. Muito idoso saudável não tem o do calcanhar.",
+       "Vale quando um lado difere do outro, ou quando há outros sinais."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Graduar e registrar: três escalas para a mesma coisa",
+       "conceito:Quando o reflexo alterado significa doença",
+       "conceito:A manobra de Jendrassik"
+      ]
+     },
+     {
+      "titulo": "Sinal de Babinski",
+      "resumo": "Só o dedão importa",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Objeto sem ponta, da borda de fora do calcanhar até a base dos dedos, em 5 segundos.",
+       "**Desce:** normal. **Sobe:** lesão do primeiro fio.",
+       "O leque dos outros dedos é normal.",
+       "Pode faltar no começo de uma lesão da medula."
+      ],
+      "imagem": "fig-46-3",
+      "sons": [],
+      "blocos": [
+       "conceito:O cutâneo-plantar e o sinal de Babinski",
+       "sinal:Sinal de Babinski",
+       "ilustracao:fig-46-3",
+       "conceito:Os cutâneo-abdominais como moldura"
+      ]
+     },
+     {
+      "titulo": "Clônus",
+      "resumo": "O pé que bate enquanto você segura",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Empurre o pé para cima de uma vez e **mantenha** a mão.",
+       "Ele bate de 5 a 8 vezes por segundo enquanto você segura.",
+       "Vem sempre com reflexos exaltados."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Clônus",
+       "sinal:Clônus do pé e da rótula"
+      ]
+     },
+     {
+      "titulo": "Erros comuns",
+      "resumo": "Seis enganos com o martelo",
+      "nivel": "essencial",
+      "passos": [
+       "Dar diagnóstico por um reflexo sozinho.",
+       "Escrever “ausente” sem fazer o reforço.",
+       "Testar quadril e joelho só contra a mão.",
+       "Ver Babinski no leque dos dedos.",
+       "Afastar lesão do cérebro porque o braço está mole.",
+       "Escrever “++” sem dizer a escala."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Seis erros no exame de força, tônus e reflexos",
+       "perola:2",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "O peso de cada achado",
+      "resumo": "Os números, e como ler cada um",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Antebraços que giram em volta de um só** é o que mais pesa para lesão de um lado do cérebro.",
+       "**Desvio em pronação** vem logo atrás, e a falta dele também ajuda.",
+       "**Reflexo do bíceps ou do punho apagado,** em quem tem dor no pescoço, aponta a raiz C6."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Achados que detectam lesão hemisférica cerebral unilateral",
+       "conceito:Lendo a tabela, e o que ela diz sobre o exame de força",
+       "tabela:Reflexo diminuído como localizador de raiz",
+       "conceito:Lendo a tabela: reflexos, raízes e o pé diabético",
+       "conceito:Quanto os examinadores concordam no exame motor"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "conceito:Onde este tópico encontra os outros",
        "resumo:1"
       ]
      }
@@ -50249,6 +51843,815 @@
    }
   },
   {
+   "topicoId": "sistema-nervoso/exame-neurologico/marcha-e-sinais-meningeos",
+   "revisao": "pendente",
+   "minutos": 12,
+   "caso": {
+    "titulo": "Tudo normal na maca",
+    "texto": "Ivo, 47 anos, hipertenso, acordou “sem firmeza”. Deitado, ele tem força, sente tudo, e os reflexos são bons. O dedo dele acerta o nariz. A alta já está escrita.",
+    "figura": "anda-cerebelar-1"
+   },
+   "passos": [
+    {
+     "tipo": "pergunta",
+     "titulo": "Falta alguma coisa?",
+     "texto": "Ele está deitado, e cada teste deu certo. O que você faz antes de assinar a alta?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Repito os reflexos, com mais calma",
+       "retorno": "Eles já estavam bons. Repetir o mesmo teste traz a mesma resposta.",
+       "certa": false
+      },
+      {
+       "texto": "Peço que ele se levante e ande",
+       "retorno": "É o teste que a maca não deixa fazer.",
+       "certa": true
+      },
+      {
+       "texto": "Nada, porque o exame está completo",
+       "retorno": "Deitado, ninguém precisa se equilibrar. Uma parte do exame ainda não aconteceu.",
+       "certa": false
+      }
+     ],
+     "explica": "Andar junta força, sensibilidade, visão, labirinto e cerebelo. Há doença do cerebelo em que **só a marcha** está alterada. Antes de ver o Ivo andar, treine o olho com outras pessoas.",
+     "barras": []
+    },
+    {
+     "tipo": "mostra",
+     "titulo": "Primeiro, um andar normal",
+     "texto": "Suba o olhar, dos pés à cabeça. Os **pés** ficam perto um do outro. Os **passos** são iguais. Os **braços** balançam trocados com as pernas. O **tronco** fica reto. Guarde essa imagem: ela é a sua régua.",
+     "figura": "anda-normal-1",
+     "filme": {
+      "quadros": [
+       "anda-normal-2",
+       "anda-normal-3",
+       "anda-normal-4",
+       "anda-normal-5",
+       "anda-normal-6",
+       "anda-normal-7",
+       "anda-normal-8"
+      ],
+      "ms": 130,
+      "vaiEVolta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Os dois lados são iguais?",
+     "texto": "Comece sempre por aí. Compare as pernas deste homem. O que a direita dele não faz?",
+     "figura": "anda-ceifante-1",
+     "filme": {
+      "quadros": [
+       "anda-ceifante-2",
+       "anda-ceifante-3",
+       "anda-ceifante-4",
+       "anda-ceifante-5",
+       "anda-ceifante-6",
+       "anda-ceifante-7",
+       "anda-ceifante-8"
+      ],
+      "ms": 190,
+      "vaiEVolta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Não aguenta o peso, e ele manca",
+       "retorno": "Ele apoia bem nela. Olhe o que acontece quando ela sai do chão.",
+       "certa": false
+      },
+      {
+       "texto": "Não sai do chão, e fica para trás",
+       "retorno": "Ela sai, e vai para a frente. Só que por um caminho mais longo.",
+       "certa": false
+      },
+      {
+       "texto": "Não dobra, e dá a volta por fora",
+       "retorno": "Dura e esticada, ela ficou comprida demais para passar reto.",
+       "certa": true
+      }
+     ],
+     "explica": "O pé desenha um semicírculo no chão, como uma foice. É a **marcha ceifante**. O braço do mesmo lado fica dobrado junto do corpo.\n\nA causa é a **espasticidade** de um lado só, em geral de um AVC antigo do lado **oposto** do cérebro.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "E aqui, o que não se mexe?",
+     "texto": "Agora os dois lados são iguais. Alguma coisa devia balançar, e está parada.",
+     "figura": "anda-parkinson-1",
+     "filme": {
+      "quadros": [
+       "anda-parkinson-2",
+       "anda-parkinson-3",
+       "anda-parkinson-4",
+       "anda-parkinson-5",
+       "anda-parkinson-6",
+       "anda-parkinson-7",
+       "anda-parkinson-8"
+      ],
+      "ms": 105,
+      "vaiEVolta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Os braços",
+       "retorno": "Eles ficam dobrados, na frente do corpo, e não acompanham as pernas.",
+       "certa": true
+      },
+      {
+       "texto": "Os joelhos",
+       "retorno": "Os joelhos dobram, pouco, mas dobram. Suba o olhar.",
+       "certa": false
+      },
+      {
+       "texto": "Os pés",
+       "retorno": "Os pés andam, em passinhos curtos e rápidos. Suba o olhar.",
+       "certa": false
+      }
+     ],
+     "explica": "O corpo vai em bloco, inclinado para a frente. Os passos são miúdos e se apressam sozinhos. É a **marcha parkinsoniana**, e a causa é a **rigidez** dos dois lados.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Por que ela sobe tanto o joelho?",
+     "texto": "Olhe o pé direito dela no ar. Depois olhe o joelho.",
+     "figura": "anda-escarvante-1",
+     "filme": {
+      "quadros": [
+       "anda-escarvante-2",
+       "anda-escarvante-3",
+       "anda-escarvante-4",
+       "anda-escarvante-5",
+       "anda-escarvante-6",
+       "anda-escarvante-7",
+       "anda-escarvante-8"
+      ],
+      "ms": 150,
+      "vaiEVolta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "O joelho está duro e não desce",
+       "retorno": "Ele dobra até mais que o outro. O problema está mais embaixo.",
+       "certa": false
+      },
+      {
+       "texto": "O pé dói, e ela foge do chão",
+       "retorno": "Quem tem dor no pé pisa rápido e de leve. Ela pisa firme. Olhe a ponta do pé no ar.",
+       "certa": false
+      },
+      {
+       "texto": "O pé está caído e ia raspar no chão",
+       "retorno": "O joelho sobe para compensar o pé.",
+       "certa": true
+      }
+     ],
+     "explica": "O músculo que levanta o pé está fraco. O calcanhar toca, e a ponta bate logo depois: **dois sons de um pé, um do outro**. É a **marcha escarvante**. Procure lesão do **nervo fibular** ou da raiz **L5**.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Qual lado está fraco?",
+     "texto": "Você a vê por trás. Quando o pé **direito** dela sai do chão, o quadril **direito** cai.",
+     "figura": "anda-anserina-1",
+     "filme": {
+      "quadros": [
+       "anda-anserina-2",
+       "anda-anserina-3",
+       "anda-anserina-4",
+       "anda-anserina-5",
+       "anda-anserina-6",
+       "anda-anserina-7",
+       "anda-anserina-8"
+      ],
+      "ms": 165,
+      "vaiEVolta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "O direito, que é o lado que cai",
+       "retorno": "É o que parece. Mas o pé direito está no ar, e quem segura a bacia é a perna que ficou no chão.",
+       "certa": false
+      },
+      {
+       "texto": "O esquerdo, que ficou no chão",
+       "retorno": "É a perna apoiada que segura a bacia.",
+       "certa": true
+      },
+      {
+       "texto": "Nenhum, é só o jeito dela de andar",
+       "retorno": "Cada um tem o seu jeito, é verdade. Mas uma bacia firme não cai a cada passo.",
+       "certa": false
+      }
+     ],
+     "explica": "Os músculos do lado do quadril, **glúteos médio e mínimo**, seguram a bacia no apoio. Nela, os dois lados falham, um de cada vez, e ela ginga: é a **marcha anserina**. Pense em doença do próprio músculo.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Dois jeitos de andar com os pés afastados",
+     "texto": "Os dois alargam a base para não cair. Toque em um e no outro. Para onde cada um olha?",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Cerebelo doente",
+       "texto": "Olha para a **frente**. Os passos saem desiguais, e o corpo balança para **todos** os lados, como em quem bebeu. O corpo sente o chão. O que falta é acertar a medida.",
+       "figura": "anda-cerebelar-1",
+       "filme": {
+        "quadros": [
+         "anda-cerebelar-2",
+         "anda-cerebelar-3",
+         "anda-cerebelar-4",
+         "anda-cerebelar-5",
+         "anda-cerebelar-6",
+         "anda-cerebelar-7",
+         "anda-cerebelar-8"
+        ],
+        "ms": 200,
+        "vaiEVolta": false
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Pés que não sentem",
+       "texto": "Olha para o **chão**. Joga os pés para a frente, e os calcanhares batem com força. Falta a noção de onde os pés estão, e os **olhos** tomam o lugar dela.",
+       "figura": "anda-talonante-1",
+       "filme": {
+        "quadros": [
+         "anda-talonante-2",
+         "anda-talonante-3",
+         "anda-talonante-4",
+         "anda-talonante-5",
+         "anda-talonante-6",
+         "anda-talonante-7",
+         "anda-talonante-8"
+        ],
+        "ms": 180,
+        "vaiEVolta": false
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "A luz do corredor apagou",
+     "texto": "Quem dos dois passa a cair?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Quem olha para a frente",
+       "retorno": "Este já balançava com a luz acesa. Os olhos dele não estavam resolvendo o problema.",
+       "certa": false,
+       "figura": "anda-cerebelar-5"
+      },
+      {
+       "texto": "Quem olha para o chão",
+       "retorno": "Os olhos eram a muleta dela.",
+       "certa": true,
+       "figura": "anda-talonante-5"
+      }
+     ],
+     "explica": "Quem não sente os pés **piora muito no escuro**. É a **marcha talonante**, por lesão dos nervos ou da parte de trás da medula. Pergunte: “a senhora se desequilibra no banho, de olhos fechados?”",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Agora é a vez do Ivo",
+     "texto": "Ele se levanta e anda até a porta. De onde vem o problema?",
+     "figura": "anda-cerebelar-1",
+     "filme": {
+      "quadros": [
+       "anda-cerebelar-2",
+       "anda-cerebelar-3",
+       "anda-cerebelar-4",
+       "anda-cerebelar-5",
+       "anda-cerebelar-6",
+       "anda-cerebelar-7",
+       "anda-cerebelar-8"
+      ],
+      "ms": 200,
+      "vaiEVolta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Do cerebelo, mesmo com o dedo acertando o nariz",
+       "retorno": "Pés afastados, passos desiguais, balanço para todos os lados.",
+       "certa": true
+      },
+      {
+       "texto": "Do labirinto, porque ele se queixou de tontura",
+       "retorno": "O labirinto doente puxa sempre para o **mesmo** lado. Ivo balança para todos.",
+       "certa": false
+      },
+      {
+       "texto": "Do cansaço, porque ele dormiu mal",
+       "retorno": "O cansaço deixa o passo lento. Ele não afasta os pés, nem deixa um passo diferente do outro.",
+       "certa": false
+      }
+     ],
+     "explica": "Começou de repente: pense em **AVC do cerebelo**. A alta fica suspensa. E cuidado: a **tomografia** pode sair normal nas primeiras horas. Se ele não consegue andar, um exame normal não o libera.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Em quem você não dobra o pescoço?",
+     "texto": "Agora, as meninges. O teste dobra a cabeça do paciente para a frente. Um destes três não pode passar por ele.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Renan, 24 anos, com febre e dor de cabeça",
+       "retorno": "É para ele que o teste foi feito.",
+       "certa": false
+      },
+      {
+       "texto": "Bruna, 30 anos, que caiu da moto há uma hora",
+       "retorno": "Uma vértebra quebrada pode ferir a medula quando o pescoço dobra.",
+       "certa": true
+      },
+      {
+       "texto": "Dona Zilda, 80 anos, com o pescoço duro há anos",
+       "retorno": "Com ela pode, com jeito. Gire a cabeça também. A artrose prende **todos** os movimentos.",
+       "certa": false
+      }
+     ],
+     "explica": "Depois de um trauma, o pescoço fica **parado** até a coluna ser liberada. Também não dobre se há suspeita de tumor ou sangue na parte de trás do crânio: o cerebelo pode descer, apertar o tronco e matar.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "O queixo encosta no peito?",
+     "texto": "Tire o travesseiro. Ponha a mão atrás da cabeça e leve-a para a frente, **sem forçar**.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Nuca livre",
+       "texto": "O queixo chega ao peito, sem luta. Escreva assim mesmo, “o queixo encosta no peito”.",
+       "figura": "nuca-deitada",
+       "filme": {
+        "quadros": [
+         "nuca-livre"
+        ],
+        "ms": 900,
+        "vaiEVolta": false
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Nuca rígida",
+       "texto": "A cabeça trava no começo do caminho, e a pessoa não controla isso. Escreva o que você viu: “o queixo **não** encosta no peito”.",
+       "figura": "nuca-deitada",
+       "filme": {
+        "quadros": [
+         "nuca-rigida"
+        ],
+        "ms": 900,
+        "vaiEVolta": false
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Você só mexeu na cabeça",
+     "texto": "Este é o Renan. Uma mão segura o peito dele, e a outra dobra o pescoço. O que mais se mexeu?",
+     "figura": "nuca-deitada",
+     "filme": {
+      "quadros": [
+       "nuca-rigida",
+       "brudzinski-1",
+       "brudzinski-2",
+       "brudzinski-2"
+      ],
+      "ms": 480,
+      "vaiEVolta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "O tronco, que subiu junto com a cabeça",
+       "retorno": "A mão no peito está ali para impedir isso. Olhe para a outra ponta do corpo.",
+       "certa": false
+      },
+      {
+       "texto": "Os braços, que se dobraram de dor",
+       "retorno": "Os braços ficaram no lugar. Olhe mais para baixo.",
+       "certa": false
+      },
+      {
+       "texto": "As pernas, que se dobraram sozinhas",
+       "retorno": "Ninguém encostou nelas.",
+       "certa": true
+      }
+     ],
+     "explica": "É o sinal de **Brudzinski**. Dobrar o pescoço puxa a medula para cima e estica os nervos inflamados. Dobrar quadril **e** joelho afrouxa esses nervos, e o corpo faz isso sozinho.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "A mesma corda, puxada por baixo",
+     "texto": "Coxa dobrada em ângulo reto. Agora você tenta esticar o joelho dele, e ele **trava no meio do caminho**. O que você puxou?",
+     "figura": "kernig-dobrada",
+     "filme": {
+      "quadros": [
+       "kernig-meio",
+       "kernig-trava",
+       "kernig-trava"
+      ],
+      "ms": 480,
+      "vaiEVolta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "O nervo ciático, que puxa a medula para baixo",
+       "retorno": "Ele corre por trás do quadril e do joelho, e vai até a medula.",
+       "certa": true
+      },
+      {
+       "texto": "A cápsula do joelho, que está inflamada",
+       "retorno": "Com a coxa esticada na cama, esse mesmo joelho abre inteiro. O problema não está nele.",
+       "certa": false
+      },
+      {
+       "texto": "O músculo da frente da coxa, que está curto",
+       "retorno": "O da frente é o que estica o joelho. O que repuxa fica atrás.",
+       "certa": false
+      }
+     ],
+     "explica": "É o sinal de **Kernig**. Por isso a pessoa com meningite gosta de ficar **de lado, toda encolhida**: com tudo dobrado, a corda afrouxa. Faça dos dois lados.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Nuca livre. Ele pode ir embora?",
+     "texto": "Henrique, 45 anos. Há **duas horas**, no meio do almoço, veio a pior dor de cabeça da vida, de uma vez só. Está sem febre, e o queixo encosta no peito.",
+     "figura": "nuca-deitada",
+     "filme": {
+      "quadros": [
+       "nuca-livre"
+      ],
+      "ms": 1100,
+      "vaiEVolta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Sim, porque sangue nas meninges trava a nuca",
+       "retorno": "Trava, mas não na hora. O sangue leva tempo para irritar as meninges.",
+       "certa": false
+      },
+      {
+       "texto": "Sim, se um analgésico tirar a dor",
+       "retorno": "Dor que melhora com remédio não afasta sangramento. O que conta é **como** ela começou.",
+       "certa": false
+      },
+      {
+       "texto": "Não, porque a nuca pode levar até 24 horas para travar",
+       "retorno": "Duas horas é cedo demais para confiar na nuca.",
+       "certa": true
+      }
+     ],
+     "explica": "Dor de cabeça que chega ao máximo **de repente** pede **tomografia agora**. Com a meningite é parecido: nuca livre **não afasta**. Os sinais valem quando aparecem. Quando faltam, não liberam ninguém.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "Ninguém recebe alta sem andar",
+     "desfecho": "A ressonância do Ivo mostrou um AVC no cerebelo, e ele ficou internado. Na maca, estava tudo normal. Foram dez metros de corredor que mudaram a noite dele.",
+     "linhas": [
+      "**Antes do nome,** pergunte: os dois lados são iguais?",
+      "**Pés afastados:** quem olha para o chão piora no escuro.",
+      "**Nuca livre** não afasta meningite, nem sangramento recente."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Só um lado diferente:** dor, articulação presa, fraqueza ou espasticidade.",
+     "**Os dois lados iguais:** rigidez, cerebelo ou pés que não sentem.",
+     "**Nuca:** sem travesseiro, sem forçar, nunca depois de trauma. Livre não quer dizer normal."
+    ],
+    "imagem": "marcha-e-sinais-meningeos-1",
+    "gavetas": [
+     {
+      "titulo": "Como examinar a marcha",
+      "resumo": "Dez metros de corredor, ida e volta",
+      "nivel": "essencial",
+      "passos": [
+       "Peça que a pessoa ande pelo menos 5 metros e volte, descalça, com as pernas à vista.",
+       "Pergunte primeiro: os dois lados são iguais?",
+       "Olhe a distância entre os pés, o passo, a altura do pé, os braços, o tronco e o caminho.",
+       "Repita na ponta dos pés e nos calcanhares.",
+       "Peça dez passos em linha, um pé encostado no outro.",
+       "Escreva o que viu antes de dar um nome."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Duas coisas que só se veem com o paciente fora da maca",
+       "perola:1",
+       "manobra:Exame da marcha e pesquisa dos sinais meníngeos",
+       "checklist:Marcha e sinais meníngeos em 10 passos"
+      ]
+     },
+     {
+      "titulo": "A primeira pergunta: os dois lados são iguais?",
+      "resumo": "Ela divide as causas ao meio",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Diferentes:** dor, articulação presa ou fraqueza.",
+       "**Iguais:** rigidez, cerebelo, pés que não sentem ou doença frontal.",
+       "**Espasticidade** pode dar as duas coisas: um lado no AVC, os dois na lesão da medula.",
+       "No consultório geral, a causa mais comum é a **artrite**."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Quatro origens e uma primeira pergunta",
+       "ilustracao:marcha-e-sinais-meningeos-1"
+      ]
+     },
+     {
+      "titulo": "As marchas com nome",
+      "resumo": "O que se vê e de onde vem",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "O nome ajuda a conversar. O que fica no prontuário é a **descrição**.",
+       "Duas pessoas concordam mais sobre “pés afastados” do que sobre um nome."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:As marchas com nome",
+       "conceito:Lendo a tabela: os detalhes que separam marchas parecidas"
+      ]
+     },
+     {
+      "titulo": "Marcha ceifante",
+      "resumo": "A perna dura que dá a volta",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "A perna fica esticada, comprida demais, e desenha um semicírculo.",
+       "O braço do mesmo lado fica dobrado.",
+       "**Causa:** espasticidade de um lado, quase sempre por AVC.",
+       "Braço que balança menos, sozinho, não vale. Muita gente saudável tem."
+      ],
+      "sons": [],
+      "blocos": [
+       "sinal:Marcha ceifante (hemiplégica)",
+       "sinal:Marcha em tesoura"
+      ]
+     },
+     {
+      "titulo": "Marcha parkinsoniana",
+      "resumo": "Em bloco, com passos miúdos",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Corpo inclinado, braços parados, passos que se apressam.",
+       "A distância entre os pés é **estreita**, e não larga.",
+       "**Passos curtos e arrastados** também aparecem em outras doenças e em idosos."
+      ],
+      "sons": [],
+      "blocos": [
+       "sinal:Marcha parkinsoniana",
+       "conceito:Marcha de pequenos passos: uma divergência interna que precisa ser dita"
+      ]
+     },
+     {
+      "titulo": "Fraqueza: escarvante e anserina",
+      "resumo": "O pé que cai e o quadril que cai",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Escarvante:** o pé cai e o joelho sobe. Nervo fibular, raiz L5 ou polineuropatia.",
+       "**Anserina:** o quadril do lado que está no ar cai. Os músculos da bacia falham dos dois lados.",
+       "**Trendelenburg:** a mesma coisa de um lado só. O lado fraco é o que **pisa**."
+      ],
+      "sons": [],
+      "blocos": [
+       "sinal:Marcha escarvante",
+       "sinal:Marcha anserina (do pato)"
+      ]
+     },
+     {
+      "titulo": "Marcha antálgica",
+      "resumo": "Quem tem dor foge da perna que dói",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "A pessoa sai depressa da perna doente. O passo do lado **bom** fica curto.",
+       "**Dor no joelho:** ele vai duro.",
+       "**Dor no quadril:** o tronco se inclina para cima do lado que dói, na hora do apoio."
+      ],
+      "sons": [],
+      "blocos": [
+       "sinal:Marcha antálgica (claudicante)"
+      ]
+     },
+     {
+      "titulo": "Quem cambaleia: três origens",
+      "resumo": "Cerebelo, pés que não sentem ou labirinto",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Cerebelo:** passos desiguais, balança para todos os lados. Já cambaleia de olhos abertos.",
+       "**Pés que não sentem:** olha para o chão e bate o calcanhar. Piora muito no escuro.",
+       "**Labirinto:** desvia sempre para o **mesmo** lado, o doente."
+      ],
+      "imagem": "fig-48-2",
+      "sons": [],
+      "blocos": [
+       "sinal:Marcha atáxica cerebelar (do ébrio)",
+       "sinal:Marcha talonante (atáxica sensitiva)",
+       "sinal:Marcha vestibular (em estrela)",
+       "ilustracao:fig-48-2",
+       "pense:1"
+      ]
+     },
+     {
+      "titulo": "Andar na linha (marcha em tandem)",
+      "resumo": "Dez passos, um pé encostado no outro",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Olhos abertos, sem apoio, em linha reta.",
+       "**Alterada:** um ou mais passos para o lado.",
+       "Estreitar os pés mostra o desequilíbrio que a marcha comum esconde.",
+       "Fique ao lado, pronto para segurar."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Marcha em tandem"
+      ]
+     },
+     {
+      "titulo": "Rigidez de nuca",
+      "resumo": "O queixo encosta no peito?",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Deitado, **sem travesseiro**, a mão atrás da cabeça, sem forçar.",
+       "**Escreva:** “o queixo encosta” ou “não encosta no peito”.",
+       "**Gire a cabeça também.** A meninge prende a flexão. A artrose prende tudo.",
+       "**Não faça** depois de trauma, nem com suspeita de massa na fossa posterior.",
+       "**Pode faltar:** nas primeiras 24 horas de um sangramento e no coma profundo."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Rigidez de nuca: a semiotécnica que faltava",
+       "sinal:Rigidez de nuca",
+       "perola:2"
+      ]
+     },
+     {
+      "titulo": "Brudzinski e Kernig",
+      "resumo": "A mesma corda, por cima e por baixo",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Brudzinski:** uma mão no peito, a outra dobra o pescoço. Quadris e joelhos dobram sozinhos.",
+       "**Kernig:** coxa em ângulo reto, estique o joelho. Ele trava, com dor atrás.",
+       "Faça a nuca primeiro. Quem já sentiu dor ajuda menos no teste seguinte."
+      ],
+      "imagem": "marcha-e-sinais-meningeos-2",
+      "sons": [],
+      "blocos": [
+       "conceito:Kernig, Brudzinski e o mecanismo comum",
+       "sinal:Sinal de Brudzinski",
+       "sinal:Sinal de Kernig",
+       "ilustracao:marcha-e-sinais-meningeos-2"
+      ]
+     },
+     {
+      "titulo": "Lasègue",
+      "resumo": "Dor que desce pela perna",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Deitado, levante a perna esticada, sem dobrar o joelho.",
+       "**Positivo:** a dor desce pela perna, por volta de 30 graus.",
+       "**Dor só nas costas** não conta.",
+       "Se levantar a perna **boa** faz doer a ruim, o sinal pesa mais."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Lasègue: o sinal radicular vizinho"
+      ]
+     },
+     {
+      "titulo": "Erros comuns",
+      "resumo": "Seis enganos no corredor e na maca",
+      "nivel": "essencial",
+      "passos": [
+       "Afastar meningite porque a nuca está livre.",
+       "Dobrar o pescoço de quem sofreu um trauma.",
+       "Dizer “nuca rígida” sem girar a cabeça.",
+       "Confiar na nuca livre poucas horas depois da dor súbita.",
+       "Achar fraqueza porque um braço balança menos.",
+       "Dar o nome da marcha antes de descrever."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Seis erros na marcha e nos sinais meníngeos",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "O peso dos sinais meníngeos",
+      "resumo": "Os números, e como ler cada um",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Nuca rígida na dor de cabeça súbita:** aumenta muito a chance de sangramento.",
+       "**Nuca livre:** quase não muda a suspeita, nem de meningite, nem de sangue.",
+       "Um em cada três idosos internados tem o pescoço rígido **sem** meningite."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Frequência dos achados na meningite bacteriana aguda e na hemorragia subaracnóidea",
+       "tabela:Desempenho dos sinais meníngeos",
+       "conceito:Lendo as duas tabelas, e a ressalva de sensibilidade",
+       "conceito:A concordância entre observadores, e por que a técnica explícita importa",
+       "conceito:Acentuação da cefaleia: uma manobra que este guia não ensina"
+      ]
+     },
+     {
+      "titulo": "Marcha, demência e quedas",
+      "resumo": "O que o andar prevê",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Demência com a marcha ruim desde cedo** raramente é Alzheimer.",
+       "**Quem para de andar para conversar** cai mais nos meses seguintes.",
+       "**Levantar, andar 3 metros e voltar** em menos de 15 segundos fala contra queda."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Marcha na doença de Parkinson, na demência e no risco de queda",
+       "conceito:Lendo a tabela: a marcha como instrumento diagnóstico e prognóstico"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "conceito:Onde este tópico encontra os outros",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "topicoId": "cabeca-e-pescoco/exame-de-cabeca-e-pescoco/olhos",
    "revisao": "pendente",
    "minutos": 10,
@@ -52330,6 +54733,1359 @@
       "sons": [],
       "blocos": [
        "cena:1",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "topicoId": "sistema-nervoso/exame-neurologico/pares-cranianos-i-a-vi",
+   "revisao": "pendente",
+   "minutos": 13,
+   "caso": {
+    "titulo": "“Estou vendo tudo dobrado”",
+    "texto": "Dona Alzira, 54 anos. Desde ontem, vê duas imagens de tudo. A cabeça dói há um mês, mais de manhã. A tomografia só sai à tarde. Você tem uma lanterna e um dedo.",
+    "figura": "olhar-parado"
+   },
+   "passos": [
+    {
+     "tipo": "pergunta",
+     "titulo": "O que você faz primeiro?",
+     "texto": "Ela olha para você e vê dois.",
+     "figura": "olhar-parado",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Acendo a lanterna nas pupilas",
+       "retorno": "A luz vem daqui a pouco. Antes, descubra se o problema é de um olho ou da dupla.",
+       "certa": false
+      },
+      {
+       "texto": "Tapo um olho, e pergunto se ainda são duas",
+       "retorno": "Um gesto separa dois mundos.",
+       "certa": true
+      },
+      {
+       "texto": "Peço para ela seguir o meu dedo",
+       "retorno": "É o segundo passo. Se ela vê dois com um olho só, o dedo não vai explicar nada.",
+       "certa": false
+      }
+     ],
+     "explica": "**Sumiu ao tapar:** os dois olhos não apontam para o mesmo lugar. Pense em músculo e nervo.\n\n**Continuou com um olho só:** o defeito é dentro do olho, como grau ou catarata. Com ela, sumiu.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Qual olho não vai?",
+     "texto": "Agora ela segue o seu dedo, para a direita **dela**.",
+     "figura": "olhar-parado",
+     "filme": {
+      "quadros": [
+       "sexto-1",
+       "sexto-2",
+       "sexto-2",
+       "sexto-2"
+      ],
+      "ms": 450,
+      "vaiEVolta": false,
+      "pausa": 700
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "O direito dela",
+       "retorno": "Ele parou no meio, e não foi para fora.",
+       "certa": true
+      },
+      {
+       "texto": "O esquerdo dela",
+       "retorno": "Esse foi até o canto, perto do nariz. A direita dela fica à **sua esquerda**.",
+       "certa": false
+      },
+      {
+       "texto": "Nenhum, os dois foram juntos",
+       "retorno": "Olhe de novo o branco dos olhos. Um deles deixou de andar no meio do caminho.",
+       "certa": false
+      }
+     ],
+     "explica": "As duas imagens se afastam **mais** quando ela olha para o lado do músculo fraco. Pergunte isso sempre: “para que lado piora?”. A resposta sobra para dois músculos, um em cada olho.",
+     "barras": []
+    },
+    {
+     "tipo": "toque",
+     "titulo": "Que músculo falhou?",
+     "texto": "Este é o olho direito dela, visto de lado. A frente fica à direita. Toque no músculo que puxa **para fora**.",
+     "figura": "musculos-do-olho",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "alvo": {
+      "x0": 0.36,
+      "y0": 0.34,
+      "x1": 0.8,
+      "y1": 0.5
+     },
+     "zonas": [
+      {
+       "x0": 0.28,
+       "y0": 0.15,
+       "x1": 0.84,
+       "y1": 0.325,
+       "texto": "Este puxa para **cima**. O olho dela sobe bem."
+      },
+      {
+       "x0": 0.53,
+       "y0": 0.53,
+       "x1": 0.93,
+       "y1": 0.84,
+       "texto": "Este passa por baixo e gira o olho. Procure o que está de frente para você."
+      },
+      {
+       "x0": 0.24,
+       "y0": 0.5,
+       "x1": 0.52,
+       "y1": 0.8,
+       "texto": "Este puxa para **baixo**. O olho dela desce bem."
+      }
+     ],
+     "perto": "É o maior deles nesta vista, bem no meio.",
+     "explica": "É o **reto lateral**. Ele tem um nervo só para ele, o **VI**. Guarde o nome, e uma dúvida: por que o VI parou de trabalhar?",
+     "depois": [
+      {
+       "forma": "ponto",
+       "x": 0.5,
+       "y": 0.42,
+       "cor": "alerta",
+       "rotulo": "Reto lateral, do VI nervo"
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Quantos nervos falharam?",
+     "texto": "Seu Wilson, 58 anos. A cabeça explodiu de dor há uma hora, e a pálpebra caiu. Você a ergue com o dedo.",
+     "figura": "olhos-terceiro",
+     "filme": {
+      "quadros": [
+       "olhos-terceiro-erguida"
+      ],
+      "ms": 1500,
+      "vaiEVolta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Três, o da pálpebra, o da pupila e o do olho",
+       "retorno": "Três de uma vez seria muito azar. Existe um nervo que faz as três coisas.",
+       "certa": false
+      },
+      {
+       "texto": "Nenhum, a pálpebra está cansada",
+       "retorno": "Pálpebra cansada não abre a pupila, nem desvia o olho.",
+       "certa": false
+      },
+      {
+       "texto": "Um só, o III",
+       "retorno": "Pálpebra, pupila e quase todo o olho são dele.",
+       "certa": true
+      }
+     ],
+     "explica": "O **III** move quatro dos seis músculos. Os outros dois têm nervo próprio: o **VI**, para fora, e o **IV**, para baixo e para dentro.\n\nCom a **pupila grande**, um aneurisma pode estar apertando o nervo. **Imagem dos vasos agora.**",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Qual olho está doente?",
+     "texto": "Moça de 27 anos, com a vista embaçada. A lanterna vai de um olho ao outro, sem parar.",
+     "figura": "luz-olho-direito",
+     "filme": {
+      "quadros": [
+       "luz-olho-esquerdo"
+      ],
+      "ms": 1400,
+      "vaiEVolta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "O direito dela, onde as duas pupilas fecham",
+       "retorno": "Ali as duas **fecharam**. A luz entrou bem por esse olho.",
+       "certa": false
+      },
+      {
+       "texto": "O esquerdo dela, onde as duas pupilas abrem",
+       "retorno": "A luz está lá, e mesmo assim elas abrem.",
+       "certa": true
+      },
+      {
+       "texto": "Nenhum, porque as pupilas são sempre iguais",
+       "retorno": "Iguais elas são mesmo, porque a ordem vai para as duas. O que conta é **com a luz em qual olho** elas abrem.",
+       "certa": false
+      }
+     ],
+     "explica": "Por esse olho chega pouca luz ao cérebro. É o **defeito aferente** (Marcus Gunn), e aponta o **nervo óptico** ou a retina. Fique de 1 a 3 segundos em cada olho, sem se demorar no suspeito.",
+     "barras": []
+    },
+    {
+     "tipo": "examina",
+     "titulo": "Veja o que ele vê",
+     "texto": "Seu Abel, 71 anos, bate o ombro nas portas há uma semana. Ele tapou um olho, e com o outro olha para o seu nariz. Mostre dedos nos quatro cantos. **Onde ele não vê?**",
+     "figura": "campo-medico",
+     "gesto": "tocar",
+     "pontos": [
+      {
+       "nome": "Em cima, à esquerda dele",
+       "x": 0.13,
+       "y": 0.24,
+       "resposta": "“Dois dedos.”",
+       "certa": false,
+       "retorno": "Aqui ele vê bem. Compare com o outro lado, na mesma altura."
+      },
+      {
+       "nome": "Em cima, à direita dele",
+       "x": 0.87,
+       "y": 0.24,
+       "resposta": "“Não vejo dedo nenhum.”",
+       "certa": true
+      },
+      {
+       "nome": "Embaixo, à esquerda dele",
+       "x": 0.13,
+       "y": 0.7,
+       "resposta": "“Cinco dedos.”",
+       "certa": false,
+       "retorno": "Este canto está inteiro, como o de cima. Falta testar o outro lado."
+      },
+      {
+       "nome": "Embaixo, à direita dele",
+       "x": 0.87,
+       "y": 0.7,
+       "resposta": "“Você está mostrando alguma coisa?”",
+       "certa": true
+      }
+     ],
+     "minimo": 4,
+     "botao": "Ele não vê deste lado",
+     "perto": "Procure o lado em que ele não contou os dedos.",
+     "explica": "Some a metade **direita**, e a falha para bem na **linha do meio**. Você tapa o outro olho, repete, e some a **mesma** metade. Por isso ele bate nas portas.",
+     "depois": [
+      {
+       "forma": "ponto",
+       "x": 0.87,
+       "y": 0.24,
+       "cor": "alerta",
+       "rotulo": "Onde ele não vê"
+      },
+      {
+       "forma": "ponto",
+       "x": 0.87,
+       "y": 0.7,
+       "cor": "alerta"
+      }
+     ]
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Quatro mapas, quatro lugares",
+     "texto": "Só uma pergunta importa. A falha **para na linha do meio**, e aparece em quais olhos?",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Seu Abel",
+       "texto": "Falta o **mesmo lado** nos dois olhos. A lesão fica **atrás do cruzamento**, do lado oposto. Em geral, é um AVC.",
+       "figura": "campo-mesmo-lado",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Um olho",
+       "texto": "Um olho apaga, e o outro vê tudo. A lesão fica **antes do cruzamento**: retina ou nervo óptico.",
+       "figura": "campo-um-olho",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Lados de fora",
+       "texto": "Faltam os dois lados de **fora**, como um cavalo com viseira. Onde será?",
+       "figura": "campo-lados-de-fora",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Normal",
+       "texto": "Os dois olhos veem os quatro cantos. Mostre dedos dos **dois lados juntos**, no fim: há quem só perceba um.",
+       "figura": "campo-inteiro",
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "toque",
+     "titulo": "Onde está a falha?",
+     "texto": "Moça de 31 anos, sem menstruar há um ano. Não vê os **dois lados de fora**. Toque no lugar que explica.",
+     "figura": "caminho-da-visao",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "alvo": {
+      "x": 0.5,
+      "y": 0.465,
+      "raio": 0.075
+     },
+     "zonas": [
+      {
+       "x0": 0.22,
+       "y0": 0.08,
+       "x1": 0.45,
+       "y1": 0.38,
+       "texto": "Por aqui passa um olho só. O outro não falharia."
+      },
+      {
+       "x0": 0.55,
+       "y0": 0.08,
+       "x1": 0.78,
+       "y1": 0.38,
+       "texto": "Por aqui passa um olho só. O outro não falharia."
+      },
+      {
+       "x0": 0.12,
+       "y0": 0.58,
+       "x1": 0.49,
+       "y1": 0.97,
+       "texto": "Daqui para trás, sumiria o **mesmo lado** nos dois olhos."
+      },
+      {
+       "x0": 0.51,
+       "y0": 0.58,
+       "x1": 0.88,
+       "y1": 0.97,
+       "texto": "Daqui para trás, sumiria o **mesmo lado** nos dois olhos."
+      }
+     ],
+     "perto": "Procure onde as fibras de um olho encontram as do outro.",
+     "explica": "É o **quiasma**. Só as fibras que olham para **fora** cruzam ali. Logo abaixo fica a **hipófise**, e um tumor dela aperta o cruzamento. A menstruação que parou conta a mesma história.",
+     "depois": [
+      {
+       "forma": "ponto",
+       "x": 0.5,
+       "y": 0.465,
+       "cor": "alerta",
+       "rotulo": "Quiasma, logo acima da hipófise"
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "“Dormiu o rosto inteiro”",
+     "texto": "Ele não sente a bochecha, a orelha, nem o canto da mandíbula. É o V nervo?",
+     "figura": "faixas-do-rosto",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Não, porque passou do território dele",
+       "retorno": "A orelha e o canto da mandíbula são do pescoço.",
+       "certa": true
+      },
+      {
+       "texto": "Sim, o V cuida do rosto todo",
+       "retorno": "Quase todo. Olhe a orelha e o canto da mandíbula. Eles ficam **fora** das três faixas.",
+       "certa": false
+      },
+      {
+       "texto": "Não, quem sente o rosto é o VII",
+       "retorno": "O VII **mexe** o rosto. Quem sente é o V.",
+       "certa": false
+      }
+     ],
+     "explica": "O **V**, o trigêmeo, tem três faixas: testa, bochecha e queixo. Encoste o algodão em cada uma, dos dois lados. Se a dormência passa delas, a causa não é só ele.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Um olho piscou, o outro não",
+     "texto": "Você encosta um fio de algodão no olho **direito** dele. Só o esquerdo pisca. O que falhou?",
+     "figura": "cornea-toca",
+     "filme": {
+      "quadros": [
+       "cornea-so-esquerdo",
+       "cornea-so-esquerdo"
+      ],
+      "ms": 700,
+      "vaiEVolta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "O V direito, que sente o algodão",
+       "retorno": "Se ele não sentisse, **nenhum** dos dois olhos piscaria.",
+       "certa": false
+      },
+      {
+       "texto": "O VII esquerdo, que fecha o outro olho",
+       "retorno": "O olho esquerdo piscou. O nervo dele está bom.",
+       "certa": false
+      },
+      {
+       "texto": "O VII direito, que fecha o olho",
+       "retorno": "O aviso chegou, porque o outro olho piscou. Faltou a força para fechar.",
+       "certa": true
+      }
+     ],
+     "explica": "A sensação **entra** pelo V do lado tocado. A ordem **sai** pelos dois VII. Um toque só testa dois nervos. Em idosos saudáveis, ele pode faltar.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Que frasco você abre?",
+     "texto": "Homem de 30 anos, com uma pancada na cabeça há um mês. “A comida ficou sem gosto.”",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Amônia, porque é bem forte",
+       "retorno": "Ela arde, e quem sente o ardor é o V. Até quem perdeu o olfato reage.",
+       "certa": false
+      },
+      {
+       "texto": "Café, uma narina de cada vez",
+       "retorno": "Conhecido, suave, e sem uma narina ajudar a outra.",
+       "certa": true
+      },
+      {
+       "texto": "Café, com as duas narinas livres",
+       "retorno": "O cheiro é bom. Mas uma narina boa esconde a que não sente.",
+       "certa": false
+      }
+     ],
+     "explica": "É o **I** nervo, o olfatório. Os fios dele passam por furinhos no osso, e uma pancada pode cortá-los. Sem cheiro, a comida perde quase todo o sabor. Mas a causa mais comum ainda é o nariz entupido.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "De volta à Dona Alzira",
+     "texto": "Falta o fundo do olho. À esquerda, um normal. À direita, o dela.",
+     "figura": "fundo-dois",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "A pressão dentro da cabeça está alta",
+       "retorno": "A borda do disco sumiu, e em volta há sangue.",
+       "certa": true
+      },
+      {
+       "texto": "Está normal, só um pouco mais vermelho",
+       "retorno": "Siga a borda do disco claro com os olhos. No normal, ela dá a volta. No dela, some.",
+       "certa": false
+      },
+      {
+       "texto": "É catarata, que embaça tudo",
+       "retorno": "A catarata embaça a imagem inteira. Aqui, os vasos estão nítidos, e só a borda do disco sumiu.",
+       "certa": false
+      }
+     ],
+     "explica": "É o **papiledema**. Com a dor que piora de manhã, ele muda tudo: **imagem hoje**, e nada de punção lombar antes dela.\n\nE o VI? Ele é comprido e fino, e a pressão o estica. Ele avisa, mas **não diz onde** está o problema.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "O nervo só deu o aviso",
+     "desfecho": "A imagem mostrou um tumor no alto da cabeça, longe do VI. Dona Alzira foi operada naquela semana, e as duas imagens voltaram a ser uma. Uma lanterna e um dedo adiantaram a fila da tomografia.",
+     "linhas": [
+      "**Visão dupla:** tape um olho antes de tudo.",
+      "**III com pupila grande:** imagem dos vasos agora.",
+      "**Borda do disco apagada:** pressão alta na cabeça. Não espera."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Dedo:** siga as seis direções, e pergunte para que lado piora.",
+     "**Campo:** a falha para na linha do meio? Está em um olho, ou nos dois?",
+     "**Lanterna:** de um olho ao outro. As pupilas que abrem na luz entregam o lado."
+    ],
+    "imagem": "fig-44-2",
+    "gavetas": [
+     {
+      "titulo": "Como examinar",
+      "resumo": "Do cheiro ao algodão, na ordem dos números",
+      "nivel": "essencial",
+      "passos": [
+       "**I:** café, olhos fechados, uma narina por vez.",
+       "**II:** ler algo, um olho por vez. Depois, os quatro cantos do campo.",
+       "**Pupilas:** sala escura, luz em cada olho, e de um para o outro.",
+       "**III, IV e VI:** seguir o dedo nas seis direções, com a cabeça parada.",
+       "**V:** algodão na testa, na bochecha e no queixo, dos dois lados.",
+       "**V:** trincar os dentes e abrir a boca. O queixo desvia?",
+       "**V e VII:** por último, o fio de algodão na córnea."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "manobra:Exame dos pares cranianos de I a VI",
+       "checklist:Pares cranianos I a VI em 10 passos",
+       "tabela:Os doze pares cranianos e o que se examina em cada um",
+       "conceito:Doze nervos, e o que o clínico geral faz com eles",
+       "perola:1"
+      ]
+     },
+     {
+      "titulo": "Olfato: o I nervo",
+      "resumo": "Café, e nunca amônia",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Serve café, canela ou cravo.",
+       "**Dos dois lados, com nariz entupido:** quase sempre é do nariz.",
+       "**Depois de uma pancada, ou de um lado só:** investigue."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Pouco testado, e nem sempre à toa"
+      ]
+     },
+     {
+      "titulo": "Ver nítido",
+      "resumo": "Um olho de cada vez, com os óculos",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Peça para ler algo ou descrever a sala.",
+       "**Embaça um olho só:** olho, retina ou nervo óptico.",
+       "**Lesão no fundo do cérebro** costuma poupar a nitidez, e roubar um lado do campo."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Acuidade à beira do leito"
+      ]
+     },
+     {
+      "titulo": "Campo de visão",
+      "resumo": "Quatro cantos, um olho de cada vez",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Fique a menos de um metro, na mesma altura. Ele tapa um olho, e você fecha o seu, do mesmo lado.",
+       "Mostre 1, 2 ou 5 dedos em cada canto.",
+       "**Um olho só:** retina ou nervo óptico.",
+       "**Os dois lados de fora:** quiasma.",
+       "**O mesmo lado nos dois:** atrás do quiasma, no lado oposto do cérebro."
+      ],
+      "imagem": "pares-cranianos-i-a-vi-1",
+      "sons": [],
+      "blocos": [
+       "ilustracao:pares-cranianos-i-a-vi-1",
+       "conceito:Campos por confrontação: a técnica e a fronteira que decide",
+       "ilustracao:fig-44-2"
+      ]
+     },
+     {
+      "titulo": "Fundo do olho",
+      "resumo": "Siga a borda do disco",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Borda nítida:** normal.",
+       "**Borda apagada, vasos tortos, sangue em volta:** papiledema.",
+       "Ele pode faltar no começo. Fundo normal **não afasta** pressão alta na cabeça."
+      ],
+      "imagem": "fig-44-6",
+      "sons": [],
+      "blocos": [
+       "conceito:Fundo de olho: o que se procura",
+       "sinal:Edema de papila (papiledema)",
+       "ilustracao:fig-44-6"
+      ]
+     },
+     {
+      "titulo": "Pupilas e lanterna",
+      "resumo": "De um olho ao outro, sem parar",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Fecham com a luz nos dois olhos:** normal.",
+       "**Abrem com a luz em um deles:** defeito aferente nesse olho.",
+       "**Pequenas, só reagem para perto:** Argyll-Robertson.",
+       "**Pequena, com pálpebra um pouco caída:** Horner."
+      ],
+      "imagem": "pares-cranianos-i-a-vi-2",
+      "sons": [],
+      "blocos": [
+       "conceito:O que já está ensinado, e o que se acrescenta aqui",
+       "ilustracao:pares-cranianos-i-a-vi-2",
+       "conceito:A manobra da luz alternante e o defeito aferente",
+       "sinal:Defeito pupilar aferente relativo (pupila de Marcus Gunn)",
+       "conceito:Duas síndromes pupilares que se reconhecem à beira do leito",
+       "sinal:Pupila de Argyll-Robertson",
+       "pense:1"
+      ]
+     },
+     {
+      "titulo": "Síndrome de Horner",
+      "resumo": "Pálpebra um pouco caída, pupila pequena",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "O fio vai do tronco do cérebro ao tórax, e sobe para o olho.",
+       "**Com dor no pescoço, de repente:** a carótida pode ter se rasgado. Imagem dos vasos agora.",
+       "**Com dor no ombro e mão fraca:** olhe o topo do pulmão."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Horner: da tríade ao endereço",
+       "sinal:Síndrome de Claude Bernard-Horner",
+       "conceito:Horner com números, e o que a topografia muda"
+      ]
+     },
+     {
+      "titulo": "Visão dupla",
+      "resumo": "Seis perguntas, nesta ordem",
+      "nivel": "essencial",
+      "passos": [
+       "Some quando tapa um olho? Se não some, é do próprio olho.",
+       "Piora no fim do dia? Pense em miastenia.",
+       "A pálpebra caiu? III nervo, ou miastenia.",
+       "O olho está saltado? Pense em tireoide.",
+       "Houve pancada no rosto? Pense em fratura.",
+       "Para que lado piora? O músculo fraco olha para lá."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Diplopia: as perguntas que vêm antes do nervo"
+      ]
+     },
+     {
+      "titulo": "Seis músculos, três nervos",
+      "resumo": "III para quase tudo, IV e VI para um cada",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**VI:** só o reto lateral. Leva o olho para fora.",
+       "**IV:** só o oblíquo superior. Dói descer a escada, porque o olho não vai para baixo e para dentro.",
+       "**III:** os outros quatro, a pálpebra e a pupila."
+      ],
+      "imagem": "fig-44-5",
+      "sons": [],
+      "blocos": [
+       "conceito:Seis músculos, três nervos",
+       "tabela:Os seis músculos oculares, sua ação e seu nervo",
+       "ilustracao:fig-44-5",
+       "conceito:Ptose do III par, ptose do simpático, e o nistagmo",
+       "ilustracao:fig-44-4"
+      ]
+     },
+     {
+      "titulo": "Rosto: o V nervo",
+      "resumo": "Três faixas para sentir, e a força de morder",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Testa, bochecha e queixo**, dos dois lados.",
+       "O canto da mandíbula e a orelha são de nervos do pescoço.",
+       "**Abriu a boca e o queixo desviou:** ele vai para o lado fraco.",
+       "**Zóster na testa ou no nariz:** antiviral e oftalmologista, sem demora."
+      ],
+      "imagem": "fig-44-7",
+      "sons": [],
+      "blocos": [
+       "conceito:Sensibilidade da face, mastigação e o reflexo córneo-palpebral",
+       "ilustracao:fig-44-7",
+       "sinal:Sinal de Hutchinson"
+      ]
+     },
+     {
+      "titulo": "Erros comuns",
+      "resumo": "Seis enganos com lanterna e dedo",
+      "nivel": "essencial",
+      "passos": [
+       "Testar o cheiro com amônia.",
+       "Dizer que o campo é normal só porque a pessoa contou os dedos.",
+       "Demorar com a luz no olho suspeito.",
+       "Achar que toda visão dupla é de nervo.",
+       "Dispensar a imagem porque a pupila está normal.",
+       "Confiar demais em um piscar que falta."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Seis erros no exame dos pares I a VI",
+       "perola:2",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "O peso de cada achado",
+      "resumo": "Os números, e como ler cada um",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "**Não contar os dedos em um canto** quase fecha o defeito de campo.",
+       "**Contar todos** não afasta: a manobra perde defeitos pequenos.",
+       "**III com pupila poupada** também pede imagem."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Campos visuais por confrontação: o que a manobra rende",
+       "conceito:Lendo a tabela dos campos visuais",
+       "conceito:Onde estão as paralisias oculomotoras, e a regra da pupila poupada"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "conceito:Onde este tópico encontra os outros",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "topicoId": "sistema-nervoso/exame-neurologico/pares-cranianos-vii-a-xii",
+   "revisao": "pendente",
+   "minutos": 13,
+   "caso": {
+    "titulo": "“É só labirintite, né?”",
+    "texto": "Dona Ivone, 63 anos, hipertensa. Há seis horas, o quarto roda sem parar. Ela vomitou quatro vezes e só fica em pé com ajuda. Mexe bem os braços e as pernas. O remédio de tontura já está na bandeja.",
+    "figura": "impulso-frente"
+   },
+   "passos": [
+    {
+     "tipo": "pergunta",
+     "titulo": "O que separa labirinto de AVC?",
+     "texto": "Antes de aplicar o remédio, você quer ter certeza.",
+     "figura": "impulso-frente",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "A força da tontura",
+       "retorno": "O labirinto derruba tanto quanto o cérebro. A intensidade não separa um do outro.",
+       "certa": false
+      },
+      {
+       "texto": "Uma tomografia normal",
+       "retorno": "Ela deixa passar muitos AVC do cerebelo e do tronco. Normal, aqui, não dá sossego.",
+       "certa": false
+      },
+      {
+       "texto": "O que os olhos dela fazem",
+       "retorno": "Eles mostram quem está mandando errado.",
+       "certa": true
+      }
+     ],
+     "explica": "Comece pelo que salta à vista: fala enrolada, rosto torto, visão dupla, braço fraco ou desajeitado. **Qualquer um já é AVC.** Nela, nada disso apareceu. Então, olhe os olhos.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Para que lado eles batem?",
+     "texto": "Ela olha para a frente, e os olhos não param.",
+     "figura": "nistagmo-1",
+     "filme": {
+      "quadros": [
+       "nistagmo-2",
+       "nistagmo-3",
+       "nistagmo-4"
+      ],
+      "ms": 130,
+      "vaiEVolta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Para a direita dela",
+       "retorno": "Para a direita eles **escorregam**, devagar. O nome vem da volta, que é rápida.",
+       "certa": false
+      },
+      {
+       "texto": "Para a esquerda dela",
+       "retorno": "O salto é para lá.",
+       "certa": true
+      },
+      {
+       "texto": "Para os dois lados, igual",
+       "retorno": "Eles vão e voltam, mas não do mesmo jeito. Uma ida é lenta, e a outra é um salto.",
+       "certa": false
+      }
+     ],
+     "explica": "É o **nistagmo**, e o nome vem da parte **rápida**. Na doença do labirinto, ele bate sempre para o **mesmo** lado, e enfraquece quando ela olha para o outro. O dela é assim.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "E neste homem?",
+     "texto": "Ele também está tonto. Olha para a direita dele, e depois para a esquerda. Siga o **salto**.",
+     "figura": "nistagmo-direita-1",
+     "filme": {
+      "quadros": [
+       "nistagmo-direita-2",
+       "nistagmo-direita-3",
+       "nistagmo-direita-1",
+       "nistagmo-esquerda-1",
+       "nistagmo-esquerda-2",
+       "nistagmo-esquerda-3",
+       "nistagmo-esquerda-1"
+      ],
+      "ms": 240,
+      "vaiEVolta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Salta para o lado em que ele olha",
+       "retorno": "O salto troca de lado junto com o olhar.",
+       "certa": true
+      },
+      {
+       "texto": "Salta sempre para o mesmo lado",
+       "retorno": "Olhe de novo. Com o olhar à direita, salta à direita. Com o olhar à esquerda, salta à esquerda.",
+       "certa": false
+      },
+      {
+       "texto": "Não salta, só acompanha o dedo",
+       "retorno": "Quem acompanha o dedo anda liso. Estes escorregam e voltam de um tranco.",
+       "certa": false
+      }
+     ],
+     "explica": "**Nistagmo que troca de lado vem do cérebro.** O labirinto doente não faz isso. Um cuidado: não leve o olhar até o canto. Ali, um abalo pequeno é normal.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Gire a cabeça, curto e rápido",
+     "texto": "Ela olha para o seu nariz. Você vira a cabeça dela uns 20 graus, de surpresa. Olhe só os **olhos**.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Ficam",
+       "texto": "Os olhos **não largam** o seu nariz. O labirinto avisou na hora que a cabeça mexeu.",
+       "figura": "impulso-frente",
+       "filme": {
+        "quadros": [
+         "impulso-fica",
+         "impulso-fica",
+         "impulso-fica"
+        ],
+        "ms": 260,
+        "vaiEVolta": false,
+        "pausa": 900
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Escapam",
+       "texto": "Os olhos **vão com a cabeça**, e voltam de um salto. O labirinto daquele lado não avisou.",
+       "figura": "impulso-frente",
+       "filme": {
+        "quadros": [
+         "impulso-escapa",
+         "impulso-fica",
+         "impulso-fica",
+         "impulso-fica"
+        ],
+        "ms": 260,
+        "vaiEVolta": false,
+        "pausa": 900
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Qual resultado assusta?",
+     "texto": "Nela, os olhos **ficaram** no seu nariz, para os dois lados. E o quarto continua rodando.",
+     "figura": "impulso-frente",
+     "filme": {
+      "quadros": [
+       "impulso-fica",
+       "impulso-fica",
+       "impulso-fica"
+      ],
+      "ms": 260,
+      "vaiEVolta": false,
+      "pausa": 900
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Alívio, porque o teste deu normal",
+       "retorno": "O **labirinto** está normal. Então, de onde vem tanta tontura?",
+       "certa": false
+      },
+      {
+       "texto": "Susto, porque o labirinto está bom",
+       "retorno": "Se não é ele, sobra o cérebro.",
+       "certa": true
+      },
+      {
+       "texto": "Nada, porque não se testa quem está tonto",
+       "retorno": "É o contrário. Este teste **só** vale em quem está tonto agora, e com nistagmo.",
+       "certa": false
+      }
+     ],
+     "explica": "Neste teste, o **normal** é que preocupa. Labirinto bom em quem roda há horas, **sem parar**, é AVC do cerebelo ou do tronco até prova em contrário. Na tontura que vem e vai, ele não ajuda.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Tape um olho, e destape",
+     "texto": "O que o olho faz quando você tira a placa?",
+     "figura": "placa-1",
+     "filme": {
+      "quadros": [
+       "placa-2",
+       "placa-3",
+       "placa-3"
+      ],
+      "ms": 620,
+      "vaiEVolta": false,
+      "pausa": 1100
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Desce, porque estava mais alto",
+       "retorno": "Tapado, ele subiu sozinho. Destapado, voltou ao lugar.",
+       "certa": true
+      },
+      {
+       "texto": "Abre a pupila, por causa da luz",
+       "retorno": "A pupila até muda um pouco. Aqui, foi o olho inteiro que mudou de lugar.",
+       "certa": false
+      },
+      {
+       "texto": "Continua parado, olhando para você",
+       "retorno": "Compare a altura dos dois olhos assim que a placa sai. Um deles desce.",
+       "certa": false
+      }
+     ],
+     "explica": "É o **desvio oblíquo**, e vem do **tronco**. Junte os três: impulso normal, nistagmo que troca de lado, desvio oblíquo. **Um só já basta** para tratar como AVC. Nenhum dos três quase afasta, se quem examina tem treino.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "“Diga aaa”",
+     "texto": "A voz dela está rouca desde cedo. Que lado do céu da boca está fraco?",
+     "figura": "boca-uvula",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "O esquerdo dela, para onde a úvula foi",
+       "retorno": "Foi para lá que ela foi **puxada**. Quem puxa é o lado forte.",
+       "certa": false
+      },
+      {
+       "texto": "Nenhum, a úvula dela é assim",
+       "retorno": "Há úvula torta de nascença. Mas esta sai do meio **quando** ela diz “aaa”.",
+       "certa": false
+      },
+      {
+       "texto": "O direito dela",
+       "retorno": "Ele não subiu, e a úvula fugiu dele.",
+       "certa": true
+      }
+     ],
+     "explica": "São o **IX** e o **X**. Cada lado do cérebro manda nos dois lados do palato. Se só um lado caiu, a lesão não está lá em cima: está no **tronco**, ou no próprio nervo.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Ela pede um copo de água",
+     "texto": "São seis horas de vômito, e a boca está seca.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Dou, porque água não faz mal",
+       "retorno": "Ela pode descer para o pulmão, e sem uma tosse para avisar.",
+       "certa": false
+      },
+      {
+       "texto": "Testo o vômito, e dou se ela tiver ânsia",
+       "retorno": "Ter ânsia não prova que ela engole bem. E muita gente saudável não tem.",
+       "certa": false
+      },
+      {
+       "texto": "Nada pela boca, até o teste de engolir",
+       "retorno": "Nem água, nem comida, nem comprimido.",
+       "certa": true
+      }
+     ],
+     "explica": "Encoste um cotonete no fundo da garganta, de cada lado. Quem **sente** dos dois lados raramente aspira. Depois vem o teste com goles de água, sentada, com alguém treinado. O reflexo do vômito fica por último.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "A língua faz o contrário",
+     "texto": "Outro paciente põe a língua para fora. Que lado está fraco?",
+     "figura": "boca-lingua",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "O direito dele, para onde ela foi",
+       "retorno": "O lado bom empurrou, e ninguém empurrou de volta.",
+       "certa": true
+      },
+      {
+       "texto": "O esquerdo dele, como na úvula",
+       "retorno": "A úvula é **puxada**. A língua é **empurrada**. Por isso a regra vira ao avesso.",
+       "certa": false
+      },
+      {
+       "texto": "Os dois, porque ela saiu torta",
+       "retorno": "Com os dois fracos, ela mal sairia da boca, e sairia reta.",
+       "certa": false
+      }
+     ],
+     "explica": "É o **XII**. Guarde o par: **a úvula foge do lado fraco, a língua aponta para ele**. Língua fina e tremendo de um lado: é o nervo. Com braço e perna fracos: é mais acima.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Que músculo você está testando?",
+     "texto": "Ele vira o rosto para a **esquerda** dele, contra a sua mão.",
+     "figura": "pescoco-gira",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "O do lado esquerdo, para onde ele vira",
+       "retorno": "Olhe o pescoço. A corda que saltou está do **outro** lado.",
+       "certa": false
+      },
+      {
+       "texto": "O do lado direito, que saltou no pescoço",
+       "retorno": "Ele puxa a orelha direita para a frente, e o rosto vira para a esquerda.",
+       "certa": true
+      },
+      {
+       "texto": "O trapézio, que segura a cabeça",
+       "retorno": "O trapézio **levanta o ombro**. É a outra metade do teste.",
+       "certa": false
+      }
+     ],
+     "explica": "É o **XI**. Rosto para um lado testa o músculo do **lado oposto**. Depois, peça que ele erga os ombros contra as suas mãos. Cirurgia no pescoço é causa comum de ombro caído.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "O sorriso a pedido e o de verdade",
+     "texto": "“Sorria.” O canto direito da boca não sobe. Você conta uma piada, e ele ri **igual** dos dois lados. De onde vem?",
+     "figura": "rosto-central",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Do cérebro",
+       "retorno": "O riso de verdade desce por outro caminho.",
+       "certa": true
+      },
+      {
+       "texto": "Do nervo da face, o VII",
+       "retorno": "O nervo serve ao pedido **e** ao riso. Se fosse ele, a risada também sairia torta.",
+       "certa": false
+      },
+      {
+       "texto": "De lugar nenhum, ele está fingindo",
+       "retorno": "Ninguém finge metade de um sorriso e ri direito logo depois. São dois caminhos diferentes.",
+       "certa": false
+      }
+     ],
+     "explica": "É o mesmo recado da **testa que enruga**, da aula de crânio e face. Peça um movimento por vez e anote os três andares: **testa, olho e boca**.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Junte as peças da Dona Ivone",
+     "texto": "A pupila direita é menor, com a pálpebra um pouco caída. Ela não sente dor no **rosto direito**, nem no **corpo esquerdo**. A força é normal. Onde está a lesão?",
+     "figura": "olhos-horner-direita",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "No labirinto direito",
+       "retorno": "Ele faz rodar e vomitar. Mas não mexe na voz, na pupila, nem na pele.",
+       "certa": false
+      },
+      {
+       "texto": "No lado esquerdo do cérebro",
+       "retorno": "Ele tiraria a dor do rosto e do corpo do **mesmo** lado, o direito. E quase sempre com fraqueza.",
+       "certa": false
+      },
+      {
+       "texto": "No tronco, à direita",
+       "retorno": "Rosto de um lado, corpo do outro. Só o tronco faz isso.",
+       "certa": true
+      }
+     ],
+     "explica": "É o **AVC do bulbo lateral** (Wallenberg). Ele derruba, rouba a voz e embaralha a pele, mas **poupa a força**. Por isso passa por labirintite.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "O remédio de tontura esperou",
+     "desfecho": "Você acionou o protocolo de **AVC**, com ressonância e Dona Ivone em jejum. O infarto estava no bulbo, do lado direito. Ela ia para casa com um comprimido que talvez nem conseguisse engolir.",
+     "linhas": [
+      "**Tontura sem parar há horas:** impulso, nistagmo e a placa.",
+      "**Impulso normal** em quem está rodando: pense no cérebro.",
+      "**AVC:** nada pela boca antes do teste de engolir."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**VII:** testa, olho e boca. Um pedido de cada vez.",
+     "**VIII:** em quem roda sem parar, o impulso normal é o que preocupa.",
+     "**IX a XII:** a úvula foge do lado fraco, e a língua aponta para ele."
+    ],
+    "imagem": "fig-45-2",
+    "gavetas": [
+     {
+      "titulo": "Como examinar",
+      "resumo": "Do rosto à língua, na ordem dos números",
+      "nivel": "essencial",
+      "passos": [
+       "**VII:** enrugar a testa, fechar os olhos com força, mostrar os dentes.",
+       "**VIII:** esfregar os dedos em cada ouvido. Procurar nistagmo, sem ir ao canto do olhar.",
+       "**IX e X:** ouvir a voz. Pedir um “aaa” comprido.",
+       "**IX e X:** cotonete no fundo da garganta, de cada lado. O vômito, só no fim.",
+       "**XI:** virar o rosto e erguer os ombros contra a sua mão.",
+       "**XII:** olhar a língua parada, e depois para fora."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "manobra:Exame dos pares cranianos de VII a XII",
+       "checklist:Pares cranianos VII a XII em 10 passos",
+       "conceito:Os seis pares que sobram, e onde eles já apareceram",
+       "perola:1"
+      ]
+     },
+     {
+      "titulo": "Rosto: o VII nervo",
+      "resumo": "Testa, olho e boca",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Os três andares parados:** nervo. Proteja o olho que não fecha.",
+       "**Só a boca:** cérebro. Veja a hora em que começou, e acione o protocolo de AVC.",
+       "**Torto a pedido, igual no riso:** cérebro.",
+       "O VII não faz a pálpebra cair. Pálpebra caída é III ou Horner."
+      ],
+      "imagem": "pares-cranianos-vii-a-xii-1",
+      "sons": [],
+      "blocos": [
+       "ilustracao:pares-cranianos-vii-a-xii-1",
+       "conceito:A mímica por andares",
+       "sinal:Sinal de Bell",
+       "conceito:Central × periférica: o que este tópico acrescenta",
+       "conceito:Graduar a paralisia facial: o que as fontes oferecem",
+       "conceito:O que acompanha o VII, e por que a gustação fica de fora"
+      ]
+     },
+     {
+      "titulo": "Ouvido e equilíbrio: o VIII nervo",
+      "resumo": "Quatro observações, sem aparelho",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Surdez de um lado só** é do ouvido ou do nervo, quase nunca do cérebro.",
+       "**Braços à frente, olhos fechados:** os dois desviam, labirinto. Um só desvia, cerebelo.",
+       "**Marchar no lugar, olhos fechados:** gira para o lado do labirinto fraco."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:A raiz coclear: o enquadramento neurológico",
+       "conceito:A raiz vestibular sem aparelho nenhum",
+       "sinal:Manobra de Fukuda",
+       "pense:1"
+      ]
+     },
+     {
+      "titulo": "O teste de girar a cabeça",
+      "resumo": "Impulso cefálico",
+      "nivel": "essencial",
+      "passos": [
+       "Pergunte antes sobre dor ou problema no pescoço. Se houver, não faça.",
+       "Ela olha para o seu nariz. Segure a cabeça dos dois lados.",
+       "Mexa devagar, até ela relaxar.",
+       "Gire uns 20 graus, rápido e sem avisar o lado. Repita várias vezes.",
+       "Olhe os olhos. Ficaram no seu nariz, ou escaparam e voltaram?"
+      ],
+      "pontos": [],
+      "imagem": "fig-45-4",
+      "sons": [],
+      "blocos": [
+       "sinal:Teste do impulso cefálico (manobra de Halmagyi)",
+       "ilustracao:fig-45-4"
+      ]
+     },
+     {
+      "titulo": "Tontura que não passa",
+      "resumo": "Labirinto ou AVC?",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Achado fora dos olhos** (fala, força, visão): AVC.",
+       "**Um destes três:** impulso normal, nistagmo que troca de lado, desvio oblíquo. Trate como AVC.",
+       "**Nenhum dos três,** em mãos treinadas: AVC é muito pouco provável.",
+       "Só vale para tontura **contínua**, com nistagmo."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Vertigem aguda: achados que apontam para acidente vascular",
+       "conceito:Lendo a tabela, e a inversão que ela ensina"
+      ]
+     },
+     {
+      "titulo": "Garganta e voz: IX e X",
+      "resumo": "Céu da boca, cotonete e voz",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Diga “aaa”:** o palato sobe igual? A úvula foge do lado fraco.",
+       "**Cotonete:** sente dos dois lados?",
+       "**Voz rouca ou fanhosa,** água que volta pelo nariz: pense nestes nervos.",
+       "Palato caído de um lado é **tronco ou nervo**, e não um lado do cérebro."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Dois nervos que se examinam juntos",
+       "sinal:Sinal da cortina"
+      ]
+     },
+     {
+      "titulo": "Antes de liberar água e comida",
+      "resumo": "Quem teve AVC pode aspirar sem tossir",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Nada pela boca antes do teste de engolir.",
+       "**Sente o cotonete dos dois lados:** aspirar é muito pouco provável.",
+       "**Tosse, engasgo ou voz molhada** depois do gole: pare, e chame a fonoaudiologia.",
+       "Reflexo do vômito não serve para liberar."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Risco de aspiração após acidente vascular cerebral",
+       "conceito:Lendo a tabela, e por que o reflexo do vômito decepciona"
+      ]
+     },
+     {
+      "titulo": "Pescoço e língua: XI e XII",
+      "resumo": "Um gira o rosto, o outro empurra a língua",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Rosto para a esquerda:** testa o músculo direito do pescoço.",
+       "**Ombro que não sobe:** trapézio do mesmo lado.",
+       "**Língua:** aponta para o lado fraco.",
+       "**Fina e tremendo:** lesão do nervo, e não do cérebro."
+      ],
+      "imagem": "fig-45-3",
+      "sons": [],
+      "blocos": [
+       "conceito:Trapézio, esternocleidomastóideo e a língua que desvia",
+       "ilustracao:fig-45-3",
+       "sinal:Desvio da língua na protrusão",
+       "ilustracao:fig-45-2"
+      ]
+     },
+     {
+      "titulo": "Fala enrolada e engasgo",
+      "resumo": "Bulbar ou pseudobulbar",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Bulbar:** nervos. Língua fina, que treme. Reflexos apagados.",
+       "**Pseudobulbar:** os dois lados do cérebro. Mandíbula com reflexo vivo, riso e choro sem freio."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Bulbar × pseudobulbar"
+      ]
+     },
+     {
+      "titulo": "Erros comuns",
+      "resumo": "Seis enganos do rosto à garganta",
+      "nivel": "essencial",
+      "passos": [
+       "Liberar a comida porque houve ânsia.",
+       "Julgar o rosto só pelo riso.",
+       "Escrever “paralisia facial” sem dizer os andares.",
+       "Achar que o impulso normal tranquiliza.",
+       "Procurar nistagmo no canto do olhar.",
+       "Culpar um lado do cérebro pelo palato caído."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Seis erros no exame dos pares VII a XII",
+       "perola:2",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "conceito:Quanto os examinadores concordam, nervo a nervo",
+       "conceito:Onde este tópico encontra os outros",
        "resumo:1"
       ]
      }
@@ -57236,6 +60992,759 @@
       "sons": [],
       "blocos": [
        "cena:1",
+       "resumo:1"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "topicoId": "sistema-nervoso/exame-neurologico/sensibilidade-e-coordenacao",
+   "revisao": "pendente",
+   "minutos": 12,
+   "caso": {
+    "titulo": "“Meus pés formigam”",
+    "texto": "Rubens, 49 anos, diabético há doze. O formigamento piora à noite, e às vezes ele não sabe onde deixou o chinelo. Você tem um algodão, um diapasão e dez minutos.",
+    "figura": "homem-de-frente"
+   },
+   "passos": [
+    {
+     "tipo": "pergunta",
+     "titulo": "O que você testa primeiro?",
+     "texto": "A queixa está nos pés, e em nenhum outro lugar.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Tudo, no corpo inteiro, para não esquecer nada",
+       "retorno": "Ele cansa antes de você. E quem está cansado responde qualquer coisa. Este exame precisa ser curto.",
+       "certa": false
+      },
+      {
+       "texto": "Só a dor, com uma agulha",
+       "retorno": "Agulha fura a pele. Use algo que incomode sem ferir. E um teste só não mostra o desenho inteiro.",
+       "certa": false
+      },
+      {
+       "texto": "Tato e dor, dos pés para cima",
+       "retorno": "Dois testes, e uma pergunta. Onde termina a área ruim?",
+       "certa": true
+      }
+     ],
+     "explica": "Planeje antes de encostar. **Queixa em um pedaço:** tato e dor bastam. **No tronco ou no membro quase todo:** acrescente temperatura e vibração. Daqui a pouco você vê por quê.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Qual frase estraga o teste?",
+     "texto": "Ele fechou os olhos. Você encosta o algodão no pé direito e pergunta.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "“O que você sente, e onde?”",
+       "retorno": "Esta é a melhor das três. Ele precisa contar a sensação **e** o lugar.",
+       "certa": false
+      },
+      {
+       "texto": "“Está sentindo o algodão no pé direito?”",
+       "retorno": "Você entregou a resposta inteira, o que é e onde é.",
+       "certa": true
+      },
+      {
+       "texto": "“Você sentiu alguma coisa agora?”",
+       "retorno": "Esta deixa a resposta aberta. Só falta perguntar onde.",
+       "certa": false
+      }
+     ],
+     "explica": "Com a resposta na pergunta, todo exame sai normal. **Olhos fechados, pergunta aberta**, e logo depois o mesmo ponto do **outro lado**.",
+     "barras": []
+    },
+    {
+     "tipo": "examina",
+     "titulo": "Ache a borda",
+     "texto": "Suba com o algodão, dos dedos até a coxa. **Em que altura a sensação começa a voltar?**",
+     "figura": "pernas-de-frente",
+     "gesto": "tocar",
+     "pontos": [
+      {
+       "nome": "Dedos do pé direito",
+       "x": 0.335,
+       "y": 0.965,
+       "resposta": "“Não senti nada.”",
+       "certa": false,
+       "retorno": "Aqui não há sensação nenhuma. Suba até ela aparecer."
+      },
+      {
+       "nome": "Tornozelo direito",
+       "x": 0.385,
+       "y": 0.855,
+       "resposta": "“Não senti nada.”",
+       "certa": false,
+       "retorno": "Ainda não há sensação. A borda fica mais para cima."
+      },
+      {
+       "nome": "Meio da perna direita",
+       "x": 0.36,
+       "y": 0.67,
+       "resposta": "“Senti, mas bem fraco.”",
+       "certa": true
+      },
+      {
+       "nome": "Coxa direita",
+       "x": 0.385,
+       "y": 0.43,
+       "resposta": "“Senti. É um algodão.”",
+       "certa": false,
+       "retorno": "Aqui está normal. A borda ficou para trás, um pouco mais abaixo."
+      },
+      {
+       "nome": "Dedos do pé esquerdo",
+       "x": 0.665,
+       "y": 0.965,
+       "resposta": "“Não senti nada.”",
+       "certa": false,
+       "retorno": "Nada por aqui também: os dois pés estão iguais. Continue subindo."
+      },
+      {
+       "nome": "Tornozelo esquerdo",
+       "x": 0.615,
+       "y": 0.855,
+       "resposta": "“Não senti nada.”",
+       "certa": false,
+       "retorno": "Igual ao tornozelo direito. Suba mais um pouco."
+      },
+      {
+       "nome": "Meio da perna esquerda",
+       "x": 0.64,
+       "y": 0.67,
+       "resposta": "“Senti, mas bem fraco.”",
+       "certa": true
+      },
+      {
+       "nome": "Coxa esquerda",
+       "x": 0.615,
+       "y": 0.43,
+       "resposta": "“Senti. É um algodão.”",
+       "certa": false,
+       "retorno": "Esta coxa sente bem. Volte um pouco, até o ponto em que muda."
+      }
+     ],
+     "minimo": 4,
+     "botao": "A borda é aqui",
+     "perto": "A borda é onde o “nada” vira “fraco”.",
+     "explica": "Os dois lados mudam na **mesma altura**, e em volta da perna toda. É o desenho de uma **bota**. Uma raiz doente faria uma faixa, e de um lado só.",
+     "depois": [
+      {
+       "forma": "linha",
+       "x1": 0.28,
+       "y1": 0.67,
+       "x2": 0.72,
+       "y2": 0.67,
+       "cor": "alerta",
+       "rotulo": "A borda da bota"
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Por que começa nos pés?",
+     "texto": "O diabetes está no corpo inteiro. Mesmo assim, os pés reclamam primeiro.",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Os nervos do pé são os mais compridos",
+       "retorno": "Quanto mais longo o fio, mais cedo ele falha na ponta.",
+       "certa": true
+      },
+      {
+       "texto": "O sangue chega pior lá embaixo",
+       "retorno": "No diabetes isso também acontece, mas costuma pegar um pé mais que o outro. Os dele são iguais.",
+       "certa": false
+      },
+      {
+       "texto": "Ele passa o dia em pé",
+       "retorno": "O peso machuca a sola. Ele não apaga a sensação em volta da perna inteira.",
+       "certa": false
+      }
+     ],
+     "explica": "É a **polineuropatia**. Depois dos pés, ela chega às **pontas dos dedos das mãos**: a **luva**. Por isso o nome, bota e luva. E o reflexo do calcanhar costuma sumir junto.",
+     "barras": [],
+     "depois": {
+      "figura": "bota-e-luva",
+      "marcas": [],
+      "ciclos": [],
+      "tracados": []
+     }
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "O dedão subiu ou desceu?",
+     "texto": "De olhos fechados, ele vai dizer para onde você mexeu o dedão. Por onde você segura?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Por cima e por baixo, bem firme",
+       "retorno": "A pressão do seu dedo conta a direção, e ele acerta sem sentir a posição.",
+       "certa": false
+      },
+      {
+       "texto": "Pelo pé inteiro, para mexer mais",
+       "retorno": "O pé inteiro mexe o tornozelo, e dali ele ainda sente bem. Teste a ponta.",
+       "certa": false
+      },
+      {
+       "texto": "Pelos lados",
+       "retorno": "Assim, a única pista é a posição do dedo.",
+       "certa": true
+      }
+     ],
+     "explica": "É o teste da **posição**. Para a **vibração**, encoste no osso o diapasão de **128 Hz**. O de 512 é o do ouvido, e aqui ele engana.",
+     "barras": [],
+     "depois": {
+      "figura": "segurar-dedao",
+      "marcas": [],
+      "ciclos": [],
+      "tracados": []
+     }
+    },
+    {
+     "tipo": "compara",
+     "titulo": "Duas estradas até o cérebro",
+     "texto": "Esta é a medula em fatia. As costas ficam em cima. Toque em cada estrada.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Azul",
+       "texto": "Leva a **vibração** e a **posição**. Sobe por trás, do **mesmo** lado do corpo.",
+       "figura": "medula-fatia",
+       "marcas": [
+        {
+         "forma": "letra",
+         "x": 0.5,
+         "y": 0.29,
+         "texto": "A",
+         "cor": "azul",
+         "rotulo": "Vibração e posição"
+        }
+       ],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Amarela",
+       "texto": "Leva a **dor** e a **temperatura**. **Cruza** logo que entra, e sobe pela frente. O algodão viaja pelas duas.",
+       "figura": "medula-fatia",
+       "marcas": [
+        {
+         "forma": "letra",
+         "x": 0.325,
+         "y": 0.61,
+         "texto": "B",
+         "cor": "alerta",
+         "rotulo": "Dor e temperatura"
+        },
+        {
+         "forma": "letra",
+         "x": 0.68,
+         "y": 0.61,
+         "texto": "B",
+         "cor": "alerta"
+        }
+       ],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Ela se queimou e não sentiu",
+     "texto": "Talita, 29 anos, encostou a mão na panela quente. Só soube pela bolha. O algodão, ela sente. A vibração, também. Qual estrada falhou?",
+     "figura": "medula-fatia",
+     "marcas": [
+      {
+       "forma": "letra",
+       "x": 0.5,
+       "y": 0.29,
+       "texto": "A",
+       "cor": "azul"
+      },
+      {
+       "forma": "letra",
+       "x": 0.325,
+       "y": 0.61,
+       "texto": "B",
+       "cor": "alerta"
+      },
+      {
+       "forma": "letra",
+       "x": 0.68,
+       "y": 0.61,
+       "texto": "B",
+       "cor": "alerta"
+      }
+     ],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "A estrada A",
+       "retorno": "Pela A sobem a vibração e a posição. A vibração ela sente, então a A está livre.",
+       "certa": false
+      },
+      {
+       "texto": "A estrada B",
+       "retorno": "Dor e calor sobem por ela, e a outra está livre.",
+       "certa": true
+      },
+      {
+       "texto": "Nenhuma, foi distração",
+       "retorno": "Distraída, ela ainda puxaria a mão. A bolha mostra que o aviso não chegou.",
+       "certa": false
+      }
+     ],
+     "explica": "Perder uma sensação e guardar a outra é **dissociação**. Ela aponta a **medula**, onde as estradas correm separadas. Quem só testa o algodão escreve “normal”.\n\nSe a perda fica em uma **mancha** da pele, pense em **hanseníase**, que costuma apagar primeiro o calor.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Uma linha na altura do umbigo",
+     "texto": "Homem de 61 anos, com dor nas costas há um mês. Desde ontem, as pernas estão fracas e ele **não consegue urinar**. Do umbigo para baixo, não sente nada.",
+     "figura": "nivel-no-tronco",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "A bota dele subiu até a barriga",
+       "retorno": "A bota sobe em meses ou anos, e chega às mãos antes da barriga. Isto levou um dia.",
+       "certa": false
+      },
+      {
+       "texto": "Uma hérnia na lombar apertou as raízes",
+       "retorno": "As raízes da lombar cuidam das pernas. Elas não chegam ao umbigo.",
+       "certa": false
+      },
+      {
+       "texto": "A medula está apertada",
+       "retorno": "Só ela desenha uma linha em volta do tronco.",
+       "certa": true
+      }
+     ],
+     "explica": "É o **nível sensitivo**. O umbigo é **T10**, mas a lesão pode estar vários andares **acima**. Peça a ressonância da **coluna inteira**, agora. Quanto mais cedo soltar a medula, maior a chance de ele voltar a andar.",
+     "barras": []
+    },
+    {
+     "tipo": "compara",
+     "titulo": "O dedo vai até o nariz",
+     "texto": "Agora, a coordenação. Só vale com a **força** boa. Sem força, não há o que coordenar.",
+     "juntos": false,
+     "estados": [
+      {
+       "nome": "Reto",
+       "texto": "Uma linha só, do começo ao fim. O dedo freia na hora certa.",
+       "figura": "nariz-reto-1",
+       "filme": {
+        "quadros": [
+         "nariz-reto-2",
+         "nariz-reto-3",
+         "nariz-reto-4",
+         "nariz-reto-4",
+         "nariz-reto-4"
+        ],
+        "ms": 220,
+        "vaiEVolta": false,
+        "pausa": 700
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      },
+      {
+       "nome": "Em zigue-zague",
+       "texto": "Balança mais **quanto mais perto** do alvo, e passa do ponto. É a **dismetria**. O cerebelo, que mede o movimento, está doente.",
+       "figura": "nariz-treme-1",
+       "filme": {
+        "quadros": [
+         "nariz-treme-2",
+         "nariz-treme-3",
+         "nariz-treme-4",
+         "nariz-treme-5",
+         "nariz-treme-6",
+         "nariz-treme-6",
+         "nariz-treme-6"
+        ],
+        "ms": 190,
+        "vaiEVolta": false,
+        "pausa": 500
+       },
+       "marcas": [],
+       "ciclos": [],
+       "tracados": []
+      }
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Qual lado do cerebelo?",
+     "texto": "Você pediu que ele virasse as duas mãos, bem depressa. A mão **direita** dele perde o ritmo.",
+     "figura": "viramaos-1",
+     "filme": {
+      "quadros": [
+       "viramaos-2",
+       "viramaos-3",
+       "viramaos-4",
+       "viramaos-5",
+       "viramaos-6",
+       "viramaos-7",
+       "viramaos-4"
+      ],
+      "ms": 190,
+      "vaiEVolta": false
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "O direito",
+       "retorno": "No cerebelo, cada metade cuida do seu lado.",
+       "certa": true
+      },
+      {
+       "texto": "O esquerdo",
+       "retorno": "Isso vale para o cérebro, que cruza. O cerebelo cuida do lado dele mesmo.",
+       "certa": false
+      },
+      {
+       "texto": "Os dois",
+       "retorno": "A mão esquerda está no ritmo. A metade que cuida dela está boa.",
+       "certa": false
+      }
+     ],
+     "explica": "Não conseguir alternar tem nome comprido: **disdiadococinesia**. Guarde a regra: sinal de cerebelo fica do **mesmo lado** da lesão.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "Pés juntos, olhos fechados",
+     "texto": "De olhos abertos, firme. Ao fechar os olhos, cai **na hora**. O que falhou?",
+     "figura": "romberg-1",
+     "filme": {
+      "quadros": [
+       "romberg-2",
+       "romberg-3",
+       "romberg-4",
+       "romberg-4"
+      ],
+      "ms": 650,
+      "vaiEVolta": false,
+      "pausa": 1300
+     },
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "O cerebelo, que cuida do equilíbrio",
+       "retorno": "Com o cerebelo doente, o balanço já estaria ali de olhos **abertos**.",
+       "certa": false
+      },
+      {
+       "texto": "O labirinto, que fez tudo rodar",
+       "retorno": "O labirinto demora alguns segundos, e derruba sempre para o **mesmo** lado.",
+       "certa": false
+      },
+      {
+       "texto": "Os pés, que não contam onde estão",
+       "retorno": "Os olhos estavam fazendo o trabalho dos pés.",
+       "certa": true
+      }
+     ],
+     "explica": "É a prova de **Romberg** positiva. Balançar um pouco é normal. Positiva é **não conseguir ficar 60 segundos**. Fique ao lado, com as mãos prontas para segurar.",
+     "barras": []
+    },
+    {
+     "tipo": "pergunta",
+     "titulo": "De volta ao Rubens",
+     "texto": "Você encosta o **monofilamento** na sola dele, até o fio dobrar. Ele não sente. O que isso muda?",
+     "marcas": [],
+     "ciclos": [],
+     "tracados": [],
+     "opcoes": [
+      {
+       "texto": "Ele pode se ferir sem perceber",
+       "retorno": "A dor avisa do sapato apertado e do prego. Ele perdeu esse aviso.",
+       "certa": true
+      },
+      {
+       "texto": "Nada, o formigamento já dizia isso",
+       "retorno": "O formigamento incomoda. O fio mostra outra coisa, que é o risco de ferida.",
+       "certa": false
+      },
+      {
+       "texto": "A glicose dele está alta hoje",
+       "retorno": "O nervo adoece ao longo dos anos. O fio não mede a glicose do dia.",
+       "certa": false
+      }
+     ],
+     "explica": "Sola que não sente o fio tem **mais risco de ferida**. Oriente a olhar os pés todo dia, a não andar descalço e a usar sapato largo.\n\nE não culpe só o diabetes: pergunte sobre álcool e peça a **vitamina B12**, que a metformina pode baixar.",
+     "barras": []
+    },
+    {
+     "tipo": "fim",
+     "titulo": "O desenho conta a história",
+     "desfecho": "A borda do Rubens ficou no meio das pernas, igual dos dois lados. A vitamina B12 estava baixa, e isso tem tratamento. Ele saiu com um espelho na lista de compras, para olhar a sola do pé.",
+     "linhas": [
+      "**Bota e luva:** nervos. Começa onde o fio é mais comprido.",
+      "**Linha no tronco:** medula. Ressonância agora.",
+      "**Some uma sensação e fica a outra:** medula também."
+     ]
+    }
+   ],
+   "ficha": {
+    "linhas": [
+     "**Antes:** decida o que quer saber. Olhos fechados, pergunta aberta.",
+     "**Durante:** procure a borda. Na perna, no tronco ou no meio do corpo?",
+     "**Cerebelo** falha do mesmo lado da lesão. **Romberg** testa os pés, e não o cerebelo."
+    ],
+    "imagem": "sensibilidade-e-coordenacao-1",
+    "gavetas": [
+     {
+      "titulo": "Como examinar a sensibilidade",
+      "resumo": "Exame curto, com um plano",
+      "nivel": "essencial",
+      "passos": [
+       "Explique o que vai fazer. Depois, olhos fechados.",
+       "Encoste o algodão em vários pontos. “O que você sente, e onde?”",
+       "Repita no mesmo ponto do outro lado.",
+       "Teste a dor com algo sem ponta, e jogue fora depois.",
+       "Encoste o diapasão de 128 Hz no osso. “Avise quando parar.”",
+       "Mexa o dedão, segurando pelos lados.",
+       "Desenhe a área alterada em um boneco."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:O exame que depende inteiramente do paciente",
+       "perola:1",
+       "manobra:Exame da sensibilidade, da coordenação e do equilíbrio estático",
+       "checklist:Sensibilidade e coordenação em 10 passos"
+      ]
+     },
+     {
+      "titulo": "Que desenho é esse?",
+      "resumo": "Cada borda aponta um lugar",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Bota e luva:** nervos, os mais compridos primeiro.",
+       "**Linha no tronco:** medula. Costuma vir com fraqueza e urina presa.",
+       "**Dor some, tato fica:** parte da medula.",
+       "**Fraqueza de um lado, dor perdida do outro:** metade da medula (Brown-Séquard).",
+       "**Face de um lado, corpo do outro, com vertigem:** bulbo.",
+       "**Meio corpo, com a face:** tálamo ou cérebro, do lado oposto."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Cinco perguntas que definem a síndrome",
+       "tabela:Os padrões de perda que se reconhecem à beira do leito",
+       "ilustracao:sensibilidade-e-coordenacao-1",
+       "conceito:Lendo a tabela: três detalhes que decidem"
+      ]
+     },
+     {
+      "titulo": "As duas estradas da medula",
+      "resumo": "Por que uma sensação some e a outra fica",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Por trás, sem cruzar na medula:** vibração e posição.",
+       "**Pela frente, depois de cruzar:** dor e temperatura.",
+       "Queixa no tronco ou no membro quase todo pede as **quatro** sensações."
+      ],
+      "imagem": "fig-47-2",
+      "sons": [],
+      "blocos": [
+       "ilustracao:fig-47-2",
+       "pense:1"
+      ]
+     },
+     {
+      "titulo": "Tato, dor e temperatura",
+      "resumo": "Algodão, palito e dois tubos",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Tato:** algodão, de leve, sem esfregar.",
+       "**Dor:** objeto sem ponta, descartável. Nunca agulha.",
+       "**Temperatura:** um tubo frio e um morno. O cabo frio do diapasão também serve.",
+       "A dor mostra a área de uma raiz melhor do que o tato."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Tato, dor e temperatura: técnica e material"
+      ]
+     },
+     {
+      "titulo": "Vibração e posição",
+      "resumo": "Diapasão no osso, dedão pelos lados",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Diapasão de 128 Hz**, na ponta de um osso. Ele avisa quando parar.",
+       "Compare os dois lados. A idade diminui o tempo.",
+       "**Posição:** segure o dedo pelos lados e mexa devagar, poucos graus."
+      ],
+      "imagem": "fig-47-5",
+      "sons": [],
+      "blocos": [
+       "conceito:A vibratória e um diapasão diferente do dos ouvidos",
+       "conceito:Posição segmentar, pressão e dor profunda",
+       "ilustracao:fig-47-5"
+      ]
+     },
+     {
+      "titulo": "Mapa da pele",
+      "resumo": "Os pontos que vale saber de cor",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Polegar:** C6. **Dedo médio:** C7. **Dedo mínimo:** C8.",
+       "**Mamilo:** T4. **Umbigo:** T10.",
+       "**Tornozelo por dentro:** L4. **Dorso do pé:** L5. **Calcanhar por fora:** S1."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Dermátomos: referência de consulta, não lista de decorar"
+      ]
+     },
+     {
+      "titulo": "Coordenação",
+      "resumo": "Dedo no nariz, calcanhar no joelho, mãos que viram",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "**Antes, veja a força.** Abaixo do grau 4, o teste não vale.",
+       "**Dismetria:** o dedo passa do alvo ou para antes.",
+       "**Tremor de intenção:** cresce perto do alvo.",
+       "**Disdiadococinesia:** as mãos não alternam no ritmo."
+      ],
+      "imagem": "fig-47-3",
+      "sons": [],
+      "blocos": [
+       "conceito:As três provas, e o que cada uma pode mostrar",
+       "sinal:Dismetria (prova índex-nariz)",
+       "ilustracao:fig-47-3",
+       "sinal:Disdiadococinesia"
+      ]
+     },
+     {
+      "titulo": "Cerebelo",
+      "resumo": "Do mesmo lado da lesão",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "O achado mais comum é a **marcha**, e ela pode ser o único.",
+       "Procure também nistagmo, fala arrastada e músculo mole.",
+       "Nos braços e pernas, o sinal fica do **mesmo lado** da lesão."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:Os quatro sinais cerebelares e a regra do mesmo lado",
+       "conceito:As quatro síndromes cerebelares"
+      ]
+     },
+     {
+      "titulo": "Prova de Romberg",
+      "resumo": "Quanto a pessoa dependia dos olhos",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Descalço, pés juntos. Alguns segundos de olhos abertos, depois até 60 de olhos fechados.",
+       "**Cai na hora, para qualquer lado:** os pés não sentem.",
+       "**Demora, e cai sempre para o mesmo lado:** labirinto.",
+       "**Já balançava antes:** cerebelo. A prova é negativa."
+      ],
+      "imagem": "fig-47-4",
+      "sons": [],
+      "blocos": [
+       "conceito:O que Romberg testa, e o que ele não testa",
+       "sinal:Prova de Romberg positiva",
+       "ilustracao:fig-47-4",
+       "conceito:Quando a prova é positiva: o problema da definição"
+      ]
+     },
+     {
+      "titulo": "O pé de quem tem diabetes",
+      "resumo": "O fio que mostra o risco",
+      "nivel": "essencial",
+      "passos": [],
+      "pontos": [
+       "Deitado, olhos fechados. Encoste o fio reto na pele até ele dobrar, por 1 segundo.",
+       "Teste embaixo da base do dedão e do dedo mínimo, fora de ordem.",
+       "**Não sentiu:** mais risco de ferida.",
+       "**Sentiu sempre:** amputação é bem menos provável."
+      ],
+      "sons": [],
+      "blocos": [
+       "tabela:Sensibilidade, neuropatia e pé diabético",
+       "conceito:O monofilamento: um instrumento, sua origem e seus limites"
+      ]
+     },
+     {
+      "titulo": "Objeto na mão",
+      "resumo": "Quando o problema está no cérebro",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [
+       "Só faz sentido se o tato, a dor e a posição estiverem bons.",
+       "**Chave na mão, olhos fechados:** não reconhecer aponta o lobo parietal do outro lado.",
+       "**Dois toques ao mesmo tempo:** quem só percebe um lado ignora o outro."
+      ],
+      "sons": [],
+      "blocos": [
+       "conceito:As sensações corticais"
+      ]
+     },
+     {
+      "titulo": "Erros comuns",
+      "resumo": "Seis enganos de quem tem pressa",
+      "nivel": "essencial",
+      "passos": [
+       "Dar a resposta dentro da pergunta.",
+       "Testar só o algodão quando a queixa pega o tronco.",
+       "Chamar de Romberg qualquer balanço.",
+       "Esperar Romberg positivo no cerebelo.",
+       "Testar coordenação em braço fraco.",
+       "Segurar o dedão por cima e por baixo."
+      ],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "conceito:Seis erros no exame da sensibilidade e da coordenação",
+       "perola:2",
+       "relampago:1"
+      ]
+     },
+     {
+      "titulo": "Caso e resumo do guia",
+      "resumo": "A cena de abertura e as frases finais",
+      "nivel": "completo",
+      "passos": [],
+      "pontos": [],
+      "sons": [],
+      "blocos": [
+       "cena:1",
+       "conceito:Quanto os examinadores concordam: o exame menos reprodutível do guia",
+       "conceito:Onde este tópico encontra os outros",
        "resumo:1"
       ]
      }

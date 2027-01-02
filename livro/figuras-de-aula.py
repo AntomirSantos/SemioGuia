@@ -16,6 +16,18 @@ spec = importlib.util.spec_from_file_location('para_o_app', AQUI + '/para-o-app.
 app = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(app)
 
+# Cada marcha é um filme de 8 quadros.
+MARCHAS = {
+    'normal': 'Mulher anda, vista de lado: passos iguais, e os braços balançam trocados com as pernas',
+    'ceifante': 'Homem anda, visto de frente: a perna direita dele, esticada, dá a volta por fora, e o braço direito fica dobrado',
+    'parkinson': 'Homem anda inclinado para a frente, com passos curtos e os braços dobrados e parados',
+    'escarvante': 'Mulher anda, vista de lado: o joelho direito sobe muito, e a ponta do pé fica caída',
+    'anserina': 'Mulher anda, vista de costas: o quadril do lado que está no ar cai a cada passo',
+    'cerebelar': 'Homem anda, visto de frente: pés afastados, braços abertos e tronco que balança para os lados',
+    'talonante': 'Mulher anda olhando para o chão, joga o pé para a frente e bate o calcanhar',
+}
+
+
 # nome da figura na aula: (figura do livro, número do quadro, texto para o leitor de tela).
 # No lugar do número: [a, b] põe dois quadros lado a lado; None usa livro/quadros-de-aula/<nome>.webp,
 # um quadro que só a aula tem (feito em livro/atlas/).
@@ -187,7 +199,6 @@ FIGURAS = {
     'mao-meio': ('fig-27-1', 0, 'A mão começa a afundar devagar na parede da barriga'),
     'mao-solta': ('fig-27-1', 1, 'A mesma parede: a mão saiu de uma vez e a parede voltou de repente'),
     'psoas': ('fig-27-3', 0, 'Homem deitado sobre o lado esquerdo: o examinador puxa a coxa direita para trás, e o músculo psoas aparece em vermelho'),
-    'obturador': ('fig-27-3', 1, 'Homem deitado de costas, com o quadril e o joelho direitos dobrados: o examinador gira a coxa para dentro'),
     'murphy': ('fig-27-4', 0, 'Mulher deitada, com careta de dor: o polegar do examinador aperta logo abaixo das costelas direitas, sobre a vesícula'),
     'murphy-perto': ('fig-27-4', 1, 'De perto: o polegar encosta na vesícula inflamada, na borda do fígado'),
     'moca-deitada': ('fig-27-4', 0, 'Mulher deitada na maca, parada, de olhos fechados e testa franzida'),
@@ -267,7 +278,6 @@ FIGURAS = {
     'raynaud-branco': ('fig-29-4', 0, 'Mão com quatro dedos brancos até o meio, com limite nítido'),
     'raynaud-azul': ('fig-29-4', 1, 'A mesma mão com os quatro dedos azulados'),
     'raynaud-vermelho': ('fig-29-4', 2, 'A mesma mão com os quatro dedos vermelhos'),
-    'livedo': ('fig-29-6', 0, 'Pernas com uma rede arroxeada na pele, de centros pálidos'),
     'acrocianose': ('fig-29-6', 1, 'Duas mãos arroxeadas por igual, até o punho'),
     'pernas-uma-fria': ('pernas-uma-fria', None, 'As duas pernas de frente: a direita está pálida do meio da canela para baixo'),
     'embolia': ('fig-31-2', 0, 'Artéria de parede lisa que se divide em duas, com um coágulo encaixado na divisão'),
@@ -299,6 +309,67 @@ FIGURAS = {
     'flegmasia-azul': ('fig-30-6', 1, 'Da cintura aos pés: a perna esquerda está inchada inteira e azul-arroxeada, com bolhas e pé escuro'),
     'perna-por-dentro': ('perna-por-dentro', None, 'Perna direita vista por dentro, do joelho ao pé, sem nenhuma marca'),
     'tornozelo-crescente': ('tornozelo-crescente', None, 'A mesma perna com uma mancha roxa em meia-lua embaixo do osso do tornozelo'),
+    # Sistema nervoso. As cenas que só existem nas aulas vêm de livro/quadros-de-aula.
+    **{f'anda-{t}-{k + 1}': (f'anda-{t}-{k + 1}', None, d) for t, d in MARCHAS.items() for k in range(8)},
+    'nuca-deitada': ('nuca-deitada', None, 'Homem deitado sem travesseiro; o médico apoia uma mão no peito dele e a outra atrás da cabeça'),
+    'nuca-livre': ('nuca-livre', None, 'O médico ergue a cabeça dele, e o queixo encosta no peito'),
+    'nuca-rigida': ('nuca-rigida', None, 'O médico tenta erguer a cabeça dele, e ela quase não sai do colchão'),
+    **{f'brudzinski-{k}': (f'brudzinski-{k}', None, 'O médico dobra o pescoço dele, e os dois joelhos sobem da maca') for k in (1, 2)},
+    'kernig-dobrada': ('kernig-dobrada', None, 'Homem deitado, com uma coxa erguida e o joelho dobrado; o médico segura o joelho e o calcanhar'),
+    'kernig-meio': ('kernig-meio', None, 'O médico começa a esticar o joelho dele para cima'),
+    'kernig-trava': ('kernig-trava', None, 'O joelho para no meio do caminho, ainda dobrado'),
+    **{f'joelho-{k}': (f'joelho-{k}', None, d) for k, d in enumerate(('Perna pendente ao lado da maca, vista de lado, com o martelo no ar', 'O martelo toca o tendão, logo abaixo da patela', 'A perna dá um chute curto', 'A perna dá um chute médio', 'A perna dá um chute largo, quase na horizontal'), 1)},
+    **{f'clonus-{k}': (f'clonus-{k}', None, 'Uma mão empurra a planta do pé para cima e segura; o pé bate contra ela') for k in (1, 2, 3)},
+    'sola-limpa': ('sola-limpa', None, 'Planta do pé direito, com os dedos para cima'),
+    **{f'sola-{k}': (f'sola-{k}', None, d) for k, d in enumerate(('Um cabo sem ponta encosta na borda de fora do calcanhar', 'O cabo sobe pela borda de fora da planta', 'O cabo chega à base dos dedos e vira para dentro', 'O dedão sobe, e os outros dedos se abrem em leque', 'Todos os dedos descem'), 1)},
+    **{f'cotovelo-{k}': (f'cotovelo-{k}', None, 'Homem de lado; o médico segura o punho dele e estica o cotovelo') for k in range(1, 7)},
+    **{f'bracos-{k}': (f'bracos-{k}', None, d) for k, d in enumerate(('Mulher de olhos fechados, com os dois braços esticados à frente e as palmas para cima', 'O braço direito começa a descer', 'O braço direito desce e a palma começa a virar', 'O braço direito está mais baixo, com a palma virada para dentro'), 1)},
+    'caminho-da-ordem': ('fig-46-5', 0, 'Um fio vermelho desce do cérebro até a medula; de lá, um fio amarelo vai até o músculo'),
+    'reflexos-em-branco': ('reflexos-em-branco', None, 'Homem de frente, com um fio em cada tendão: tríceps, bíceps, punho, joelho e calcanhar, dos dois lados'),
+    'reflexos-anotados': ('reflexos-anotados', None, 'O mesmo homem com as notas: zero no tríceps direito, quatro cruzes no joelho e no calcanhar direitos, duas cruzes em todo o resto'),
+    'homem-de-frente': ('homem-de-frente', None, 'Homem em pé, de frente, de bermuda, com os braços ao lado do corpo'),
+    'bota-e-luva': ('sensibilidade-e-coordenacao-1', 0, 'Homem de frente: as duas mãos e as duas pernas, até o meio, estão pintadas de vermelho'),
+    'nivel-no-tronco': ('sensibilidade-e-coordenacao-1', 1, 'Homem de frente: do umbigo para baixo, o corpo todo está pintado de vermelho'),
+    'segurar-dedao': ('fig-47-5', 1, 'Dois dedos do médico seguram o dedão do pé pelos lados'),
+    'medula-fatia': ('fig-47-2', 0, 'Fatia da medula: atrás, uma área azul; na frente, de cada lado, uma área amarela'),
+    **{f'nariz-reto-{k}': (f'nariz-reto-{k}', None, 'Mulher leva o dedo ao nariz em linha reta') for k in range(1, 5)},
+    **{f'nariz-treme-{k}': (f'nariz-treme-{k}', None, 'Mulher leva o dedo ao nariz em zigue-zague e acerta a bochecha') for k in range(1, 7)},
+    **{f'viramaos-{k}': (f'viramaos-{k}', None, 'Homem sentado vira as duas mãos sobre as coxas ao mesmo tempo; a direita dele sai do ritmo') for k in range(1, 8)},
+    **{f'romberg-{k}': (f'romberg-{k}', None, d) for k, d in enumerate(('Pessoa em pé, de pés juntos e olhos abertos, com o médico ao lado', 'De olhos fechados, ainda parada', 'De olhos fechados, ela começa a balançar', 'Ela cai para o lado, e o médico a segura'), 1)},
+    'acordar-olhar': ('fig-43-2', 0, 'O médico olha para um homem jovem reclinado, de olhos fechados'),
+    'acordar-falar': ('fig-43-2', 1, 'O médico se aproxima e fala com ele'),
+    'acordar-apertar': ('fig-43-2', 3, 'Uma caneta aperta a unha de um dedo da mão'),
+    'dor-repouso': ('dor-repouso', None, 'Homem deitado, visto de cima, com os braços ao lado do corpo'),
+    'dor-localiza': ('dor-localiza', None, 'A mão esquerda dele atravessa o corpo e vai até o que dói'),
+    'dor-retira': ('dor-retira', None, 'O braço esquerdo dele só se afasta do corpo'),
+    'dor-flexao': ('dor-flexao', None, 'Os dois braços se dobram sobre o peito, com os punhos fechados'),
+    'dor-extensao': ('dor-extensao', None, 'Os dois braços ficam esticados e girados para dentro'),
+    'glasgow-caindo': ('glasgow-caindo', None, 'Gráfico com os totais: 13 às 20 h, 11 às 21 h e 9 às 22 h'),
+    'olhar-parado': ('olhar-parado', None, 'Par de olhos abertos, olhando para a frente'),
+    **{f'sexto-{k}': (f'sexto-{k}', None, 'O olho esquerdo dela vira para o nariz, e o direito continua no meio') for k in (1, 2)},
+    'musculos-do-olho': ('fig-44-5', 0, 'Olho direito visto de lado, com os músculos vermelhos em volta e o nervo óptico atrás'),
+    'luz-olho-direito': ('pares-cranianos-i-a-vi-2', 1, 'A lanterna ilumina o olho direito dela: as duas pupilas estão pequenas'),
+    'luz-olho-esquerdo': ('pares-cranianos-i-a-vi-2', 2, 'A lanterna ilumina o olho esquerdo dela: as duas pupilas estão grandes'),
+    'campo-medico': ('campo-medico', None, 'O médico de frente, com um olho fechado, como o paciente o vê'),
+    'campo-inteiro': ('campo-inteiro', None, 'Campo de visão dos dois olhos, todo claro'),
+    'campo-um-olho': ('campo-um-olho', None, 'O campo do olho direito está todo escuro, e o do esquerdo está claro'),
+    'campo-lados-de-fora': ('campo-lados-de-fora', None, 'A metade de fora de cada olho está escura'),
+    'campo-mesmo-lado': ('campo-mesmo-lado', None, 'A metade direita está escura nos dois olhos'),
+    'caminho-da-visao': ('fig-44-2', 0, 'Os dois olhos no alto, os nervos que se cruzam no meio e as fibras que vão até o fundo do cérebro'),
+    'faixas-do-rosto': ('fig-44-7', 1, 'Rosto de lado com três faixas pintadas: testa, bochecha e queixo; a orelha e o canto da mandíbula ficam sem cor'),
+    'cornea-toca': ('cornea-toca', None, 'Um fio de algodão encosta no olho direito dele'),
+    'cornea-so-esquerdo': ('cornea-so-esquerdo', None, 'Só o olho esquerdo fecha; o direito, que foi tocado, continua aberto'),
+    'fundo-dois': ('fig-44-6', [0, 1], 'Dois fundos de olho: no da esquerda, o disco claro tem borda nítida; no da direita, a borda some, com vasos tortos e manchas de sangue'),
+    'impulso-frente': ('fig-45-4', 0, 'O médico segura a cabeça dela dos dois lados; ela olha para a frente'),
+    'impulso-fica': ('fig-45-4', 1, 'A cabeça dela girou, e os olhos continuam em você'),
+    'impulso-escapa': ('fig-45-4', 2, 'A cabeça dela girou, e os olhos foram junto com ela'),
+    **{f'nistagmo-{k}': (f'nistagmo-{k}', None, 'Par de olhos que escorregam devagar para a direita dela e voltam de um salto') for k in range(1, 5)},
+    **{f'nistagmo-{l}-{k}': (f'nistagmo-{l}-{k}', None, f'Par de olhos virados para a {l} dele; eles escorregam para o meio e saltam de volta para a {l}') for l in ('direita', 'esquerda') for k in (1, 2, 3)},
+    **{f'placa-{k}': (f'placa-{k}', None, d) for k, d in enumerate(('Uma placa tapa o olho esquerdo dela', 'A placa sai: o olho esquerdo está mais alto que o direito', 'O olho esquerdo desceu, e os dois ficam na mesma altura'), 1)},
+    'boca-uvula': ('fig-45-2', 0, 'Boca aberta: a úvula está puxada para a direita da imagem, a esquerda do paciente'),
+    'boca-lingua': ('fig-45-2', 1, 'Língua para fora, desviada para a esquerda da imagem, a direita do paciente'),
+    'pescoco-gira': ('fig-45-3', 1, 'Homem vira o rosto para a esquerda dele contra a mão do médico; um músculo salta do lado direito do pescoço'),
+    'olhos-horner-direita': ('fig-44-4', 0, 'Par de olhos: à esquerda da imagem, a pálpebra de cima está mais baixa, e a pupila é menor'),
 }
 JS = r"""
 const { chromium } = require('playwright'); const fs = require('fs');
@@ -380,11 +451,15 @@ AJUSTES = {
     **{n: {'corte': (0.2, 0, 1, 1)} for n in ('perna-que-mexe', 'perna-perdida', 'perna-perdida-dedo', 'perna-azul', 'perna-azul-dedo')},
     **{n: {'corte': (0.12, 0, 1, 1)} for n in ('panturrilhas', 'panturrilhas-fita')},
     **{n: {'corte': (0.04, 0, 0.78, 1)} for n in ('gangrena-seca', 'gangrena-umida')},
+    **{n: {'espelho': True} for n in ('dor-repouso', 'dor-localiza', 'dor-retira', 'dor-flexao', 'dor-extensao', 'impulso-frente', 'impulso-fica', 'impulso-escapa')},
 }
 
 
 # Figura com texto dentro: a marca vai palavra por palavra, só onde não há nada escrito (centros em px).
 MARCA_EM = {n: [(430, 72), (88, 330), (786, 285), (313, 524), (547, 524)] for n in ('heredograma', 'heredograma-coracao')}
+MARCA_EM |= {n: [(430, 110), (430, 300)] for n in ('campo-inteiro', 'campo-um-olho', 'campo-lados-de-fora', 'campo-mesmo-lado')}
+MARCA_EM |= {n: [(290, 112), (570, 112), (430, 432), (74, 600), (786, 600)] for n in ('reflexos-em-branco', 'reflexos-anotados')}
+MARCA_EM['glasgow-caindo'] = [(600, 110), (240, 330), (480, 385)]
 
 
 def marca_de(nome, w, h):

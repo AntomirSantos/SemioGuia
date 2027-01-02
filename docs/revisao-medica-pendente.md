@@ -342,3 +342,54 @@ Mesma regra das anteriores. Depois de ler, troque `revisao: pendente` por
 67. **Finais inventados:** a ferida de Seu Ademar que voltou a fechar; as cinco
     quadras de Seu Jair; a artéria de Seu Arlindo aberta às 17h; a trombose de Helena
     atrás do joelho; a ferida de Dona Neide.
+
+## Aulas do sistema nervoso (6)
+
+Mesma regra das anteriores. Depois de ler, troque `revisao: pendente` por
+`revisao: ok` em `content/aulas/`, nos arquivos `consciencia-e-estado-mental.md`,
+`pares-cranianos-i-a-vi.md`, `pares-cranianos-vii-a-xii.md`,
+`forca-tonus-e-reflexos.md`, `sensibilidade-e-coordenacao.md` e
+`marcha-e-sinais-meningeos.md`. Pontos que pedem o seu olhar:
+
+68. **Onde apertar (consciência):** primeiro a unha, com uma caneta. Depois o músculo
+    do ombro, para ver se a mão vai até a dor. O
+    [guia oficial do Glasgow](https://glasgowcomascale.org/gcs-aid/) aceita também o
+    osso acima do olho. A aula prefere não usar, porque a pessoa pode fechar os olhos.
+    Diz ainda que o risco na sola mexe o pé por reflexo da medula.
+69. **Caio, que apagou de novo:** pupila grande, um lado parado e queda do total.
+    Respiração, tomografia e neurocirurgia ao mesmo tempo. O intervalo lúcido aparece
+    em [até metade dos casos](https://www.ncbi.nlm.nih.gov/books/NBK518982/) de
+    hematoma epidural.
+70. **Quem não acorda faz glicemia antes de tudo,** mesmo com um lado fraco.
+71. **Visão dupla (I a VI):** III nervo com pupila grande pede
+    [imagem dos vasos agora](https://www.nature.com/articles/s41433-020-01349-1).
+    Borda do disco apagada pede imagem no mesmo dia, e nada de punção lombar antes
+    dela. Zóster na testa ou no nariz pede antiviral e oftalmologista, sem demora.
+    Estes dois últimos eu escrevi sem conferir em diretriz.
+72. **Tontura que não passa (VII a XII):** os três testes dos olhos só valem em quem
+    está tonto agora e tem nistagmo, feitos por
+    [quem tem treino](https://pubmed.ncbi.nlm.nih.gov/37166022/). A aula manda não
+    girar a cabeça de quem tem problema no pescoço: confira se concorda.
+73. **Nada pela boca depois do AVC** antes do
+    [teste de engolir](https://www.strokebestpractices.ca/recommendations/stroke-rehabilitation-delivery/6-swallowing-nutrition-and-oral-care),
+    nem água, nem comprimido.
+74. **Ressonância de quê (força):** Tomás recebe um pedido urgente da coluna cervical.
+    Na aula de sensibilidade, quem perdeu a sensação do umbigo para baixo e não urina
+    faz a coluna inteira agora. A diretriz pede
+    [em até 24 horas](https://www.nice.org.uk/guidance/NG234/chapter/recommendations).
+    "Coluna inteira" é escolha da aula: confira.
+75. **Notas dos reflexos:** a figura usa de 0 a ++++, com ++ para o normal. Veja se é a
+    escala que você quer ensinar.
+76. **Pés que formigam (sensibilidade):** a aula lembra que a metformina pode baixar a
+    [vitamina B12](https://www.aafp.org/pubs/afp/issues/2018/0801/p187.html) e que a
+    hanseníase costuma apagar primeiro o calor.
+77. **AVC do cerebelo (marcha):** a tomografia
+    [deixa passar a maioria](https://pmc.ncbi.nlm.nih.gov/articles/PMC4603286) nas
+    primeiras horas. Quem não consegue andar não recebe alta por causa dela.
+78. **Dor de cabeça que explode:**
+    [tomografia o quanto antes](https://www.nice.org.uk/guidance/ng228/chapter/Recommendations),
+    mesmo com a nuca livre. A aula não dobra o pescoço depois de trauma, nem com
+    suspeita de massa na parte de trás do crânio.
+79. **Finais inventados:** o hematoma do Caio, o tumor de Dona Alzira, o infarto no
+    bulbo de Dona Ivone, o disco que apertava a medula de Tomás, a vitamina B12 baixa
+    de Rubens e o AVC do Ivo.

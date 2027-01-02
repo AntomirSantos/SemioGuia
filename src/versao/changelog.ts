@@ -13,6 +13,17 @@ export interface EntradaChangelog {
 
 export const CHANGELOG: EntradaChangelog[] = [
   {
+    versao: '1.11.0',
+    data: '2027-01-02',
+    linhas: [
+      'Sistema nervoso em aulas: consciência, pares cranianos, força e reflexos, sensibilidade e marcha, cada uma com um paciente do começo ao fim',
+      'Veja sete jeitos de andar em movimento e descubra de onde vem cada um',
+      'Bata o martelo em dez tendões e ache a altura da lesão',
+      'Repare no olho que não vai para fora, na pupila que abre na luz e no canto que o paciente não vê',
+      'São 37 aulas agora, todas ainda em revisão pelo autor: conte no fim de cada uma onde ela travou',
+    ],
+  },
+  {
     versao: '1.10.0',
     data: '2027-01-01',
     linhas: [

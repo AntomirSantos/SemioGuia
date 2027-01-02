@@ -3,6 +3,14 @@
 Uma entrada por publicação em gh-pages, a mais recente primeiro.
 Gerado de `src/versao/changelog.ts` por `npm run changelog`: edite lá.
 
+## 1.11.0 (2027-01-02)
+
+- Sistema nervoso em aulas: consciência, pares cranianos, força e reflexos, sensibilidade e marcha, cada uma com um paciente do começo ao fim
+- Veja sete jeitos de andar em movimento e descubra de onde vem cada um
+- Bata o martelo em dez tendões e ache a altura da lesão
+- Repare no olho que não vai para fora, na pupila que abre na luz e no canto que o paciente não vê
+- São 37 aulas agora, todas ainda em revisão pelo autor: conte no fim de cada uma onde ela travou
+
 ## 1.10.0 (2027-01-01)
 
 - Veias e artérias em aulas: os pulsos, a artéria que estreita, a perna que esfria de repente e as veias, cada uma com um paciente do começo ao fim

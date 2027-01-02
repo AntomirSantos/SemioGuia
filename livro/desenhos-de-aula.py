@@ -1,10 +1,10 @@
 """Desenha em vetor os quadros que só as aulas têm e guarda em livro/quadros-de-aula/.
 
-Uso: python3 livro/desenhos-de-aula.py   (precisa do node com o Playwright e das fontes em livro/fontes/)
+Uso: python3 livro/desenhos-de-aula.py [nome ...]   (precisa do node com o Playwright e das fontes em livro/fontes/)
 Depois: python3 livro/figuras-de-aula.py <nome ...>, que põe a marca e atualiza o índice.
 Letra grande de propósito: no celular a figura aparece com uns 350 pontos de largura.
 """
-import base64, os, subprocess, tempfile
+import base64, math, os, subprocess, sys, tempfile
 from PIL import Image
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -46,7 +46,80 @@ def heredograma(coracao):
     return 860, 668, ''.join(s)
 
 
-DESENHOS = {'heredograma': lambda: heredograma(False), 'heredograma-coracao': lambda: heredograma(True)}
+def palavra(x, y, t, tam=34, cor=TINTA, peso=800, ancora='middle'):
+    return f'<text x="{x}" y="{y}" text-anchor="{ancora}" font-family="Nunito" font-weight="{peso}" font-size="{tam}" fill="{cor}">{t}</text>'
+
+
+def reflexos(notas):
+    """Homem de frente com os cinco reflexos de cada lado. `notas`: o caso da aula de força, já anotado."""
+    foto = base64.b64encode(open(f'{AQUI}/quadros-de-aula/homem-bracos-abertos.webp', 'rb').read()).decode()
+    s = [f'<image href="data:image/webp;base64,{foto}" width="860" height="800"/>']
+    s += [palavra(124, 62, 'Direita dele', 34, LINHA, 800), palavra(724, 62, 'Esquerda dele', 34, LINHA, 800)]
+    # Lado direito dele, à esquerda de quem olha: nome, tendão, lugar da nota, nota da direita. O outro lado é o espelho.
+    linhas = [
+        ('Tríceps', (303, 246), (158, 170), '0'),
+        ('Bíceps', (292, 288), (84, 296), '++'),
+        ('Punho', (238, 358), (84, 424), '++'),
+        ('Joelho', (390, 582), (206, 574), '++++'),
+        ('Calcanhar', (380, 716), (206, 706), '++++'),
+    ]
+    for nome, (tx, ty), (nx, ny), nota in linhas:
+        for lado in (0, 1):
+            vira = (lambda x: 860 - x) if lado else (lambda x: x)
+            n = '++' if lado else nota
+            mudou = n != '++'
+            cor, fundo = ('#B3261E', '#FFE9E6') if mudou else (TINTA, '#FFFFFF')
+            larg = 130 if len(n) > 2 else 76
+            # Sem nota, o fio para antes do círculo que o app desenha ali.
+            k = 0 if notas else 32 / math.hypot(tx - nx, ty - ny)
+            s.append(f'<path d="M{vira(nx + k * (tx - nx)):.1f} {ny + k * (ty - ny):.1f}L{vira(tx)} {ty}" stroke="{cor if notas else LINHA}" stroke-width="3.5"/>')
+            s.append(f'<circle cx="{vira(tx)}" cy="{ty}" r="8" fill="{cor if notas else LINHA}" stroke="#FFFFFF" stroke-width="3"/>')
+            if notas:
+                s.append(f'<rect x="{vira(nx) - larg / 2}" y="{ny - 29}" width="{larg}" height="58" rx="29" fill="{fundo}" stroke="{cor}" stroke-width="4"/>')
+                s.append(palavra(vira(nx), ny + 15, n, 44, cor, 900))
+            s.append(palavra(vira(nx), ny + 62, nome, 31, TINTA, 700))
+    return 860, 800, ''.join(s)
+
+
+def campo(esquerdo, direito):
+    """O campo de cada olho, como o paciente vê. Cada lado: a parte que sumiu ('e', 'd', 'tudo' ou '')."""
+    s = [f'<rect width="860" height="470" fill="{PAPEL}"/>']
+    R = 165
+    for x, some, nome in [(222, esquerdo, 'Olho esquerdo'), (638, direito, 'Olho direito')]:
+        s.append(f'<circle cx="{x}" cy="196" r="{R}" fill="#FFFFFF"/>')
+        if some == 'tudo':
+            s.append(f'<circle cx="{x}" cy="196" r="{R}" fill="#4A5A61"/>')
+        elif some:
+            s.append(f'<path d="M{x} {196 - R}A{R} {R} 0 0 {0 if some == "e" else 1} {x} {196 + R}Z" fill="#4A5A61"/>')
+        s.append(f'<path d="M{x - R} 196H{x + R}M{x} {196 - R}V{196 + R}" stroke="{LINHA}" stroke-width="3" stroke-dasharray="8 8"/>')
+        s.append(f'<circle cx="{x}" cy="196" r="{R}" fill="none" stroke="{TINTA}" stroke-width="6"/>')
+        s.append(palavra(x, 420, nome, 34))
+    return 860, 470, ''.join(s)
+
+
+def queda(pontos):
+    """A nota de Glasgow ao longo da manhã: (hora, nota)."""
+    s = [f'<rect width="860" height="520" fill="{PAPEL}"/>']
+    px = lambda k: 150 + k * 560 / (len(pontos) - 1)
+    py = lambda n: 90 + (15 - n) * 290 / 8
+    s.append(f'<path d="M70 430H800" stroke="{LINHA}" stroke-width="5" stroke-linecap="round"/>')
+    s.append('<path d="M' + 'L'.join(f'{px(k)} {py(n)}' for k, (_, n) in enumerate(pontos)) + f'" fill="none" stroke="{CORACAO}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>')
+    for k, (h, n) in enumerate(pontos):
+        s += [f'<circle cx="{px(k)}" cy="{py(n)}" r="46" fill="#FFFFFF" stroke="{TINTA}" stroke-width="6"/>', palavra(px(k), py(n) + 17, n, 48), palavra(px(k), 486, h, 36, TINTA, 700)]
+    return 860, 520, ''.join(s)
+
+
+DESENHOS = {
+    'heredograma': lambda: heredograma(False),
+    'heredograma-coracao': lambda: heredograma(True),
+    'reflexos-em-branco': lambda: reflexos(False),
+    'reflexos-anotados': lambda: reflexos(True),
+    'campo-inteiro': lambda: campo('', ''),
+    'campo-um-olho': lambda: campo('', 'tudo'),
+    'campo-lados-de-fora': lambda: campo('e', 'd'),
+    'campo-mesmo-lado': lambda: campo('d', 'd'),
+    'glasgow-caindo': lambda: queda([('20 h', 13), ('21 h', 11), ('22 h', 9)]),
+}
 JS = r"""
 const { chromium } = require('playwright'); const fs = require('fs');
 (async () => {
@@ -66,9 +139,10 @@ if __name__ == '__main__':
     import json
     fonte = lambda f: base64.b64encode(open(f'{AQUI}/fontes/{f}', 'rb').read()).decode()
     with tempfile.TemporaryDirectory() as t:
-        json.dump({'itens': [[n, *f()] for n, f in DESENHOS.items()], 'fontes': {700: fonte('Nunito_700Bold.ttf'), 800: fonte('Nunito_800ExtraBold.ttf')}}, open(t + '/a.json', 'w'))
+        nomes = sys.argv[1:] or list(DESENHOS)
+        json.dump({'itens': [[n, *DESENHOS[n]()] for n in nomes], 'fontes': {700: fonte('Nunito_700Bold.ttf'), 800: fonte('Nunito_800ExtraBold.ttf')}}, open(t + '/a.json', 'w'))
         open(t + '/a.js', 'w').write(JS)
         subprocess.run(['node', t + '/a.js', t + '/a.json', t], check=True)
-        for n in DESENHOS:
+        for n in nomes:
             Image.open(f'{t}/{n}.png').convert('RGB').save(f'{AQUI}/quadros-de-aula/{n}.webp', 'WEBP', lossless=True)
-    print(len(DESENHOS), 'desenhos em livro/quadros-de-aula/')
+    print(len(nomes), 'desenhos em livro/quadros-de-aula/')

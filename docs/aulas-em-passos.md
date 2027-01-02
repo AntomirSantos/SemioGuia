@@ -18,7 +18,8 @@ dois modos:
 | Exame do abdome | 4 de 4 |
 | Cabeça e pescoço | 4 de 4 |
 | Veias e artérias | 4 de 4 |
-| Os outros cinco | seguem na leitura por seções |
+| Sistema nervoso | 6 de 6 |
+| Os outros quatro | seguem na leitura por seções |
 
 Um tópico passa para o novo formato assim que existe um arquivo dele em
 `content/aulas/`.
